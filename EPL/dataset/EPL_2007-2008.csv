@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+2007-2008_ASTON VILLA_LIVERPOOL,2007-2008,1,2007-08-11 00:00:00.000,Aston Villa,Liverpool,0,1,Liverpool,1,2,Liverpool,M Riley,10,17,6,7,4,2,18,11,4,2,0,0,0,3,false,true,false
+2007-2008_BOLTON_NEWCASTLE,2007-2008,1,2007-08-11 00:00:00.000,Bolton,Newcastle,0,3,Newcastle,1,3,Newcastle,C Foy,13,7,9,5,4,3,15,16,1,1,0,0,0,3,false,true,false
+2007-2008_DERBY_PORTSMOUTH,2007-2008,1,2007-08-11 00:00:00.000,Derby,Portsmouth,1,1,DRAW,2,2,DRAW,M Dean,12,12,5,6,6,6,14,17,1,2,0,0,1,1,false,false,true
+2007-2008_EVERTON_WIGAN,2007-2008,1,2007-08-11 00:00:00.000,Everton,Wigan,1,0,Everton,2,1,Everton,M Clattenburg,12,14,8,4,6,2,8,13,0,0,0,0,3,0,true,false,false
+2007-2008_MIDDLESBROUGH_BLACKBURN,2007-2008,1,2007-08-11 00:00:00.000,Middlesbrough,Blackburn,1,0,Middlesbrough,1,2,Blackburn,A Marriner,10,4,6,4,13,3,16,16,3,4,0,0,0,3,false,true,false
+2007-2008_SUNDERLAND_TOTTENHAM,2007-2008,1,2007-08-11 00:00:00.000,Sunderland,Tottenham,0,0,DRAW,1,0,Sunderland,A Wiley,9,6,4,3,7,2,14,14,1,1,0,0,3,0,true,false,false
+2007-2008_WEST HAM_MAN CITY,2007-2008,1,2007-08-11 00:00:00.000,West Ham,Man City,0,1,Man City,0,2,Man City,P Walton,9,14,2,5,5,3,13,11,0,4,0,0,0,3,false,true,false
+2007-2008_ARSENAL_FULHAM,2007-2008,1,2007-08-12 00:00:00.000,Arsenal,Fulham,0,1,Fulham,2,1,Arsenal,P Dowd,19,12,13,9,14,4,6,19,1,5,0,0,3,0,true,false,false
+2007-2008_CHELSEA_BIRMINGHAM,2007-2008,1,2007-08-12 00:00:00.000,Chelsea,Birmingham,2,2,DRAW,3,2,Chelsea,S Bennett,19,6,11,4,5,3,8,8,2,1,0,0,3,0,true,false,false
+2007-2008_MAN UNITED_READING,2007-2008,1,2007-08-12 00:00:00.000,Man United,Reading,0,0,DRAW,0,0,DRAW,R Styles,22,3,9,2,12,3,8,16,0,2,0,1,1,1,false,false,true
+2007-2008_TOTTENHAM_EVERTON,2007-2008,2,2007-08-14 00:00:00.000,Tottenham,Everton,1,3,Everton,1,3,Everton,M Halsey,14,16,8,10,9,4,16,9,2,0,0,0,0,3,false,true,false
+2007-2008_BIRMINGHAM_SUNDERLAND,2007-2008,2,2007-08-15 00:00:00.000,Birmingham,Sunderland,1,0,Birmingham,2,2,DRAW,K Stroud,7,7,3,3,2,7,17,10,1,1,0,0,1,1,false,false,true
+2007-2008_FULHAM_BOLTON,2007-2008,2,2007-08-15 00:00:00.000,Fulham,Bolton,2,1,Fulham,2,1,Fulham,L Probert,8,14,6,7,9,8,19,13,2,1,0,0,3,0,true,false,false
+2007-2008_MAN CITY_DERBY,2007-2008,2,2007-08-15 00:00:00.000,Man City,Derby,1,0,Man City,1,0,Man City,L Mason,9,5,6,3,4,4,12,13,3,1,0,0,3,0,true,false,false
+2007-2008_PORTSMOUTH_MAN UNITED,2007-2008,2,2007-08-15 00:00:00.000,Portsmouth,Man United,0,1,Man United,1,1,DRAW,S Bennett,7,20,6,12,6,12,13,5,2,1,1,1,1,1,false,false,true
+2007-2008_READING_CHELSEA,2007-2008,2,2007-08-15 00:00:00.000,Reading,Chelsea,1,0,Reading,1,2,Chelsea,M Dean,15,15,11,7,4,11,15,16,4,5,1,0,0,3,false,true,false
+2007-2008_WIGAN_MIDDLESBROUGH,2007-2008,2,2007-08-15 00:00:00.000,Wigan,Middlesbrough,0,0,DRAW,1,0,Wigan,S Tanner,14,5,5,1,5,3,8,20,1,3,0,0,3,0,true,false,false
+2007-2008_BIRMINGHAM_WEST HAM,2007-2008,3,2007-08-18 00:00:00.000,Birmingham,West Ham,0,0,DRAW,0,1,West Ham,M Halsey,6,13,3,5,9,5,16,15,4,2,0,0,0,3,false,true,false
+2007-2008_FULHAM_MIDDLESBROUGH,2007-2008,3,2007-08-18 00:00:00.000,Fulham,Middlesbrough,1,0,Fulham,1,2,Middlesbrough,L Mason,13,9,6,6,8,7,9,12,1,3,0,0,0,3,false,true,false
+2007-2008_NEWCASTLE_ASTON VILLA,2007-2008,3,2007-08-18 00:00:00.000,Newcastle,Aston Villa,0,0,DRAW,0,0,DRAW,H Webb,6,11,2,5,8,6,16,12,0,2,0,0,1,1,false,false,true
+2007-2008_PORTSMOUTH_BOLTON,2007-2008,3,2007-08-18 00:00:00.000,Portsmouth,Bolton,2,1,Portsmouth,3,1,Portsmouth,S Tanner,11,8,6,3,10,6,13,11,0,2,0,0,3,0,true,false,false
+2007-2008_READING_EVERTON,2007-2008,3,2007-08-18 00:00:00.000,Reading,Everton,1,0,Reading,1,0,Reading,S Bennett,10,13,5,5,4,12,14,8,2,2,0,0,3,0,true,false,false
+2007-2008_TOTTENHAM_DERBY,2007-2008,3,2007-08-18 00:00:00.000,Tottenham,Derby,3,0,Tottenham,4,0,Tottenham,C Foy,25,4,14,2,9,3,8,14,0,4,0,0,3,0,true,false,false
+2007-2008_WIGAN_SUNDERLAND,2007-2008,3,2007-08-18 00:00:00.000,Wigan,Sunderland,1,0,Wigan,3,0,Wigan,M Riley,9,9,4,6,5,9,8,17,0,2,0,0,3,0,true,false,false
+2007-2008_BLACKBURN_ARSENAL,2007-2008,3,2007-08-19 00:00:00.000,Blackburn,Arsenal,0,1,Arsenal,1,1,DRAW,A Wiley,9,10,4,3,5,4,19,15,4,4,1,0,1,1,false,false,true
+2007-2008_LIVERPOOL_CHELSEA,2007-2008,3,2007-08-19 00:00:00.000,Liverpool,Chelsea,1,0,Liverpool,1,1,DRAW,R Styles,18,6,8,2,5,2,11,16,4,5,0,0,1,1,false,false,true
+2007-2008_MAN CITY_MAN UNITED,2007-2008,3,2007-08-19 00:00:00.000,Man City,Man United,1,0,Man City,1,0,Man City,M Clattenburg,6,15,2,6,0,11,8,11,2,2,0,0,3,0,true,false,false
+2007-2008_ARSENAL_MAN CITY,2007-2008,4,2007-08-25 00:00:00.000,Arsenal,Man City,0,0,DRAW,1,0,Arsenal,C Foy,16,8,10,4,8,2,8,9,0,1,0,0,3,0,true,false,false
+2007-2008_ASTON VILLA_FULHAM,2007-2008,4,2007-08-25 00:00:00.000,Aston Villa,Fulham,0,1,Fulham,2,1,Aston Villa,S Bennett,23,10,4,5,12,3,11,13,1,2,0,1,3,0,true,false,false
+2007-2008_BOLTON_READING,2007-2008,4,2007-08-25 00:00:00.000,Bolton,Reading,1,0,Bolton,3,0,Bolton,M Clattenburg,18,5,12,2,10,7,10,7,2,1,0,0,3,0,true,false,false
+2007-2008_CHELSEA_PORTSMOUTH,2007-2008,4,2007-08-25 00:00:00.000,Chelsea,Portsmouth,1,0,Chelsea,1,0,Chelsea,A Wiley,18,18,7,4,4,6,16,12,0,2,0,0,3,0,true,false,false
+2007-2008_DERBY_BIRMINGHAM,2007-2008,4,2007-08-25 00:00:00.000,Derby,Birmingham,0,1,Birmingham,1,2,Birmingham,L Probert,16,11,8,6,4,4,8,13,0,1,0,0,0,3,false,true,false
+2007-2008_EVERTON_BLACKBURN,2007-2008,4,2007-08-25 00:00:00.000,Everton,Blackburn,0,1,Blackburn,1,1,DRAW,M Riley,12,11,8,7,5,7,20,18,0,2,0,0,1,1,false,false,true
+2007-2008_SUNDERLAND_LIVERPOOL,2007-2008,4,2007-08-25 00:00:00.000,Sunderland,Liverpool,0,1,Liverpool,0,2,Liverpool,M Halsey,7,17,2,12,6,4,12,12,1,1,0,0,0,3,false,true,false
+2007-2008_WEST HAM_WIGAN,2007-2008,4,2007-08-25 00:00:00.000,West Ham,Wigan,0,0,DRAW,1,1,DRAW,A Marriner,13,12,4,3,6,1,11,12,1,2,0,0,1,1,false,false,true
+2007-2008_MAN UNITED_TOTTENHAM,2007-2008,4,2007-08-26 00:00:00.000,Man United,Tottenham,0,0,DRAW,1,0,Man United,H Webb,14,10,5,3,4,4,15,7,2,3,0,0,3,0,true,false,false
+2007-2008_MIDDLESBROUGH_NEWCASTLE,2007-2008,4,2007-08-26 00:00:00.000,Middlesbrough,Newcastle,1,1,DRAW,2,2,DRAW,M Dean,11,5,7,3,5,2,13,10,6,3,0,0,1,1,false,false,true
+2007-2008_BOLTON_EVERTON,2007-2008,5,2007-09-01 00:00:00.000,Bolton,Everton,0,1,Everton,1,2,Everton,P Walton,13,15,7,11,11,6,8,10,1,3,0,0,0,3,false,true,false
+2007-2008_FULHAM_TOTTENHAM,2007-2008,5,2007-09-01 00:00:00.000,Fulham,Tottenham,1,2,Tottenham,3,3,DRAW,M Riley,13,13,7,8,6,14,13,11,1,0,0,0,1,1,false,false,true
+2007-2008_LIVERPOOL_DERBY,2007-2008,5,2007-09-01 00:00:00.000,Liverpool,Derby,2,0,Liverpool,6,0,Liverpool,A Wiley,20,8,10,3,4,2,10,14,0,1,0,0,3,0,true,false,false
+2007-2008_MAN UNITED_SUNDERLAND,2007-2008,5,2007-09-01 00:00:00.000,Man United,Sunderland,0,0,DRAW,1,0,Man United,M Atkinson,17,4,9,1,6,0,10,7,1,2,0,0,3,0,true,false,false
+2007-2008_MIDDLESBROUGH_BIRMINGHAM,2007-2008,5,2007-09-01 00:00:00.000,Middlesbrough,Birmingham,2,0,Middlesbrough,2,0,Middlesbrough,R Styles,13,9,7,4,11,5,8,12,1,3,0,0,3,0,true,false,false
+2007-2008_NEWCASTLE_WIGAN,2007-2008,5,2007-09-01 00:00:00.000,Newcastle,Wigan,0,0,DRAW,1,0,Newcastle,S Bennett,20,7,8,6,9,1,15,18,2,4,0,1,3,0,true,false,false
+2007-2008_READING_WEST HAM,2007-2008,5,2007-09-01 00:00:00.000,Reading,West Ham,0,1,West Ham,0,3,West Ham,H Webb,9,13,3,9,14,4,10,11,0,1,0,0,0,3,false,true,false
+2007-2008_ARSENAL_PORTSMOUTH,2007-2008,5,2007-09-02 00:00:00.000,Arsenal,Portsmouth,2,0,Arsenal,3,1,Arsenal,M Halsey,10,15,8,10,8,5,6,12,1,2,1,0,3,0,true,false,false
+2007-2008_ASTON VILLA_CHELSEA,2007-2008,5,2007-09-02 00:00:00.000,Aston Villa,Chelsea,0,0,DRAW,2,0,Aston Villa,M Clattenburg,9,20,5,8,2,13,17,11,4,1,0,0,3,0,true,false,false
+2007-2008_BLACKBURN_MAN CITY,2007-2008,5,2007-09-02 00:00:00.000,Blackburn,Man City,1,0,Blackburn,1,0,Blackburn,M Dean,16,7,11,3,6,3,23,3,5,1,1,1,3,0,true,false,false
+2007-2008_BIRMINGHAM_BOLTON,2007-2008,6,2007-09-15 00:00:00.000,Birmingham,Bolton,1,0,Birmingham,1,0,Birmingham,P Dowd,10,8,5,3,6,5,16,15,1,3,0,0,3,0,true,false,false
+2007-2008_CHELSEA_BLACKBURN,2007-2008,6,2007-09-15 00:00:00.000,Chelsea,Blackburn,0,0,DRAW,0,0,DRAW,H Webb,16,5,8,1,9,2,21,13,2,2,0,0,1,1,false,false,true
+2007-2008_EVERTON_MAN UNITED,2007-2008,6,2007-09-15 00:00:00.000,Everton,Man United,0,0,DRAW,0,1,Man United,A Wiley,8,16,2,8,3,6,20,10,2,2,0,0,0,3,false,true,false
+2007-2008_PORTSMOUTH_LIVERPOOL,2007-2008,6,2007-09-15 00:00:00.000,Portsmouth,Liverpool,0,0,DRAW,0,0,DRAW,M Riley,9,12,2,6,5,4,20,14,3,2,0,0,1,1,false,false,true
+2007-2008_SUNDERLAND_READING,2007-2008,6,2007-09-15 00:00:00.000,Sunderland,Reading,1,0,Sunderland,2,1,Sunderland,S Tanner,14,10,8,4,9,9,14,18,1,2,0,0,3,0,true,false,false
+2007-2008_TOTTENHAM_ARSENAL,2007-2008,6,2007-09-15 00:00:00.000,Tottenham,Arsenal,1,0,Tottenham,1,3,Arsenal,M Clattenburg,14,16,5,10,8,4,28,22,2,2,0,0,0,3,false,true,false
+2007-2008_WEST HAM_MIDDLESBROUGH,2007-2008,6,2007-09-15 00:00:00.000,West Ham,Middlesbrough,0,0,DRAW,3,0,West Ham,S Bennett,13,16,7,12,5,8,14,14,2,1,0,0,3,0,true,false,false
+2007-2008_WIGAN_FULHAM,2007-2008,6,2007-09-15 00:00:00.000,Wigan,Fulham,0,1,Fulham,1,1,DRAW,R Styles,14,10,4,5,9,4,8,9,1,0,0,0,1,1,false,false,true
+2007-2008_MAN CITY_ASTON VILLA,2007-2008,6,2007-09-16 00:00:00.000,Man City,Aston Villa,0,0,DRAW,1,0,Man City,M Atkinson,12,11,8,2,8,6,11,14,1,1,0,0,3,0,true,false,false
+2007-2008_DERBY_NEWCASTLE,2007-2008,6,2007-09-17 00:00:00.000,Derby,Newcastle,1,0,Derby,1,0,Derby,P Walton,10,8,3,3,5,5,16,11,2,3,0,0,3,0,true,false,false
+2007-2008_ARSENAL_DERBY,2007-2008,7,2007-09-22 00:00:00.000,Arsenal,Derby,2,0,Arsenal,5,0,Arsenal,M Atkinson,15,4,9,3,5,4,9,12,1,1,0,0,3,0,true,false,false
+2007-2008_FULHAM_MAN CITY,2007-2008,7,2007-09-22 00:00:00.000,Fulham,Man City,1,1,DRAW,3,3,DRAW,M Halsey,13,11,8,5,6,2,10,7,3,2,0,0,1,1,false,false,true
+2007-2008_LIVERPOOL_BIRMINGHAM,2007-2008,7,2007-09-22 00:00:00.000,Liverpool,Birmingham,0,0,DRAW,0,0,DRAW,L Mason,18,5,4,2,11,2,3,10,0,2,0,0,1,1,false,false,true
+2007-2008_MIDDLESBROUGH_SUNDERLAND,2007-2008,7,2007-09-22 00:00:00.000,Middlesbrough,Sunderland,1,1,DRAW,2,2,DRAW,H Webb,16,11,5,6,7,2,18,11,3,4,0,0,1,1,false,false,true
+2007-2008_READING_WIGAN,2007-2008,7,2007-09-22 00:00:00.000,Reading,Wigan,1,0,Reading,2,1,Reading,K Stroud,15,9,7,5,6,7,17,13,3,2,0,0,3,0,true,false,false
+2007-2008_ASTON VILLA_EVERTON,2007-2008,7,2007-09-23 00:00:00.000,Aston Villa,Everton,1,0,Aston Villa,2,0,Aston Villa,L Probert,8,8,3,6,6,3,17,12,1,0,0,0,3,0,true,false,false
+2007-2008_BLACKBURN_PORTSMOUTH,2007-2008,7,2007-09-23 00:00:00.000,Blackburn,Portsmouth,0,1,Portsmouth,0,1,Portsmouth,C Foy,9,13,3,7,7,4,6,16,0,3,0,0,0,3,false,true,false
+2007-2008_BOLTON_TOTTENHAM,2007-2008,7,2007-09-23 00:00:00.000,Bolton,Tottenham,1,1,DRAW,1,1,DRAW,A Marriner,5,10,4,7,4,11,14,15,0,2,0,0,1,1,false,false,true
+2007-2008_MAN UNITED_CHELSEA,2007-2008,7,2007-09-23 00:00:00.000,Man United,Chelsea,1,0,Man United,2,0,Man United,M Dean,17,4,9,1,10,1,10,15,2,2,0,1,3,0,true,false,false
+2007-2008_NEWCASTLE_WEST HAM,2007-2008,7,2007-09-23 00:00:00.000,Newcastle,West Ham,2,1,Newcastle,3,1,Newcastle,M Riley,12,13,4,8,1,5,16,15,1,3,0,0,3,0,true,false,false
+2007-2008_BIRMINGHAM_MAN UNITED,2007-2008,8,2007-09-29 00:00:00.000,Birmingham,Man United,0,0,DRAW,0,1,Man United,S Bennett,17,11,9,4,4,4,14,11,3,1,0,0,0,3,false,true,false
+2007-2008_CHELSEA_FULHAM,2007-2008,8,2007-09-29 00:00:00.000,Chelsea,Fulham,0,0,DRAW,0,0,DRAW,M Atkinson,16,6,4,1,9,4,8,18,1,1,1,0,1,1,false,false,true
+2007-2008_DERBY_BOLTON,2007-2008,8,2007-09-29 00:00:00.000,Derby,Bolton,1,1,DRAW,1,1,DRAW,R Styles,10,12,6,7,7,8,15,8,3,2,0,0,1,1,false,false,true
+2007-2008_MAN CITY_NEWCASTLE,2007-2008,8,2007-09-29 00:00:00.000,Man City,Newcastle,1,1,DRAW,3,1,Man City,C Foy,16,12,12,8,3,9,7,10,0,0,0,0,3,0,true,false,false
+2007-2008_PORTSMOUTH_READING,2007-2008,8,2007-09-29 00:00:00.000,Portsmouth,Reading,2,1,Portsmouth,7,4,Portsmouth,M Halsey,25,13,17,7,8,4,4,7,1,1,0,0,3,0,true,false,false
+2007-2008_SUNDERLAND_BLACKBURN,2007-2008,8,2007-09-29 00:00:00.000,Sunderland,Blackburn,0,0,DRAW,1,2,Blackburn,P Walton,14,14,12,8,10,2,11,4,1,0,0,0,0,3,false,true,false
+2007-2008_WEST HAM_ARSENAL,2007-2008,8,2007-09-29 00:00:00.000,West Ham,Arsenal,0,1,Arsenal,0,1,Arsenal,A Wiley,9,16,4,12,3,14,15,14,2,2,0,0,0,3,false,true,false
+2007-2008_WIGAN_LIVERPOOL,2007-2008,8,2007-09-29 00:00:00.000,Wigan,Liverpool,0,0,DRAW,0,1,Liverpool,M Clattenburg,9,14,3,10,5,6,11,10,2,1,0,0,0,3,false,true,false
+2007-2008_EVERTON_MIDDLESBROUGH,2007-2008,8,2007-09-30 00:00:00.000,Everton,Middlesbrough,1,0,Everton,2,0,Everton,M Riley,13,13,9,5,2,6,17,21,0,4,0,0,3,0,true,false,false
+2007-2008_TOTTENHAM_ASTON VILLA,2007-2008,8,2007-10-01 00:00:00.000,Tottenham,Aston Villa,1,3,Aston Villa,4,4,DRAW,M Dean,19,7,12,7,13,3,10,13,2,3,0,0,1,1,false,false,true
+2007-2008_ASTON VILLA_WEST HAM,2007-2008,9,2007-10-06 00:00:00.000,Aston Villa,West Ham,1,0,Aston Villa,1,0,Aston Villa,S Tanner,5,8,5,3,7,4,17,12,3,2,0,0,3,0,true,false,false
+2007-2008_MAN UNITED_WIGAN,2007-2008,9,2007-10-06 00:00:00.000,Man United,Wigan,0,0,DRAW,4,0,Man United,M Riley,17,6,12,2,12,2,12,6,1,1,0,0,3,0,true,false,false
+2007-2008_ARSENAL_SUNDERLAND,2007-2008,9,2007-10-07 00:00:00.000,Arsenal,Sunderland,2,1,Arsenal,3,2,Arsenal,R Styles,18,11,8,7,8,2,10,9,0,2,0,1,3,0,true,false,false
+2007-2008_BLACKBURN_BIRMINGHAM,2007-2008,9,2007-10-07 00:00:00.000,Blackburn,Birmingham,1,0,Blackburn,2,1,Blackburn,M Clattenburg,17,6,5,5,6,7,15,13,3,1,0,0,3,0,true,false,false
+2007-2008_BOLTON_CHELSEA,2007-2008,9,2007-10-07 00:00:00.000,Bolton,Chelsea,0,1,Chelsea,0,1,Chelsea,A Wiley,13,15,7,8,5,5,17,8,5,1,0,0,0,3,false,true,false
+2007-2008_FULHAM_PORTSMOUTH,2007-2008,9,2007-10-07 00:00:00.000,Fulham,Portsmouth,0,0,DRAW,0,2,Portsmouth,H Webb,13,14,10,8,8,5,7,17,1,0,0,0,0,3,false,true,false
+2007-2008_LIVERPOOL_TOTTENHAM,2007-2008,9,2007-10-07 00:00:00.000,Liverpool,Tottenham,1,1,DRAW,2,2,DRAW,M Halsey,21,11,9,6,5,3,18,10,0,1,0,0,1,1,false,false,true
+2007-2008_MAN CITY_MIDDLESBROUGH,2007-2008,9,2007-10-07 00:00:00.000,Man City,Middlesbrough,2,0,Man City,3,1,Man City,S Bennett,18,17,13,11,8,8,11,13,2,3,0,0,3,0,true,false,false
+2007-2008_NEWCASTLE_EVERTON,2007-2008,9,2007-10-07 00:00:00.000,Newcastle,Everton,1,0,Newcastle,3,2,Newcastle,M Atkinson,15,11,10,6,8,2,13,19,2,1,0,0,3,0,true,false,false
+2007-2008_READING_DERBY,2007-2008,9,2007-10-07 00:00:00.000,Reading,Derby,0,0,DRAW,1,0,Reading,L Mason,11,7,3,0,3,3,9,18,1,1,0,0,3,0,true,false,false
+2007-2008_ARSENAL_BOLTON,2007-2008,10,2007-10-20 00:00:00.000,Arsenal,Bolton,0,0,DRAW,2,0,Arsenal,M Riley,19,1,9,0,5,3,14,20,1,5,0,0,3,0,true,false,false
+2007-2008_ASTON VILLA_MAN UNITED,2007-2008,10,2007-10-20 00:00:00.000,Aston Villa,Man United,1,3,Man United,1,4,Man United,R Styles,11,21,5,13,3,9,8,8,2,2,2,0,0,3,false,true,false
+2007-2008_BLACKBURN_READING,2007-2008,10,2007-10-20 00:00:00.000,Blackburn,Reading,3,0,Blackburn,4,2,Blackburn,A Marriner,11,13,6,7,4,9,8,7,0,0,0,0,3,0,true,false,false
+2007-2008_EVERTON_LIVERPOOL,2007-2008,10,2007-10-20 00:00:00.000,Everton,Liverpool,1,0,Everton,1,2,Liverpool,M Clattenburg,6,17,1,7,9,6,8,14,1,2,2,0,0,3,false,true,false
+2007-2008_FULHAM_DERBY,2007-2008,10,2007-10-20 00:00:00.000,Fulham,Derby,0,0,DRAW,0,0,DRAW,P Dowd,13,13,9,9,6,8,10,10,0,2,1,0,1,1,false,false,true
+2007-2008_MAN CITY_BIRMINGHAM,2007-2008,10,2007-10-20 00:00:00.000,Man City,Birmingham,1,0,Man City,1,0,Man City,M Dean,12,13,4,8,6,7,17,12,3,2,0,0,3,0,true,false,false
+2007-2008_MIDDLESBROUGH_CHELSEA,2007-2008,10,2007-10-20 00:00:00.000,Middlesbrough,Chelsea,0,1,Chelsea,0,2,Chelsea,M Halsey,7,9,4,6,6,6,9,9,1,1,0,0,0,3,false,true,false
+2007-2008_WIGAN_PORTSMOUTH,2007-2008,10,2007-10-20 00:00:00.000,Wigan,Portsmouth,0,0,DRAW,0,2,Portsmouth,P Walton,7,15,0,8,3,2,9,9,2,3,0,0,0,3,false,true,false
+2007-2008_WEST HAM_SUNDERLAND,2007-2008,10,2007-10-21 00:00:00.000,West Ham,Sunderland,1,0,West Ham,3,1,West Ham,C Foy,12,16,7,10,6,7,8,17,3,2,0,0,3,0,true,false,false
+2007-2008_NEWCASTLE_TOTTENHAM,2007-2008,10,2007-10-22 00:00:00.000,Newcastle,Tottenham,1,0,Newcastle,3,1,Newcastle,S Bennett,15,11,7,4,5,5,12,7,2,2,0,0,3,0,true,false,false
+2007-2008_BIRMINGHAM_WIGAN,2007-2008,11,2007-10-27 00:00:00.000,Birmingham,Wigan,1,1,DRAW,3,2,Birmingham,S Tanner,16,8,10,5,6,5,11,12,0,1,0,0,3,0,true,false,false
+2007-2008_CHELSEA_MAN CITY,2007-2008,11,2007-10-27 00:00:00.000,Chelsea,Man City,2,0,Chelsea,6,0,Chelsea,M Riley,16,7,9,4,9,3,13,12,2,2,0,0,3,0,true,false,false
+2007-2008_MAN UNITED_MIDDLESBROUGH,2007-2008,11,2007-10-27 00:00:00.000,Man United,Middlesbrough,2,1,Man United,4,1,Man United,A Wiley,18,7,14,4,2,4,10,15,0,2,0,0,3,0,true,false,false
+2007-2008_PORTSMOUTH_WEST HAM,2007-2008,11,2007-10-27 00:00:00.000,Portsmouth,West Ham,0,0,DRAW,0,0,DRAW,M Dean,10,10,3,3,11,5,18,9,2,4,0,0,1,1,false,false,true
+2007-2008_READING_NEWCASTLE,2007-2008,11,2007-10-27 00:00:00.000,Reading,Newcastle,0,0,DRAW,2,1,Reading,P Dowd,12,6,5,2,5,8,14,10,0,1,0,0,3,0,true,false,false
+2007-2008_SUNDERLAND_FULHAM,2007-2008,11,2007-10-27 00:00:00.000,Sunderland,Fulham,0,1,Fulham,1,1,DRAW,A Marriner,8,8,6,3,9,1,13,16,1,4,1,0,1,1,false,false,true
+2007-2008_BOLTON_ASTON VILLA,2007-2008,11,2007-10-28 00:00:00.000,Bolton,Aston Villa,1,0,Bolton,1,1,DRAW,M Atkinson,13,8,6,3,7,3,15,13,2,1,0,0,1,1,false,false,true
+2007-2008_DERBY_EVERTON,2007-2008,11,2007-10-28 00:00:00.000,Derby,Everton,0,1,Everton,0,2,Everton,S Bennett,5,7,2,3,0,2,11,12,1,1,0,0,0,3,false,true,false
+2007-2008_LIVERPOOL_ARSENAL,2007-2008,11,2007-10-28 00:00:00.000,Liverpool,Arsenal,1,0,Liverpool,1,1,DRAW,H Webb,11,11,8,4,4,1,16,10,3,3,0,0,1,1,false,false,true
+2007-2008_TOTTENHAM_BLACKBURN,2007-2008,11,2007-10-28 00:00:00.000,Tottenham,Blackburn,0,0,DRAW,1,2,Blackburn,R Styles,9,9,6,4,10,2,11,14,4,3,0,0,0,3,false,true,false
+2007-2008_ARSENAL_MAN UNITED,2007-2008,12,2007-11-03 00:00:00.000,Arsenal,Man United,0,1,Man United,2,2,DRAW,H Webb,16,10,6,4,3,4,15,15,1,2,0,0,1,1,false,false,true
+2007-2008_ASTON VILLA_DERBY,2007-2008,12,2007-11-03 00:00:00.000,Aston Villa,Derby,0,0,DRAW,2,0,Aston Villa,M Halsey,15,8,7,2,7,4,7,20,0,3,0,0,3,0,true,false,false
+2007-2008_BLACKBURN_LIVERPOOL,2007-2008,12,2007-11-03 00:00:00.000,Blackburn,Liverpool,0,0,DRAW,0,0,DRAW,M Atkinson,15,11,7,7,6,3,7,11,0,1,0,0,1,1,false,false,true
+2007-2008_EVERTON_BIRMINGHAM,2007-2008,12,2007-11-03 00:00:00.000,Everton,Birmingham,1,0,Everton,3,1,Everton,M Riley,16,7,9,6,6,5,14,22,0,1,0,0,3,0,true,false,false
+2007-2008_FULHAM_READING,2007-2008,12,2007-11-03 00:00:00.000,Fulham,Reading,1,0,Fulham,3,1,Fulham,M Clattenburg,9,13,7,6,8,9,11,6,3,0,1,0,3,0,true,false,false
+2007-2008_MIDDLESBROUGH_TOTTENHAM,2007-2008,12,2007-11-03 00:00:00.000,Middlesbrough,Tottenham,0,1,Tottenham,1,1,DRAW,M Dean,5,9,3,4,6,7,13,8,1,0,0,0,1,1,false,false,true
+2007-2008_NEWCASTLE_PORTSMOUTH,2007-2008,12,2007-11-03 00:00:00.000,Newcastle,Portsmouth,1,3,Portsmouth,1,4,Portsmouth,C Foy,14,10,7,7,4,5,15,15,2,2,0,0,0,3,false,true,false
+2007-2008_WIGAN_CHELSEA,2007-2008,12,2007-11-03 00:00:00.000,Wigan,Chelsea,0,2,Chelsea,0,2,Chelsea,S Bennett,10,13,3,7,4,3,16,9,2,1,0,0,0,3,false,true,false
+2007-2008_WEST HAM_BOLTON,2007-2008,12,2007-11-04 00:00:00.000,West Ham,Bolton,1,0,West Ham,1,1,DRAW,P Walton,9,11,7,6,8,3,13,13,2,1,0,0,1,1,false,false,true
+2007-2008_MAN CITY_SUNDERLAND,2007-2008,12,2007-11-05 00:00:00.000,Man City,Sunderland,0,0,DRAW,1,0,Man City,A Wiley,7,8,3,2,2,3,11,14,0,1,0,0,3,0,true,false,false
+2007-2008_DERBY_WEST HAM,2007-2008,13,2007-11-10 00:00:00.000,Derby,West Ham,0,1,West Ham,0,5,West Ham,M Clattenburg,9,16,2,11,4,5,12,9,2,2,0,0,0,3,false,true,false
+2007-2008_LIVERPOOL_FULHAM,2007-2008,13,2007-11-10 00:00:00.000,Liverpool,Fulham,0,0,DRAW,2,0,Liverpool,S Tanner,20,5,12,3,8,2,9,12,0,2,0,0,3,0,true,false,false
+2007-2008_SUNDERLAND_NEWCASTLE,2007-2008,13,2007-11-10 00:00:00.000,Sunderland,Newcastle,0,0,DRAW,1,1,DRAW,M Atkinson,19,9,8,5,7,4,10,15,1,2,0,0,1,1,false,false,true
+2007-2008_BIRMINGHAM_ASTON VILLA,2007-2008,13,2007-11-11 00:00:00.000,Birmingham,Aston Villa,0,1,Aston Villa,1,2,Aston Villa,S Bennett,13,13,8,6,8,5,17,8,3,2,0,0,0,3,false,true,false
+2007-2008_BOLTON_MIDDLESBROUGH,2007-2008,13,2007-11-11 00:00:00.000,Bolton,Middlesbrough,0,0,DRAW,0,0,DRAW,L Probert,15,8,7,7,6,7,16,22,1,2,0,0,1,1,false,false,true
+2007-2008_CHELSEA_EVERTON,2007-2008,13,2007-11-11 00:00:00.000,Chelsea,Everton,0,0,DRAW,1,1,DRAW,A Wiley,15,6,10,2,9,1,13,16,2,2,0,0,1,1,false,false,true
+2007-2008_MAN UNITED_BLACKBURN,2007-2008,13,2007-11-11 00:00:00.000,Man United,Blackburn,2,0,Man United,2,0,Man United,C Foy,22,12,15,7,9,4,7,19,1,4,0,1,3,0,true,false,false
+2007-2008_PORTSMOUTH_MAN CITY,2007-2008,13,2007-11-11 00:00:00.000,Portsmouth,Man City,0,0,DRAW,0,0,DRAW,M Halsey,20,10,12,5,9,1,11,7,1,1,0,0,1,1,false,false,true
+2007-2008_TOTTENHAM_WIGAN,2007-2008,13,2007-11-11 00:00:00.000,Tottenham,Wigan,3,0,Tottenham,4,0,Tottenham,H Webb,19,6,8,2,5,2,8,16,0,2,0,0,3,0,true,false,false
+2007-2008_READING_ARSENAL,2007-2008,13,2007-11-12 00:00:00.000,Reading,Arsenal,0,1,Arsenal,1,3,Arsenal,R Styles,8,16,5,7,5,1,9,5,1,1,0,0,0,3,false,true,false
+2007-2008_ARSENAL_WIGAN,2007-2008,14,2007-11-24 00:00:00.000,Arsenal,Wigan,0,0,DRAW,2,0,Arsenal,P Walton,13,7,6,2,7,3,9,17,1,4,0,0,3,0,true,false,false
+2007-2008_BIRMINGHAM_PORTSMOUTH,2007-2008,14,2007-11-24 00:00:00.000,Birmingham,Portsmouth,0,1,Portsmouth,0,2,Portsmouth,M Atkinson,4,15,3,8,4,3,17,21,3,2,0,0,0,3,false,true,false
+2007-2008_BOLTON_MAN UNITED,2007-2008,14,2007-11-24 00:00:00.000,Bolton,Man United,1,0,Bolton,1,0,Bolton,M Clattenburg,6,13,5,3,4,6,16,13,3,0,0,0,3,0,true,false,false
+2007-2008_DERBY_CHELSEA,2007-2008,14,2007-11-24 00:00:00.000,Derby,Chelsea,0,1,Chelsea,0,2,Chelsea,A Marriner,9,9,4,5,3,2,8,6,0,1,0,1,0,3,false,true,false
+2007-2008_EVERTON_SUNDERLAND,2007-2008,14,2007-11-24 00:00:00.000,Everton,Sunderland,3,1,Everton,7,1,Everton,P Dowd,24,13,18,7,2,6,9,13,0,1,0,0,3,0,true,false,false
+2007-2008_MAN CITY_READING,2007-2008,14,2007-11-24 00:00:00.000,Man City,Reading,1,1,DRAW,2,1,Man City,S Tanner,13,5,9,3,2,7,12,15,0,2,0,0,3,0,true,false,false
+2007-2008_MIDDLESBROUGH_ASTON VILLA,2007-2008,14,2007-11-24 00:00:00.000,Middlesbrough,Aston Villa,0,1,Aston Villa,0,3,Aston Villa,K Stroud,15,11,8,8,11,6,16,17,2,1,0,0,0,3,false,true,false
+2007-2008_NEWCASTLE_LIVERPOOL,2007-2008,14,2007-11-24 00:00:00.000,Newcastle,Liverpool,0,1,Liverpool,0,3,Liverpool,A Wiley,6,17,2,11,0,8,13,11,3,1,0,0,0,3,false,true,false
+2007-2008_FULHAM_BLACKBURN,2007-2008,14,2007-11-25 00:00:00.000,Fulham,Blackburn,0,0,DRAW,2,2,DRAW,M Dean,5,12,2,10,3,6,19,10,2,1,0,0,1,1,false,false,true
+2007-2008_WEST HAM_TOTTENHAM,2007-2008,14,2007-11-25 00:00:00.000,West Ham,Tottenham,1,0,West Ham,1,1,DRAW,M Riley,14,9,9,5,7,8,33,5,3,4,0,0,1,1,false,false,true
+2007-2008_BLACKBURN_ASTON VILLA,2007-2008,14,2007-11-28 00:00:00.000,Blackburn,Aston Villa,0,1,Aston Villa,0,4,Aston Villa,P Dowd,16,7,10,7,11,2,11,16,0,1,1,0,0,3,false,true,false
+2007-2008_ASTON VILLA_ARSENAL,2007-2008,15,2007-12-01 00:00:00.000,Aston Villa,Arsenal,1,2,Arsenal,1,2,Arsenal,C Foy,11,14,5,9,4,7,16,10,3,2,0,0,0,3,false,true,false
+2007-2008_BLACKBURN_NEWCASTLE,2007-2008,15,2007-12-01 00:00:00.000,Blackburn,Newcastle,0,0,DRAW,3,1,Blackburn,M Atkinson,13,20,6,8,1,1,21,17,2,3,0,0,3,0,true,false,false
+2007-2008_CHELSEA_WEST HAM,2007-2008,15,2007-12-01 00:00:00.000,Chelsea,West Ham,0,0,DRAW,1,0,Chelsea,H Webb,14,4,5,1,7,0,15,26,5,3,0,0,3,0,true,false,false
+2007-2008_PORTSMOUTH_EVERTON,2007-2008,15,2007-12-01 00:00:00.000,Portsmouth,Everton,0,0,DRAW,0,0,DRAW,P Walton,20,4,6,2,9,0,14,13,1,2,0,0,1,1,false,false,true
+2007-2008_READING_MIDDLESBROUGH,2007-2008,15,2007-12-01 00:00:00.000,Reading,Middlesbrough,0,0,DRAW,1,1,DRAW,A Wiley,12,16,7,11,5,4,11,16,2,1,0,0,1,1,false,false,true
+2007-2008_SUNDERLAND_DERBY,2007-2008,15,2007-12-01 00:00:00.000,Sunderland,Derby,0,0,DRAW,1,0,Sunderland,M Halsey,20,12,9,9,5,3,12,15,1,1,0,0,3,0,true,false,false
+2007-2008_WIGAN_MAN CITY,2007-2008,15,2007-12-01 00:00:00.000,Wigan,Man City,1,1,DRAW,1,1,DRAW,M Riley,5,4,4,1,2,4,13,10,2,2,1,0,1,1,false,false,true
+2007-2008_LIVERPOOL_BOLTON,2007-2008,15,2007-12-02 00:00:00.000,Liverpool,Bolton,2,0,Liverpool,4,0,Liverpool,S Bennett,23,6,14,3,5,5,11,14,0,3,0,0,3,0,true,false,false
+2007-2008_TOTTENHAM_BIRMINGHAM,2007-2008,15,2007-12-02 00:00:00.000,Tottenham,Birmingham,0,1,Birmingham,2,3,Birmingham,P Dowd,17,7,9,3,12,3,10,13,0,1,1,0,0,3,false,true,false
+2007-2008_MAN UNITED_FULHAM,2007-2008,15,2007-12-03 00:00:00.000,Man United,Fulham,1,0,Man United,2,0,Man United,R Styles,15,12,11,3,7,3,3,13,2,1,0,0,3,0,true,false,false
+2007-2008_NEWCASTLE_ARSENAL,2007-2008,15,2007-12-05 00:00:00.000,Newcastle,Arsenal,0,1,Arsenal,1,1,DRAW,M Dean,12,6,8,2,6,6,9,10,3,2,0,0,1,1,false,false,true
+2007-2008_ASTON VILLA_PORTSMOUTH,2007-2008,16,2007-12-08 00:00:00.000,Aston Villa,Portsmouth,0,2,Portsmouth,1,3,Portsmouth,M Riley,14,12,6,8,7,5,18,23,2,5,0,0,0,3,false,true,false
+2007-2008_CHELSEA_SUNDERLAND,2007-2008,16,2007-12-08 00:00:00.000,Chelsea,Sunderland,1,0,Chelsea,2,0,Chelsea,P Walton,11,9,4,2,10,2,6,12,0,1,0,1,3,0,true,false,false
+2007-2008_EVERTON_FULHAM,2007-2008,16,2007-12-08 00:00:00.000,Everton,Fulham,0,0,DRAW,3,0,Everton,S Bennett,15,6,11,4,12,7,9,9,0,2,0,0,3,0,true,false,false
+2007-2008_MAN UNITED_DERBY,2007-2008,16,2007-12-08 00:00:00.000,Man United,Derby,2,0,Man United,4,1,Man United,C Foy,23,10,12,6,9,3,12,12,0,2,0,0,3,0,true,false,false
+2007-2008_NEWCASTLE_BIRMINGHAM,2007-2008,16,2007-12-08 00:00:00.000,Newcastle,Birmingham,1,1,DRAW,2,1,Newcastle,R Styles,17,7,9,4,6,5,10,8,1,2,0,0,3,0,true,false,false
+2007-2008_READING_LIVERPOOL,2007-2008,16,2007-12-08 00:00:00.000,Reading,Liverpool,1,1,DRAW,3,1,Reading,A Marriner,7,15,4,5,7,7,10,10,0,1,0,0,3,0,true,false,false
+2007-2008_BLACKBURN_WEST HAM,2007-2008,16,2007-12-09 00:00:00.000,Blackburn,West Ham,0,0,DRAW,0,1,West Ham,A Wiley,15,11,7,5,9,5,15,17,1,1,0,0,0,3,false,true,false
+2007-2008_BOLTON_WIGAN,2007-2008,16,2007-12-09 00:00:00.000,Bolton,Wigan,2,1,Bolton,4,1,Bolton,M Atkinson,8,11,6,7,5,11,13,11,2,1,0,0,3,0,true,false,false
+2007-2008_MIDDLESBROUGH_ARSENAL,2007-2008,16,2007-12-09 00:00:00.000,Middlesbrough,Arsenal,1,0,Middlesbrough,2,1,Middlesbrough,H Webb,13,7,7,4,5,4,15,13,2,2,0,0,3,0,true,false,false
+2007-2008_TOTTENHAM_MAN CITY,2007-2008,16,2007-12-09 00:00:00.000,Tottenham,Man City,1,0,Tottenham,2,1,Tottenham,M Halsey,12,7,8,3,2,6,7,13,2,3,0,1,3,0,true,false,false
+2007-2008_BIRMINGHAM_READING,2007-2008,17,2007-12-15 00:00:00.000,Birmingham,Reading,1,0,Birmingham,1,1,DRAW,L Probert,15,10,9,6,6,6,12,19,2,1,0,0,1,1,false,false,true
+2007-2008_DERBY_MIDDLESBROUGH,2007-2008,17,2007-12-15 00:00:00.000,Derby,Middlesbrough,0,1,Middlesbrough,0,1,Middlesbrough,R Styles,13,7,9,5,5,3,6,7,0,0,0,0,0,3,false,true,false
+2007-2008_FULHAM_NEWCASTLE,2007-2008,17,2007-12-15 00:00:00.000,Fulham,Newcastle,0,0,DRAW,0,1,Newcastle,H Webb,10,6,5,4,7,6,17,10,0,1,0,0,0,3,false,true,false
+2007-2008_MAN CITY_BOLTON,2007-2008,17,2007-12-15 00:00:00.000,Man City,Bolton,1,2,Bolton,4,2,Man City,P Walton,15,9,11,3,6,4,12,12,1,1,0,0,3,0,true,false,false
+2007-2008_PORTSMOUTH_TOTTENHAM,2007-2008,17,2007-12-15 00:00:00.000,Portsmouth,Tottenham,0,0,DRAW,0,1,Tottenham,M Atkinson,9,12,5,5,4,4,22,13,3,2,0,0,0,3,false,true,false
+2007-2008_SUNDERLAND_ASTON VILLA,2007-2008,17,2007-12-15 00:00:00.000,Sunderland,Aston Villa,1,0,Sunderland,1,1,DRAW,S Bennett,9,14,7,11,5,13,17,14,2,2,0,0,1,1,false,false,true
+2007-2008_WEST HAM_EVERTON,2007-2008,17,2007-12-15 00:00:00.000,West Ham,Everton,0,1,Everton,0,2,Everton,S Tanner,11,12,3,8,9,2,16,14,1,2,0,0,0,3,false,true,false
+2007-2008_WIGAN_BLACKBURN,2007-2008,17,2007-12-15 00:00:00.000,Wigan,Blackburn,3,1,Wigan,5,3,Wigan,M Clattenburg,9,9,7,5,6,4,17,24,4,4,0,1,3,0,true,false,false
+2007-2008_ARSENAL_CHELSEA,2007-2008,17,2007-12-16 00:00:00.000,Arsenal,Chelsea,1,0,Arsenal,1,0,Arsenal,A Wiley,11,10,5,7,3,5,19,12,5,5,0,0,3,0,true,false,false
+2007-2008_LIVERPOOL_MAN UNITED,2007-2008,17,2007-12-16 00:00:00.000,Liverpool,Man United,0,1,Man United,0,1,Man United,M Halsey,19,5,6,3,3,3,14,13,2,3,0,0,0,3,false,true,false
+2007-2008_ARSENAL_TOTTENHAM,2007-2008,18,2007-12-22 00:00:00.000,Arsenal,Tottenham,0,0,DRAW,2,1,Arsenal,R Styles,9,10,5,5,5,1,10,10,1,3,0,0,3,0,true,false,false
+2007-2008_ASTON VILLA_MAN CITY,2007-2008,18,2007-12-22 00:00:00.000,Aston Villa,Man City,1,1,DRAW,1,1,DRAW,L Mason,9,6,6,2,7,4,15,15,2,4,0,0,1,1,false,false,true
+2007-2008_BOLTON_BIRMINGHAM,2007-2008,18,2007-12-22 00:00:00.000,Bolton,Birmingham,0,0,DRAW,3,0,Bolton,C Foy,10,4,6,1,7,2,14,18,3,2,0,0,3,0,true,false,false
+2007-2008_FULHAM_WIGAN,2007-2008,18,2007-12-22 00:00:00.000,Fulham,Wigan,0,0,DRAW,1,1,DRAW,A Wiley,9,10,3,4,8,4,15,16,0,0,0,0,1,1,false,false,true
+2007-2008_LIVERPOOL_PORTSMOUTH,2007-2008,18,2007-12-22 00:00:00.000,Liverpool,Portsmouth,2,0,Liverpool,4,1,Liverpool,M Riley,14,9,7,3,3,1,13,11,1,2,0,0,3,0,true,false,false
+2007-2008_MIDDLESBROUGH_WEST HAM,2007-2008,18,2007-12-22 00:00:00.000,Middlesbrough,West Ham,1,1,DRAW,1,2,West Ham,M Atkinson,7,8,2,4,7,4,15,12,2,3,0,0,0,3,false,true,false
+2007-2008_READING_SUNDERLAND,2007-2008,18,2007-12-22 00:00:00.000,Reading,Sunderland,0,0,DRAW,2,1,Reading,S Tanner,17,8,9,4,7,2,9,17,0,4,0,0,3,0,true,false,false
+2007-2008_BLACKBURN_CHELSEA,2007-2008,18,2007-12-23 00:00:00.000,Blackburn,Chelsea,0,1,Chelsea,0,1,Chelsea,S Bennett,16,10,7,8,7,11,15,14,1,2,0,0,0,3,false,true,false
+2007-2008_MAN UNITED_EVERTON,2007-2008,18,2007-12-23 00:00:00.000,Man United,Everton,1,1,DRAW,2,1,Man United,H Webb,18,4,11,2,8,2,10,13,3,3,0,0,3,0,true,false,false
+2007-2008_NEWCASTLE_DERBY,2007-2008,18,2007-12-23 00:00:00.000,Newcastle,Derby,1,1,DRAW,2,2,DRAW,A Marriner,23,9,13,6,9,2,12,20,2,2,0,0,1,1,false,false,true
+2007-2008_BIRMINGHAM_MIDDLESBROUGH,2007-2008,19,2007-12-26 00:00:00.000,Birmingham,Middlesbrough,2,0,Birmingham,3,0,Birmingham,M Halsey,13,18,5,12,12,9,13,6,1,2,0,0,3,0,true,false,false
+2007-2008_CHELSEA_ASTON VILLA,2007-2008,19,2007-12-26 00:00:00.000,Chelsea,Aston Villa,1,2,Aston Villa,4,4,DRAW,P Dowd,14,9,8,4,3,7,7,11,3,2,2,1,1,1,false,false,true
+2007-2008_DERBY_LIVERPOOL,2007-2008,19,2007-12-26 00:00:00.000,Derby,Liverpool,0,1,Liverpool,1,2,Liverpool,A Wiley,9,22,4,10,2,7,9,9,1,0,0,0,0,3,false,true,false
+2007-2008_EVERTON_BOLTON,2007-2008,19,2007-12-26 00:00:00.000,Everton,Bolton,0,0,DRAW,2,0,Everton,R Styles,18,9,10,7,7,4,8,18,0,3,0,0,3,0,true,false,false
+2007-2008_PORTSMOUTH_ARSENAL,2007-2008,19,2007-12-26 00:00:00.000,Portsmouth,Arsenal,0,0,DRAW,0,0,DRAW,S Bennett,9,12,6,6,4,7,15,9,2,1,0,0,1,1,false,false,true
+2007-2008_SUNDERLAND_MAN UNITED,2007-2008,19,2007-12-26 00:00:00.000,Sunderland,Man United,0,3,Man United,0,4,Man United,U Rennie,10,17,3,11,4,3,14,12,2,1,0,0,0,3,false,true,false
+2007-2008_TOTTENHAM_FULHAM,2007-2008,19,2007-12-26 00:00:00.000,Tottenham,Fulham,2,0,Tottenham,5,1,Tottenham,A Marriner,12,9,8,4,3,5,10,17,1,4,0,1,3,0,true,false,false
+2007-2008_WEST HAM_READING,2007-2008,19,2007-12-26 00:00:00.000,West Ham,Reading,1,0,West Ham,1,1,DRAW,P Walton,18,13,11,10,10,6,8,6,2,2,0,1,1,1,false,false,true
+2007-2008_WIGAN_NEWCASTLE,2007-2008,19,2007-12-26 00:00:00.000,Wigan,Newcastle,0,0,DRAW,1,0,Wigan,M Dean,8,7,6,6,3,2,13,22,1,4,0,0,3,0,true,false,false
+2007-2008_MAN CITY_BLACKBURN,2007-2008,19,2007-12-27 00:00:00.000,Man City,Blackburn,2,1,Man City,2,2,DRAW,H Webb,5,7,2,5,3,3,10,16,1,1,0,0,1,1,false,false,true
+2007-2008_BIRMINGHAM_FULHAM,2007-2008,20,2007-12-29 00:00:00.000,Birmingham,Fulham,0,1,Fulham,1,1,DRAW,M Clattenburg,15,10,6,7,8,6,13,14,0,3,0,1,1,1,false,false,true
+2007-2008_CHELSEA_NEWCASTLE,2007-2008,20,2007-12-29 00:00:00.000,Chelsea,Newcastle,1,0,Chelsea,2,1,Chelsea,M Riley,16,3,10,2,12,3,9,11,1,2,0,0,3,0,true,false,false
+2007-2008_EVERTON_ARSENAL,2007-2008,20,2007-12-29 00:00:00.000,Everton,Arsenal,1,0,Everton,1,4,Arsenal,M Atkinson,10,10,3,7,10,2,14,13,0,5,1,1,0,3,false,true,false
+2007-2008_PORTSMOUTH_MIDDLESBROUGH,2007-2008,20,2007-12-29 00:00:00.000,Portsmouth,Middlesbrough,0,1,Middlesbrough,0,1,Middlesbrough,A Wiley,18,13,9,7,4,4,10,17,1,4,0,0,0,3,false,true,false
+2007-2008_SUNDERLAND_BOLTON,2007-2008,20,2007-12-29 00:00:00.000,Sunderland,Bolton,2,1,Sunderland,3,1,Sunderland,P Dowd,5,5,5,3,2,6,12,16,1,2,0,0,3,0,true,false,false
+2007-2008_TOTTENHAM_READING,2007-2008,20,2007-12-29 00:00:00.000,Tottenham,Reading,1,1,DRAW,6,4,Tottenham,K Stroud,14,11,12,8,3,6,9,12,0,3,0,0,3,0,true,false,false
+2007-2008_WEST HAM_MAN UNITED,2007-2008,20,2007-12-29 00:00:00.000,West Ham,Man United,0,1,Man United,2,1,West Ham,M Dean,11,7,5,3,6,3,10,12,2,0,0,0,3,0,true,false,false
+2007-2008_WIGAN_ASTON VILLA,2007-2008,20,2007-12-29 00:00:00.000,Wigan,Aston Villa,1,0,Wigan,1,2,Aston Villa,H Webb,3,5,3,4,6,5,18,9,1,1,0,0,0,3,false,true,false
+2007-2008_DERBY_BLACKBURN,2007-2008,20,2007-12-30 00:00:00.000,Derby,Blackburn,1,2,Blackburn,1,2,Blackburn,P Walton,13,23,7,18,9,7,14,13,1,3,0,0,0,3,false,true,false
+2007-2008_MAN CITY_LIVERPOOL,2007-2008,20,2007-12-30 00:00:00.000,Man City,Liverpool,0,0,DRAW,0,0,DRAW,U Rennie,4,19,3,11,2,9,4,7,0,1,0,0,1,1,false,false,true
+2007-2008_ARSENAL_WEST HAM,2007-2008,21,2008-01-01 00:00:00.000,Arsenal,West Ham,2,0,Arsenal,2,0,Arsenal,C Foy,21,15,13,7,5,7,5,7,0,3,0,0,3,0,true,false,false
+2007-2008_ASTON VILLA_TOTTENHAM,2007-2008,21,2008-01-01 00:00:00.000,Aston Villa,Tottenham,1,0,Aston Villa,2,1,Aston Villa,S Tanner,14,9,4,6,8,2,5,16,0,3,0,0,3,0,true,false,false
+2007-2008_FULHAM_CHELSEA,2007-2008,21,2008-01-01 00:00:00.000,Fulham,Chelsea,1,0,Fulham,1,2,Chelsea,M Halsey,5,11,2,5,4,8,7,8,1,0,0,0,0,3,false,true,false
+2007-2008_MAN UNITED_BIRMINGHAM,2007-2008,21,2008-01-01 00:00:00.000,Man United,Birmingham,1,0,Man United,1,0,Man United,P Walton,18,11,13,4,2,0,11,8,1,4,0,0,3,0,true,false,false
+2007-2008_MIDDLESBROUGH_EVERTON,2007-2008,21,2008-01-01 00:00:00.000,Middlesbrough,Everton,0,0,DRAW,0,2,Everton,M Riley,7,5,4,3,5,6,18,11,0,1,0,0,0,3,false,true,false
+2007-2008_READING_PORTSMOUTH,2007-2008,21,2008-01-01 00:00:00.000,Reading,Portsmouth,0,1,Portsmouth,0,2,Portsmouth,M Dean,9,18,5,13,5,4,10,6,3,1,1,0,0,3,false,true,false
+2007-2008_BLACKBURN_SUNDERLAND,2007-2008,21,2008-01-02 00:00:00.000,Blackburn,Sunderland,0,0,DRAW,1,0,Blackburn,R Styles,8,7,3,4,7,3,12,11,3,4,0,1,3,0,true,false,false
+2007-2008_BOLTON_DERBY,2007-2008,21,2008-01-02 00:00:00.000,Bolton,Derby,0,0,DRAW,1,0,Bolton,H Webb,12,9,5,3,11,7,8,10,2,3,0,0,3,0,true,false,false
+2007-2008_LIVERPOOL_WIGAN,2007-2008,21,2008-01-02 00:00:00.000,Liverpool,Wigan,0,0,DRAW,1,1,DRAW,S Bennett,15,6,11,1,4,1,13,16,2,1,0,0,1,1,false,false,true
+2007-2008_NEWCASTLE_MAN CITY,2007-2008,21,2008-01-02 00:00:00.000,Newcastle,Man City,0,1,Man City,0,2,Man City,M Atkinson,16,12,10,7,8,7,8,12,0,3,0,0,0,3,false,true,false
+2007-2008_ARSENAL_BIRMINGHAM,2007-2008,22,2008-01-12 00:00:00.000,Arsenal,Birmingham,1,0,Arsenal,1,1,DRAW,P Dowd,16,2,9,2,14,3,8,10,1,2,0,0,1,1,false,false,true
+2007-2008_ASTON VILLA_READING,2007-2008,22,2008-01-12 00:00:00.000,Aston Villa,Reading,1,0,Aston Villa,3,1,Aston Villa,U Rennie,14,6,8,3,13,7,15,11,0,2,0,0,3,0,true,false,false
+2007-2008_CHELSEA_TOTTENHAM,2007-2008,22,2008-01-12 00:00:00.000,Chelsea,Tottenham,1,0,Chelsea,2,0,Chelsea,A Wiley,8,6,6,2,4,7,17,11,2,4,0,0,3,0,true,false,false
+2007-2008_DERBY_WIGAN,2007-2008,22,2008-01-12 00:00:00.000,Derby,Wigan,0,0,DRAW,0,1,Wigan,M Clattenburg,2,12,1,4,1,6,12,16,1,2,1,0,0,3,false,true,false
+2007-2008_EVERTON_MAN CITY,2007-2008,22,2008-01-12 00:00:00.000,Everton,Man City,1,0,Everton,1,0,Everton,M Halsey,10,5,5,1,4,4,14,12,2,1,0,0,3,0,true,false,false
+2007-2008_MAN UNITED_NEWCASTLE,2007-2008,22,2008-01-12 00:00:00.000,Man United,Newcastle,0,0,DRAW,6,0,Man United,R Styles,30,7,21,5,16,1,7,7,1,1,0,1,3,0,true,false,false
+2007-2008_MIDDLESBROUGH_LIVERPOOL,2007-2008,22,2008-01-12 00:00:00.000,Middlesbrough,Liverpool,1,0,Middlesbrough,1,1,DRAW,A Marriner,8,14,3,7,3,9,4,11,1,1,0,0,1,1,false,false,true
+2007-2008_WEST HAM_FULHAM,2007-2008,22,2008-01-12 00:00:00.000,West Ham,Fulham,1,1,DRAW,2,1,West Ham,M Riley,12,9,9,2,8,7,19,13,0,1,0,0,3,0,true,false,false
+2007-2008_BOLTON_BLACKBURN,2007-2008,22,2008-01-13 00:00:00.000,Bolton,Blackburn,1,0,Bolton,1,2,Blackburn,M Dean,9,13,5,6,2,6,17,18,2,1,0,0,0,3,false,true,false
+2007-2008_SUNDERLAND_PORTSMOUTH,2007-2008,22,2008-01-13 00:00:00.000,Sunderland,Portsmouth,2,0,Sunderland,2,0,Sunderland,C Foy,12,9,5,5,7,5,14,6,3,1,0,0,3,0,true,false,false
+2007-2008_BIRMINGHAM_CHELSEA,2007-2008,23,2008-01-19 00:00:00.000,Birmingham,Chelsea,0,0,DRAW,0,1,Chelsea,R Styles,15,12,7,9,6,10,9,5,1,1,0,0,0,3,false,true,false
+2007-2008_BLACKBURN_MIDDLESBROUGH,2007-2008,23,2008-01-19 00:00:00.000,Blackburn,Middlesbrough,0,1,Middlesbrough,1,1,DRAW,K Stroud,14,10,5,5,6,3,7,26,1,3,0,0,1,1,false,false,true
+2007-2008_FULHAM_ARSENAL,2007-2008,23,2008-01-19 00:00:00.000,Fulham,Arsenal,0,2,Arsenal,0,3,Arsenal,P Walton,5,11,0,4,4,3,13,10,0,1,0,0,0,3,false,true,false
+2007-2008_NEWCASTLE_BOLTON,2007-2008,23,2008-01-19 00:00:00.000,Newcastle,Bolton,0,0,DRAW,0,0,DRAW,A Wiley,13,7,5,5,9,6,14,15,1,2,0,0,1,1,false,false,true
+2007-2008_PORTSMOUTH_DERBY,2007-2008,23,2008-01-19 00:00:00.000,Portsmouth,Derby,2,1,Portsmouth,3,1,Portsmouth,M Dean,18,8,8,5,6,2,14,9,1,2,0,0,3,0,true,false,false
+2007-2008_READING_MAN UNITED,2007-2008,23,2008-01-19 00:00:00.000,Reading,Man United,0,0,DRAW,0,2,Man United,S Bennett,9,21,6,9,8,6,11,8,1,1,0,0,0,3,false,true,false
+2007-2008_TOTTENHAM_SUNDERLAND,2007-2008,23,2008-01-19 00:00:00.000,Tottenham,Sunderland,1,0,Tottenham,2,0,Tottenham,L Mason,17,14,13,8,6,7,13,13,2,2,0,0,3,0,true,false,false
+2007-2008_MAN CITY_WEST HAM,2007-2008,23,2008-01-20 00:00:00.000,Man City,West Ham,1,1,DRAW,1,1,DRAW,P Dowd,11,11,6,5,5,10,15,20,2,4,0,0,1,1,false,false,true
+2007-2008_WIGAN_EVERTON,2007-2008,23,2008-01-20 00:00:00.000,Wigan,Everton,0,2,Everton,1,2,Everton,L Probert,14,11,3,6,5,5,15,15,1,2,0,0,0,3,false,true,false
+2007-2008_LIVERPOOL_ASTON VILLA,2007-2008,23,2008-01-21 00:00:00.000,Liverpool,Aston Villa,1,0,Liverpool,2,2,DRAW,M Clattenburg,17,4,7,3,8,2,11,15,2,2,0,0,1,1,false,false,true
+2007-2008_ASTON VILLA_BLACKBURN,2007-2008,23,2008-01-26 00:00:00.000,Aston Villa,Blackburn,0,0,DRAW,1,1,DRAW,H Webb,5,9,3,4,2,7,14,15,0,2,0,0,1,1,false,false,true
+2007-2008_ARSENAL_NEWCASTLE,2007-2008,24,2008-01-29 00:00:00.000,Arsenal,Newcastle,1,0,Arsenal,3,0,Arsenal,M Riley,10,7,4,3,4,2,11,15,1,3,0,0,3,0,true,false,false
+2007-2008_BOLTON_FULHAM,2007-2008,24,2008-01-29 00:00:00.000,Bolton,Fulham,0,0,DRAW,0,0,DRAW,M Clattenburg,13,9,4,4,4,2,11,14,0,0,0,0,1,1,false,false,true
+2007-2008_MIDDLESBROUGH_WIGAN,2007-2008,24,2008-01-29 00:00:00.000,Middlesbrough,Wigan,1,0,Middlesbrough,1,0,Middlesbrough,R Styles,7,10,3,6,4,9,12,13,0,1,0,0,3,0,true,false,false
+2007-2008_SUNDERLAND_BIRMINGHAM,2007-2008,24,2008-01-29 00:00:00.000,Sunderland,Birmingham,1,0,Sunderland,2,0,Sunderland,M Halsey,9,5,6,2,4,8,9,18,1,3,0,0,3,0,true,false,false
+2007-2008_CHELSEA_READING,2007-2008,24,2008-01-30 00:00:00.000,Chelsea,Reading,1,0,Chelsea,1,0,Chelsea,M Dean,16,7,10,2,10,9,13,9,0,0,0,0,3,0,true,false,false
+2007-2008_DERBY_MAN CITY,2007-2008,24,2008-01-30 00:00:00.000,Derby,Man City,0,0,DRAW,1,1,DRAW,S Bennett,12,10,6,5,6,5,11,11,1,1,0,0,1,1,false,false,true
+2007-2008_EVERTON_TOTTENHAM,2007-2008,24,2008-01-30 00:00:00.000,Everton,Tottenham,0,0,DRAW,0,0,DRAW,A Marriner,11,5,6,4,7,2,14,12,1,1,0,0,1,1,false,false,true
+2007-2008_MAN UNITED_PORTSMOUTH,2007-2008,24,2008-01-30 00:00:00.000,Man United,Portsmouth,2,0,Man United,2,0,Man United,M Atkinson,25,3,14,3,5,3,9,11,0,1,0,0,3,0,true,false,false
+2007-2008_WEST HAM_LIVERPOOL,2007-2008,24,2008-01-30 00:00:00.000,West Ham,Liverpool,0,0,DRAW,1,0,West Ham,A Wiley,8,13,2,5,4,6,11,19,0,3,0,0,3,0,true,false,false
+2007-2008_BIRMINGHAM_DERBY,2007-2008,25,2008-02-02 00:00:00.000,Birmingham,Derby,0,0,DRAW,1,1,DRAW,P Walton,11,6,7,3,5,5,7,11,1,5,0,0,1,1,false,false,true
+2007-2008_BLACKBURN_EVERTON,2007-2008,25,2008-02-02 00:00:00.000,Blackburn,Everton,0,0,DRAW,0,0,DRAW,A Wiley,13,10,3,4,4,8,18,15,4,2,0,0,1,1,false,false,true
+2007-2008_LIVERPOOL_SUNDERLAND,2007-2008,25,2008-02-02 00:00:00.000,Liverpool,Sunderland,0,0,DRAW,3,0,Liverpool,R Styles,14,6,11,3,4,1,8,10,1,2,0,0,3,0,true,false,false
+2007-2008_MAN CITY_ARSENAL,2007-2008,25,2008-02-02 00:00:00.000,Man City,Arsenal,1,2,Arsenal,1,3,Arsenal,A Marriner,5,14,2,9,1,9,7,7,2,0,0,0,0,3,false,true,false
+2007-2008_PORTSMOUTH_CHELSEA,2007-2008,25,2008-02-02 00:00:00.000,Portsmouth,Chelsea,0,0,DRAW,1,1,DRAW,H Webb,17,20,6,12,4,8,13,12,2,0,0,0,1,1,false,false,true
+2007-2008_READING_BOLTON,2007-2008,25,2008-02-02 00:00:00.000,Reading,Bolton,0,1,Bolton,0,2,Bolton,P Dowd,9,8,6,4,13,3,14,16,3,1,0,0,0,3,false,true,false
+2007-2008_TOTTENHAM_MAN UNITED,2007-2008,25,2008-02-02 00:00:00.000,Tottenham,Man United,1,0,Tottenham,1,1,DRAW,M Clattenburg,10,16,8,10,8,9,18,10,3,7,0,0,1,1,false,false,true
+2007-2008_WIGAN_WEST HAM,2007-2008,25,2008-02-02 00:00:00.000,Wigan,West Ham,1,0,Wigan,1,0,Wigan,M Atkinson,10,5,3,1,6,3,11,12,1,3,0,0,3,0,true,false,false
+2007-2008_FULHAM_ASTON VILLA,2007-2008,25,2008-02-03 00:00:00.000,Fulham,Aston Villa,0,0,DRAW,2,1,Fulham,C Foy,11,11,8,6,3,10,9,13,1,2,0,0,3,0,true,false,false
+2007-2008_NEWCASTLE_MIDDLESBROUGH,2007-2008,25,2008-02-03 00:00:00.000,Newcastle,Middlesbrough,0,0,DRAW,1,1,DRAW,M Dean,10,19,8,11,11,6,13,11,1,4,0,0,1,1,false,false,true
+2007-2008_ASTON VILLA_NEWCASTLE,2007-2008,26,2008-02-09 00:00:00.000,Aston Villa,Newcastle,0,1,Newcastle,4,1,Aston Villa,L Mason,13,5,8,3,7,5,19,11,2,1,0,0,3,0,true,false,false
+2007-2008_BOLTON_PORTSMOUTH,2007-2008,26,2008-02-09 00:00:00.000,Bolton,Portsmouth,0,0,DRAW,0,1,Portsmouth,P Walton,19,7,10,4,5,2,12,14,1,1,0,0,0,3,false,true,false
+2007-2008_DERBY_TOTTENHAM,2007-2008,26,2008-02-09 00:00:00.000,Derby,Tottenham,0,0,DRAW,0,3,Tottenham,M Atkinson,10,13,6,8,7,9,14,10,3,1,0,0,0,3,false,true,false
+2007-2008_EVERTON_READING,2007-2008,26,2008-02-09 00:00:00.000,Everton,Reading,0,0,DRAW,1,0,Everton,M Halsey,11,14,6,5,8,8,13,13,0,0,0,0,3,0,true,false,false
+2007-2008_MIDDLESBROUGH_FULHAM,2007-2008,26,2008-02-09 00:00:00.000,Middlesbrough,Fulham,1,0,Middlesbrough,1,0,Middlesbrough,P Dowd,11,10,6,5,7,3,12,10,1,2,0,0,3,0,true,false,false
+2007-2008_SUNDERLAND_WIGAN,2007-2008,26,2008-02-09 00:00:00.000,Sunderland,Wigan,1,0,Sunderland,2,0,Sunderland,M Dean,9,21,4,11,2,8,13,6,0,1,0,0,3,0,true,false,false
+2007-2008_WEST HAM_BIRMINGHAM,2007-2008,26,2008-02-09 00:00:00.000,West Ham,Birmingham,1,1,DRAW,1,1,DRAW,M Clattenburg,18,5,10,3,7,4,12,20,0,5,1,0,1,1,false,false,true
+2007-2008_CHELSEA_LIVERPOOL,2007-2008,26,2008-02-10 00:00:00.000,Chelsea,Liverpool,0,0,DRAW,0,0,DRAW,M Riley,5,10,3,4,6,4,14,18,3,2,0,0,1,1,false,false,true
+2007-2008_MAN UNITED_MAN CITY,2007-2008,26,2008-02-10 00:00:00.000,Man United,Man City,0,2,Man City,1,2,Man City,H Webb,19,9,9,7,8,7,6,11,1,0,0,0,0,3,false,true,false
+2007-2008_ARSENAL_BLACKBURN,2007-2008,26,2008-02-11 00:00:00.000,Arsenal,Blackburn,1,0,Arsenal,2,0,Arsenal,S Bennett,13,6,9,2,7,5,12,6,1,0,0,0,3,0,true,false,false
+2007-2008_BIRMINGHAM_ARSENAL,2007-2008,27,2008-02-23 00:00:00.000,Birmingham,Arsenal,1,0,Birmingham,2,2,DRAW,M Dean,2,26,1,13,1,7,9,13,0,2,1,0,1,1,false,false,true
+2007-2008_FULHAM_WEST HAM,2007-2008,27,2008-02-23 00:00:00.000,Fulham,West Ham,0,0,DRAW,0,1,West Ham,H Webb,18,12,14,6,5,8,12,17,3,0,1,0,0,3,false,true,false
+2007-2008_LIVERPOOL_MIDDLESBROUGH,2007-2008,27,2008-02-23 00:00:00.000,Liverpool,Middlesbrough,2,1,Liverpool,3,2,Liverpool,L Mason,13,6,8,3,6,2,8,11,2,5,0,1,3,0,true,false,false
+2007-2008_NEWCASTLE_MAN UNITED,2007-2008,27,2008-02-23 00:00:00.000,Newcastle,Man United,0,2,Man United,1,5,Man United,C Foy,10,16,5,10,7,4,13,12,4,0,0,0,0,3,false,true,false
+2007-2008_PORTSMOUTH_SUNDERLAND,2007-2008,27,2008-02-23 00:00:00.000,Portsmouth,Sunderland,0,0,DRAW,1,0,Portsmouth,P Dowd,17,5,10,2,5,3,13,13,1,2,0,0,3,0,true,false,false
+2007-2008_WIGAN_DERBY,2007-2008,27,2008-02-23 00:00:00.000,Wigan,Derby,0,0,DRAW,2,0,Wigan,A Wiley,22,5,18,3,14,2,10,12,0,1,0,0,3,0,true,false,false
+2007-2008_BLACKBURN_BOLTON,2007-2008,27,2008-02-24 00:00:00.000,Blackburn,Bolton,1,0,Blackburn,4,1,Blackburn,M Clattenburg,11,15,6,9,5,4,16,21,2,4,0,0,3,0,true,false,false
+2007-2008_READING_ASTON VILLA,2007-2008,27,2008-02-24 00:00:00.000,Reading,Aston Villa,0,1,Aston Villa,1,2,Aston Villa,M Atkinson,9,19,6,11,11,7,10,15,2,1,0,0,0,3,false,true,false
+2007-2008_MAN CITY_EVERTON,2007-2008,27,2008-02-25 00:00:00.000,Man City,Everton,0,2,Everton,0,2,Everton,R Styles,20,13,12,8,4,7,7,14,0,1,1,0,0,3,false,true,false
+2007-2008_ARSENAL_ASTON VILLA,2007-2008,28,2008-03-01 00:00:00.000,Arsenal,Aston Villa,0,1,Aston Villa,1,1,DRAW,M Clattenburg,16,5,7,4,8,7,8,13,1,2,0,0,1,1,false,false,true
+2007-2008_BIRMINGHAM_TOTTENHAM,2007-2008,28,2008-03-01 00:00:00.000,Birmingham,Tottenham,1,0,Birmingham,4,1,Birmingham,L Probert,13,19,10,10,5,6,14,10,1,0,0,0,3,0,true,false,false
+2007-2008_DERBY_SUNDERLAND,2007-2008,28,2008-03-01 00:00:00.000,Derby,Sunderland,0,0,DRAW,0,0,DRAW,M Riley,8,13,4,5,4,5,19,15,5,1,0,0,1,1,false,false,true
+2007-2008_FULHAM_MAN UNITED,2007-2008,28,2008-03-01 00:00:00.000,Fulham,Man United,0,2,Man United,0,3,Man United,M Dean,13,16,7,10,3,6,6,13,0,0,0,0,0,3,false,true,false
+2007-2008_MAN CITY_WIGAN,2007-2008,28,2008-03-01 00:00:00.000,Man City,Wigan,0,0,DRAW,0,0,DRAW,S Bennett,12,8,6,5,4,1,12,7,0,1,0,0,1,1,false,false,true
+2007-2008_MIDDLESBROUGH_READING,2007-2008,28,2008-03-01 00:00:00.000,Middlesbrough,Reading,0,0,DRAW,0,1,Reading,H Webb,10,6,5,3,7,2,10,17,4,5,0,0,0,3,false,true,false
+2007-2008_NEWCASTLE_BLACKBURN,2007-2008,28,2008-03-01 00:00:00.000,Newcastle,Blackburn,0,0,DRAW,0,1,Blackburn,R Styles,17,14,9,6,14,7,10,7,1,2,0,0,0,3,false,true,false
+2007-2008_WEST HAM_CHELSEA,2007-2008,28,2008-03-01 00:00:00.000,West Ham,Chelsea,0,3,Chelsea,0,4,Chelsea,P Walton,9,13,7,8,6,1,14,6,0,2,0,1,0,3,false,true,false
+2007-2008_BOLTON_LIVERPOOL,2007-2008,28,2008-03-02 00:00:00.000,Bolton,Liverpool,0,1,Liverpool,1,3,Liverpool,P Dowd,7,12,2,9,3,10,7,14,2,1,0,0,0,3,false,true,false
+2007-2008_EVERTON_PORTSMOUTH,2007-2008,28,2008-03-02 00:00:00.000,Everton,Portsmouth,1,1,DRAW,3,1,Everton,A Marriner,13,9,5,5,10,3,12,18,1,1,0,0,3,0,true,false,false
+2007-2008_LIVERPOOL_WEST HAM,2007-2008,28,2008-03-05 00:00:00.000,Liverpool,West Ham,1,0,Liverpool,4,0,Liverpool,S Bennett,20,2,11,2,16,3,9,15,0,3,0,0,3,0,true,false,false
+2007-2008_BLACKBURN_FULHAM,2007-2008,29,2008-03-08 00:00:00.000,Blackburn,Fulham,0,0,DRAW,1,1,DRAW,M Riley,14,8,4,4,7,7,19,16,2,2,0,0,1,1,false,false,true
+2007-2008_LIVERPOOL_NEWCASTLE,2007-2008,29,2008-03-08 00:00:00.000,Liverpool,Newcastle,2,0,Liverpool,3,0,Liverpool,P Walton,15,6,13,4,12,8,8,7,1,0,0,0,3,0,true,false,false
+2007-2008_READING_MAN CITY,2007-2008,29,2008-03-08 00:00:00.000,Reading,Man City,0,0,DRAW,2,0,Reading,U Rennie,13,12,8,5,7,5,9,11,0,2,0,0,3,0,true,false,false
+2007-2008_SUNDERLAND_EVERTON,2007-2008,29,2008-03-09 00:00:00.000,Sunderland,Everton,0,0,DRAW,0,1,Everton,A Wiley,9,7,6,6,3,4,17,9,2,1,0,0,0,3,false,true,false
+2007-2008_TOTTENHAM_WEST HAM,2007-2008,29,2008-03-09 00:00:00.000,Tottenham,West Ham,2,0,Tottenham,4,0,Tottenham,C Foy,18,8,11,4,8,4,6,17,0,2,0,1,3,0,true,false,false
+2007-2008_WIGAN_ARSENAL,2007-2008,29,2008-03-09 00:00:00.000,Wigan,Arsenal,0,0,DRAW,0,0,DRAW,R Styles,6,10,3,6,8,5,10,8,2,2,0,0,1,1,false,false,true
+2007-2008_ASTON VILLA_MIDDLESBROUGH,2007-2008,29,2008-03-12 00:00:00.000,Aston Villa,Middlesbrough,0,1,Middlesbrough,1,1,DRAW,S Bennett,5,10,3,2,4,4,15,21,0,4,0,0,1,1,false,false,true
+2007-2008_CHELSEA_DERBY,2007-2008,29,2008-03-12 00:00:00.000,Chelsea,Derby,2,0,Chelsea,6,1,Chelsea,C Foy,14,4,10,3,7,0,7,17,0,1,0,0,3,0,true,false,false
+2007-2008_PORTSMOUTH_BIRMINGHAM,2007-2008,29,2008-03-12 00:00:00.000,Portsmouth,Birmingham,2,2,DRAW,4,2,Portsmouth,S Tanner,13,7,9,5,4,3,8,10,0,1,0,0,3,0,true,false,false
+2007-2008_ARSENAL_MIDDLESBROUGH,2007-2008,30,2008-03-15 00:00:00.000,Arsenal,Middlesbrough,0,1,Middlesbrough,1,1,DRAW,M Halsey,17,4,9,1,11,1,7,10,0,2,0,1,1,1,false,false,true
+2007-2008_DERBY_MAN UNITED,2007-2008,30,2008-03-15 00:00:00.000,Derby,Man United,0,0,DRAW,0,1,Man United,P Dowd,10,17,8,9,5,11,13,7,4,1,0,0,0,3,false,true,false
+2007-2008_LIVERPOOL_READING,2007-2008,30,2008-03-15 00:00:00.000,Liverpool,Reading,1,1,DRAW,2,1,Liverpool,A Marriner,19,7,8,3,7,2,7,22,0,5,0,0,3,0,true,false,false
+2007-2008_PORTSMOUTH_ASTON VILLA,2007-2008,30,2008-03-15 00:00:00.000,Portsmouth,Aston Villa,2,0,Portsmouth,2,0,Portsmouth,C Foy,13,16,5,10,3,6,17,13,3,1,1,1,3,0,true,false,false
+2007-2008_SUNDERLAND_CHELSEA,2007-2008,30,2008-03-15 00:00:00.000,Sunderland,Chelsea,0,1,Chelsea,0,1,Chelsea,M Dean,11,11,4,3,7,7,8,9,2,1,0,0,0,3,false,true,false
+2007-2008_WEST HAM_BLACKBURN,2007-2008,30,2008-03-15 00:00:00.000,West Ham,Blackburn,1,1,DRAW,2,1,West Ham,M Atkinson,12,9,6,5,8,10,11,13,1,3,0,0,3,0,true,false,false
+2007-2008_FULHAM_EVERTON,2007-2008,30,2008-03-16 00:00:00.000,Fulham,Everton,0,0,DRAW,1,0,Fulham,S Bennett,10,7,2,4,3,3,14,6,1,0,0,0,3,0,true,false,false
+2007-2008_MAN CITY_TOTTENHAM,2007-2008,30,2008-03-16 00:00:00.000,Man City,Tottenham,0,1,Tottenham,2,1,Man City,M Clattenburg,13,12,8,7,5,5,11,3,0,0,0,0,3,0,true,false,false
+2007-2008_WIGAN_BOLTON,2007-2008,30,2008-03-16 00:00:00.000,Wigan,Bolton,1,0,Wigan,1,0,Wigan,S Tanner,10,12,7,7,8,5,16,13,2,3,1,0,3,0,true,false,false
+2007-2008_BIRMINGHAM_NEWCASTLE,2007-2008,30,2008-03-17 00:00:00.000,Birmingham,Newcastle,1,0,Birmingham,1,1,DRAW,H Webb,12,13,4,7,3,8,8,12,2,2,0,0,1,1,false,false,true
+2007-2008_MAN UNITED_BOLTON,2007-2008,30,2008-03-19 00:00:00.000,Man United,Bolton,2,0,Man United,2,0,Man United,A Wiley,21,14,12,10,6,3,12,14,0,2,0,0,3,0,true,false,false
+2007-2008_TOTTENHAM_CHELSEA,2007-2008,30,2008-03-19 00:00:00.000,Tottenham,Chelsea,1,2,Chelsea,4,4,DRAW,M Riley,10,10,9,8,10,2,10,16,2,2,0,0,1,1,false,false,true
+2007-2008_ASTON VILLA_SUNDERLAND,2007-2008,31,2008-03-22 00:00:00.000,Aston Villa,Sunderland,0,0,DRAW,0,1,Sunderland,H Webb,9,12,3,3,4,4,9,11,0,2,0,0,0,3,false,true,false
+2007-2008_BLACKBURN_WIGAN,2007-2008,31,2008-03-22 00:00:00.000,Blackburn,Wigan,2,1,Blackburn,3,1,Blackburn,M Dean,11,14,7,7,1,9,19,15,1,3,1,1,3,0,true,false,false
+2007-2008_BOLTON_MAN CITY,2007-2008,31,2008-03-22 00:00:00.000,Bolton,Man City,0,0,DRAW,0,0,DRAW,A Marriner,17,7,7,4,12,12,9,14,1,0,0,0,1,1,false,false,true
+2007-2008_EVERTON_WEST HAM,2007-2008,31,2008-03-22 00:00:00.000,Everton,West Ham,1,0,Everton,1,1,DRAW,M Halsey,14,13,7,5,4,4,10,10,0,0,0,0,1,1,false,false,true
+2007-2008_MIDDLESBROUGH_DERBY,2007-2008,31,2008-03-22 00:00:00.000,Middlesbrough,Derby,1,0,Middlesbrough,1,0,Middlesbrough,M Atkinson,6,5,3,1,9,2,9,10,2,1,0,0,3,0,true,false,false
+2007-2008_NEWCASTLE_FULHAM,2007-2008,31,2008-03-22 00:00:00.000,Newcastle,Fulham,1,0,Newcastle,2,0,Newcastle,A Wiley,15,9,9,5,6,4,9,5,0,1,0,0,3,0,true,false,false
+2007-2008_READING_BIRMINGHAM,2007-2008,31,2008-03-22 00:00:00.000,Reading,Birmingham,1,0,Reading,2,1,Reading,M Riley,13,13,8,7,8,7,16,15,0,1,0,0,3,0,true,false,false
+2007-2008_TOTTENHAM_PORTSMOUTH,2007-2008,31,2008-03-22 00:00:00.000,Tottenham,Portsmouth,0,0,DRAW,2,0,Tottenham,P Dowd,17,4,8,4,7,2,8,13,0,1,0,0,3,0,true,false,false
+2007-2008_CHELSEA_ARSENAL,2007-2008,31,2008-03-23 00:00:00.000,Chelsea,Arsenal,0,0,DRAW,2,1,Chelsea,M Clattenburg,11,7,8,5,4,2,10,13,3,1,0,0,3,0,true,false,false
+2007-2008_MAN UNITED_LIVERPOOL,2007-2008,31,2008-03-23 00:00:00.000,Man United,Liverpool,1,0,Man United,3,0,Man United,S Bennett,22,8,15,4,2,4,11,12,1,3,0,1,3,0,true,false,false
+2007-2008_BIRMINGHAM_MAN CITY,2007-2008,32,2008-03-29 00:00:00.000,Birmingham,Man City,1,0,Birmingham,3,1,Birmingham,R Styles,10,8,7,4,5,2,13,10,0,2,1,0,3,0,true,false,false
+2007-2008_BOLTON_ARSENAL,2007-2008,32,2008-03-29 00:00:00.000,Bolton,Arsenal,2,0,Bolton,2,3,Arsenal,C Foy,13,17,9,8,8,6,12,10,2,2,0,1,0,3,false,true,false
+2007-2008_DERBY_FULHAM,2007-2008,32,2008-03-29 00:00:00.000,Derby,Fulham,1,1,DRAW,2,2,DRAW,M Dean,19,9,13,4,4,5,18,16,2,4,0,0,1,1,false,false,true
+2007-2008_MAN UNITED_ASTON VILLA,2007-2008,32,2008-03-29 00:00:00.000,Man United,Aston Villa,2,0,Man United,4,0,Man United,M Halsey,14,13,7,6,4,7,7,5,1,1,0,0,3,0,true,false,false
+2007-2008_PORTSMOUTH_WIGAN,2007-2008,32,2008-03-29 00:00:00.000,Portsmouth,Wigan,1,0,Portsmouth,2,0,Portsmouth,A Wiley,12,17,7,9,5,4,10,13,1,2,0,0,3,0,true,false,false
+2007-2008_READING_BLACKBURN,2007-2008,32,2008-03-29 00:00:00.000,Reading,Blackburn,0,0,DRAW,0,0,DRAW,M Clattenburg,8,9,2,6,6,7,10,15,3,5,1,0,1,1,false,false,true
+2007-2008_SUNDERLAND_WEST HAM,2007-2008,32,2008-03-29 00:00:00.000,Sunderland,West Ham,1,1,DRAW,2,1,Sunderland,A Marriner,22,10,12,4,13,4,9,10,2,1,0,0,3,0,true,false,false
+2007-2008_CHELSEA_MIDDLESBROUGH,2007-2008,32,2008-03-30 00:00:00.000,Chelsea,Middlesbrough,1,0,Chelsea,1,0,Chelsea,P Dowd,16,7,6,3,8,3,11,9,1,1,0,0,3,0,true,false,false
+2007-2008_LIVERPOOL_EVERTON,2007-2008,32,2008-03-30 00:00:00.000,Liverpool,Everton,1,0,Liverpool,1,0,Liverpool,H Webb,15,3,9,2,11,4,13,14,1,4,0,0,3,0,true,false,false
+2007-2008_TOTTENHAM_NEWCASTLE,2007-2008,32,2008-03-30 00:00:00.000,Tottenham,Newcastle,1,1,DRAW,1,4,Newcastle,S Bennett,18,17,10,9,6,7,10,8,1,1,0,0,0,3,false,true,false
+2007-2008_ARSENAL_LIVERPOOL,2007-2008,33,2008-04-05 00:00:00.000,Arsenal,Liverpool,0,1,Liverpool,1,1,DRAW,P Dowd,8,11,6,4,5,3,10,10,1,2,0,0,1,1,false,false,true
+2007-2008_ASTON VILLA_BOLTON,2007-2008,33,2008-04-05 00:00:00.000,Aston Villa,Bolton,1,0,Aston Villa,4,0,Aston Villa,M Atkinson,10,6,6,3,5,4,15,9,2,1,0,0,3,0,true,false,false
+2007-2008_BLACKBURN_TOTTENHAM,2007-2008,33,2008-04-05 00:00:00.000,Blackburn,Tottenham,1,1,DRAW,1,1,DRAW,P Walton,12,11,7,8,1,1,20,4,3,1,0,0,1,1,false,false,true
+2007-2008_FULHAM_SUNDERLAND,2007-2008,33,2008-04-05 00:00:00.000,Fulham,Sunderland,0,1,Sunderland,1,3,Sunderland,M Halsey,14,9,5,6,8,5,12,9,2,0,0,0,0,3,false,true,false
+2007-2008_MAN CITY_CHELSEA,2007-2008,33,2008-04-05 00:00:00.000,Man City,Chelsea,0,1,Chelsea,0,2,Chelsea,C Foy,14,10,7,5,7,5,6,12,1,0,0,0,0,3,false,true,false
+2007-2008_NEWCASTLE_READING,2007-2008,33,2008-04-05 00:00:00.000,Newcastle,Reading,2,0,Newcastle,3,0,Newcastle,L Probert,14,8,9,3,9,7,10,11,0,1,0,0,3,0,true,false,false
+2007-2008_WIGAN_BIRMINGHAM,2007-2008,33,2008-04-05 00:00:00.000,Wigan,Birmingham,1,0,Wigan,2,0,Wigan,M Dean,15,5,8,1,2,2,11,17,1,2,0,1,3,0,true,false,false
+2007-2008_EVERTON_DERBY,2007-2008,33,2008-04-06 00:00:00.000,Everton,Derby,0,0,DRAW,1,0,Everton,A Marriner,11,7,5,5,9,8,17,19,1,3,0,0,3,0,true,false,false
+2007-2008_MIDDLESBROUGH_MAN UNITED,2007-2008,33,2008-04-06 00:00:00.000,Middlesbrough,Man United,1,1,DRAW,2,2,DRAW,M Riley,12,15,7,7,4,10,20,11,3,1,0,0,1,1,false,false,true
+2007-2008_WEST HAM_PORTSMOUTH,2007-2008,33,2008-04-08 00:00:00.000,West Ham,Portsmouth,0,0,DRAW,0,1,Portsmouth,L Probert,10,18,8,9,7,4,16,11,0,0,0,0,0,3,false,true,false
+2007-2008_BIRMINGHAM_EVERTON,2007-2008,34,2008-04-12 00:00:00.000,Birmingham,Everton,0,0,DRAW,1,1,DRAW,S Bennett,14,13,7,6,11,1,9,6,1,1,0,0,1,1,false,false,true
+2007-2008_BOLTON_WEST HAM,2007-2008,34,2008-04-12 00:00:00.000,Bolton,West Ham,0,0,DRAW,1,0,Bolton,P Walton,12,11,9,7,12,5,12,11,1,1,0,0,3,0,true,false,false
+2007-2008_DERBY_ASTON VILLA,2007-2008,34,2008-04-12 00:00:00.000,Derby,Aston Villa,0,3,Aston Villa,0,6,Aston Villa,K Stroud,8,16,5,12,3,2,15,15,0,0,0,0,0,3,false,true,false
+2007-2008_PORTSMOUTH_NEWCASTLE,2007-2008,34,2008-04-12 00:00:00.000,Portsmouth,Newcastle,0,0,DRAW,0,0,DRAW,P Dowd,17,14,8,5,2,11,11,8,1,1,0,0,1,1,false,false,true
+2007-2008_READING_FULHAM,2007-2008,34,2008-04-12 00:00:00.000,Reading,Fulham,0,1,Fulham,0,2,Fulham,C Foy,4,16,0,8,4,7,11,5,0,1,0,0,0,3,false,true,false
+2007-2008_SUNDERLAND_MAN CITY,2007-2008,34,2008-04-12 00:00:00.000,Sunderland,Man City,0,0,DRAW,1,2,Man City,M Riley,12,7,7,5,6,2,13,12,3,2,0,0,0,3,false,true,false
+2007-2008_TOTTENHAM_MIDDLESBROUGH,2007-2008,34,2008-04-12 00:00:00.000,Tottenham,Middlesbrough,1,0,Tottenham,1,1,DRAW,M Halsey,12,13,9,7,2,7,6,19,0,3,0,0,1,1,false,false,true
+2007-2008_LIVERPOOL_BLACKBURN,2007-2008,34,2008-04-13 00:00:00.000,Liverpool,Blackburn,0,0,DRAW,3,1,Liverpool,A Wiley,17,7,9,3,5,1,12,10,1,0,0,0,3,0,true,false,false
+2007-2008_MAN UNITED_ARSENAL,2007-2008,34,2008-04-13 00:00:00.000,Man United,Arsenal,0,0,DRAW,2,1,Man United,H Webb,13,18,7,11,6,5,12,7,2,6,0,0,3,0,true,false,false
+2007-2008_CHELSEA_WIGAN,2007-2008,34,2008-04-14 00:00:00.000,Chelsea,Wigan,0,0,DRAW,1,1,DRAW,A Marriner,19,6,10,5,9,3,10,17,0,2,0,0,1,1,false,false,true
+2007-2008_EVERTON_CHELSEA,2007-2008,34,2008-04-17 00:00:00.000,Everton,Chelsea,0,1,Chelsea,0,1,Chelsea,M Atkinson,10,5,5,3,4,6,8,9,0,2,0,0,0,3,false,true,false
+2007-2008_ARSENAL_READING,2007-2008,35,2008-04-19 00:00:00.000,Arsenal,Reading,2,0,Arsenal,2,0,Arsenal,P Walton,19,4,12,2,12,4,7,15,0,3,0,0,3,0,true,false,false
+2007-2008_BLACKBURN_MAN UNITED,2007-2008,35,2008-04-19 00:00:00.000,Blackburn,Man United,1,0,Blackburn,1,1,DRAW,R Styles,4,13,3,10,3,8,14,12,1,1,0,0,1,1,false,false,true
+2007-2008_FULHAM_LIVERPOOL,2007-2008,35,2008-04-19 00:00:00.000,Fulham,Liverpool,0,1,Liverpool,0,2,Liverpool,M Atkinson,10,16,6,7,3,3,9,10,1,0,0,0,0,3,false,true,false
+2007-2008_MIDDLESBROUGH_BOLTON,2007-2008,35,2008-04-19 00:00:00.000,Middlesbrough,Bolton,0,0,DRAW,0,1,Bolton,A Wiley,16,12,10,9,7,4,10,14,0,2,0,0,0,3,false,true,false
+2007-2008_WEST HAM_DERBY,2007-2008,35,2008-04-19 00:00:00.000,West Ham,Derby,1,0,West Ham,2,1,West Ham,S Tanner,12,12,8,8,5,11,11,13,2,1,0,0,3,0,true,false,false
+2007-2008_WIGAN_TOTTENHAM,2007-2008,35,2008-04-19 00:00:00.000,Wigan,Tottenham,1,1,DRAW,1,1,DRAW,L Probert,13,15,7,12,2,6,8,9,2,1,0,0,1,1,false,false,true
+2007-2008_ASTON VILLA_BIRMINGHAM,2007-2008,35,2008-04-20 00:00:00.000,Aston Villa,Birmingham,2,0,Aston Villa,5,1,Aston Villa,M Clattenburg,16,11,9,6,7,8,11,20,0,1,0,0,3,0,true,false,false
+2007-2008_MAN CITY_PORTSMOUTH,2007-2008,35,2008-04-20 00:00:00.000,Man City,Portsmouth,2,1,Man City,3,1,Man City,A Marriner,16,12,10,6,6,3,7,6,1,1,0,1,3,0,true,false,false
+2007-2008_NEWCASTLE_SUNDERLAND,2007-2008,35,2008-04-20 00:00:00.000,Newcastle,Sunderland,2,0,Newcastle,2,0,Newcastle,M Dean,8,12,4,8,4,4,8,13,0,5,0,0,3,0,true,false,false
+2007-2008_BIRMINGHAM_LIVERPOOL,2007-2008,36,2008-04-26 00:00:00.000,Birmingham,Liverpool,1,0,Birmingham,2,2,DRAW,P Walton,5,12,3,7,3,5,6,9,2,1,0,0,1,1,false,false,true
+2007-2008_CHELSEA_MAN UNITED,2007-2008,36,2008-04-26 00:00:00.000,Chelsea,Man United,1,0,Chelsea,2,1,Chelsea,A Wiley,13,7,8,6,8,3,14,16,3,4,0,0,3,0,true,false,false
+2007-2008_MAN CITY_FULHAM,2007-2008,36,2008-04-26 00:00:00.000,Man City,Fulham,2,0,Man City,2,3,Fulham,M Dean,10,18,5,13,3,4,9,7,0,1,0,0,0,3,false,true,false
+2007-2008_SUNDERLAND_MIDDLESBROUGH,2007-2008,36,2008-04-26 00:00:00.000,Sunderland,Middlesbrough,2,1,Sunderland,3,2,Sunderland,S Bennett,10,10,5,6,7,1,13,9,3,2,0,0,3,0,true,false,false
+2007-2008_TOTTENHAM_BOLTON,2007-2008,36,2008-04-26 00:00:00.000,Tottenham,Bolton,0,0,DRAW,1,1,DRAW,M Clattenburg,26,7,13,4,12,3,6,11,1,3,0,0,1,1,false,false,true
+2007-2008_WEST HAM_NEWCASTLE,2007-2008,36,2008-04-26 00:00:00.000,West Ham,Newcastle,2,2,DRAW,2,2,DRAW,U Rennie,18,4,11,3,6,1,13,11,2,3,0,0,1,1,false,false,true
+2007-2008_WIGAN_READING,2007-2008,36,2008-04-26 00:00:00.000,Wigan,Reading,0,0,DRAW,0,0,DRAW,M Atkinson,12,7,5,2,6,5,18,13,2,4,0,0,1,1,false,false,true
+2007-2008_EVERTON_ASTON VILLA,2007-2008,36,2008-04-27 00:00:00.000,Everton,Aston Villa,0,0,DRAW,2,2,DRAW,P Dowd,13,6,7,3,9,6,10,17,3,3,0,0,1,1,false,false,true
+2007-2008_PORTSMOUTH_BLACKBURN,2007-2008,36,2008-04-27 00:00:00.000,Portsmouth,Blackburn,0,0,DRAW,0,1,Blackburn,M Riley,15,12,6,9,8,7,20,12,2,2,0,0,0,3,false,true,false
+2007-2008_DERBY_ARSENAL,2007-2008,36,2008-04-28 00:00:00.000,Derby,Arsenal,1,2,Arsenal,2,6,Arsenal,A Marriner,12,20,10,11,5,6,6,7,0,0,0,0,0,3,false,true,false
+2007-2008_ASTON VILLA_WIGAN,2007-2008,37,2008-05-03 00:00:00.000,Aston Villa,Wigan,0,0,DRAW,0,2,Wigan,R Styles,14,9,5,5,8,2,7,8,0,1,0,0,0,3,false,true,false
+2007-2008_BLACKBURN_DERBY,2007-2008,37,2008-05-03 00:00:00.000,Blackburn,Derby,1,1,DRAW,3,1,Blackburn,U Rennie,25,6,14,3,10,1,12,17,0,0,0,0,3,0,true,false,false
+2007-2008_BOLTON_SUNDERLAND,2007-2008,37,2008-05-03 00:00:00.000,Bolton,Sunderland,1,0,Bolton,2,0,Bolton,M Atkinson,4,5,2,4,3,1,11,12,1,0,0,0,3,0,true,false,false
+2007-2008_FULHAM_BIRMINGHAM,2007-2008,37,2008-05-03 00:00:00.000,Fulham,Birmingham,0,0,DRAW,2,0,Fulham,C Foy,9,2,6,0,2,8,10,12,2,5,0,0,3,0,true,false,false
+2007-2008_MAN UNITED_WEST HAM,2007-2008,37,2008-05-03 00:00:00.000,Man United,West Ham,3,1,Man United,4,1,Man United,M Riley,8,9,4,5,4,2,15,16,1,3,1,0,3,0,true,false,false
+2007-2008_MIDDLESBROUGH_PORTSMOUTH,2007-2008,37,2008-05-03 00:00:00.000,Middlesbrough,Portsmouth,1,0,Middlesbrough,2,0,Middlesbrough,P Walton,11,13,7,8,7,5,16,11,1,1,0,0,3,0,true,false,false
+2007-2008_READING_TOTTENHAM,2007-2008,37,2008-05-03 00:00:00.000,Reading,Tottenham,0,1,Tottenham,0,1,Tottenham,H Webb,13,13,6,7,10,1,10,7,1,0,0,0,0,3,false,true,false
+2007-2008_ARSENAL_EVERTON,2007-2008,37,2008-05-04 00:00:00.000,Arsenal,Everton,0,0,DRAW,1,0,Arsenal,A Wiley,11,8,2,4,8,3,10,4,0,1,0,0,3,0,true,false,false
+2007-2008_LIVERPOOL_MAN CITY,2007-2008,37,2008-05-04 00:00:00.000,Liverpool,Man City,0,0,DRAW,1,0,Liverpool,M Halsey,23,4,10,3,12,5,9,5,0,0,0,0,3,0,true,false,false
+2007-2008_NEWCASTLE_CHELSEA,2007-2008,37,2008-05-05 00:00:00.000,Newcastle,Chelsea,0,0,DRAW,0,2,Chelsea,S Bennett,13,18,5,9,1,6,13,15,2,2,0,0,0,3,false,true,false
+2007-2008_BIRMINGHAM_BLACKBURN,2007-2008,38,2008-05-11 00:00:00.000,Birmingham,Blackburn,1,0,Birmingham,4,1,Birmingham,H Webb,15,14,9,9,5,2,16,11,3,2,0,0,3,0,true,false,false
+2007-2008_CHELSEA_BOLTON,2007-2008,38,2008-05-11 00:00:00.000,Chelsea,Bolton,0,0,DRAW,1,1,DRAW,C Foy,19,6,12,4,9,2,12,8,1,3,0,0,1,1,false,false,true
+2007-2008_DERBY_READING,2007-2008,38,2008-05-11 00:00:00.000,Derby,Reading,0,1,Reading,0,4,Reading,M Riley,6,11,2,7,2,0,17,13,0,1,0,0,0,3,false,true,false
+2007-2008_EVERTON_NEWCASTLE,2007-2008,38,2008-05-11 00:00:00.000,Everton,Newcastle,1,0,Everton,3,1,Everton,P Walton,20,3,11,2,6,2,11,12,0,2,0,0,3,0,true,false,false
+2007-2008_MIDDLESBROUGH_MAN CITY,2007-2008,38,2008-05-11 00:00:00.000,Middlesbrough,Man City,2,0,Middlesbrough,8,1,Middlesbrough,P Dowd,19,8,15,2,7,0,10,9,2,1,0,1,3,0,true,false,false
+2007-2008_PORTSMOUTH_FULHAM,2007-2008,38,2008-05-11 00:00:00.000,Portsmouth,Fulham,0,0,DRAW,0,1,Fulham,M Clattenburg,15,7,10,4,5,6,13,11,0,0,0,0,0,3,false,true,false
+2007-2008_SUNDERLAND_ARSENAL,2007-2008,38,2008-05-11 00:00:00.000,Sunderland,Arsenal,0,1,Arsenal,0,1,Arsenal,K Stroud,13,12,5,8,3,4,14,12,1,1,0,0,0,3,false,true,false
+2007-2008_TOTTENHAM_LIVERPOOL,2007-2008,38,2008-05-11 00:00:00.000,Tottenham,Liverpool,0,0,DRAW,0,2,Liverpool,U Rennie,6,18,3,12,8,4,11,9,1,1,0,0,0,3,false,true,false
+2007-2008_WEST HAM_ASTON VILLA,2007-2008,38,2008-05-11 00:00:00.000,West Ham,Aston Villa,1,1,DRAW,2,2,DRAW,M Dean,16,13,8,8,7,8,9,21,2,2,0,0,1,1,false,false,true
+2007-2008_WIGAN_MAN UNITED,2007-2008,38,2008-05-11 00:00:00.000,Wigan,Man United,0,1,Man United,0,2,Man United,S Bennett,15,11,6,6,5,12,10,5,3,2,0,0,0,3,false,true,false

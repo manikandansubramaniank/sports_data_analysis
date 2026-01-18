@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+1998-1999_BLACKBURN_DERBY,1998-1999,1,1998-08-15 00:00:00.000,Blackburn,Derby,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_COVENTRY_CHELSEA,1998-1999,1,1998-08-15 00:00:00.000,Coventry,Chelsea,2,1,Coventry,2,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_EVERTON_ASTON VILLA,1998-1999,1,1998-08-15 00:00:00.000,Everton,Aston Villa,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_MAN UNITED_LEICESTER,1998-1999,1,1998-08-15 00:00:00.000,Man United,Leicester,0,1,Leicester,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_MIDDLESBROUGH_LEEDS,1998-1999,1,1998-08-15 00:00:00.000,Middlesbrough,Leeds,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_NEWCASTLE_CHARLTON,1998-1999,1,1998-08-15 00:00:00.000,Newcastle,Charlton,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_SHEFFIELD WEDS_WEST HAM,1998-1999,1,1998-08-15 00:00:00.000,Sheffield Weds,West Ham,0,0,DRAW,0,1,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_WIMBLEDON_TOTTENHAM,1998-1999,1,1998-08-15 00:00:00.000,Wimbledon,Tottenham,0,0,DRAW,3,1,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_SOUTHAMPTON_LIVERPOOL,1998-1999,1,1998-08-16 00:00:00.000,Southampton,Liverpool,1,1,DRAW,1,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_ARSENAL_NOTT'M FOREST,1998-1999,1,1998-08-17 00:00:00.000,Arsenal,Nott'm Forest,0,0,DRAW,2,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHARLTON_SOUTHAMPTON,1998-1999,2,1998-08-22 00:00:00.000,Charlton,Southampton,1,0,Charlton,5,0,Charlton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHELSEA_NEWCASTLE,1998-1999,2,1998-08-22 00:00:00.000,Chelsea,Newcastle,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_DERBY_WIMBLEDON,1998-1999,2,1998-08-22 00:00:00.000,Derby,Wimbledon,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LEICESTER_EVERTON,1998-1999,2,1998-08-22 00:00:00.000,Leicester,Everton,2,0,Leicester,2,0,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LIVERPOOL_ARSENAL,1998-1999,2,1998-08-22 00:00:00.000,Liverpool,Arsenal,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_NOTT'M FOREST_COVENTRY,1998-1999,2,1998-08-22 00:00:00.000,Nott'm Forest,Coventry,0,0,DRAW,1,0,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_TOTTENHAM_SHEFFIELD WEDS,1998-1999,2,1998-08-22 00:00:00.000,Tottenham,Sheffield Weds,0,2,Sheffield Weds,0,3,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_WEST HAM_MAN UNITED,1998-1999,2,1998-08-22 00:00:00.000,West Ham,Man United,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ASTON VILLA_MIDDLESBROUGH,1998-1999,2,1998-08-23 00:00:00.000,Aston Villa,Middlesbrough,1,0,Aston Villa,3,1,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEEDS_BLACKBURN,1998-1999,2,1998-08-24 00:00:00.000,Leeds,Blackburn,1,0,Leeds,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_ARSENAL_CHARLTON,1998-1999,3,1998-08-29 00:00:00.000,Arsenal,Charlton,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_BLACKBURN_LEICESTER,1998-1999,3,1998-08-29 00:00:00.000,Blackburn,Leicester,1,0,Blackburn,1,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_COVENTRY_WEST HAM,1998-1999,3,1998-08-29 00:00:00.000,Coventry,West Ham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_EVERTON_TOTTENHAM,1998-1999,3,1998-08-29 00:00:00.000,Everton,Tottenham,0,1,Tottenham,0,1,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_MIDDLESBROUGH_DERBY,1998-1999,3,1998-08-29 00:00:00.000,Middlesbrough,Derby,0,1,Derby,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_SHEFFIELD WEDS_ASTON VILLA,1998-1999,3,1998-08-29 00:00:00.000,Sheffield Weds,Aston Villa,0,1,Aston Villa,0,1,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_SOUTHAMPTON_NOTT'M FOREST,1998-1999,3,1998-08-29 00:00:00.000,Southampton,Nott'm Forest,0,0,DRAW,1,2,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_WIMBLEDON_LEEDS,1998-1999,3,1998-08-29 00:00:00.000,Wimbledon,Leeds,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_NEWCASTLE_LIVERPOOL,1998-1999,3,1998-08-30 00:00:00.000,Newcastle,Liverpool,1,4,Liverpool,1,4,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LEEDS_SOUTHAMPTON,1998-1999,4,1998-09-08 00:00:00.000,Leeds,Southampton,1,0,Leeds,3,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NOTT'M FOREST_EVERTON,1998-1999,4,1998-09-08 00:00:00.000,Nott'm Forest,Everton,0,0,DRAW,0,2,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_ASTON VILLA_NEWCASTLE,1998-1999,4,1998-09-09 00:00:00.000,Aston Villa,Newcastle,0,0,DRAW,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHELSEA_ARSENAL,1998-1999,4,1998-09-09 00:00:00.000,Chelsea,Arsenal,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_DERBY_SHEFFIELD WEDS,1998-1999,4,1998-09-09 00:00:00.000,Derby,Sheffield Weds,1,0,Derby,1,0,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEICESTER_MIDDLESBROUGH,1998-1999,4,1998-09-09 00:00:00.000,Leicester,Middlesbrough,0,1,Middlesbrough,0,1,Middlesbrough,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LIVERPOOL_COVENTRY,1998-1999,4,1998-09-09 00:00:00.000,Liverpool,Coventry,1,0,Liverpool,2,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_MAN UNITED_CHARLTON,1998-1999,4,1998-09-09 00:00:00.000,Man United,Charlton,2,1,Man United,4,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_TOTTENHAM_BLACKBURN,1998-1999,4,1998-09-09 00:00:00.000,Tottenham,Blackburn,1,1,DRAW,2,1,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WEST HAM_WIMBLEDON,1998-1999,4,1998-09-09 00:00:00.000,West Ham,Wimbledon,3,1,West Ham,3,4,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_ASTON VILLA_WIMBLEDON,1998-1999,5,1998-09-12 00:00:00.000,Aston Villa,Wimbledon,1,0,Aston Villa,2,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHARLTON_DERBY,1998-1999,5,1998-09-12 00:00:00.000,Charlton,Derby,0,1,Derby,1,2,Derby,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_CHELSEA_NOTT'M FOREST,1998-1999,5,1998-09-12 00:00:00.000,Chelsea,Nott'm Forest,2,0,Chelsea,2,1,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_EVERTON_LEEDS,1998-1999,5,1998-09-12 00:00:00.000,Everton,Leeds,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LEICESTER_ARSENAL,1998-1999,5,1998-09-12 00:00:00.000,Leicester,Arsenal,1,0,Leicester,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_MAN UNITED_COVENTRY,1998-1999,5,1998-09-12 00:00:00.000,Man United,Coventry,1,0,Man United,2,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NEWCASTLE_SOUTHAMPTON,1998-1999,5,1998-09-12 00:00:00.000,Newcastle,Southampton,2,0,Newcastle,4,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_SHEFFIELD WEDS_BLACKBURN,1998-1999,5,1998-09-12 00:00:00.000,Sheffield Weds,Blackburn,2,0,Sheffield Weds,3,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WEST HAM_LIVERPOOL,1998-1999,5,1998-09-12 00:00:00.000,West Ham,Liverpool,1,0,West Ham,2,1,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_TOTTENHAM_MIDDLESBROUGH,1998-1999,5,1998-09-13 00:00:00.000,Tottenham,Middlesbrough,0,2,Middlesbrough,0,3,Middlesbrough,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_COVENTRY_NEWCASTLE,1998-1999,6,1998-09-19 00:00:00.000,Coventry,Newcastle,1,3,Newcastle,1,5,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_DERBY_LEICESTER,1998-1999,6,1998-09-19 00:00:00.000,Derby,Leicester,1,0,Derby,2,0,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEEDS_ASTON VILLA,1998-1999,6,1998-09-19 00:00:00.000,Leeds,Aston Villa,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LIVERPOOL_CHARLTON,1998-1999,6,1998-09-19 00:00:00.000,Liverpool,Charlton,1,1,DRAW,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_MIDDLESBROUGH_EVERTON,1998-1999,6,1998-09-19 00:00:00.000,Middlesbrough,Everton,2,0,Middlesbrough,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_NOTT'M FOREST_WEST HAM,1998-1999,6,1998-09-19 00:00:00.000,Nott'm Forest,West Ham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_SOUTHAMPTON_TOTTENHAM,1998-1999,6,1998-09-19 00:00:00.000,Southampton,Tottenham,0,1,Tottenham,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_WIMBLEDON_SHEFFIELD WEDS,1998-1999,6,1998-09-19 00:00:00.000,Wimbledon,Sheffield Weds,1,0,Wimbledon,2,1,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_ARSENAL_MAN UNITED,1998-1999,6,1998-09-20 00:00:00.000,Arsenal,Man United,2,0,Arsenal,3,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_BLACKBURN_CHELSEA,1998-1999,6,1998-09-21 00:00:00.000,Blackburn,Chelsea,1,1,DRAW,3,4,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_MAN UNITED_LIVERPOOL,1998-1999,6,1998-09-24 00:00:00.000,Man United,Liverpool,1,0,Man United,2,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_ASTON VILLA_DERBY,1998-1999,7,1998-09-26 00:00:00.000,Aston Villa,Derby,1,0,Aston Villa,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHARLTON_COVENTRY,1998-1999,7,1998-09-26 00:00:00.000,Charlton,Coventry,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_CHELSEA_MIDDLESBROUGH,1998-1999,7,1998-09-26 00:00:00.000,Chelsea,Middlesbrough,0,0,DRAW,2,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_EVERTON_BLACKBURN,1998-1999,7,1998-09-26 00:00:00.000,Everton,Blackburn,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_NEWCASTLE_NOTT'M FOREST,1998-1999,7,1998-09-26 00:00:00.000,Newcastle,Nott'm Forest,1,0,Newcastle,2,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_SHEFFIELD WEDS_ARSENAL,1998-1999,7,1998-09-26 00:00:00.000,Sheffield Weds,Arsenal,0,0,DRAW,1,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_TOTTENHAM_LEEDS,1998-1999,7,1998-09-26 00:00:00.000,Tottenham,Leeds,1,2,Leeds,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LEICESTER_WIMBLEDON,1998-1999,7,1998-09-27 00:00:00.000,Leicester,Wimbledon,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_WEST HAM_SOUTHAMPTON,1998-1999,7,1998-09-28 00:00:00.000,West Ham,Southampton,0,0,DRAW,1,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_BLACKBURN_WEST HAM,1998-1999,8,1998-10-03 00:00:00.000,Blackburn,West Ham,1,0,Blackburn,3,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_COVENTRY_ASTON VILLA,1998-1999,8,1998-10-03 00:00:00.000,Coventry,Aston Villa,0,2,Aston Villa,1,2,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_DERBY_TOTTENHAM,1998-1999,8,1998-10-03 00:00:00.000,Derby,Tottenham,0,0,DRAW,0,1,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LEEDS_LEICESTER,1998-1999,8,1998-10-03 00:00:00.000,Leeds,Leicester,0,0,DRAW,0,1,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_MIDDLESBROUGH_SHEFFIELD WEDS,1998-1999,8,1998-10-03 00:00:00.000,Middlesbrough,Sheffield Weds,2,0,Middlesbrough,4,0,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NOTT'M FOREST_CHARLTON,1998-1999,8,1998-10-03 00:00:00.000,Nott'm Forest,Charlton,0,1,Charlton,0,1,Charlton,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_SOUTHAMPTON_MAN UNITED,1998-1999,8,1998-10-03 00:00:00.000,Southampton,Man United,0,1,Man United,0,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_WIMBLEDON_EVERTON,1998-1999,8,1998-10-03 00:00:00.000,Wimbledon,Everton,1,1,DRAW,1,2,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_ARSENAL_NEWCASTLE,1998-1999,8,1998-10-04 00:00:00.000,Arsenal,Newcastle,2,0,Arsenal,3,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LIVERPOOL_CHELSEA,1998-1999,8,1998-10-04 00:00:00.000,Liverpool,Chelsea,0,1,Chelsea,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ARSENAL_SOUTHAMPTON,1998-1999,9,1998-10-17 00:00:00.000,Arsenal,Southampton,1,0,Arsenal,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_CHELSEA_CHARLTON,1998-1999,9,1998-10-17 00:00:00.000,Chelsea,Charlton,1,0,Chelsea,2,1,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_EVERTON_LIVERPOOL,1998-1999,9,1998-10-17 00:00:00.000,Everton,Liverpool,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_MAN UNITED_WIMBLEDON,1998-1999,9,1998-10-17 00:00:00.000,Man United,Wimbledon,2,1,Man United,5,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_MIDDLESBROUGH_BLACKBURN,1998-1999,9,1998-10-17 00:00:00.000,Middlesbrough,Blackburn,0,0,DRAW,2,1,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NEWCASTLE_DERBY,1998-1999,9,1998-10-17 00:00:00.000,Newcastle,Derby,2,0,Newcastle,2,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NOTT'M FOREST_LEEDS,1998-1999,9,1998-10-17 00:00:00.000,Nott'm Forest,Leeds,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_WEST HAM_ASTON VILLA,1998-1999,9,1998-10-17 00:00:00.000,West Ham,Aston Villa,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_COVENTRY_SHEFFIELD WEDS,1998-1999,9,1998-10-18 00:00:00.000,Coventry,Sheffield Weds,0,0,DRAW,1,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEICESTER_TOTTENHAM,1998-1999,9,1998-10-19 00:00:00.000,Leicester,Tottenham,1,1,DRAW,2,1,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_ASTON VILLA_LEICESTER,1998-1999,10,1998-10-24 00:00:00.000,Aston Villa,Leicester,0,1,Leicester,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_CHARLTON_WEST HAM,1998-1999,10,1998-10-24 00:00:00.000,Charlton,West Ham,1,2,West Ham,4,2,Charlton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_DERBY_MAN UNITED,1998-1999,10,1998-10-24 00:00:00.000,Derby,Man United,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LIVERPOOL_NOTT'M FOREST,1998-1999,10,1998-10-24 00:00:00.000,Liverpool,Nott'm Forest,3,1,Liverpool,5,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_SHEFFIELD WEDS_EVERTON,1998-1999,10,1998-10-24 00:00:00.000,Sheffield Weds,Everton,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_SOUTHAMPTON_COVENTRY,1998-1999,10,1998-10-24 00:00:00.000,Southampton,Coventry,2,0,Southampton,2,1,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_TOTTENHAM_NEWCASTLE,1998-1999,10,1998-10-24 00:00:00.000,Tottenham,Newcastle,1,0,Tottenham,2,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WIMBLEDON_MIDDLESBROUGH,1998-1999,10,1998-10-24 00:00:00.000,Wimbledon,Middlesbrough,1,2,Middlesbrough,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_BLACKBURN_ARSENAL,1998-1999,10,1998-10-25 00:00:00.000,Blackburn,Arsenal,0,2,Arsenal,1,2,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LEEDS_CHELSEA,1998-1999,10,1998-10-25 00:00:00.000,Leeds,Chelsea,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_COVENTRY_ARSENAL,1998-1999,11,1998-10-31 00:00:00.000,Coventry,Arsenal,0,0,DRAW,0,1,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_DERBY_LEEDS,1998-1999,11,1998-10-31 00:00:00.000,Derby,Leeds,1,2,Leeds,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_EVERTON_MAN UNITED,1998-1999,11,1998-10-31 00:00:00.000,Everton,Man United,1,2,Man United,1,4,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LEICESTER_LIVERPOOL,1998-1999,11,1998-10-31 00:00:00.000,Leicester,Liverpool,0,0,DRAW,1,0,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NEWCASTLE_WEST HAM,1998-1999,11,1998-10-31 00:00:00.000,Newcastle,West Ham,0,0,DRAW,0,3,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_SHEFFIELD WEDS_SOUTHAMPTON,1998-1999,11,1998-10-31 00:00:00.000,Sheffield Weds,Southampton,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_WIMBLEDON_BLACKBURN,1998-1999,11,1998-10-31 00:00:00.000,Wimbledon,Blackburn,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_MIDDLESBROUGH_NOTT'M FOREST,1998-1999,11,1998-11-01 00:00:00.000,Middlesbrough,Nott'm Forest,1,0,Middlesbrough,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_TOTTENHAM_CHARLTON,1998-1999,11,1998-11-02 00:00:00.000,Tottenham,Charlton,0,1,Charlton,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ASTON VILLA_TOTTENHAM,1998-1999,12,1998-11-07 00:00:00.000,Aston Villa,Tottenham,2,0,Aston Villa,3,2,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_BLACKBURN_COVENTRY,1998-1999,12,1998-11-07 00:00:00.000,Blackburn,Coventry,0,0,DRAW,1,2,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_CHARLTON_LEICESTER,1998-1999,12,1998-11-07 00:00:00.000,Charlton,Leicester,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LIVERPOOL_DERBY,1998-1999,12,1998-11-07 00:00:00.000,Liverpool,Derby,0,2,Derby,1,2,Derby,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_NOTT'M FOREST_WIMBLEDON,1998-1999,12,1998-11-07 00:00:00.000,Nott'm Forest,Wimbledon,0,1,Wimbledon,0,1,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_SOUTHAMPTON_MIDDLESBROUGH,1998-1999,12,1998-11-07 00:00:00.000,Southampton,Middlesbrough,0,0,DRAW,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ARSENAL_EVERTON,1998-1999,12,1998-11-08 00:00:00.000,Arsenal,Everton,1,0,Arsenal,1,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEEDS_SHEFFIELD WEDS,1998-1999,12,1998-11-08 00:00:00.000,Leeds,Sheffield Weds,1,1,DRAW,2,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_MAN UNITED_NEWCASTLE,1998-1999,12,1998-11-08 00:00:00.000,Man United,Newcastle,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_WEST HAM_CHELSEA,1998-1999,12,1998-11-08 00:00:00.000,West Ham,Chelsea,1,0,West Ham,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ARSENAL_TOTTENHAM,1998-1999,13,1998-11-14 00:00:00.000,Arsenal,Tottenham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_CHARLTON_MIDDLESBROUGH,1998-1999,13,1998-11-14 00:00:00.000,Charlton,Middlesbrough,1,0,Charlton,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_CHELSEA_WIMBLEDON,1998-1999,13,1998-11-14 00:00:00.000,Chelsea,Wimbledon,1,0,Chelsea,3,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LIVERPOOL_LEEDS,1998-1999,13,1998-11-14 00:00:00.000,Liverpool,Leeds,0,0,DRAW,1,3,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_MAN UNITED_BLACKBURN,1998-1999,13,1998-11-14 00:00:00.000,Man United,Blackburn,2,0,Man United,3,2,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NEWCASTLE_SHEFFIELD WEDS,1998-1999,13,1998-11-14 00:00:00.000,Newcastle,Sheffield Weds,1,0,Newcastle,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_SOUTHAMPTON_ASTON VILLA,1998-1999,13,1998-11-14 00:00:00.000,Southampton,Aston Villa,0,1,Aston Villa,1,4,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_WEST HAM_LEICESTER,1998-1999,13,1998-11-14 00:00:00.000,West Ham,Leicester,1,1,DRAW,3,2,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_COVENTRY_EVERTON,1998-1999,13,1998-11-15 00:00:00.000,Coventry,Everton,1,0,Coventry,3,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NOTT'M FOREST_DERBY,1998-1999,13,1998-11-16 00:00:00.000,Nott'm Forest,Derby,0,0,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ASTON VILLA_LIVERPOOL,1998-1999,14,1998-11-21 00:00:00.000,Aston Villa,Liverpool,0,2,Liverpool,2,4,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_BLACKBURN_SOUTHAMPTON,1998-1999,14,1998-11-21 00:00:00.000,Blackburn,Southampton,0,1,Southampton,0,2,Southampton,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LEEDS_CHARLTON,1998-1999,14,1998-11-21 00:00:00.000,Leeds,Charlton,1,0,Leeds,4,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEICESTER_CHELSEA,1998-1999,14,1998-11-21 00:00:00.000,Leicester,Chelsea,1,2,Chelsea,2,4,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_MIDDLESBROUGH_COVENTRY,1998-1999,14,1998-11-21 00:00:00.000,Middlesbrough,Coventry,0,0,DRAW,2,0,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_SHEFFIELD WEDS_MAN UNITED,1998-1999,14,1998-11-21 00:00:00.000,Sheffield Weds,Man United,1,1,DRAW,3,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_TOTTENHAM_NOTT'M FOREST,1998-1999,14,1998-11-21 00:00:00.000,Tottenham,Nott'm Forest,0,0,DRAW,2,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WIMBLEDON_ARSENAL,1998-1999,14,1998-11-21 00:00:00.000,Wimbledon,Arsenal,0,0,DRAW,1,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_DERBY_WEST HAM,1998-1999,14,1998-11-22 00:00:00.000,Derby,West Ham,0,1,West Ham,0,2,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_EVERTON_NEWCASTLE,1998-1999,14,1998-11-23 00:00:00.000,Everton,Newcastle,1,0,Everton,1,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHARLTON_EVERTON,1998-1999,15,1998-11-28 00:00:00.000,Charlton,Everton,0,1,Everton,1,2,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_CHELSEA_SHEFFIELD WEDS,1998-1999,15,1998-11-28 00:00:00.000,Chelsea,Sheffield Weds,1,0,Chelsea,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_COVENTRY_LEICESTER,1998-1999,15,1998-11-28 00:00:00.000,Coventry,Leicester,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_NEWCASTLE_WIMBLEDON,1998-1999,15,1998-11-28 00:00:00.000,Newcastle,Wimbledon,1,1,DRAW,3,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NOTT'M FOREST_ASTON VILLA,1998-1999,15,1998-11-28 00:00:00.000,Nott'm Forest,Aston Villa,2,0,Nott'm Forest,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_SOUTHAMPTON_DERBY,1998-1999,15,1998-11-28 00:00:00.000,Southampton,Derby,0,1,Derby,0,1,Derby,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_WEST HAM_TOTTENHAM,1998-1999,15,1998-11-28 00:00:00.000,West Ham,Tottenham,1,0,West Ham,2,1,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_ARSENAL_MIDDLESBROUGH,1998-1999,15,1998-11-29 00:00:00.000,Arsenal,Middlesbrough,0,1,Middlesbrough,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LIVERPOOL_BLACKBURN,1998-1999,15,1998-11-29 00:00:00.000,Liverpool,Blackburn,2,0,Liverpool,2,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_MAN UNITED_LEEDS,1998-1999,15,1998-11-29 00:00:00.000,Man United,Leeds,1,1,DRAW,3,2,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_ASTON VILLA_MAN UNITED,1998-1999,16,1998-12-05 00:00:00.000,Aston Villa,Man United,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_BLACKBURN_CHARLTON,1998-1999,16,1998-12-05 00:00:00.000,Blackburn,Charlton,0,0,DRAW,1,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_DERBY_ARSENAL,1998-1999,16,1998-12-05 00:00:00.000,Derby,Arsenal,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_EVERTON_CHELSEA,1998-1999,16,1998-12-05 00:00:00.000,Everton,Chelsea,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LEEDS_WEST HAM,1998-1999,16,1998-12-05 00:00:00.000,Leeds,West Ham,1,0,Leeds,4,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEICESTER_SOUTHAMPTON,1998-1999,16,1998-12-05 00:00:00.000,Leicester,Southampton,0,0,DRAW,2,0,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_TOTTENHAM_LIVERPOOL,1998-1999,16,1998-12-05 00:00:00.000,Tottenham,Liverpool,1,0,Tottenham,2,1,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WIMBLEDON_COVENTRY,1998-1999,16,1998-12-05 00:00:00.000,Wimbledon,Coventry,0,0,DRAW,2,1,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_MIDDLESBROUGH_NEWCASTLE,1998-1999,16,1998-12-06 00:00:00.000,Middlesbrough,Newcastle,1,1,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_SHEFFIELD WEDS_NOTT'M FOREST,1998-1999,16,1998-12-07 00:00:00.000,Sheffield Weds,Nott'm Forest,1,0,Sheffield Weds,3,2,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHELSEA_ASTON VILLA,1998-1999,16,1998-12-09 00:00:00.000,Chelsea,Aston Villa,1,1,DRAW,2,1,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_BLACKBURN_NEWCASTLE,1998-1999,17,1998-12-12 00:00:00.000,Blackburn,Newcastle,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_DERBY_CHELSEA,1998-1999,17,1998-12-12 00:00:00.000,Derby,Chelsea,1,0,Derby,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_EVERTON_SOUTHAMPTON,1998-1999,17,1998-12-12 00:00:00.000,Everton,Southampton,1,0,Everton,1,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEICESTER_NOTT'M FOREST,1998-1999,17,1998-12-12 00:00:00.000,Leicester,Nott'm Forest,1,1,DRAW,3,1,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_MIDDLESBROUGH_WEST HAM,1998-1999,17,1998-12-12 00:00:00.000,Middlesbrough,West Ham,1,0,Middlesbrough,1,0,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_SHEFFIELD WEDS_CHARLTON,1998-1999,17,1998-12-12 00:00:00.000,Sheffield Weds,Charlton,1,0,Sheffield Weds,3,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_TOTTENHAM_MAN UNITED,1998-1999,17,1998-12-12 00:00:00.000,Tottenham,Man United,0,2,Man United,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ASTON VILLA_ARSENAL,1998-1999,17,1998-12-13 00:00:00.000,Aston Villa,Arsenal,0,2,Arsenal,3,2,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WIMBLEDON_LIVERPOOL,1998-1999,17,1998-12-13 00:00:00.000,Wimbledon,Liverpool,0,0,DRAW,1,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEEDS_COVENTRY,1998-1999,17,1998-12-14 00:00:00.000,Leeds,Coventry,1,0,Leeds,2,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_MAN UNITED_CHELSEA,1998-1999,17,1998-12-16 00:00:00.000,Man United,Chelsea,1,0,Man United,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_CHELSEA_TOTTENHAM,1998-1999,18,1998-12-19 00:00:00.000,Chelsea,Tottenham,0,0,DRAW,2,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_COVENTRY_DERBY,1998-1999,18,1998-12-19 00:00:00.000,Coventry,Derby,1,0,Coventry,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LIVERPOOL_SHEFFIELD WEDS,1998-1999,18,1998-12-19 00:00:00.000,Liverpool,Sheffield Weds,2,0,Liverpool,2,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_MAN UNITED_MIDDLESBROUGH,1998-1999,18,1998-12-19 00:00:00.000,Man United,Middlesbrough,0,2,Middlesbrough,2,3,Middlesbrough,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_NEWCASTLE_LEICESTER,1998-1999,18,1998-12-19 00:00:00.000,Newcastle,Leicester,0,0,DRAW,1,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NOTT'M FOREST_BLACKBURN,1998-1999,18,1998-12-19 00:00:00.000,Nott'm Forest,Blackburn,2,0,Nott'm Forest,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_SOUTHAMPTON_WIMBLEDON,1998-1999,18,1998-12-19 00:00:00.000,Southampton,Wimbledon,1,0,Southampton,3,1,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WEST HAM_EVERTON,1998-1999,18,1998-12-19 00:00:00.000,West Ham,Everton,1,0,West Ham,2,1,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_ARSENAL_LEEDS,1998-1999,18,1998-12-20 00:00:00.000,Arsenal,Leeds,1,0,Arsenal,3,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHARLTON_ASTON VILLA,1998-1999,18,1998-12-21 00:00:00.000,Charlton,Aston Villa,0,1,Aston Villa,0,1,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_ARSENAL_WEST HAM,1998-1999,19,1998-12-26 00:00:00.000,Arsenal,West Ham,1,0,Arsenal,1,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_BLACKBURN_ASTON VILLA,1998-1999,19,1998-12-26 00:00:00.000,Blackburn,Aston Villa,1,0,Blackburn,2,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_COVENTRY_TOTTENHAM,1998-1999,19,1998-12-26 00:00:00.000,Coventry,Tottenham,0,1,Tottenham,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_EVERTON_DERBY,1998-1999,19,1998-12-26 00:00:00.000,Everton,Derby,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_MAN UNITED_NOTT'M FOREST,1998-1999,19,1998-12-26 00:00:00.000,Man United,Nott'm Forest,1,0,Man United,3,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_MIDDLESBROUGH_LIVERPOOL,1998-1999,19,1998-12-26 00:00:00.000,Middlesbrough,Liverpool,1,2,Liverpool,1,3,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_NEWCASTLE_LEEDS,1998-1999,19,1998-12-26 00:00:00.000,Newcastle,Leeds,0,1,Leeds,0,3,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_SHEFFIELD WEDS_LEICESTER,1998-1999,19,1998-12-26 00:00:00.000,Sheffield Weds,Leicester,0,1,Leicester,0,1,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_SOUTHAMPTON_CHELSEA,1998-1999,19,1998-12-26 00:00:00.000,Southampton,Chelsea,0,1,Chelsea,0,2,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_WIMBLEDON_CHARLTON,1998-1999,19,1998-12-26 00:00:00.000,Wimbledon,Charlton,1,1,DRAW,2,1,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_ASTON VILLA_SHEFFIELD WEDS,1998-1999,20,1998-12-28 00:00:00.000,Aston Villa,Sheffield Weds,1,1,DRAW,2,1,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHARLTON_ARSENAL,1998-1999,20,1998-12-28 00:00:00.000,Charlton,Arsenal,0,0,DRAW,0,1,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_DERBY_MIDDLESBROUGH,1998-1999,20,1998-12-28 00:00:00.000,Derby,Middlesbrough,1,0,Derby,2,1,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEICESTER_BLACKBURN,1998-1999,20,1998-12-28 00:00:00.000,Leicester,Blackburn,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LIVERPOOL_NEWCASTLE,1998-1999,20,1998-12-28 00:00:00.000,Liverpool,Newcastle,0,1,Newcastle,4,2,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NOTT'M FOREST_SOUTHAMPTON,1998-1999,20,1998-12-28 00:00:00.000,Nott'm Forest,Southampton,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_TOTTENHAM_EVERTON,1998-1999,20,1998-12-28 00:00:00.000,Tottenham,Everton,1,1,DRAW,4,1,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WEST HAM_COVENTRY,1998-1999,20,1998-12-28 00:00:00.000,West Ham,Coventry,1,0,West Ham,2,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHELSEA_MAN UNITED,1998-1999,20,1998-12-29 00:00:00.000,Chelsea,Man United,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LEEDS_WIMBLEDON,1998-1999,20,1998-12-29 00:00:00.000,Leeds,Wimbledon,1,1,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ARSENAL_LIVERPOOL,1998-1999,21,1999-01-09 00:00:00.000,Arsenal,Liverpool,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_BLACKBURN_LEEDS,1998-1999,21,1999-01-09 00:00:00.000,Blackburn,Leeds,1,0,Blackburn,1,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_COVENTRY_NOTT'M FOREST,1998-1999,21,1999-01-09 00:00:00.000,Coventry,Nott'm Forest,1,0,Coventry,4,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_EVERTON_LEICESTER,1998-1999,21,1999-01-09 00:00:00.000,Everton,Leicester,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_MIDDLESBROUGH_ASTON VILLA,1998-1999,21,1999-01-09 00:00:00.000,Middlesbrough,Aston Villa,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_NEWCASTLE_CHELSEA,1998-1999,21,1999-01-09 00:00:00.000,Newcastle,Chelsea,0,1,Chelsea,0,1,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_SHEFFIELD WEDS_TOTTENHAM,1998-1999,21,1999-01-09 00:00:00.000,Sheffield Weds,Tottenham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_SOUTHAMPTON_CHARLTON,1998-1999,21,1999-01-09 00:00:00.000,Southampton,Charlton,1,1,DRAW,3,1,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WIMBLEDON_DERBY,1998-1999,21,1999-01-09 00:00:00.000,Wimbledon,Derby,1,0,Wimbledon,2,1,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_MAN UNITED_WEST HAM,1998-1999,21,1999-01-10 00:00:00.000,Man United,West Ham,2,0,Man United,4,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHELSEA_COVENTRY,1998-1999,22,1999-01-16 00:00:00.000,Chelsea,Coventry,1,1,DRAW,2,1,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_DERBY_BLACKBURN,1998-1999,22,1999-01-16 00:00:00.000,Derby,Blackburn,0,0,DRAW,1,0,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEEDS_MIDDLESBROUGH,1998-1999,22,1999-01-16 00:00:00.000,Leeds,Middlesbrough,2,0,Leeds,2,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEICESTER_MAN UNITED,1998-1999,22,1999-01-16 00:00:00.000,Leicester,Man United,1,1,DRAW,2,6,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LIVERPOOL_SOUTHAMPTON,1998-1999,22,1999-01-16 00:00:00.000,Liverpool,Southampton,3,0,Liverpool,7,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NOTT'M FOREST_ARSENAL,1998-1999,22,1999-01-16 00:00:00.000,Nott'm Forest,Arsenal,0,1,Arsenal,0,1,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_TOTTENHAM_WIMBLEDON,1998-1999,22,1999-01-16 00:00:00.000,Tottenham,Wimbledon,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_WEST HAM_SHEFFIELD WEDS,1998-1999,22,1999-01-16 00:00:00.000,West Ham,Sheffield Weds,0,2,Sheffield Weds,0,4,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_CHARLTON_NEWCASTLE,1998-1999,22,1999-01-17 00:00:00.000,Charlton,Newcastle,0,1,Newcastle,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ASTON VILLA_EVERTON,1998-1999,22,1999-01-18 00:00:00.000,Aston Villa,Everton,1,0,Aston Villa,3,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_BLACKBURN_TOTTENHAM,1998-1999,23,1999-01-30 00:00:00.000,Blackburn,Tottenham,1,0,Blackburn,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_COVENTRY_LIVERPOOL,1998-1999,23,1999-01-30 00:00:00.000,Coventry,Liverpool,0,0,DRAW,2,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_EVERTON_NOTT'M FOREST,1998-1999,23,1999-01-30 00:00:00.000,Everton,Nott'm Forest,0,0,DRAW,0,1,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_MIDDLESBROUGH_LEICESTER,1998-1999,23,1999-01-30 00:00:00.000,Middlesbrough,Leicester,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_NEWCASTLE_ASTON VILLA,1998-1999,23,1999-01-30 00:00:00.000,Newcastle,Aston Villa,2,0,Newcastle,2,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_SHEFFIELD WEDS_DERBY,1998-1999,23,1999-01-30 00:00:00.000,Sheffield Weds,Derby,0,0,DRAW,0,1,Derby,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_SOUTHAMPTON_LEEDS,1998-1999,23,1999-01-30 00:00:00.000,Southampton,Leeds,1,0,Southampton,3,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WIMBLEDON_WEST HAM,1998-1999,23,1999-01-30 00:00:00.000,Wimbledon,West Ham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ARSENAL_CHELSEA,1998-1999,23,1999-01-31 00:00:00.000,Arsenal,Chelsea,1,0,Arsenal,1,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHARLTON_MAN UNITED,1998-1999,23,1999-01-31 00:00:00.000,Charlton,Man United,0,0,DRAW,0,1,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_MAN UNITED_DERBY,1998-1999,23,1999-02-02 00:00:00.000,Man United,Derby,0,0,DRAW,1,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_ASTON VILLA_BLACKBURN,1998-1999,24,1999-02-06 00:00:00.000,Aston Villa,Blackburn,0,1,Blackburn,1,3,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_CHELSEA_SOUTHAMPTON,1998-1999,24,1999-02-06 00:00:00.000,Chelsea,Southampton,1,0,Chelsea,1,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEEDS_NEWCASTLE,1998-1999,24,1999-02-06 00:00:00.000,Leeds,Newcastle,0,0,DRAW,0,1,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LEICESTER_SHEFFIELD WEDS,1998-1999,24,1999-02-06 00:00:00.000,Leicester,Sheffield Weds,0,0,DRAW,0,2,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LIVERPOOL_MIDDLESBROUGH,1998-1999,24,1999-02-06 00:00:00.000,Liverpool,Middlesbrough,3,0,Liverpool,3,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NOTT'M FOREST_MAN UNITED,1998-1999,24,1999-02-06 00:00:00.000,Nott'm Forest,Man United,1,2,Man United,1,8,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_TOTTENHAM_COVENTRY,1998-1999,24,1999-02-06 00:00:00.000,Tottenham,Coventry,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_WEST HAM_ARSENAL,1998-1999,24,1999-02-06 00:00:00.000,West Ham,Arsenal,0,2,Arsenal,0,4,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_DERBY_EVERTON,1998-1999,24,1999-02-07 00:00:00.000,Derby,Everton,0,1,Everton,2,1,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHARLTON_WIMBLEDON,1998-1999,24,1999-02-08 00:00:00.000,Charlton,Wimbledon,1,0,Charlton,2,0,Charlton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHARLTON_LIVERPOOL,1998-1999,24,1999-02-13 00:00:00.000,Charlton,Liverpool,0,0,DRAW,1,0,Charlton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WEST HAM_NOTT'M FOREST,1998-1999,25,1999-02-13 00:00:00.000,West Ham,Nott'm Forest,2,0,West Ham,2,1,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_ASTON VILLA_LEEDS,1998-1999,25,1999-02-17 00:00:00.000,Aston Villa,Leeds,0,2,Leeds,1,2,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_CHELSEA_BLACKBURN,1998-1999,25,1999-02-17 00:00:00.000,Chelsea,Blackburn,1,0,Chelsea,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_EVERTON_MIDDLESBROUGH,1998-1999,25,1999-02-17 00:00:00.000,Everton,Middlesbrough,2,0,Everton,5,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_MAN UNITED_ARSENAL,1998-1999,25,1999-02-17 00:00:00.000,Man United,Arsenal,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_NEWCASTLE_COVENTRY,1998-1999,25,1999-02-17 00:00:00.000,Newcastle,Coventry,1,1,DRAW,4,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_ARSENAL_LEICESTER,1998-1999,26,1999-02-20 00:00:00.000,Arsenal,Leicester,4,0,Arsenal,5,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_BLACKBURN_SHEFFIELD WEDS,1998-1999,26,1999-02-20 00:00:00.000,Blackburn,Sheffield Weds,0,3,Sheffield Weds,1,4,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_COVENTRY_MAN UNITED,1998-1999,26,1999-02-20 00:00:00.000,Coventry,Man United,0,0,DRAW,0,1,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_DERBY_CHARLTON,1998-1999,26,1999-02-20 00:00:00.000,Derby,Charlton,0,0,DRAW,0,2,Charlton,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LEEDS_EVERTON,1998-1999,26,1999-02-20 00:00:00.000,Leeds,Everton,0,0,DRAW,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LIVERPOOL_WEST HAM,1998-1999,26,1999-02-20 00:00:00.000,Liverpool,West Ham,2,1,Liverpool,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_MIDDLESBROUGH_TOTTENHAM,1998-1999,26,1999-02-20 00:00:00.000,Middlesbrough,Tottenham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_NOTT'M FOREST_CHELSEA,1998-1999,26,1999-02-20 00:00:00.000,Nott'm Forest,Chelsea,1,2,Chelsea,1,3,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_SOUTHAMPTON_NEWCASTLE,1998-1999,26,1999-02-20 00:00:00.000,Southampton,Newcastle,2,0,Southampton,2,1,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WIMBLEDON_ASTON VILLA,1998-1999,26,1999-02-21 00:00:00.000,Wimbledon,Aston Villa,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ASTON VILLA_COVENTRY,1998-1999,27,1999-02-27 00:00:00.000,Aston Villa,Coventry,0,1,Coventry,1,4,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_CHARLTON_NOTT'M FOREST,1998-1999,27,1999-02-27 00:00:00.000,Charlton,Nott'm Forest,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_CHELSEA_LIVERPOOL,1998-1999,27,1999-02-27 00:00:00.000,Chelsea,Liverpool,2,0,Chelsea,2,1,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_EVERTON_WIMBLEDON,1998-1999,27,1999-02-27 00:00:00.000,Everton,Wimbledon,0,1,Wimbledon,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_MAN UNITED_SOUTHAMPTON,1998-1999,27,1999-02-27 00:00:00.000,Man United,Southampton,0,0,DRAW,2,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_SHEFFIELD WEDS_MIDDLESBROUGH,1998-1999,27,1999-02-27 00:00:00.000,Sheffield Weds,Middlesbrough,1,0,Sheffield Weds,3,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_TOTTENHAM_DERBY,1998-1999,27,1999-02-27 00:00:00.000,Tottenham,Derby,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_WEST HAM_BLACKBURN,1998-1999,27,1999-02-27 00:00:00.000,West Ham,Blackburn,2,0,West Ham,2,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NEWCASTLE_ARSENAL,1998-1999,27,1999-02-28 00:00:00.000,Newcastle,Arsenal,0,1,Arsenal,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LEICESTER_LEEDS,1998-1999,27,1999-03-01 00:00:00.000,Leicester,Leeds,0,1,Leeds,1,2,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_TOTTENHAM_SOUTHAMPTON,1998-1999,27,1999-03-02 00:00:00.000,Tottenham,Southampton,1,0,Tottenham,3,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_SHEFFIELD WEDS_WIMBLEDON,1998-1999,27,1999-03-03 00:00:00.000,Sheffield Weds,Wimbledon,0,2,Wimbledon,1,2,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_COVENTRY_CHARLTON,1998-1999,28,1999-03-06 00:00:00.000,Coventry,Charlton,0,0,DRAW,2,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_SOUTHAMPTON_WEST HAM,1998-1999,28,1999-03-06 00:00:00.000,Southampton,West Ham,1,0,Southampton,1,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WIMBLEDON_LEICESTER,1998-1999,28,1999-03-06 00:00:00.000,Wimbledon,Leicester,0,1,Leicester,0,1,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_ARSENAL_SHEFFIELD WEDS,1998-1999,29,1999-03-09 00:00:00.000,Arsenal,Sheffield Weds,0,0,DRAW,3,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_BLACKBURN_EVERTON,1998-1999,29,1999-03-10 00:00:00.000,Blackburn,Everton,1,1,DRAW,1,2,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_DERBY_ASTON VILLA,1998-1999,29,1999-03-10 00:00:00.000,Derby,Aston Villa,2,1,Derby,2,1,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEEDS_TOTTENHAM,1998-1999,29,1999-03-10 00:00:00.000,Leeds,Tottenham,1,0,Leeds,2,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NOTT'M FOREST_NEWCASTLE,1998-1999,29,1999-03-10 00:00:00.000,Nott'm Forest,Newcastle,1,1,DRAW,1,2,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_CHELSEA_WEST HAM,1998-1999,30,1999-03-13 00:00:00.000,Chelsea,West Ham,0,0,DRAW,0,1,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_COVENTRY_BLACKBURN,1998-1999,30,1999-03-13 00:00:00.000,Coventry,Blackburn,1,0,Coventry,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_DERBY_LIVERPOOL,1998-1999,30,1999-03-13 00:00:00.000,Derby,Liverpool,2,1,Derby,3,2,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_EVERTON_ARSENAL,1998-1999,30,1999-03-13 00:00:00.000,Everton,Arsenal,0,1,Arsenal,0,2,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LEICESTER_CHARLTON,1998-1999,30,1999-03-13 00:00:00.000,Leicester,Charlton,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_NEWCASTLE_MAN UNITED,1998-1999,30,1999-03-13 00:00:00.000,Newcastle,Man United,1,1,DRAW,1,2,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_SHEFFIELD WEDS_LEEDS,1998-1999,30,1999-03-13 00:00:00.000,Sheffield Weds,Leeds,0,1,Leeds,0,2,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_TOTTENHAM_ASTON VILLA,1998-1999,30,1999-03-13 00:00:00.000,Tottenham,Aston Villa,0,0,DRAW,1,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WIMBLEDON_NOTT'M FOREST,1998-1999,30,1999-03-13 00:00:00.000,Wimbledon,Nott'm Forest,0,1,Nott'm Forest,1,3,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_MIDDLESBROUGH_SOUTHAMPTON,1998-1999,30,1999-03-14 00:00:00.000,Middlesbrough,Southampton,2,0,Middlesbrough,3,0,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_ARSENAL_COVENTRY,1998-1999,31,1999-03-20 00:00:00.000,Arsenal,Coventry,1,0,Arsenal,2,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_BLACKBURN_WIMBLEDON,1998-1999,31,1999-03-20 00:00:00.000,Blackburn,Wimbledon,3,0,Blackburn,3,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEEDS_DERBY,1998-1999,31,1999-03-20 00:00:00.000,Leeds,Derby,3,1,Leeds,4,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NOTT'M FOREST_MIDDLESBROUGH,1998-1999,31,1999-03-20 00:00:00.000,Nott'm Forest,Middlesbrough,1,1,DRAW,1,2,Middlesbrough,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_SOUTHAMPTON_SHEFFIELD WEDS,1998-1999,31,1999-03-20 00:00:00.000,Southampton,Sheffield Weds,1,0,Southampton,1,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WEST HAM_NEWCASTLE,1998-1999,31,1999-03-20 00:00:00.000,West Ham,Newcastle,1,0,West Ham,2,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_ASTON VILLA_CHELSEA,1998-1999,31,1999-03-21 00:00:00.000,Aston Villa,Chelsea,0,0,DRAW,0,3,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_MAN UNITED_EVERTON,1998-1999,31,1999-03-21 00:00:00.000,Man United,Everton,0,0,DRAW,3,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_ASTON VILLA_WEST HAM,1998-1999,32,1999-04-02 00:00:00.000,Aston Villa,West Ham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_BLACKBURN_MIDDLESBROUGH,1998-1999,32,1999-04-03 00:00:00.000,Blackburn,Middlesbrough,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_CHARLTON_CHELSEA,1998-1999,32,1999-04-03 00:00:00.000,Charlton,Chelsea,0,1,Chelsea,0,1,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_DERBY_NEWCASTLE,1998-1999,32,1999-04-03 00:00:00.000,Derby,Newcastle,2,3,Newcastle,3,4,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LEEDS_NOTT'M FOREST,1998-1999,32,1999-04-03 00:00:00.000,Leeds,Nott'm Forest,1,0,Leeds,3,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LIVERPOOL_EVERTON,1998-1999,32,1999-04-03 00:00:00.000,Liverpool,Everton,2,1,Liverpool,3,2,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_SHEFFIELD WEDS_COVENTRY,1998-1999,32,1999-04-03 00:00:00.000,Sheffield Weds,Coventry,0,1,Coventry,1,2,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_SOUTHAMPTON_ARSENAL,1998-1999,32,1999-04-03 00:00:00.000,Southampton,Arsenal,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_TOTTENHAM_LEICESTER,1998-1999,32,1999-04-03 00:00:00.000,Tottenham,Leicester,0,1,Leicester,0,2,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_WIMBLEDON_MAN UNITED,1998-1999,32,1999-04-03 00:00:00.000,Wimbledon,Man United,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_COVENTRY_SOUTHAMPTON,1998-1999,33,1999-04-05 00:00:00.000,Coventry,Southampton,0,0,DRAW,1,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_EVERTON_SHEFFIELD WEDS,1998-1999,33,1999-04-05 00:00:00.000,Everton,Sheffield Weds,1,0,Everton,1,2,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_MIDDLESBROUGH_WIMBLEDON,1998-1999,33,1999-04-05 00:00:00.000,Middlesbrough,Wimbledon,3,0,Middlesbrough,3,1,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NEWCASTLE_TOTTENHAM,1998-1999,33,1999-04-05 00:00:00.000,Newcastle,Tottenham,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_NOTT'M FOREST_LIVERPOOL,1998-1999,33,1999-04-05 00:00:00.000,Nott'm Forest,Liverpool,0,1,Liverpool,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_WEST HAM_CHARLTON,1998-1999,33,1999-04-05 00:00:00.000,West Ham,Charlton,0,0,DRAW,0,1,Charlton,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_ARSENAL_BLACKBURN,1998-1999,33,1999-04-06 00:00:00.000,Arsenal,Blackburn,1,0,Arsenal,1,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEICESTER_ASTON VILLA,1998-1999,33,1999-04-06 00:00:00.000,Leicester,Aston Villa,0,1,Aston Villa,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ASTON VILLA_SOUTHAMPTON,1998-1999,34,1999-04-10 00:00:00.000,Aston Villa,Southampton,1,0,Aston Villa,3,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_DERBY_NOTT'M FOREST,1998-1999,34,1999-04-10 00:00:00.000,Derby,Nott'm Forest,0,0,DRAW,1,0,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEICESTER_WEST HAM,1998-1999,34,1999-04-10 00:00:00.000,Leicester,West Ham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_MIDDLESBROUGH_CHARLTON,1998-1999,34,1999-04-10 00:00:00.000,Middlesbrough,Charlton,1,0,Middlesbrough,2,0,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_EVERTON_COVENTRY,1998-1999,34,1999-04-11 00:00:00.000,Everton,Coventry,1,0,Everton,2,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WIMBLEDON_CHELSEA,1998-1999,34,1999-04-11 00:00:00.000,Wimbledon,Chelsea,0,1,Chelsea,1,2,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LEEDS_LIVERPOOL,1998-1999,34,1999-04-12 00:00:00.000,Leeds,Liverpool,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_MIDDLESBROUGH_CHELSEA,1998-1999,34,1999-04-14 00:00:00.000,Middlesbrough,Chelsea,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_CHARLTON_LEEDS,1998-1999,35,1999-04-17 00:00:00.000,Charlton,Leeds,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_COVENTRY_MIDDLESBROUGH,1998-1999,35,1999-04-17 00:00:00.000,Coventry,Middlesbrough,0,0,DRAW,1,2,Middlesbrough,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LIVERPOOL_ASTON VILLA,1998-1999,35,1999-04-17 00:00:00.000,Liverpool,Aston Villa,0,1,Aston Villa,0,1,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_MAN UNITED_SHEFFIELD WEDS,1998-1999,35,1999-04-17 00:00:00.000,Man United,Sheffield Weds,2,0,Man United,3,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NEWCASTLE_EVERTON,1998-1999,35,1999-04-17 00:00:00.000,Newcastle,Everton,0,2,Everton,1,3,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_NOTT'M FOREST_TOTTENHAM,1998-1999,35,1999-04-17 00:00:00.000,Nott'm Forest,Tottenham,0,0,DRAW,0,1,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_SOUTHAMPTON_BLACKBURN,1998-1999,35,1999-04-17 00:00:00.000,Southampton,Blackburn,1,2,Blackburn,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_WEST HAM_DERBY,1998-1999,35,1999-04-17 00:00:00.000,West Ham,Derby,2,0,West Ham,5,1,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHELSEA_LEICESTER,1998-1999,35,1999-04-18 00:00:00.000,Chelsea,Leicester,1,0,Chelsea,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ARSENAL_WIMBLEDON,1998-1999,35,1999-04-19 00:00:00.000,Arsenal,Wimbledon,1,0,Arsenal,5,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHARLTON_TOTTENHAM,1998-1999,35,1999-04-20 00:00:00.000,Charlton,Tottenham,1,0,Charlton,1,4,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LIVERPOOL_LEICESTER,1998-1999,35,1999-04-21 00:00:00.000,Liverpool,Leicester,0,0,DRAW,0,1,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_SHEFFIELD WEDS_NEWCASTLE,1998-1999,35,1999-04-21 00:00:00.000,Sheffield Weds,Newcastle,0,1,Newcastle,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ASTON VILLA_NOTT'M FOREST,1998-1999,36,1999-04-24 00:00:00.000,Aston Villa,Nott'm Forest,1,0,Aston Villa,2,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_BLACKBURN_LIVERPOOL,1998-1999,36,1999-04-24 00:00:00.000,Blackburn,Liverpool,0,3,Liverpool,1,3,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_DERBY_SOUTHAMPTON,1998-1999,36,1999-04-24 00:00:00.000,Derby,Southampton,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_EVERTON_CHARLTON,1998-1999,36,1999-04-24 00:00:00.000,Everton,Charlton,2,0,Everton,4,1,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEICESTER_COVENTRY,1998-1999,36,1999-04-24 00:00:00.000,Leicester,Coventry,1,0,Leicester,1,0,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_MIDDLESBROUGH_ARSENAL,1998-1999,36,1999-04-24 00:00:00.000,Middlesbrough,Arsenal,0,3,Arsenal,1,6,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_TOTTENHAM_WEST HAM,1998-1999,36,1999-04-24 00:00:00.000,Tottenham,West Ham,0,1,West Ham,1,2,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_WIMBLEDON_NEWCASTLE,1998-1999,36,1999-04-24 00:00:00.000,Wimbledon,Newcastle,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LEEDS_MAN UNITED,1998-1999,36,1999-04-25 00:00:00.000,Leeds,Man United,1,0,Leeds,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_SHEFFIELD WEDS_CHELSEA,1998-1999,36,1999-04-25 00:00:00.000,Sheffield Weds,Chelsea,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_CHARLTON_BLACKBURN,1998-1999,37,1999-05-01 00:00:00.000,Charlton,Blackburn,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_CHELSEA_EVERTON,1998-1999,37,1999-05-01 00:00:00.000,Chelsea,Everton,1,0,Chelsea,3,1,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_COVENTRY_WIMBLEDON,1998-1999,37,1999-05-01 00:00:00.000,Coventry,Wimbledon,2,0,Coventry,2,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LIVERPOOL_TOTTENHAM,1998-1999,37,1999-05-01 00:00:00.000,Liverpool,Tottenham,0,2,Tottenham,3,2,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_MAN UNITED_ASTON VILLA,1998-1999,37,1999-05-01 00:00:00.000,Man United,Aston Villa,1,1,DRAW,2,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NEWCASTLE_MIDDLESBROUGH,1998-1999,37,1999-05-01 00:00:00.000,Newcastle,Middlesbrough,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_NOTT'M FOREST_SHEFFIELD WEDS,1998-1999,37,1999-05-01 00:00:00.000,Nott'm Forest,Sheffield Weds,2,0,Nott'm Forest,2,0,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_SOUTHAMPTON_LEICESTER,1998-1999,37,1999-05-01 00:00:00.000,Southampton,Leicester,1,1,DRAW,2,1,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WEST HAM_LEEDS,1998-1999,37,1999-05-01 00:00:00.000,West Ham,Leeds,0,2,Leeds,1,5,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_ARSENAL_DERBY,1998-1999,37,1999-05-02 00:00:00.000,Arsenal,Derby,1,0,Arsenal,1,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHELSEA_LEEDS,1998-1999,38,1999-05-05 00:00:00.000,Chelsea,Leeds,0,0,DRAW,1,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEICESTER_DERBY,1998-1999,38,1999-05-05 00:00:00.000,Leicester,Derby,1,1,DRAW,1,2,Derby,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_LIVERPOOL_MAN UNITED,1998-1999,38,1999-05-05 00:00:00.000,Liverpool,Man United,0,1,Man United,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_TOTTENHAM_ARSENAL,1998-1999,38,1999-05-05 00:00:00.000,Tottenham,Arsenal,1,2,Arsenal,1,3,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_ASTON VILLA_CHARLTON,1998-1999,39,1999-05-08 00:00:00.000,Aston Villa,Charlton,1,1,DRAW,3,4,Charlton,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_BLACKBURN_NOTT'M FOREST,1998-1999,39,1999-05-08 00:00:00.000,Blackburn,Nott'm Forest,1,1,DRAW,1,2,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_DERBY_COVENTRY,1998-1999,39,1999-05-08 00:00:00.000,Derby,Coventry,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_EVERTON_WEST HAM,1998-1999,39,1999-05-08 00:00:00.000,Everton,West Ham,3,0,Everton,6,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_LEICESTER_NEWCASTLE,1998-1999,39,1999-05-08 00:00:00.000,Leicester,Newcastle,2,0,Leicester,2,0,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_SHEFFIELD WEDS_LIVERPOOL,1998-1999,39,1999-05-08 00:00:00.000,Sheffield Weds,Liverpool,0,0,DRAW,1,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WIMBLEDON_SOUTHAMPTON,1998-1999,39,1999-05-08 00:00:00.000,Wimbledon,Southampton,0,0,DRAW,0,2,Southampton,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_MIDDLESBROUGH_MAN UNITED,1998-1999,39,1999-05-09 00:00:00.000,Middlesbrough,Man United,0,1,Man United,0,1,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_TOTTENHAM_CHELSEA,1998-1999,39,1999-05-10 00:00:00.000,Tottenham,Chelsea,1,1,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LEEDS_ARSENAL,1998-1999,39,1999-05-11 00:00:00.000,Leeds,Arsenal,0,0,DRAW,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_BLACKBURN_MAN UNITED,1998-1999,39,1999-05-12 00:00:00.000,Blackburn,Man United,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_ARSENAL_ASTON VILLA,1998-1999,40,1999-05-16 00:00:00.000,Arsenal,Aston Villa,0,0,DRAW,1,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_CHARLTON_SHEFFIELD WEDS,1998-1999,40,1999-05-16 00:00:00.000,Charlton,Sheffield Weds,0,0,DRAW,0,1,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1998-1999_CHELSEA_DERBY,1998-1999,40,1999-05-16 00:00:00.000,Chelsea,Derby,1,0,Chelsea,2,1,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_COVENTRY_LEEDS,1998-1999,40,1999-05-16 00:00:00.000,Coventry,Leeds,0,1,Leeds,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_LIVERPOOL_WIMBLEDON,1998-1999,40,1999-05-16 00:00:00.000,Liverpool,Wimbledon,1,0,Liverpool,3,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_MAN UNITED_TOTTENHAM,1998-1999,40,1999-05-16 00:00:00.000,Man United,Tottenham,1,1,DRAW,2,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_NEWCASTLE_BLACKBURN,1998-1999,40,1999-05-16 00:00:00.000,Newcastle,Blackburn,0,1,Blackburn,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1998-1999_NOTT'M FOREST_LEICESTER,1998-1999,40,1999-05-16 00:00:00.000,Nott'm Forest,Leicester,0,0,DRAW,1,0,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_SOUTHAMPTON_EVERTON,1998-1999,40,1999-05-16 00:00:00.000,Southampton,Everton,1,0,Southampton,2,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1998-1999_WEST HAM_MIDDLESBROUGH,1998-1999,40,1999-05-16 00:00:00.000,West Ham,Middlesbrough,2,0,West Ham,4,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false

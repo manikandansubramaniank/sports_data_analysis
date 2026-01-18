@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+2004-2005_ASTON VILLA_SOUTHAMPTON,2004-2005,1,2004-08-14 00:00:00.000,Aston Villa,Southampton,2,0,Aston Villa,2,0,Aston Villa,U Rennie,14,6,5,2,12,6,14,9,0,0,0,0,3,0,true,false,false
+2004-2005_BLACKBURN_WEST BROM,2004-2005,1,2004-08-14 00:00:00.000,Blackburn,West Brom,0,1,West Brom,1,1,DRAW,C Foy,12,4,4,2,4,5,15,17,1,0,0,0,1,1,false,false,true
+2004-2005_BOLTON_CHARLTON,2004-2005,1,2004-08-14 00:00:00.000,Bolton,Charlton,2,0,Bolton,4,1,Bolton,P Dowd,21,9,11,5,9,5,10,12,1,1,0,0,3,0,true,false,false
+2004-2005_MAN CITY_FULHAM,2004-2005,1,2004-08-14 00:00:00.000,Man City,Fulham,1,0,Man City,1,1,DRAW,M Messias,12,4,5,2,9,4,14,12,0,2,0,0,1,1,false,false,true
+2004-2005_MIDDLESBROUGH_NEWCASTLE,2004-2005,1,2004-08-14 00:00:00.000,Middlesbrough,Newcastle,0,1,Newcastle,2,2,DRAW,S Bennett,15,11,8,4,6,7,16,13,3,1,0,0,1,1,false,false,true
+2004-2005_NORWICH_CRYSTAL PALACE,2004-2005,1,2004-08-14 00:00:00.000,Norwich,Crystal Palace,1,0,Norwich,1,1,DRAW,P Walton,14,14,10,8,6,11,14,16,0,1,0,0,1,1,false,false,true
+2004-2005_PORTSMOUTH_BIRMINGHAM,2004-2005,1,2004-08-14 00:00:00.000,Portsmouth,Birmingham,1,1,DRAW,1,1,DRAW,H Webb,14,16,8,11,8,4,13,16,2,4,0,0,1,1,false,false,true
+2004-2005_TOTTENHAM_LIVERPOOL,2004-2005,1,2004-08-14 00:00:00.000,Tottenham,Liverpool,0,1,Liverpool,1,1,DRAW,D Gallagher,14,16,7,8,3,8,17,11,3,1,0,0,1,1,false,false,true
+2004-2005_CHELSEA_MAN UNITED,2004-2005,1,2004-08-15 00:00:00.000,Chelsea,Man United,1,0,Chelsea,1,0,Chelsea,G Poll,8,11,5,3,2,3,17,8,0,0,0,0,3,0,true,false,false
+2004-2005_EVERTON_ARSENAL,2004-2005,1,2004-08-15 00:00:00.000,Everton,Arsenal,0,2,Arsenal,1,4,Arsenal,M Riley,9,18,5,14,0,7,14,19,2,1,0,0,0,3,false,true,false
+2004-2005_BIRMINGHAM_CHELSEA,2004-2005,2,2004-08-21 00:00:00.000,Birmingham,Chelsea,0,0,DRAW,0,1,Chelsea,B Knight,9,7,3,3,8,2,10,16,0,0,0,0,0,3,false,true,false
+2004-2005_CHARLTON_PORTSMOUTH,2004-2005,2,2004-08-21 00:00:00.000,Charlton,Portsmouth,1,0,Charlton,2,1,Charlton,A Wiley,18,10,14,6,5,6,9,11,0,1,0,0,3,0,true,false,false
+2004-2005_CRYSTAL PALACE_EVERTON,2004-2005,2,2004-08-21 00:00:00.000,Crystal Palace,Everton,1,1,DRAW,1,3,Everton,M Clattenburg,15,14,9,7,6,6,6,18,1,1,0,1,0,3,false,true,false
+2004-2005_FULHAM_BOLTON,2004-2005,2,2004-08-21 00:00:00.000,Fulham,Bolton,1,0,Fulham,2,0,Fulham,R Styles,23,10,12,4,8,4,11,13,0,0,0,0,3,0,true,false,false
+2004-2005_LIVERPOOL_MAN CITY,2004-2005,2,2004-08-21 00:00:00.000,Liverpool,Man City,0,1,Man City,2,1,Liverpool,G Poll,15,7,10,4,8,3,9,17,1,3,0,1,3,0,true,false,false
+2004-2005_MAN UNITED_NORWICH,2004-2005,2,2004-08-21 00:00:00.000,Man United,Norwich,1,0,Man United,2,1,Man United,N Barry,17,7,7,2,11,5,8,23,0,1,0,0,3,0,true,false,false
+2004-2005_NEWCASTLE_TOTTENHAM,2004-2005,2,2004-08-21 00:00:00.000,Newcastle,Tottenham,0,0,DRAW,0,1,Tottenham,M Dean,13,15,6,8,13,3,10,12,1,2,0,0,0,3,false,true,false
+2004-2005_SOUTHAMPTON_BLACKBURN,2004-2005,2,2004-08-21 00:00:00.000,Southampton,Blackburn,1,0,Southampton,3,2,Southampton,A D'Urso,13,10,7,6,3,6,12,18,0,3,0,0,3,0,true,false,false
+2004-2005_ARSENAL_MIDDLESBROUGH,2004-2005,2,2004-08-22 00:00:00.000,Arsenal,Middlesbrough,1,1,DRAW,5,3,Arsenal,S Dunn,16,9,11,5,7,5,8,14,1,1,0,0,3,0,true,false,false
+2004-2005_WEST BROM_ASTON VILLA,2004-2005,2,2004-08-22 00:00:00.000,West Brom,Aston Villa,1,1,DRAW,1,1,DRAW,M Halsey,14,9,5,4,12,4,12,20,2,2,0,0,1,1,false,false,true
+2004-2005_BIRMINGHAM_MAN CITY,2004-2005,3,2004-08-24 00:00:00.000,Birmingham,Man City,1,0,Birmingham,1,0,Birmingham,P Dowd,6,4,2,1,2,5,20,13,1,1,0,0,3,0,true,false,false
+2004-2005_CRYSTAL PALACE_CHELSEA,2004-2005,3,2004-08-24 00:00:00.000,Crystal Palace,Chelsea,0,1,Chelsea,0,2,Chelsea,C Foy,7,16,4,10,1,6,9,12,1,1,0,0,0,3,false,true,false
+2004-2005_ARSENAL_BLACKBURN,2004-2005,3,2004-08-25 00:00:00.000,Arsenal,Blackburn,0,0,DRAW,3,0,Arsenal,N Barry,15,3,9,0,6,5,11,18,2,4,0,0,3,0,true,false,false
+2004-2005_CHARLTON_ASTON VILLA,2004-2005,3,2004-08-25 00:00:00.000,Charlton,Aston Villa,2,0,Charlton,3,0,Charlton,H Webb,7,9,5,4,4,12,6,7,0,1,0,0,3,0,true,false,false
+2004-2005_FULHAM_MIDDLESBROUGH,2004-2005,3,2004-08-25 00:00:00.000,Fulham,Middlesbrough,0,0,DRAW,0,2,Middlesbrough,D Gallagher,6,10,2,5,1,6,10,8,0,1,0,0,0,3,false,true,false
+2004-2005_NEWCASTLE_NORWICH,2004-2005,3,2004-08-25 00:00:00.000,Newcastle,Norwich,1,0,Newcastle,2,2,DRAW,M Halsey,23,13,15,5,12,6,17,10,0,1,0,0,1,1,false,false,true
+2004-2005_SOUTHAMPTON_BOLTON,2004-2005,3,2004-08-25 00:00:00.000,Southampton,Bolton,0,2,Bolton,1,2,Bolton,S Dunn,10,9,6,5,9,6,9,8,1,1,0,0,0,3,false,true,false
+2004-2005_WEST BROM_TOTTENHAM,2004-2005,3,2004-08-25 00:00:00.000,West Brom,Tottenham,1,1,DRAW,1,1,DRAW,B Knight,4,12,2,6,4,5,13,10,0,0,0,0,1,1,false,false,true
+2004-2005_ASTON VILLA_NEWCASTLE,2004-2005,4,2004-08-28 00:00:00.000,Aston Villa,Newcastle,1,2,Newcastle,4,2,Aston Villa,M Riley,16,12,13,10,9,4,23,11,3,1,0,0,3,0,true,false,false
+2004-2005_BLACKBURN_MAN UNITED,2004-2005,4,2004-08-28 00:00:00.000,Blackburn,Man United,1,0,Blackburn,1,1,DRAW,A Wiley,8,24,4,15,4,14,25,17,3,1,1,0,1,1,false,false,true
+2004-2005_CHELSEA_SOUTHAMPTON,2004-2005,4,2004-08-28 00:00:00.000,Chelsea,Southampton,2,1,Chelsea,2,1,Chelsea,S Bennett,16,6,7,2,9,0,11,12,0,4,0,0,3,0,true,false,false
+2004-2005_EVERTON_WEST BROM,2004-2005,4,2004-08-28 00:00:00.000,Everton,West Brom,1,1,DRAW,2,1,Everton,P Walton,16,12,10,8,7,6,11,16,0,1,0,0,3,0,true,false,false
+2004-2005_MAN CITY_CHARLTON,2004-2005,4,2004-08-28 00:00:00.000,Man City,Charlton,2,0,Man City,4,0,Man City,M Halsey,16,6,10,3,6,4,11,8,0,1,0,0,3,0,true,false,false
+2004-2005_MIDDLESBROUGH_CRYSTAL PALACE,2004-2005,4,2004-08-28 00:00:00.000,Middlesbrough,Crystal Palace,0,0,DRAW,2,1,Middlesbrough,M Dean,24,6,15,2,4,2,16,16,1,2,0,0,3,0,true,false,false
+2004-2005_NORWICH_ARSENAL,2004-2005,4,2004-08-28 00:00:00.000,Norwich,Arsenal,0,3,Arsenal,1,4,Arsenal,G Poll,5,18,5,15,4,10,15,5,1,1,0,0,0,3,false,true,false
+2004-2005_TOTTENHAM_BIRMINGHAM,2004-2005,4,2004-08-28 00:00:00.000,Tottenham,Birmingham,1,0,Tottenham,1,0,Tottenham,M Clattenburg,6,10,3,2,2,8,15,5,4,1,0,0,3,0,true,false,false
+2004-2005_BOLTON_LIVERPOOL,2004-2005,4,2004-08-29 00:00:00.000,Bolton,Liverpool,1,0,Bolton,1,0,Bolton,U Rennie,10,7,8,2,5,2,15,14,2,0,0,0,3,0,true,false,false
+2004-2005_MAN UNITED_EVERTON,2004-2005,4,2004-08-30 00:00:00.000,Man United,Everton,0,0,DRAW,0,0,DRAW,D Gallagher,14,7,6,2,8,2,8,13,0,2,0,0,1,1,false,false,true
+2004-2005_PORTSMOUTH_FULHAM,2004-2005,4,2004-08-30 00:00:00.000,Portsmouth,Fulham,3,2,Portsmouth,4,3,Portsmouth,B Knight,21,18,13,10,6,8,12,12,0,2,0,0,3,0,true,false,false
+2004-2005_ASTON VILLA_CHELSEA,2004-2005,5,2004-09-11 00:00:00.000,Aston Villa,Chelsea,0,0,DRAW,0,0,DRAW,R Styles,11,18,5,10,2,9,9,12,0,1,0,0,1,1,false,false,true
+2004-2005_BOLTON_MAN UNITED,2004-2005,5,2004-09-11 00:00:00.000,Bolton,Man United,0,1,Man United,2,2,DRAW,M Messias,12,12,7,7,4,7,22,15,2,1,0,0,1,1,false,false,true
+2004-2005_FULHAM_ARSENAL,2004-2005,5,2004-09-11 00:00:00.000,Fulham,Arsenal,0,0,DRAW,0,3,Arsenal,M Halsey,9,12,7,7,9,4,16,10,2,2,0,0,0,3,false,true,false
+2004-2005_LIVERPOOL_WEST BROM,2004-2005,5,2004-09-11 00:00:00.000,Liverpool,West Brom,2,0,Liverpool,3,0,Liverpool,S Dunn,16,9,9,5,8,6,9,11,0,0,0,0,3,0,true,false,false
+2004-2005_MAN CITY_EVERTON,2004-2005,5,2004-09-11 00:00:00.000,Man City,Everton,0,0,DRAW,0,1,Everton,S Bennett,13,6,4,5,9,6,14,9,1,3,0,1,0,3,false,true,false
+2004-2005_MIDDLESBROUGH_BIRMINGHAM,2004-2005,5,2004-09-11 00:00:00.000,Middlesbrough,Birmingham,1,1,DRAW,2,1,Middlesbrough,G Poll,14,5,6,3,6,3,16,19,2,3,0,0,3,0,true,false,false
+2004-2005_NEWCASTLE_BLACKBURN,2004-2005,5,2004-09-11 00:00:00.000,Newcastle,Blackburn,2,0,Newcastle,3,0,Newcastle,D Gallagher,7,5,4,1,8,5,10,19,2,1,0,0,3,0,true,false,false
+2004-2005_PORTSMOUTH_CRYSTAL PALACE,2004-2005,5,2004-09-11 00:00:00.000,Portsmouth,Crystal Palace,1,1,DRAW,3,1,Portsmouth,P Dowd,16,6,7,3,8,7,14,21,0,2,0,0,3,0,true,false,false
+2004-2005_TOTTENHAM_NORWICH,2004-2005,5,2004-09-12 00:00:00.000,Tottenham,Norwich,0,0,DRAW,0,0,DRAW,H Webb,15,7,7,2,13,5,17,9,2,1,0,0,1,1,false,false,true
+2004-2005_CHARLTON_SOUTHAMPTON,2004-2005,5,2004-09-13 00:00:00.000,Charlton,Southampton,0,0,DRAW,0,0,DRAW,N Barry,8,12,4,7,9,10,12,13,0,1,0,0,1,1,false,false,true
+2004-2005_ARSENAL_BOLTON,2004-2005,6,2004-09-18 00:00:00.000,Arsenal,Bolton,1,0,Arsenal,2,2,DRAW,P Dowd,11,8,6,5,3,8,13,17,1,3,0,0,1,1,false,false,true
+2004-2005_BIRMINGHAM_CHARLTON,2004-2005,6,2004-09-18 00:00:00.000,Birmingham,Charlton,0,0,DRAW,1,1,DRAW,U Rennie,7,2,5,1,12,3,12,16,3,2,1,0,1,1,false,false,true
+2004-2005_BLACKBURN_PORTSMOUTH,2004-2005,6,2004-09-18 00:00:00.000,Blackburn,Portsmouth,0,0,DRAW,1,0,Blackburn,M Clattenburg,13,6,3,2,13,4,13,15,0,3,0,0,3,0,true,false,false
+2004-2005_CRYSTAL PALACE_MAN CITY,2004-2005,6,2004-09-18 00:00:00.000,Crystal Palace,Man City,0,0,DRAW,1,2,Man City,M Atkinson,3,14,1,10,2,7,14,15,2,2,0,0,0,3,false,true,false
+2004-2005_NORWICH_ASTON VILLA,2004-2005,6,2004-09-18 00:00:00.000,Norwich,Aston Villa,0,0,DRAW,0,0,DRAW,B Knight,14,18,3,9,1,6,10,13,1,1,0,0,1,1,false,false,true
+2004-2005_WEST BROM_FULHAM,2004-2005,6,2004-09-18 00:00:00.000,West Brom,Fulham,0,0,DRAW,1,1,DRAW,M Dean,8,9,5,3,11,9,11,6,2,5,1,2,1,1,false,false,true
+2004-2005_CHELSEA_TOTTENHAM,2004-2005,6,2004-09-19 00:00:00.000,Chelsea,Tottenham,0,0,DRAW,0,0,DRAW,M Riley,20,6,8,3,9,6,16,13,1,2,0,0,1,1,false,false,true
+2004-2005_EVERTON_MIDDLESBROUGH,2004-2005,6,2004-09-19 00:00:00.000,Everton,Middlesbrough,0,0,DRAW,1,0,Everton,H Webb,11,16,9,11,6,3,13,12,1,4,0,0,3,0,true,false,false
+2004-2005_SOUTHAMPTON_NEWCASTLE,2004-2005,6,2004-09-19 00:00:00.000,Southampton,Newcastle,0,1,Newcastle,1,2,Newcastle,C Foy,11,9,6,3,7,6,15,11,0,3,0,0,0,3,false,true,false
+2004-2005_MAN UNITED_LIVERPOOL,2004-2005,6,2004-09-20 00:00:00.000,Man United,Liverpool,1,0,Man United,2,1,Man United,G Poll,14,6,9,3,7,2,22,15,1,2,0,0,3,0,true,false,false
+2004-2005_ASTON VILLA_CRYSTAL PALACE,2004-2005,7,2004-09-25 00:00:00.000,Aston Villa,Crystal Palace,1,1,DRAW,1,1,DRAW,M Clattenburg,10,13,5,8,5,8,10,15,2,1,0,0,1,1,false,false,true
+2004-2005_BOLTON_BIRMINGHAM,2004-2005,7,2004-09-25 00:00:00.000,Bolton,Birmingham,1,0,Bolton,1,1,DRAW,R Styles,16,6,12,2,7,2,7,18,2,1,0,0,1,1,false,false,true
+2004-2005_FULHAM_SOUTHAMPTON,2004-2005,7,2004-09-25 00:00:00.000,Fulham,Southampton,1,0,Fulham,1,0,Fulham,G Poll,11,15,6,5,5,4,11,19,0,1,0,0,3,0,true,false,false
+2004-2005_LIVERPOOL_NORWICH,2004-2005,7,2004-09-25 00:00:00.000,Liverpool,Norwich,2,0,Liverpool,3,0,Liverpool,A Wiley,20,2,12,1,4,2,10,12,1,0,0,0,3,0,true,false,false
+2004-2005_MAN CITY_ARSENAL,2004-2005,7,2004-09-25 00:00:00.000,Man City,Arsenal,0,1,Arsenal,0,1,Arsenal,N Barry,11,12,7,9,8,1,16,8,1,0,0,0,0,3,false,true,false
+2004-2005_MIDDLESBROUGH_CHELSEA,2004-2005,7,2004-09-25 00:00:00.000,Middlesbrough,Chelsea,0,0,DRAW,0,1,Chelsea,M Halsey,8,17,4,12,3,7,10,15,0,1,0,0,0,3,false,true,false
+2004-2005_NEWCASTLE_WEST BROM,2004-2005,7,2004-09-25 00:00:00.000,Newcastle,West Brom,0,0,DRAW,3,1,Newcastle,M Riley,31,7,10,3,8,3,15,15,3,2,0,1,3,0,true,false,false
+2004-2005_TOTTENHAM_MAN UNITED,2004-2005,7,2004-09-25 00:00:00.000,Tottenham,Man United,0,1,Man United,0,1,Man United,P Walton,11,6,5,4,3,3,9,10,1,0,0,0,0,3,false,true,false
+2004-2005_PORTSMOUTH_EVERTON,2004-2005,7,2004-09-26 00:00:00.000,Portsmouth,Everton,0,0,DRAW,0,1,Everton,D Gallagher,11,9,6,2,3,6,12,16,1,1,0,0,0,3,false,true,false
+2004-2005_CHARLTON_BLACKBURN,2004-2005,7,2004-09-27 00:00:00.000,Charlton,Blackburn,0,0,DRAW,1,0,Charlton,S Dunn,6,12,3,7,6,10,18,14,1,1,0,0,3,0,true,false,false
+2004-2005_ARSENAL_CHARLTON,2004-2005,8,2004-10-02 00:00:00.000,Arsenal,Charlton,1,0,Arsenal,4,0,Arsenal,M Dean,15,4,9,0,6,1,13,15,3,1,0,0,3,0,true,false,false
+2004-2005_BLACKBURN_ASTON VILLA,2004-2005,8,2004-10-02 00:00:00.000,Blackburn,Aston Villa,1,1,DRAW,2,2,DRAW,P Walton,13,15,7,9,5,8,14,17,2,2,0,0,1,1,false,false,true
+2004-2005_EVERTON_TOTTENHAM,2004-2005,8,2004-10-02 00:00:00.000,Everton,Tottenham,0,0,DRAW,0,1,Tottenham,G Poll,10,8,4,2,11,2,9,13,1,2,0,0,0,3,false,true,false
+2004-2005_NORWICH_PORTSMOUTH,2004-2005,8,2004-10-02 00:00:00.000,Norwich,Portsmouth,0,1,Portsmouth,2,2,DRAW,M Messias,17,13,9,5,8,2,13,7,1,4,0,0,1,1,false,false,true
+2004-2005_SOUTHAMPTON_MAN CITY,2004-2005,8,2004-10-02 00:00:00.000,Southampton,Man City,0,0,DRAW,0,0,DRAW,U Rennie,16,21,11,11,6,14,13,11,0,0,0,0,1,1,false,false,true
+2004-2005_WEST BROM_BOLTON,2004-2005,8,2004-10-02 00:00:00.000,West Brom,Bolton,0,0,DRAW,2,1,West Brom,M Clattenburg,13,16,7,7,6,5,18,15,0,0,0,0,3,0,true,false,false
+2004-2005_BIRMINGHAM_NEWCASTLE,2004-2005,8,2004-10-03 00:00:00.000,Birmingham,Newcastle,1,1,DRAW,2,2,DRAW,H Webb,10,6,6,3,6,5,17,14,3,2,0,0,1,1,false,false,true
+2004-2005_CHELSEA_LIVERPOOL,2004-2005,8,2004-10-03 00:00:00.000,Chelsea,Liverpool,0,0,DRAW,1,0,Chelsea,P Dowd,13,5,5,3,11,2,14,20,0,1,0,0,3,0,true,false,false
+2004-2005_MAN UNITED_MIDDLESBROUGH,2004-2005,8,2004-10-03 00:00:00.000,Man United,Middlesbrough,0,1,Middlesbrough,1,1,DRAW,R Styles,22,13,10,9,10,2,8,13,1,3,0,0,1,1,false,false,true
+2004-2005_CRYSTAL PALACE_FULHAM,2004-2005,8,2004-10-04 00:00:00.000,Crystal Palace,Fulham,0,0,DRAW,2,0,Crystal Palace,M Riley,20,8,10,5,10,3,10,10,1,1,0,1,3,0,true,false,false
+2004-2005_ARSENAL_ASTON VILLA,2004-2005,9,2004-10-16 00:00:00.000,Arsenal,Aston Villa,2,1,Arsenal,3,1,Arsenal,G Poll,18,5,15,2,6,3,11,22,2,4,0,0,3,0,true,false,false
+2004-2005_BIRMINGHAM_MAN UNITED,2004-2005,9,2004-10-16 00:00:00.000,Birmingham,Man United,0,0,DRAW,0,0,DRAW,M Halsey,14,12,6,7,3,3,16,11,1,0,0,0,1,1,false,false,true
+2004-2005_BLACKBURN_MIDDLESBROUGH,2004-2005,9,2004-10-16 00:00:00.000,Blackburn,Middlesbrough,0,0,DRAW,0,4,Middlesbrough,M Riley,12,16,5,10,2,10,12,14,2,1,1,0,0,3,false,true,false
+2004-2005_BOLTON_CRYSTAL PALACE,2004-2005,9,2004-10-16 00:00:00.000,Bolton,Crystal Palace,1,0,Bolton,1,0,Bolton,N Barry,21,7,7,2,7,3,19,14,1,1,0,0,3,0,true,false,false
+2004-2005_EVERTON_SOUTHAMPTON,2004-2005,9,2004-10-16 00:00:00.000,Everton,Southampton,0,0,DRAW,1,0,Everton,B Knight,14,8,5,4,5,6,5,14,0,0,0,0,3,0,true,false,false
+2004-2005_FULHAM_LIVERPOOL,2004-2005,9,2004-10-16 00:00:00.000,Fulham,Liverpool,2,0,Fulham,2,4,Liverpool,S Bennett,5,10,3,3,3,6,12,14,1,3,0,1,0,3,false,true,false
+2004-2005_MAN CITY_CHELSEA,2004-2005,9,2004-10-16 00:00:00.000,Man City,Chelsea,1,0,Man City,1,0,Man City,H Webb,4,9,1,3,0,12,6,7,1,2,0,0,3,0,true,false,false
+2004-2005_WEST BROM_NORWICH,2004-2005,9,2004-10-16 00:00:00.000,West Brom,Norwich,0,0,DRAW,0,0,DRAW,P Crossley,9,12,2,5,2,3,13,21,2,2,0,0,1,1,false,false,true
+2004-2005_CHARLTON_NEWCASTLE,2004-2005,9,2004-10-17 00:00:00.000,Charlton,Newcastle,0,1,Newcastle,1,1,DRAW,P Walton,11,15,6,8,8,9,15,7,1,1,0,0,1,1,false,false,true
+2004-2005_PORTSMOUTH_TOTTENHAM,2004-2005,9,2004-10-18 00:00:00.000,Portsmouth,Tottenham,0,0,DRAW,1,0,Portsmouth,U Rennie,11,16,6,7,3,5,12,11,0,0,0,0,3,0,true,false,false
+2004-2005_ASTON VILLA_FULHAM,2004-2005,10,2004-10-23 00:00:00.000,Aston Villa,Fulham,1,0,Aston Villa,2,0,Aston Villa,P Dowd,11,7,5,1,8,4,21,14,0,1,0,0,3,0,true,false,false
+2004-2005_CHELSEA_BLACKBURN,2004-2005,10,2004-10-23 00:00:00.000,Chelsea,Blackburn,2,0,Chelsea,4,0,Chelsea,G Poll,17,7,13,4,12,3,11,11,1,2,0,0,3,0,true,false,false
+2004-2005_CRYSTAL PALACE_WEST BROM,2004-2005,10,2004-10-23 00:00:00.000,Crystal Palace,West Brom,2,0,Crystal Palace,3,0,Crystal Palace,M Messias,11,11,4,6,7,10,11,15,1,3,0,0,3,0,true,false,false
+2004-2005_LIVERPOOL_CHARLTON,2004-2005,10,2004-10-23 00:00:00.000,Liverpool,Charlton,0,0,DRAW,2,0,Liverpool,A D'Urso,17,3,7,1,12,0,9,11,0,1,0,0,3,0,true,false,false
+2004-2005_NORWICH_EVERTON,2004-2005,10,2004-10-23 00:00:00.000,Norwich,Everton,0,2,Everton,2,3,Everton,M Clattenburg,22,13,10,9,11,4,8,11,0,2,0,0,0,3,false,true,false
+2004-2005_TOTTENHAM_BOLTON,2004-2005,10,2004-10-23 00:00:00.000,Tottenham,Bolton,1,1,DRAW,1,2,Bolton,C Foy,8,6,5,4,2,3,14,17,0,0,0,0,0,3,false,true,false
+2004-2005_MAN UNITED_ARSENAL,2004-2005,10,2004-10-24 00:00:00.000,Man United,Arsenal,0,0,DRAW,2,0,Man United,M Riley,11,12,5,6,3,3,20,23,2,3,0,0,3,0,true,false,false
+2004-2005_MIDDLESBROUGH_PORTSMOUTH,2004-2005,10,2004-10-24 00:00:00.000,Middlesbrough,Portsmouth,0,1,Portsmouth,1,1,DRAW,M Atkinson,26,3,11,1,9,0,5,5,0,2,0,0,1,1,false,false,true
+2004-2005_NEWCASTLE_MAN CITY,2004-2005,10,2004-10-24 00:00:00.000,Newcastle,Man City,0,0,DRAW,4,3,Newcastle,S Dunn,16,11,11,6,7,5,13,14,2,3,0,0,3,0,true,false,false
+2004-2005_SOUTHAMPTON_BIRMINGHAM,2004-2005,11,2004-10-24 00:00:00.000,Southampton,Birmingham,0,0,DRAW,0,0,DRAW,M Dean,6,8,1,2,4,4,11,11,0,1,0,0,1,1,false,false,true
+2004-2005_ARSENAL_SOUTHAMPTON,2004-2005,11,2004-10-30 00:00:00.000,Arsenal,Southampton,0,0,DRAW,2,2,DRAW,M Messias,14,7,9,4,7,7,8,21,1,4,0,0,1,1,false,false,true
+2004-2005_BIRMINGHAM_CRYSTAL PALACE,2004-2005,11,2004-10-30 00:00:00.000,Birmingham,Crystal Palace,0,1,Crystal Palace,0,1,Crystal Palace,D Gallagher,16,4,11,1,11,3,8,14,1,1,0,0,0,3,false,true,false
+2004-2005_BLACKBURN_LIVERPOOL,2004-2005,11,2004-10-30 00:00:00.000,Blackburn,Liverpool,2,1,Blackburn,2,2,DRAW,R Styles,8,13,7,9,6,6,14,11,2,1,0,0,1,1,false,false,true
+2004-2005_CHARLTON_MIDDLESBROUGH,2004-2005,11,2004-10-30 00:00:00.000,Charlton,Middlesbrough,0,1,Middlesbrough,1,2,Middlesbrough,M Halsey,8,11,7,7,3,4,14,8,3,0,0,0,0,3,false,true,false
+2004-2005_EVERTON_ASTON VILLA,2004-2005,11,2004-10-30 00:00:00.000,Everton,Aston Villa,1,1,DRAW,1,1,DRAW,S Dunn,20,9,8,5,8,3,10,19,1,1,0,0,1,1,false,false,true
+2004-2005_FULHAM_TOTTENHAM,2004-2005,11,2004-10-30 00:00:00.000,Fulham,Tottenham,1,0,Fulham,2,0,Fulham,A Wiley,8,5,4,1,5,4,11,9,0,1,0,0,3,0,true,false,false
+2004-2005_PORTSMOUTH_MAN UNITED,2004-2005,11,2004-10-30 00:00:00.000,Portsmouth,Man United,0,0,DRAW,2,0,Portsmouth,N Barry,11,20,7,9,3,9,19,9,0,2,0,0,3,0,true,false,false
+2004-2005_WEST BROM_CHELSEA,2004-2005,11,2004-10-30 00:00:00.000,West Brom,Chelsea,0,1,Chelsea,1,4,Chelsea,B Knight,12,19,9,9,2,6,12,8,1,0,0,0,0,3,false,true,false
+2004-2005_BOLTON_NEWCASTLE,2004-2005,11,2004-10-31 00:00:00.000,Bolton,Newcastle,0,0,DRAW,2,1,Bolton,G Poll,17,5,11,4,4,5,14,11,1,1,0,0,3,0,true,false,false
+2004-2005_MAN CITY_NORWICH,2004-2005,11,2004-11-01 00:00:00.000,Man City,Norwich,1,0,Man City,1,1,DRAW,S Bennett,19,10,11,5,9,4,10,13,1,0,0,0,1,1,false,false,true
+2004-2005_ASTON VILLA_PORTSMOUTH,2004-2005,12,2004-11-06 00:00:00.000,Aston Villa,Portsmouth,3,0,Aston Villa,3,0,Aston Villa,M Halsey,10,7,9,2,6,4,8,13,1,1,0,0,3,0,true,false,false
+2004-2005_CHELSEA_EVERTON,2004-2005,12,2004-11-06 00:00:00.000,Chelsea,Everton,0,0,DRAW,1,0,Chelsea,M Riley,12,3,3,1,16,3,10,15,1,3,0,0,3,0,true,false,false
+2004-2005_CRYSTAL PALACE_ARSENAL,2004-2005,12,2004-11-06 00:00:00.000,Crystal Palace,Arsenal,0,0,DRAW,1,1,DRAW,M Dean,3,19,1,13,1,8,10,8,0,1,0,0,1,1,false,false,true
+2004-2005_LIVERPOOL_BIRMINGHAM,2004-2005,12,2004-11-06 00:00:00.000,Liverpool,Birmingham,0,0,DRAW,0,1,Birmingham,U Rennie,17,6,8,1,4,5,19,17,3,1,0,0,0,3,false,true,false
+2004-2005_NORWICH_BLACKBURN,2004-2005,12,2004-11-06 00:00:00.000,Norwich,Blackburn,0,0,DRAW,1,1,DRAW,S Dunn,12,15,5,9,7,4,18,12,1,0,0,1,1,1,false,false,true
+2004-2005_SOUTHAMPTON_WEST BROM,2004-2005,12,2004-11-06 00:00:00.000,Southampton,West Brom,1,2,West Brom,2,2,DRAW,S Bennett,11,10,6,5,5,1,13,14,2,0,0,0,1,1,false,false,true
+2004-2005_TOTTENHAM_CHARLTON,2004-2005,12,2004-11-06 00:00:00.000,Tottenham,Charlton,0,2,Charlton,2,3,Charlton,N Barry,19,3,11,3,5,1,6,13,0,2,0,1,0,3,false,true,false
+2004-2005_MAN UNITED_MAN CITY,2004-2005,12,2004-11-07 00:00:00.000,Man United,Man City,0,0,DRAW,0,0,DRAW,G Poll,15,3,10,1,16,1,10,10,2,2,1,0,1,1,false,false,true
+2004-2005_MIDDLESBROUGH_BOLTON,2004-2005,12,2004-11-07 00:00:00.000,Middlesbrough,Bolton,0,0,DRAW,1,1,DRAW,P Walton,14,7,5,4,3,3,13,12,1,3,0,1,1,1,false,false,true
+2004-2005_NEWCASTLE_FULHAM,2004-2005,12,2004-11-07 00:00:00.000,Newcastle,Fulham,0,1,Fulham,1,4,Fulham,H Webb,26,11,20,7,19,0,12,16,1,1,0,0,0,3,false,true,false
+2004-2005_BIRMINGHAM_EVERTON,2004-2005,13,2004-11-13 00:00:00.000,Birmingham,Everton,0,0,DRAW,0,1,Everton,R Styles,15,9,4,8,5,3,13,12,0,1,1,0,0,3,false,true,false
+2004-2005_BOLTON_ASTON VILLA,2004-2005,13,2004-11-13 00:00:00.000,Bolton,Aston Villa,1,1,DRAW,1,2,Aston Villa,A D'Urso,15,10,7,5,9,5,10,17,1,1,0,0,0,3,false,true,false
+2004-2005_CHARLTON_NORWICH,2004-2005,13,2004-11-13 00:00:00.000,Charlton,Norwich,2,0,Charlton,4,0,Charlton,A Marriner,16,8,11,4,1,5,14,11,0,3,0,0,3,0,true,false,false
+2004-2005_FULHAM_CHELSEA,2004-2005,13,2004-11-13 00:00:00.000,Fulham,Chelsea,0,1,Chelsea,1,4,Chelsea,U Rennie,7,16,2,11,1,5,13,13,0,2,0,0,0,3,false,true,false
+2004-2005_LIVERPOOL_CRYSTAL PALACE,2004-2005,13,2004-11-13 00:00:00.000,Liverpool,Crystal Palace,2,1,Liverpool,3,2,Liverpool,P Dowd,18,4,5,4,7,1,13,17,1,3,0,0,3,0,true,false,false
+2004-2005_MAN CITY_BLACKBURN,2004-2005,13,2004-11-13 00:00:00.000,Man City,Blackburn,1,0,Man City,1,1,DRAW,M Clattenburg,8,11,7,2,3,5,19,13,1,3,1,0,1,1,false,false,true
+2004-2005_SOUTHAMPTON_PORTSMOUTH,2004-2005,13,2004-11-13 00:00:00.000,Southampton,Portsmouth,1,1,DRAW,2,1,Southampton,G Poll,11,13,5,6,4,8,14,15,1,3,0,0,3,0,true,false,false
+2004-2005_TOTTENHAM_ARSENAL,2004-2005,13,2004-11-13 00:00:00.000,Tottenham,Arsenal,1,1,DRAW,4,5,Arsenal,S Bennett,10,10,7,6,3,4,20,9,3,0,0,0,0,3,false,true,false
+2004-2005_NEWCASTLE_MAN UNITED,2004-2005,13,2004-11-14 00:00:00.000,Newcastle,Man United,0,1,Man United,1,3,Man United,M Dean,13,12,7,7,2,7,11,16,2,0,0,0,0,3,false,true,false
+2004-2005_WEST BROM_MIDDLESBROUGH,2004-2005,13,2004-11-14 00:00:00.000,West Brom,Middlesbrough,1,1,DRAW,1,2,Middlesbrough,S Dunn,16,11,6,7,7,10,14,14,0,0,0,0,0,3,false,true,false
+2004-2005_ARSENAL_WEST BROM,2004-2005,14,2004-11-20 00:00:00.000,Arsenal,West Brom,0,0,DRAW,1,1,DRAW,H Webb,11,4,4,2,12,3,9,12,0,1,0,0,1,1,false,false,true
+2004-2005_CHELSEA_BOLTON,2004-2005,14,2004-11-20 00:00:00.000,Chelsea,Bolton,1,0,Chelsea,2,2,DRAW,D Gallagher,17,10,11,5,9,2,18,11,1,0,0,0,1,1,false,false,true
+2004-2005_CRYSTAL PALACE_NEWCASTLE,2004-2005,14,2004-11-20 00:00:00.000,Crystal Palace,Newcastle,0,0,DRAW,0,2,Newcastle,M Halsey,7,17,5,9,3,5,13,10,1,3,0,0,0,3,false,true,false
+2004-2005_EVERTON_FULHAM,2004-2005,14,2004-11-20 00:00:00.000,Everton,Fulham,0,0,DRAW,1,0,Everton,G Poll,13,6,7,4,12,7,11,24,0,1,0,0,3,0,true,false,false
+2004-2005_MAN UNITED_CHARLTON,2004-2005,14,2004-11-20 00:00:00.000,Man United,Charlton,1,0,Man United,2,0,Man United,R Styles,20,5,11,2,6,3,8,13,0,0,0,0,3,0,true,false,false
+2004-2005_MIDDLESBROUGH_LIVERPOOL,2004-2005,14,2004-11-20 00:00:00.000,Middlesbrough,Liverpool,1,0,Middlesbrough,2,0,Middlesbrough,S Bennett,14,17,6,10,3,5,14,10,3,2,0,0,3,0,true,false,false
+2004-2005_NORWICH_SOUTHAMPTON,2004-2005,14,2004-11-20 00:00:00.000,Norwich,Southampton,1,1,DRAW,2,1,Norwich,M Riley,9,14,8,7,4,6,19,14,1,1,0,0,3,0,true,false,false
+2004-2005_PORTSMOUTH_MAN CITY,2004-2005,14,2004-11-20 00:00:00.000,Portsmouth,Man City,1,1,DRAW,1,3,Man City,M Messias,9,18,7,13,8,11,8,14,3,0,0,0,0,3,false,true,false
+2004-2005_BLACKBURN_BIRMINGHAM,2004-2005,14,2004-11-21 00:00:00.000,Blackburn,Birmingham,1,3,Birmingham,3,3,DRAW,N Barry,15,8,10,5,6,9,12,9,1,1,0,0,1,1,false,false,true
+2004-2005_ASTON VILLA_TOTTENHAM,2004-2005,14,2004-11-22 00:00:00.000,Aston Villa,Tottenham,0,0,DRAW,1,0,Aston Villa,C Foy,9,11,5,6,5,5,17,11,0,0,0,0,3,0,true,false,false
+2004-2005_BIRMINGHAM_NORWICH,2004-2005,15,2004-11-27 00:00:00.000,Birmingham,Norwich,1,0,Birmingham,1,1,DRAW,G Poll,16,7,10,3,6,1,14,12,2,1,0,0,1,1,false,false,true
+2004-2005_BOLTON_PORTSMOUTH,2004-2005,15,2004-11-27 00:00:00.000,Bolton,Portsmouth,0,1,Portsmouth,0,1,Portsmouth,S Dunn,19,8,10,4,7,6,13,14,0,1,0,0,0,3,false,true,false
+2004-2005_CHARLTON_CHELSEA,2004-2005,15,2004-11-27 00:00:00.000,Charlton,Chelsea,0,1,Chelsea,0,4,Chelsea,M Clattenburg,8,16,4,12,7,10,13,11,0,1,0,0,0,3,false,true,false
+2004-2005_FULHAM_BLACKBURN,2004-2005,15,2004-11-27 00:00:00.000,Fulham,Blackburn,0,1,Blackburn,0,2,Blackburn,R Styles,12,17,6,4,6,6,9,13,2,1,1,0,0,3,false,true,false
+2004-2005_MAN CITY_ASTON VILLA,2004-2005,15,2004-11-27 00:00:00.000,Man City,Aston Villa,2,0,Man City,2,0,Man City,M Riley,11,7,6,3,8,8,14,19,1,1,0,1,3,0,true,false,false
+2004-2005_SOUTHAMPTON_CRYSTAL PALACE,2004-2005,15,2004-11-27 00:00:00.000,Southampton,Crystal Palace,0,0,DRAW,2,2,DRAW,P Walton,15,11,8,8,4,8,7,11,0,3,0,0,1,1,false,false,true
+2004-2005_WEST BROM_MAN UNITED,2004-2005,15,2004-11-27 00:00:00.000,West Brom,Man United,0,0,DRAW,0,3,Man United,S Bennett,3,18,2,9,1,8,13,11,0,0,0,0,0,3,false,true,false
+2004-2005_LIVERPOOL_ARSENAL,2004-2005,15,2004-11-28 00:00:00.000,Liverpool,Arsenal,1,0,Liverpool,2,1,Liverpool,A Wiley,11,3,7,2,6,0,6,16,0,2,0,0,3,0,true,false,false
+2004-2005_NEWCASTLE_EVERTON,2004-2005,15,2004-11-28 00:00:00.000,Newcastle,Everton,1,0,Newcastle,1,1,DRAW,N Barry,19,7,9,3,8,4,14,19,1,3,0,0,1,1,false,false,true
+2004-2005_TOTTENHAM_MIDDLESBROUGH,2004-2005,15,2004-11-28 00:00:00.000,Tottenham,Middlesbrough,0,0,DRAW,2,0,Tottenham,P Dowd,14,8,9,3,5,7,11,13,1,2,0,1,3,0,true,false,false
+2004-2005_ARSENAL_BIRMINGHAM,2004-2005,16,2004-12-04 00:00:00.000,Arsenal,Birmingham,1,0,Arsenal,3,0,Arsenal,D Gallagher,7,2,4,1,4,2,7,15,0,1,0,0,3,0,true,false,false
+2004-2005_ASTON VILLA_LIVERPOOL,2004-2005,16,2004-12-04 00:00:00.000,Aston Villa,Liverpool,1,1,DRAW,1,1,DRAW,M Halsey,3,12,2,7,3,9,10,10,1,0,0,0,1,1,false,false,true
+2004-2005_BLACKBURN_TOTTENHAM,2004-2005,16,2004-12-04 00:00:00.000,Blackburn,Tottenham,0,0,DRAW,0,1,Tottenham,M Dean,12,10,7,8,7,5,11,11,3,1,0,0,0,3,false,true,false
+2004-2005_CHELSEA_NEWCASTLE,2004-2005,16,2004-12-04 00:00:00.000,Chelsea,Newcastle,0,0,DRAW,4,0,Chelsea,R Styles,14,9,9,5,3,2,12,15,1,2,0,0,3,0,true,false,false
+2004-2005_EVERTON_BOLTON,2004-2005,16,2004-12-04 00:00:00.000,Everton,Bolton,1,1,DRAW,3,2,Everton,H Webb,12,10,3,6,4,4,14,18,0,3,0,0,3,0,true,false,false
+2004-2005_MAN UNITED_SOUTHAMPTON,2004-2005,16,2004-12-04 00:00:00.000,Man United,Southampton,0,0,DRAW,3,0,Man United,B Knight,34,4,14,0,16,2,5,10,0,1,0,0,3,0,true,false,false
+2004-2005_NORWICH_FULHAM,2004-2005,16,2004-12-04 00:00:00.000,Norwich,Fulham,0,1,Fulham,0,1,Fulham,A Wiley,10,15,4,9,5,4,22,22,1,3,0,0,0,3,false,true,false
+2004-2005_PORTSMOUTH_WEST BROM,2004-2005,16,2004-12-04 00:00:00.000,Portsmouth,West Brom,1,2,West Brom,3,2,Portsmouth,P Walton,14,10,10,4,8,3,14,14,0,2,0,0,3,0,true,false,false
+2004-2005_CRYSTAL PALACE_CHARLTON,2004-2005,16,2004-12-05 00:00:00.000,Crystal Palace,Charlton,0,0,DRAW,0,1,Charlton,M Messias,5,11,3,7,5,3,16,14,2,3,0,0,0,3,false,true,false
+2004-2005_MIDDLESBROUGH_MAN CITY,2004-2005,16,2004-12-06 00:00:00.000,Middlesbrough,Man City,1,1,DRAW,3,2,Middlesbrough,G Poll,11,9,7,6,6,4,14,18,0,3,0,0,3,0,true,false,false
+2004-2005_CRYSTAL PALACE_BLACKBURN,2004-2005,17,2004-12-11 00:00:00.000,Crystal Palace,Blackburn,0,0,DRAW,0,0,DRAW,A Wiley,8,16,1,8,2,1,19,20,3,3,0,1,1,1,false,false,true
+2004-2005_EVERTON_LIVERPOOL,2004-2005,17,2004-12-11 00:00:00.000,Everton,Liverpool,0,0,DRAW,1,0,Everton,S Bennett,6,16,2,5,2,7,12,14,2,3,0,0,3,0,true,false,false
+2004-2005_MAN CITY_TOTTENHAM,2004-2005,17,2004-12-11 00:00:00.000,Man City,Tottenham,0,0,DRAW,0,1,Tottenham,D Gallagher,8,5,3,2,6,2,8,9,1,2,0,0,0,3,false,true,false
+2004-2005_NEWCASTLE_PORTSMOUTH,2004-2005,17,2004-12-11 00:00:00.000,Newcastle,Portsmouth,1,1,DRAW,1,1,DRAW,M Riley,15,6,2,3,6,2,12,15,1,2,0,0,1,1,false,false,true
+2004-2005_NORWICH_BOLTON,2004-2005,17,2004-12-11 00:00:00.000,Norwich,Bolton,1,2,Bolton,3,2,Norwich,B Knight,9,4,4,3,4,4,10,26,1,3,0,0,3,0,true,false,false
+2004-2005_SOUTHAMPTON_MIDDLESBROUGH,2004-2005,17,2004-12-11 00:00:00.000,Southampton,Middlesbrough,1,0,Southampton,2,2,DRAW,N Barry,16,15,5,7,4,6,11,12,1,1,0,0,1,1,false,false,true
+2004-2005_WEST BROM_CHARLTON,2004-2005,17,2004-12-11 00:00:00.000,West Brom,Charlton,0,1,Charlton,0,1,Charlton,C Foy,7,8,4,2,6,6,16,13,0,0,0,0,0,3,false,true,false
+2004-2005_ARSENAL_CHELSEA,2004-2005,17,2004-12-12 00:00:00.000,Arsenal,Chelsea,2,1,Arsenal,2,2,DRAW,G Poll,10,10,5,5,4,6,11,17,1,3,0,0,1,1,false,false,true
+2004-2005_ASTON VILLA_BIRMINGHAM,2004-2005,17,2004-12-12 00:00:00.000,Aston Villa,Birmingham,0,2,Birmingham,1,2,Birmingham,S Dunn,9,9,3,5,6,0,9,28,2,4,0,0,0,3,false,true,false
+2004-2005_FULHAM_MAN UNITED,2004-2005,17,2004-12-13 00:00:00.000,Fulham,Man United,0,1,Man United,1,1,DRAW,P Dowd,7,14,3,6,6,7,15,11,2,1,0,0,1,1,false,false,true
+2004-2005_LIVERPOOL_PORTSMOUTH,2004-2005,17,2004-12-14 00:00:00.000,Liverpool,Portsmouth,0,0,DRAW,1,1,DRAW,M Clattenburg,12,7,7,4,6,4,6,9,0,0,0,0,1,1,false,false,true
+2004-2005_BIRMINGHAM_WEST BROM,2004-2005,18,2004-12-18 00:00:00.000,Birmingham,West Brom,3,0,Birmingham,4,0,Birmingham,M Riley,7,11,5,9,2,2,14,20,0,4,0,0,3,0,true,false,false
+2004-2005_BLACKBURN_EVERTON,2004-2005,18,2004-12-18 00:00:00.000,Blackburn,Everton,0,0,DRAW,0,0,DRAW,M Halsey,13,5,9,2,7,3,25,21,1,2,0,0,1,1,false,false,true
+2004-2005_BOLTON_MAN CITY,2004-2005,18,2004-12-18 00:00:00.000,Bolton,Man City,0,0,DRAW,0,1,Man City,U Rennie,14,6,6,2,8,1,17,12,0,0,0,0,0,3,false,true,false
+2004-2005_CHELSEA_NORWICH,2004-2005,18,2004-12-18 00:00:00.000,Chelsea,Norwich,3,0,Chelsea,4,0,Chelsea,M Dean,12,1,8,0,7,3,12,11,0,0,0,0,3,0,true,false,false
+2004-2005_MAN UNITED_CRYSTAL PALACE,2004-2005,18,2004-12-18 00:00:00.000,Man United,Crystal Palace,2,1,Man United,5,2,Man United,S Dunn,19,4,14,3,15,3,12,8,0,1,0,0,3,0,true,false,false
+2004-2005_MIDDLESBROUGH_ASTON VILLA,2004-2005,18,2004-12-18 00:00:00.000,Middlesbrough,Aston Villa,1,0,Middlesbrough,3,0,Middlesbrough,A D'Urso,9,14,8,6,5,6,6,18,0,1,0,0,3,0,true,false,false
+2004-2005_TOTTENHAM_SOUTHAMPTON,2004-2005,18,2004-12-18 00:00:00.000,Tottenham,Southampton,3,0,Tottenham,5,1,Tottenham,P Dowd,18,7,12,4,6,3,9,13,0,2,0,0,3,0,true,false,false
+2004-2005_LIVERPOOL_NEWCASTLE,2004-2005,18,2004-12-19 00:00:00.000,Liverpool,Newcastle,2,1,Liverpool,3,1,Liverpool,G Poll,15,7,5,3,5,5,12,19,0,3,0,1,3,0,true,false,false
+2004-2005_PORTSMOUTH_ARSENAL,2004-2005,18,2004-12-19 00:00:00.000,Portsmouth,Arsenal,0,0,DRAW,0,1,Arsenal,H Webb,11,13,5,5,5,7,13,9,0,1,0,0,0,3,false,true,false
+2004-2005_CHARLTON_FULHAM,2004-2005,18,2004-12-20 00:00:00.000,Charlton,Fulham,1,0,Charlton,2,1,Charlton,S Bennett,8,6,5,4,5,3,14,16,1,2,0,0,3,0,true,false,false
+2004-2005_ARSENAL_FULHAM,2004-2005,19,2004-12-26 00:00:00.000,Arsenal,Fulham,1,0,Arsenal,2,0,Arsenal,B Knight,11,2,8,1,7,6,12,9,1,2,0,0,3,0,true,false,false
+2004-2005_BIRMINGHAM_MIDDLESBROUGH,2004-2005,19,2004-12-26 00:00:00.000,Birmingham,Middlesbrough,2,0,Birmingham,2,0,Birmingham,S Bennett,11,9,10,6,5,3,17,9,1,0,0,0,3,0,true,false,false
+2004-2005_BLACKBURN_NEWCASTLE,2004-2005,19,2004-12-26 00:00:00.000,Blackburn,Newcastle,1,2,Newcastle,2,2,DRAW,M Messias,21,5,11,3,7,5,18,19,1,2,0,0,1,1,false,false,true
+2004-2005_CHELSEA_ASTON VILLA,2004-2005,19,2004-12-26 00:00:00.000,Chelsea,Aston Villa,1,0,Chelsea,1,0,Chelsea,P Walton,14,9,7,7,6,3,12,13,3,3,0,0,3,0,true,false,false
+2004-2005_CRYSTAL PALACE_PORTSMOUTH,2004-2005,19,2004-12-26 00:00:00.000,Crystal Palace,Portsmouth,0,0,DRAW,0,1,Portsmouth,N Barry,18,11,10,6,9,7,10,14,0,2,0,0,0,3,false,true,false
+2004-2005_EVERTON_MAN CITY,2004-2005,19,2004-12-26 00:00:00.000,Everton,Man City,1,1,DRAW,2,1,Everton,P Dowd,9,10,6,6,4,4,14,21,1,2,0,1,3,0,true,false,false
+2004-2005_MAN UNITED_BOLTON,2004-2005,19,2004-12-26 00:00:00.000,Man United,Bolton,1,0,Man United,2,0,Man United,D Gallagher,14,8,7,1,9,0,12,14,0,0,0,0,3,0,true,false,false
+2004-2005_NORWICH_TOTTENHAM,2004-2005,19,2004-12-26 00:00:00.000,Norwich,Tottenham,0,0,DRAW,0,2,Tottenham,M Riley,13,16,8,9,10,8,11,9,1,0,0,0,0,3,false,true,false
+2004-2005_SOUTHAMPTON_CHARLTON,2004-2005,19,2004-12-26 00:00:00.000,Southampton,Charlton,0,0,DRAW,0,0,DRAW,S Dunn,12,15,4,5,5,11,7,12,1,0,0,0,1,1,false,false,true
+2004-2005_WEST BROM_LIVERPOOL,2004-2005,19,2004-12-26 00:00:00.000,West Brom,Liverpool,0,1,Liverpool,0,5,Liverpool,R Styles,2,16,1,8,4,11,12,13,0,0,1,0,0,3,false,true,false
+2004-2005_ASTON VILLA_MAN UNITED,2004-2005,20,2004-12-28 00:00:00.000,Aston Villa,Man United,0,1,Man United,0,1,Man United,G Poll,8,15,6,7,6,9,14,10,0,3,0,0,0,3,false,true,false
+2004-2005_BOLTON_BLACKBURN,2004-2005,20,2004-12-28 00:00:00.000,Bolton,Blackburn,0,1,Blackburn,0,1,Blackburn,R Styles,13,7,5,5,5,1,13,10,2,2,0,0,0,3,false,true,false
+2004-2005_CHARLTON_EVERTON,2004-2005,20,2004-12-28 00:00:00.000,Charlton,Everton,0,0,DRAW,2,0,Charlton,M Riley,12,5,8,3,8,2,13,11,0,0,0,1,3,0,true,false,false
+2004-2005_FULHAM_BIRMINGHAM,2004-2005,20,2004-12-28 00:00:00.000,Fulham,Birmingham,1,2,Birmingham,2,3,Birmingham,M Clattenburg,10,6,7,5,7,3,9,13,1,0,0,0,0,3,false,true,false
+2004-2005_LIVERPOOL_SOUTHAMPTON,2004-2005,20,2004-12-28 00:00:00.000,Liverpool,Southampton,1,0,Liverpool,1,0,Liverpool,M Halsey,19,3,11,2,7,3,6,12,0,3,0,0,3,0,true,false,false
+2004-2005_MAN CITY_WEST BROM,2004-2005,20,2004-12-28 00:00:00.000,Man City,West Brom,1,0,Man City,1,1,DRAW,A D'Urso,11,0,4,0,11,0,7,10,0,0,0,1,1,1,false,false,true
+2004-2005_MIDDLESBROUGH_NORWICH,2004-2005,20,2004-12-28 00:00:00.000,Middlesbrough,Norwich,0,0,DRAW,2,0,Middlesbrough,H Webb,17,10,11,2,8,4,13,10,1,1,0,0,3,0,true,false,false
+2004-2005_PORTSMOUTH_CHELSEA,2004-2005,20,2004-12-28 00:00:00.000,Portsmouth,Chelsea,0,0,DRAW,0,2,Chelsea,A Wiley,4,12,2,9,5,4,12,15,1,3,0,0,0,3,false,true,false
+2004-2005_TOTTENHAM_CRYSTAL PALACE,2004-2005,20,2004-12-28 00:00:00.000,Tottenham,Crystal Palace,0,0,DRAW,1,1,DRAW,U Rennie,17,11,14,7,5,6,10,15,1,0,0,0,1,1,false,false,true
+2004-2005_NEWCASTLE_ARSENAL,2004-2005,20,2004-12-29 00:00:00.000,Newcastle,Arsenal,0,1,Arsenal,0,1,Arsenal,S Bennett,9,13,5,6,4,8,10,21,1,4,0,0,0,3,false,true,false
+2004-2005_ASTON VILLA_BLACKBURN,2004-2005,21,2005-01-01 00:00:00.000,Aston Villa,Blackburn,0,0,DRAW,1,0,Aston Villa,H Webb,11,9,3,4,6,7,9,9,1,0,0,0,3,0,true,false,false
+2004-2005_BOLTON_WEST BROM,2004-2005,21,2005-01-01 00:00:00.000,Bolton,West Brom,0,1,West Brom,1,1,DRAW,M Dean,25,11,15,7,7,3,13,15,0,1,0,0,1,1,false,false,true
+2004-2005_CHARLTON_ARSENAL,2004-2005,21,2005-01-01 00:00:00.000,Charlton,Arsenal,1,1,DRAW,1,3,Arsenal,M Halsey,7,8,4,5,1,2,13,15,1,1,0,0,0,3,false,true,false
+2004-2005_FULHAM_CRYSTAL PALACE,2004-2005,21,2005-01-01 00:00:00.000,Fulham,Crystal Palace,1,1,DRAW,3,1,Fulham,D Gallagher,12,7,6,3,4,2,11,18,1,3,0,0,3,0,true,false,false
+2004-2005_LIVERPOOL_CHELSEA,2004-2005,21,2005-01-01 00:00:00.000,Liverpool,Chelsea,0,0,DRAW,0,1,Chelsea,M Riley,14,8,7,7,3,2,14,16,2,2,0,0,0,3,false,true,false
+2004-2005_MAN CITY_SOUTHAMPTON,2004-2005,21,2005-01-01 00:00:00.000,Man City,Southampton,2,0,Man City,2,1,Man City,C Foy,15,6,8,1,9,8,12,9,0,0,0,0,3,0,true,false,false
+2004-2005_MIDDLESBROUGH_MAN UNITED,2004-2005,21,2005-01-01 00:00:00.000,Middlesbrough,Man United,0,1,Man United,0,2,Man United,A Wiley,6,13,2,7,10,4,13,9,1,0,0,0,0,3,false,true,false
+2004-2005_NEWCASTLE_BIRMINGHAM,2004-2005,21,2005-01-01 00:00:00.000,Newcastle,Birmingham,2,0,Newcastle,2,1,Newcastle,R Styles,8,10,4,8,6,5,8,14,1,2,0,0,3,0,true,false,false
+2004-2005_PORTSMOUTH_NORWICH,2004-2005,21,2005-01-01 00:00:00.000,Portsmouth,Norwich,0,1,Norwich,1,1,DRAW,P Dowd,14,6,6,5,7,5,13,6,3,0,0,1,1,1,false,false,true
+2004-2005_TOTTENHAM_EVERTON,2004-2005,21,2005-01-01 00:00:00.000,Tottenham,Everton,2,1,Tottenham,5,2,Tottenham,S Dunn,14,6,12,3,6,4,8,13,0,0,0,0,3,0,true,false,false
+2004-2005_BLACKBURN_CHARLTON,2004-2005,22,2005-01-03 00:00:00.000,Blackburn,Charlton,1,0,Blackburn,1,0,Blackburn,A Wiley,16,9,11,6,6,8,11,14,2,3,0,0,3,0,true,false,false
+2004-2005_CRYSTAL PALACE_ASTON VILLA,2004-2005,22,2005-01-03 00:00:00.000,Crystal Palace,Aston Villa,1,0,Crystal Palace,2,0,Crystal Palace,A D'Urso,14,12,9,6,7,7,8,14,2,3,0,0,3,0,true,false,false
+2004-2005_NORWICH_LIVERPOOL,2004-2005,22,2005-01-03 00:00:00.000,Norwich,Liverpool,0,0,DRAW,1,2,Liverpool,H Webb,7,11,4,6,5,2,16,19,2,3,0,0,0,3,false,true,false
+2004-2005_WEST BROM_NEWCASTLE,2004-2005,22,2005-01-03 00:00:00.000,West Brom,Newcastle,0,0,DRAW,0,0,DRAW,N Barry,8,12,5,7,1,6,9,7,2,0,0,0,1,1,false,false,true
+2004-2005_ARSENAL_MAN CITY,2004-2005,22,2005-01-04 00:00:00.000,Arsenal,Man City,0,1,Man City,1,1,DRAW,R Styles,13,5,9,4,12,5,10,13,3,3,0,0,1,1,false,false,true
+2004-2005_BIRMINGHAM_BOLTON,2004-2005,22,2005-01-04 00:00:00.000,Birmingham,Bolton,0,1,Bolton,1,2,Bolton,U Rennie,14,11,8,6,6,5,12,12,2,2,0,0,0,3,false,true,false
+2004-2005_CHELSEA_MIDDLESBROUGH,2004-2005,22,2005-01-04 00:00:00.000,Chelsea,Middlesbrough,2,0,Chelsea,2,0,Chelsea,S Bennett,14,2,10,1,4,3,15,9,2,1,0,0,3,0,true,false,false
+2004-2005_EVERTON_PORTSMOUTH,2004-2005,22,2005-01-04 00:00:00.000,Everton,Portsmouth,1,1,DRAW,2,1,Everton,P Walton,17,9,7,6,8,1,5,9,0,0,0,0,3,0,true,false,false
+2004-2005_MAN UNITED_TOTTENHAM,2004-2005,22,2005-01-04 00:00:00.000,Man United,Tottenham,0,0,DRAW,0,0,DRAW,M Clattenburg,23,7,16,5,8,2,11,13,1,2,0,0,1,1,false,false,true
+2004-2005_SOUTHAMPTON_FULHAM,2004-2005,22,2005-01-05 00:00:00.000,Southampton,Fulham,2,2,DRAW,3,3,DRAW,G Poll,8,12,5,7,2,10,16,16,2,2,0,0,1,1,false,false,true
+2004-2005_ASTON VILLA_NORWICH,2004-2005,23,2005-01-15 00:00:00.000,Aston Villa,Norwich,2,0,Aston Villa,3,0,Aston Villa,M Riley,22,7,10,1,7,5,15,12,0,0,0,0,3,0,true,false,false
+2004-2005_BOLTON_ARSENAL,2004-2005,23,2005-01-15 00:00:00.000,Bolton,Arsenal,1,0,Bolton,1,0,Bolton,M Clattenburg,9,11,3,7,8,7,8,8,2,1,0,0,3,0,true,false,false
+2004-2005_CHARLTON_BIRMINGHAM,2004-2005,23,2005-01-15 00:00:00.000,Charlton,Birmingham,1,0,Charlton,3,1,Charlton,C Foy,10,10,6,6,4,4,11,10,0,2,0,0,3,0,true,false,false
+2004-2005_LIVERPOOL_MAN UNITED,2004-2005,23,2005-01-15 00:00:00.000,Liverpool,Man United,0,1,Man United,0,1,Man United,S Bennett,13,5,5,2,9,4,12,25,2,4,0,1,0,3,false,true,false
+2004-2005_MAN CITY_CRYSTAL PALACE,2004-2005,23,2005-01-15 00:00:00.000,Man City,Crystal Palace,2,1,Man City,3,1,Man City,A Marriner,16,7,9,2,7,7,10,11,2,1,0,0,3,0,true,false,false
+2004-2005_NEWCASTLE_SOUTHAMPTON,2004-2005,23,2005-01-15 00:00:00.000,Newcastle,Southampton,2,1,Newcastle,2,1,Newcastle,U Rennie,22,9,17,6,14,4,12,20,0,2,0,0,3,0,true,false,false
+2004-2005_PORTSMOUTH_BLACKBURN,2004-2005,23,2005-01-15 00:00:00.000,Portsmouth,Blackburn,0,0,DRAW,0,1,Blackburn,A D'Urso,11,14,1,6,5,6,13,23,2,6,2,0,0,3,false,true,false
+2004-2005_TOTTENHAM_CHELSEA,2004-2005,23,2005-01-15 00:00:00.000,Tottenham,Chelsea,0,1,Chelsea,0,2,Chelsea,G Poll,12,12,4,5,4,7,14,12,2,4,0,0,0,3,false,true,false
+2004-2005_FULHAM_WEST BROM,2004-2005,23,2005-01-16 00:00:00.000,Fulham,West Brom,0,0,DRAW,1,0,Fulham,P Walton,8,7,4,6,7,5,12,12,3,1,0,0,3,0,true,false,false
+2004-2005_MIDDLESBROUGH_EVERTON,2004-2005,23,2005-01-16 00:00:00.000,Middlesbrough,Everton,1,0,Middlesbrough,1,1,DRAW,D Gallagher,18,13,12,5,9,6,12,10,1,2,0,0,1,1,false,false,true
+2004-2005_BIRMINGHAM_FULHAM,2004-2005,24,2005-01-22 00:00:00.000,Birmingham,Fulham,0,0,DRAW,1,2,Fulham,P Dowd,8,6,5,3,5,3,16,11,1,3,0,0,0,3,false,true,false
+2004-2005_CHELSEA_PORTSMOUTH,2004-2005,24,2005-01-22 00:00:00.000,Chelsea,Portsmouth,3,0,Chelsea,3,0,Chelsea,M Riley,14,9,9,5,2,3,2,9,0,0,0,0,3,0,true,false,false
+2004-2005_CRYSTAL PALACE_TOTTENHAM,2004-2005,24,2005-01-22 00:00:00.000,Crystal Palace,Tottenham,0,0,DRAW,3,0,Crystal Palace,C Foy,8,12,7,6,5,4,9,14,1,2,0,0,3,0,true,false,false
+2004-2005_EVERTON_CHARLTON,2004-2005,24,2005-01-22 00:00:00.000,Everton,Charlton,0,1,Charlton,0,1,Charlton,H Webb,12,4,7,3,9,5,13,10,1,2,0,0,0,3,false,true,false
+2004-2005_MAN UNITED_ASTON VILLA,2004-2005,24,2005-01-22 00:00:00.000,Man United,Aston Villa,1,0,Man United,3,1,Man United,M Halsey,18,10,11,6,4,2,11,21,2,5,0,0,3,0,true,false,false
+2004-2005_NORWICH_MIDDLESBROUGH,2004-2005,24,2005-01-22 00:00:00.000,Norwich,Middlesbrough,1,1,DRAW,4,4,DRAW,M Messias,17,22,9,15,5,8,11,16,0,3,0,0,1,1,false,false,true
+2004-2005_SOUTHAMPTON_LIVERPOOL,2004-2005,24,2005-01-22 00:00:00.000,Southampton,Liverpool,2,0,Southampton,2,0,Southampton,A Wiley,11,11,7,2,6,3,10,12,1,2,0,0,3,0,true,false,false
+2004-2005_WEST BROM_MAN CITY,2004-2005,24,2005-01-22 00:00:00.000,West Brom,Man City,1,0,West Brom,2,0,West Brom,G Poll,13,11,6,5,3,11,9,12,2,0,0,0,3,0,true,false,false
+2004-2005_ARSENAL_NEWCASTLE,2004-2005,24,2005-01-23 00:00:00.000,Arsenal,Newcastle,1,0,Arsenal,1,0,Arsenal,S Dunn,13,4,8,1,11,1,17,19,2,3,0,0,3,0,true,false,false
+2004-2005_BLACKBURN_BOLTON,2004-2005,24,2005-01-24 00:00:00.000,Blackburn,Bolton,0,0,DRAW,0,1,Bolton,S Bennett,9,6,4,3,7,7,16,19,1,4,0,0,0,3,false,true,false
+2004-2005_ARSENAL_MAN UNITED,2004-2005,25,2005-02-01 00:00:00.000,Arsenal,Man United,2,1,Arsenal,2,4,Man United,G Poll,11,10,10,9,6,7,20,16,2,4,0,1,0,3,false,true,false
+2004-2005_BOLTON_TOTTENHAM,2004-2005,25,2005-02-01 00:00:00.000,Bolton,Tottenham,0,0,DRAW,3,1,Bolton,M Dean,15,11,9,5,4,6,9,17,0,2,0,1,3,0,true,false,false
+2004-2005_CHARLTON_LIVERPOOL,2004-2005,25,2005-02-01 00:00:00.000,Charlton,Liverpool,1,0,Charlton,1,2,Liverpool,N Barry,4,19,3,7,3,7,11,15,0,0,0,0,0,3,false,true,false
+2004-2005_PORTSMOUTH_MIDDLESBROUGH,2004-2005,25,2005-02-01 00:00:00.000,Portsmouth,Middlesbrough,1,1,DRAW,2,1,Portsmouth,P Crossley,14,9,5,2,9,5,9,8,1,2,0,0,3,0,true,false,false
+2004-2005_WEST BROM_CRYSTAL PALACE,2004-2005,25,2005-02-01 00:00:00.000,West Brom,Crystal Palace,0,0,DRAW,2,2,DRAW,D Gallagher,12,4,7,4,8,4,17,11,1,0,0,1,1,1,false,false,true
+2004-2005_BIRMINGHAM_SOUTHAMPTON,2004-2005,25,2005-02-02 00:00:00.000,Birmingham,Southampton,2,0,Birmingham,2,1,Birmingham,P Walton,12,6,4,3,8,1,11,18,0,2,0,0,3,0,true,false,false
+2004-2005_BLACKBURN_CHELSEA,2004-2005,25,2005-02-02 00:00:00.000,Blackburn,Chelsea,0,1,Chelsea,0,1,Chelsea,U Rennie,11,6,2,3,4,4,24,15,2,2,0,0,0,3,false,true,false
+2004-2005_EVERTON_NORWICH,2004-2005,25,2005-02-02 00:00:00.000,Everton,Norwich,0,0,DRAW,1,0,Everton,A Wiley,18,11,4,6,3,3,12,16,1,0,0,0,3,0,true,false,false
+2004-2005_FULHAM_ASTON VILLA,2004-2005,25,2005-02-02 00:00:00.000,Fulham,Aston Villa,0,0,DRAW,1,1,DRAW,C Foy,12,12,3,2,4,8,12,17,1,3,0,0,1,1,false,false,true
+2004-2005_MAN CITY_NEWCASTLE,2004-2005,25,2005-02-02 00:00:00.000,Man City,Newcastle,0,1,Newcastle,1,1,DRAW,A D'Urso,5,3,1,1,3,1,11,18,2,3,0,0,1,1,false,false,true
+2004-2005_ASTON VILLA_ARSENAL,2004-2005,26,2005-02-05 00:00:00.000,Aston Villa,Arsenal,0,3,Arsenal,1,3,Arsenal,S Bennett,5,15,1,6,5,2,13,11,2,0,0,0,0,3,false,true,false
+2004-2005_CRYSTAL PALACE_BOLTON,2004-2005,26,2005-02-05 00:00:00.000,Crystal Palace,Bolton,0,1,Bolton,0,1,Bolton,G Poll,17,9,7,6,6,4,16,10,0,1,0,0,0,3,false,true,false
+2004-2005_LIVERPOOL_FULHAM,2004-2005,26,2005-02-05 00:00:00.000,Liverpool,Fulham,1,1,DRAW,3,1,Liverpool,R Styles,10,6,7,2,4,3,12,13,1,4,0,0,3,0,true,false,false
+2004-2005_MAN UNITED_BIRMINGHAM,2004-2005,26,2005-02-05 00:00:00.000,Man United,Birmingham,0,0,DRAW,2,0,Man United,D Gallagher,17,7,11,1,5,2,10,16,1,3,0,0,3,0,true,false,false
+2004-2005_MIDDLESBROUGH_BLACKBURN,2004-2005,26,2005-02-05 00:00:00.000,Middlesbrough,Blackburn,1,0,Middlesbrough,1,0,Middlesbrough,M Riley,13,6,7,3,8,10,14,10,1,2,1,0,3,0,true,false,false
+2004-2005_NEWCASTLE_CHARLTON,2004-2005,26,2005-02-05 00:00:00.000,Newcastle,Charlton,0,0,DRAW,1,1,DRAW,M Halsey,21,8,10,2,7,2,10,12,1,1,0,0,1,1,false,false,true
+2004-2005_NORWICH_WEST BROM,2004-2005,26,2005-02-05 00:00:00.000,Norwich,West Brom,1,1,DRAW,3,2,Norwich,C Foy,13,15,7,8,3,3,18,13,0,3,0,0,3,0,true,false,false
+2004-2005_TOTTENHAM_PORTSMOUTH,2004-2005,26,2005-02-05 00:00:00.000,Tottenham,Portsmouth,1,1,DRAW,3,1,Tottenham,S Dunn,18,6,10,3,9,2,10,8,0,0,0,0,3,0,true,false,false
+2004-2005_CHELSEA_MAN CITY,2004-2005,26,2005-02-06 00:00:00.000,Chelsea,Man City,0,0,DRAW,0,0,DRAW,H Webb,11,5,8,2,7,1,9,11,2,1,0,0,1,1,false,false,true
+2004-2005_SOUTHAMPTON_EVERTON,2004-2005,26,2005-02-06 00:00:00.000,Southampton,Everton,1,1,DRAW,2,2,DRAW,A D'Urso,21,8,9,4,8,3,15,11,0,2,0,0,1,1,false,false,true
+2004-2005_BIRMINGHAM_LIVERPOOL,2004-2005,27,2005-02-12 00:00:00.000,Birmingham,Liverpool,2,0,Birmingham,2,0,Birmingham,H Webb,5,6,3,2,10,4,16,10,2,0,0,0,3,0,true,false,false
+2004-2005_BLACKBURN_NORWICH,2004-2005,27,2005-02-12 00:00:00.000,Blackburn,Norwich,2,0,Blackburn,3,0,Blackburn,S Dunn,18,9,13,6,12,3,15,14,2,1,0,0,3,0,true,false,false
+2004-2005_BOLTON_MIDDLESBROUGH,2004-2005,27,2005-02-12 00:00:00.000,Bolton,Middlesbrough,0,0,DRAW,0,0,DRAW,A Wiley,13,5,8,2,3,2,11,15,0,1,0,0,1,1,false,false,true
+2004-2005_EVERTON_CHELSEA,2004-2005,27,2005-02-12 00:00:00.000,Everton,Chelsea,0,0,DRAW,0,1,Chelsea,M Riley,4,25,2,11,3,9,14,9,1,2,1,0,0,3,false,true,false
+2004-2005_PORTSMOUTH_ASTON VILLA,2004-2005,27,2005-02-12 00:00:00.000,Portsmouth,Aston Villa,1,1,DRAW,1,2,Aston Villa,D Gallagher,9,6,3,4,6,3,14,22,2,1,0,0,0,3,false,true,false
+2004-2005_MAN CITY_MAN UNITED,2004-2005,27,2005-02-13 00:00:00.000,Man City,Man United,0,0,DRAW,0,2,Man United,S Bennett,9,10,3,3,4,6,9,14,2,3,0,0,0,3,false,true,false
+2004-2005_ARSENAL_CRYSTAL PALACE,2004-2005,27,2005-02-14 00:00:00.000,Arsenal,Crystal Palace,3,0,Arsenal,5,1,Arsenal,R Styles,17,6,12,3,5,1,8,17,1,2,0,0,3,0,true,false,false
+2004-2005_WEST BROM_SOUTHAMPTON,2004-2005,27,2005-02-22 00:00:00.000,West Brom,Southampton,0,0,DRAW,0,0,DRAW,M Riley,9,11,4,7,7,3,15,15,2,3,0,0,1,1,false,false,true
+2004-2005_ASTON VILLA_EVERTON,2004-2005,28,2005-02-26 00:00:00.000,Aston Villa,Everton,0,1,Everton,1,3,Everton,G Poll,9,15,6,9,3,7,22,17,3,0,0,0,0,3,false,true,false
+2004-2005_CRYSTAL PALACE_BIRMINGHAM,2004-2005,28,2005-02-26 00:00:00.000,Crystal Palace,Birmingham,1,0,Crystal Palace,2,0,Crystal Palace,P Dowd,8,9,2,5,4,7,23,15,3,3,0,0,3,0,true,false,false
+2004-2005_MAN UNITED_PORTSMOUTH,2004-2005,28,2005-02-26 00:00:00.000,Man United,Portsmouth,1,0,Man United,2,1,Man United,M Halsey,13,8,6,4,4,3,15,15,1,2,0,0,3,0,true,false,false
+2004-2005_SOUTHAMPTON_ARSENAL,2004-2005,28,2005-02-26 00:00:00.000,Southampton,Arsenal,0,1,Arsenal,1,1,DRAW,A Wiley,10,17,3,12,3,5,9,13,1,1,1,1,1,1,false,false,true
+2004-2005_TOTTENHAM_FULHAM,2004-2005,28,2005-02-26 00:00:00.000,Tottenham,Fulham,0,0,DRAW,2,0,Tottenham,N Barry,18,8,8,5,13,2,6,13,0,1,0,0,3,0,true,false,false
+2004-2005_MIDDLESBROUGH_CHARLTON,2004-2005,28,2005-02-27 00:00:00.000,Middlesbrough,Charlton,0,1,Charlton,2,2,DRAW,M Riley,21,5,18,2,10,1,10,15,0,3,0,0,1,1,false,false,true
+2004-2005_NEWCASTLE_BOLTON,2004-2005,28,2005-02-27 00:00:00.000,Newcastle,Bolton,1,1,DRAW,2,1,Newcastle,S Dunn,14,4,9,2,6,3,12,19,0,2,0,0,3,0,true,false,false
+2004-2005_NORWICH_MAN CITY,2004-2005,28,2005-02-28 00:00:00.000,Norwich,Man City,2,2,DRAW,2,3,Man City,R Styles,5,17,4,10,3,12,12,7,2,2,1,0,0,3,false,true,false
+2004-2005_ARSENAL_PORTSMOUTH,2004-2005,29,2005-03-05 00:00:00.000,Arsenal,Portsmouth,1,0,Arsenal,3,0,Arsenal,C Foy,11,5,6,2,7,3,12,15,0,2,0,0,3,0,true,false,false
+2004-2005_ASTON VILLA_MIDDLESBROUGH,2004-2005,29,2005-03-05 00:00:00.000,Aston Villa,Middlesbrough,0,0,DRAW,2,0,Aston Villa,R Styles,8,5,4,1,5,4,8,6,1,2,0,0,3,0,true,false,false
+2004-2005_CRYSTAL PALACE_MAN UNITED,2004-2005,29,2005-03-05 00:00:00.000,Crystal Palace,Man United,0,0,DRAW,0,0,DRAW,M Clattenburg,2,16,1,9,2,7,12,9,5,4,1,0,1,1,false,false,true
+2004-2005_FULHAM_CHARLTON,2004-2005,29,2005-03-05 00:00:00.000,Fulham,Charlton,0,0,DRAW,0,0,DRAW,S Bennett,10,9,5,6,5,5,9,12,3,2,0,0,1,1,false,false,true
+2004-2005_NEWCASTLE_LIVERPOOL,2004-2005,29,2005-03-05 00:00:00.000,Newcastle,Liverpool,0,0,DRAW,1,0,Newcastle,H Webb,13,6,4,3,5,4,11,16,2,2,0,0,3,0,true,false,false
+2004-2005_NORWICH_CHELSEA,2004-2005,29,2005-03-05 00:00:00.000,Norwich,Chelsea,0,1,Chelsea,1,3,Chelsea,M Halsey,8,23,5,13,7,7,14,15,1,2,0,0,0,3,false,true,false
+2004-2005_SOUTHAMPTON_TOTTENHAM,2004-2005,29,2005-03-05 00:00:00.000,Southampton,Tottenham,0,0,DRAW,1,0,Southampton,P Walton,9,13,4,8,4,10,7,11,1,2,0,0,3,0,true,false,false
+2004-2005_EVERTON_BLACKBURN,2004-2005,29,2005-03-06 00:00:00.000,Everton,Blackburn,0,0,DRAW,0,1,Blackburn,P Dowd,12,11,4,5,6,3,15,20,3,2,0,0,0,3,false,true,false
+2004-2005_WEST BROM_BIRMINGHAM,2004-2005,29,2005-03-06 00:00:00.000,West Brom,Birmingham,0,0,DRAW,2,0,West Brom,S Dunn,12,7,7,0,13,3,16,18,1,1,0,0,3,0,true,false,false
+2004-2005_MAN CITY_BOLTON,2004-2005,29,2005-03-07 00:00:00.000,Man City,Bolton,0,1,Bolton,0,1,Bolton,A Wiley,8,11,3,3,5,5,10,21,1,2,0,0,0,3,false,true,false
+2004-2005_CHELSEA_WEST BROM,2004-2005,30,2005-03-15 00:00:00.000,Chelsea,West Brom,1,0,Chelsea,1,0,Chelsea,N Barry,23,7,11,4,8,3,13,9,0,1,0,0,3,0,true,false,false
+2004-2005_CHARLTON_TOTTENHAM,2004-2005,30,2005-03-16 00:00:00.000,Charlton,Tottenham,1,0,Charlton,2,0,Charlton,C Foy,5,7,2,4,5,2,15,16,1,4,0,0,3,0,true,false,false
+2004-2005_LIVERPOOL_BLACKBURN,2004-2005,30,2005-03-16 00:00:00.000,Liverpool,Blackburn,0,0,DRAW,0,0,DRAW,B Knight,7,5,2,2,11,3,12,13,1,1,0,0,1,1,false,false,true
+2004-2005_BLACKBURN_ARSENAL,2004-2005,31,2005-03-19 00:00:00.000,Blackburn,Arsenal,0,1,Arsenal,0,1,Arsenal,G Poll,9,10,2,8,4,6,21,8,3,1,0,0,0,3,false,true,false
+2004-2005_BOLTON_NORWICH,2004-2005,31,2005-03-19 00:00:00.000,Bolton,Norwich,1,0,Bolton,1,0,Bolton,P Walton,16,6,10,2,7,6,20,16,3,1,0,0,3,0,true,false,false
+2004-2005_CHARLTON_WEST BROM,2004-2005,31,2005-03-19 00:00:00.000,Charlton,West Brom,1,1,DRAW,1,4,West Brom,M Halsey,8,14,5,9,3,9,11,8,0,0,1,0,0,3,false,true,false
+2004-2005_CHELSEA_CRYSTAL PALACE,2004-2005,31,2005-03-19 00:00:00.000,Chelsea,Crystal Palace,1,1,DRAW,4,1,Chelsea,P Dowd,20,6,13,3,10,4,13,16,1,0,0,0,3,0,true,false,false
+2004-2005_MAN UNITED_FULHAM,2004-2005,31,2005-03-19 00:00:00.000,Man United,Fulham,1,0,Man United,1,0,Man United,A D'Urso,19,10,12,6,18,3,7,11,0,1,0,0,3,0,true,false,false
+2004-2005_PORTSMOUTH_NEWCASTLE,2004-2005,31,2005-03-19 00:00:00.000,Portsmouth,Newcastle,1,1,DRAW,1,1,DRAW,M Messias,13,11,6,6,4,3,15,19,5,4,0,0,1,1,false,false,true
+2004-2005_TOTTENHAM_MAN CITY,2004-2005,31,2005-03-19 00:00:00.000,Tottenham,Man City,1,1,DRAW,2,1,Tottenham,B Knight,12,11,9,7,6,4,13,13,2,3,0,0,3,0,true,false,false
+2004-2005_BIRMINGHAM_ASTON VILLA,2004-2005,31,2005-03-20 00:00:00.000,Birmingham,Aston Villa,0,0,DRAW,2,0,Birmingham,M Riley,10,5,4,4,2,3,12,20,3,3,0,0,3,0,true,false,false
+2004-2005_LIVERPOOL_EVERTON,2004-2005,31,2005-03-20 00:00:00.000,Liverpool,Everton,2,0,Liverpool,2,1,Liverpool,R Styles,15,4,8,2,5,1,13,15,1,4,1,0,3,0,true,false,false
+2004-2005_MIDDLESBROUGH_SOUTHAMPTON,2004-2005,31,2005-03-20 00:00:00.000,Middlesbrough,Southampton,1,1,DRAW,1,3,Southampton,U Rennie,14,12,8,7,3,6,20,17,0,0,0,0,0,3,false,true,false
+2004-2005_ARSENAL_NORWICH,2004-2005,32,2005-04-02 00:00:00.000,Arsenal,Norwich,2,1,Arsenal,4,1,Arsenal,A Wiley,21,3,15,1,10,3,8,11,1,0,0,0,3,0,true,false,false
+2004-2005_BIRMINGHAM_TOTTENHAM,2004-2005,32,2005-04-02 00:00:00.000,Birmingham,Tottenham,0,0,DRAW,1,1,DRAW,H Webb,14,9,7,5,3,3,6,10,0,1,0,0,1,1,false,false,true
+2004-2005_CHARLTON_MAN CITY,2004-2005,32,2005-04-02 00:00:00.000,Charlton,Man City,1,2,Man City,2,2,DRAW,R Styles,9,16,3,8,6,7,6,8,1,0,0,0,1,1,false,false,true
+2004-2005_CRYSTAL PALACE_MIDDLESBROUGH,2004-2005,32,2005-04-02 00:00:00.000,Crystal Palace,Middlesbrough,0,1,Middlesbrough,0,1,Middlesbrough,S Dunn,23,7,13,5,8,3,6,19,0,4,0,0,0,3,false,true,false
+2004-2005_LIVERPOOL_BOLTON,2004-2005,32,2005-04-02 00:00:00.000,Liverpool,Bolton,0,0,DRAW,1,0,Liverpool,S Bennett,10,13,7,5,4,12,6,13,1,3,0,0,3,0,true,false,false
+2004-2005_MAN UNITED_BLACKBURN,2004-2005,32,2005-04-02 00:00:00.000,Man United,Blackburn,0,0,DRAW,0,0,DRAW,M Riley,23,9,9,3,9,3,21,18,3,2,0,0,1,1,false,false,true
+2004-2005_NEWCASTLE_ASTON VILLA,2004-2005,32,2005-04-02 00:00:00.000,Newcastle,Aston Villa,0,1,Aston Villa,0,3,Aston Villa,B Knight,20,8,12,5,8,6,14,24,1,2,3,0,0,3,false,true,false
+2004-2005_SOUTHAMPTON_CHELSEA,2004-2005,32,2005-04-02 00:00:00.000,Southampton,Chelsea,0,2,Chelsea,1,3,Chelsea,M Halsey,4,12,3,8,4,3,11,10,0,2,0,0,0,3,false,true,false
+2004-2005_FULHAM_PORTSMOUTH,2004-2005,32,2005-04-03 00:00:00.000,Fulham,Portsmouth,0,1,Portsmouth,3,1,Fulham,M Clattenburg,12,8,7,4,5,5,14,10,3,3,0,0,3,0,true,false,false
+2004-2005_WEST BROM_EVERTON,2004-2005,32,2005-04-03 00:00:00.000,West Brom,Everton,0,0,DRAW,1,0,West Brom,G Poll,8,8,4,2,7,7,15,20,1,2,0,0,3,0,true,false,false
+2004-2005_BLACKBURN_SOUTHAMPTON,2004-2005,33,2005-04-09 00:00:00.000,Blackburn,Southampton,1,0,Blackburn,3,0,Blackburn,N Barry,15,9,8,3,4,2,19,14,2,1,0,0,3,0,true,false,false
+2004-2005_BOLTON_FULHAM,2004-2005,33,2005-04-09 00:00:00.000,Bolton,Fulham,2,0,Bolton,3,1,Bolton,D Gallagher,15,7,10,4,4,6,6,14,0,2,0,1,3,0,true,false,false
+2004-2005_CHELSEA_BIRMINGHAM,2004-2005,33,2005-04-09 00:00:00.000,Chelsea,Birmingham,0,0,DRAW,1,1,DRAW,C Foy,19,2,12,1,8,5,17,12,2,2,0,0,1,1,false,false,true
+2004-2005_MAN CITY_LIVERPOOL,2004-2005,33,2005-04-09 00:00:00.000,Man City,Liverpool,0,0,DRAW,1,0,Man City,M Riley,11,6,8,1,5,2,8,11,1,1,0,0,3,0,true,false,false
+2004-2005_MIDDLESBROUGH_ARSENAL,2004-2005,33,2005-04-09 00:00:00.000,Middlesbrough,Arsenal,0,0,DRAW,0,1,Arsenal,P Dowd,9,7,6,1,5,3,11,9,1,1,0,0,0,3,false,true,false
+2004-2005_NORWICH_MAN UNITED,2004-2005,33,2005-04-09 00:00:00.000,Norwich,Man United,0,0,DRAW,2,0,Norwich,H Webb,7,16,5,8,3,4,19,18,2,2,0,0,3,0,true,false,false
+2004-2005_PORTSMOUTH_CHARLTON,2004-2005,33,2005-04-09 00:00:00.000,Portsmouth,Charlton,2,2,DRAW,4,2,Portsmouth,G Poll,13,8,9,4,5,4,11,14,1,3,0,0,3,0,true,false,false
+2004-2005_ASTON VILLA_WEST BROM,2004-2005,33,2005-04-10 00:00:00.000,Aston Villa,West Brom,1,0,Aston Villa,1,1,DRAW,R Styles,14,7,7,5,5,5,6,10,1,2,1,1,1,1,false,false,true
+2004-2005_EVERTON_CRYSTAL PALACE,2004-2005,33,2005-04-10 00:00:00.000,Everton,Crystal Palace,1,0,Everton,4,0,Everton,U Rennie,13,11,8,3,4,9,10,14,1,1,0,0,3,0,true,false,false
+2004-2005_TOTTENHAM_NEWCASTLE,2004-2005,33,2005-04-10 00:00:00.000,Tottenham,Newcastle,1,0,Tottenham,1,0,Tottenham,S Bennett,19,6,6,3,4,7,9,15,2,2,0,0,3,0,true,false,false
+2004-2005_BIRMINGHAM_PORTSMOUTH,2004-2005,34,2005-04-16 00:00:00.000,Birmingham,Portsmouth,0,0,DRAW,0,0,DRAW,P Walton,9,5,4,4,7,5,16,12,1,2,0,0,1,1,false,false,true
+2004-2005_CHARLTON_BOLTON,2004-2005,34,2005-04-16 00:00:00.000,Charlton,Bolton,1,1,DRAW,1,2,Bolton,A Wiley,18,11,10,5,8,2,10,14,0,1,0,0,0,3,false,true,false
+2004-2005_CRYSTAL PALACE_NORWICH,2004-2005,34,2005-04-16 00:00:00.000,Crystal Palace,Norwich,1,1,DRAW,3,3,DRAW,R Styles,12,12,10,8,7,3,17,21,2,2,0,0,1,1,false,false,true
+2004-2005_FULHAM_MAN CITY,2004-2005,34,2005-04-16 00:00:00.000,Fulham,Man City,0,1,Man City,1,1,DRAW,N Barry,8,7,3,3,6,8,9,19,0,1,0,0,1,1,false,false,true
+2004-2005_LIVERPOOL_TOTTENHAM,2004-2005,34,2005-04-16 00:00:00.000,Liverpool,Tottenham,1,1,DRAW,2,2,DRAW,M Halsey,18,9,7,6,12,3,5,7,0,0,0,0,1,1,false,false,true
+2004-2005_SOUTHAMPTON_ASTON VILLA,2004-2005,34,2005-04-16 00:00:00.000,Southampton,Aston Villa,2,0,Southampton,2,3,Aston Villa,A D'Urso,16,11,8,7,5,8,10,17,1,2,0,0,0,3,false,true,false
+2004-2005_BOLTON_SOUTHAMPTON,2004-2005,35,2005-04-19 00:00:00.000,Bolton,Southampton,1,0,Bolton,1,1,DRAW,M Clattenburg,22,5,16,4,5,2,9,9,2,0,0,0,1,1,false,false,true
+2004-2005_MIDDLESBROUGH_FULHAM,2004-2005,35,2005-04-19 00:00:00.000,Middlesbrough,Fulham,0,0,DRAW,1,1,DRAW,R Styles,8,7,4,2,2,6,11,12,1,0,0,0,1,1,false,false,true
+2004-2005_ASTON VILLA_CHARLTON,2004-2005,35,2005-04-20 00:00:00.000,Aston Villa,Charlton,0,0,DRAW,0,0,DRAW,B Knight,13,12,5,3,6,5,14,9,0,1,0,0,1,1,false,false,true
+2004-2005_BLACKBURN_CRYSTAL PALACE,2004-2005,35,2005-04-20 00:00:00.000,Blackburn,Crystal Palace,1,0,Blackburn,1,0,Blackburn,P Walton,18,4,7,3,11,6,11,19,3,2,0,0,3,0,true,false,false
+2004-2005_CHELSEA_ARSENAL,2004-2005,35,2005-04-20 00:00:00.000,Chelsea,Arsenal,0,0,DRAW,0,0,DRAW,S Bennett,9,6,3,4,2,2,10,16,1,3,0,0,1,1,false,false,true
+2004-2005_EVERTON_MAN UNITED,2004-2005,35,2005-04-20 00:00:00.000,Everton,Man United,0,0,DRAW,1,0,Everton,P Dowd,7,16,3,11,4,5,18,17,3,2,0,2,3,0,true,false,false
+2004-2005_MAN CITY_BIRMINGHAM,2004-2005,35,2005-04-20 00:00:00.000,Man City,Birmingham,0,0,DRAW,3,0,Man City,M Atkinson,8,5,4,1,8,3,11,9,0,1,0,0,3,0,true,false,false
+2004-2005_NORWICH_NEWCASTLE,2004-2005,35,2005-04-20 00:00:00.000,Norwich,Newcastle,0,0,DRAW,2,1,Norwich,A Marriner,15,24,8,10,6,6,12,11,0,0,0,0,3,0,true,false,false
+2004-2005_PORTSMOUTH_LIVERPOOL,2004-2005,35,2005-04-20 00:00:00.000,Portsmouth,Liverpool,1,2,Liverpool,1,2,Liverpool,H Webb,8,19,6,12,5,4,10,8,1,0,0,0,0,3,false,true,false
+2004-2005_TOTTENHAM_WEST BROM,2004-2005,35,2005-04-20 00:00:00.000,Tottenham,West Brom,0,1,West Brom,1,1,DRAW,C Foy,15,10,5,4,7,3,12,12,2,0,0,0,1,1,false,false,true
+2004-2005_ASTON VILLA_BOLTON,2004-2005,36,2005-04-23 00:00:00.000,Aston Villa,Bolton,1,0,Aston Villa,1,1,DRAW,U Rennie,13,12,10,6,7,5,17,13,0,2,0,0,1,1,false,false,true
+2004-2005_BLACKBURN_MAN CITY,2004-2005,36,2005-04-23 00:00:00.000,Blackburn,Man City,0,0,DRAW,0,0,DRAW,C Foy,11,7,5,1,6,2,20,17,0,0,0,0,1,1,false,false,true
+2004-2005_CHELSEA_FULHAM,2004-2005,36,2005-04-23 00:00:00.000,Chelsea,Fulham,1,1,DRAW,3,1,Chelsea,A Wiley,12,10,7,4,4,6,7,11,1,1,0,0,3,0,true,false,false
+2004-2005_CRYSTAL PALACE_LIVERPOOL,2004-2005,36,2005-04-23 00:00:00.000,Crystal Palace,Liverpool,1,0,Crystal Palace,1,0,Crystal Palace,D Gallagher,6,9,3,7,4,1,19,14,2,5,0,0,3,0,true,false,false
+2004-2005_EVERTON_BIRMINGHAM,2004-2005,36,2005-04-23 00:00:00.000,Everton,Birmingham,0,1,Birmingham,1,1,DRAW,A D'Urso,11,9,6,4,9,5,18,18,2,3,0,0,1,1,false,false,true
+2004-2005_MIDDLESBROUGH_WEST BROM,2004-2005,36,2005-04-23 00:00:00.000,Middlesbrough,West Brom,3,0,Middlesbrough,4,0,Middlesbrough,H Webb,12,15,8,9,1,4,12,12,1,1,0,0,3,0,true,false,false
+2004-2005_NORWICH_CHARLTON,2004-2005,36,2005-04-23 00:00:00.000,Norwich,Charlton,0,0,DRAW,1,0,Norwich,M Atkinson,13,11,6,6,7,8,8,9,1,1,0,0,3,0,true,false,false
+2004-2005_MAN UNITED_NEWCASTLE,2004-2005,36,2005-04-24 00:00:00.000,Man United,Newcastle,0,1,Newcastle,2,1,Man United,N Barry,18,11,10,5,9,4,8,20,1,0,0,0,3,0,true,false,false
+2004-2005_PORTSMOUTH_SOUTHAMPTON,2004-2005,36,2005-04-24 00:00:00.000,Portsmouth,Southampton,4,1,Portsmouth,4,1,Portsmouth,S Dunn,18,11,8,8,4,7,15,11,2,1,0,0,3,0,true,false,false
+2004-2005_ARSENAL_TOTTENHAM,2004-2005,36,2005-04-25 00:00:00.000,Arsenal,Tottenham,1,0,Arsenal,1,0,Arsenal,M Riley,12,7,3,1,4,7,17,15,0,4,0,0,3,0,true,false,false
+2004-2005_WEST BROM_BLACKBURN,2004-2005,36,2005-04-26 00:00:00.000,West Brom,Blackburn,1,0,West Brom,1,1,DRAW,S Bennett,9,14,3,7,6,4,13,15,3,4,0,0,1,1,false,false,true
+2004-2005_NEWCASTLE_MIDDLESBROUGH,2004-2005,36,2005-04-27 00:00:00.000,Newcastle,Middlesbrough,0,0,DRAW,0,0,DRAW,M Halsey,11,5,5,3,7,1,8,9,1,2,0,0,1,1,false,false,true
+2004-2005_BIRMINGHAM_BLACKBURN,2004-2005,37,2005-04-30 00:00:00.000,Birmingham,Blackburn,0,1,Blackburn,2,1,Birmingham,B Knight,10,5,6,1,6,1,15,16,2,1,0,0,3,0,true,false,false
+2004-2005_BOLTON_CHELSEA,2004-2005,37,2005-04-30 00:00:00.000,Bolton,Chelsea,0,0,DRAW,0,2,Chelsea,S Dunn,14,8,6,5,7,2,17,14,4,1,0,0,0,3,false,true,false
+2004-2005_FULHAM_EVERTON,2004-2005,37,2005-04-30 00:00:00.000,Fulham,Everton,2,0,Fulham,2,0,Fulham,S Bennett,11,11,6,4,3,7,18,16,1,3,1,0,3,0,true,false,false
+2004-2005_LIVERPOOL_MIDDLESBROUGH,2004-2005,37,2005-04-30 00:00:00.000,Liverpool,Middlesbrough,0,1,Middlesbrough,1,1,DRAW,P Dowd,12,6,6,3,7,4,10,20,2,3,0,0,1,1,false,false,true
+2004-2005_MAN CITY_PORTSMOUTH,2004-2005,37,2005-04-30 00:00:00.000,Man City,Portsmouth,2,0,Man City,2,0,Man City,A Marriner,13,7,7,3,7,5,14,6,0,1,0,0,3,0,true,false,false
+2004-2005_NEWCASTLE_CRYSTAL PALACE,2004-2005,37,2005-04-30 00:00:00.000,Newcastle,Crystal Palace,0,0,DRAW,0,0,DRAW,A Wiley,16,7,9,3,5,2,16,15,1,1,0,0,1,1,false,false,true
+2004-2005_SOUTHAMPTON_NORWICH,2004-2005,37,2005-04-30 00:00:00.000,Southampton,Norwich,3,3,DRAW,4,3,Southampton,G Poll,15,14,9,7,6,8,18,13,3,2,0,0,3,0,true,false,false
+2004-2005_CHARLTON_MAN UNITED,2004-2005,37,2005-05-01 00:00:00.000,Charlton,Man United,0,2,Man United,0,4,Man United,D Gallagher,6,18,4,12,1,7,6,15,0,2,1,0,0,3,false,true,false
+2004-2005_TOTTENHAM_ASTON VILLA,2004-2005,37,2005-05-01 00:00:00.000,Tottenham,Aston Villa,3,1,Tottenham,5,1,Tottenham,M Clattenburg,20,4,14,3,9,3,13,17,1,2,0,0,3,0,true,false,false
+2004-2005_WEST BROM_ARSENAL,2004-2005,37,2005-05-02 00:00:00.000,West Brom,Arsenal,0,0,DRAW,0,2,Arsenal,N Barry,7,8,3,5,9,0,12,11,0,0,0,0,0,3,false,true,false
+2004-2005_FULHAM_NEWCASTLE,2004-2005,37,2005-05-04 00:00:00.000,Fulham,Newcastle,0,1,Newcastle,1,3,Newcastle,G Poll,6,4,3,3,1,2,11,13,1,1,0,0,0,3,false,true,false
+2004-2005_ASTON VILLA_MAN CITY,2004-2005,38,2005-05-07 00:00:00.000,Aston Villa,Man City,0,2,Man City,1,2,Man City,R Beeby,15,10,8,4,6,2,8,18,1,1,0,0,0,3,false,true,false
+2004-2005_BLACKBURN_FULHAM,2004-2005,38,2005-05-07 00:00:00.000,Blackburn,Fulham,1,1,DRAW,1,3,Fulham,P Dowd,13,8,6,6,8,5,11,23,2,2,1,1,0,3,false,true,false
+2004-2005_CHELSEA_CHARLTON,2004-2005,38,2005-05-07 00:00:00.000,Chelsea,Charlton,0,0,DRAW,1,0,Chelsea,M Riley,15,6,6,3,2,5,7,13,0,0,0,0,3,0,true,false,false
+2004-2005_CRYSTAL PALACE_SOUTHAMPTON,2004-2005,38,2005-05-07 00:00:00.000,Crystal Palace,Southampton,1,1,DRAW,2,2,DRAW,H Webb,14,7,6,3,5,2,16,18,3,1,1,1,1,1,false,false,true
+2004-2005_EVERTON_NEWCASTLE,2004-2005,38,2005-05-07 00:00:00.000,Everton,Newcastle,1,0,Everton,2,0,Everton,B Knight,8,9,6,4,3,2,22,11,3,1,0,1,3,0,true,false,false
+2004-2005_MAN UNITED_WEST BROM,2004-2005,38,2005-05-07 00:00:00.000,Man United,West Brom,1,0,Man United,1,1,DRAW,M Halsey,27,2,14,0,12,0,10,13,1,0,0,0,1,1,false,false,true
+2004-2005_MIDDLESBROUGH_TOTTENHAM,2004-2005,38,2005-05-07 00:00:00.000,Middlesbrough,Tottenham,1,0,Middlesbrough,1,0,Middlesbrough,D Gallagher,16,5,8,2,4,3,14,10,1,3,0,0,3,0,true,false,false
+2004-2005_NORWICH_BIRMINGHAM,2004-2005,38,2005-05-07 00:00:00.000,Norwich,Birmingham,1,0,Norwich,1,0,Norwich,S Bennett,8,22,4,9,1,7,20,10,1,5,0,1,3,0,true,false,false
+2004-2005_PORTSMOUTH_BOLTON,2004-2005,38,2005-05-07 00:00:00.000,Portsmouth,Bolton,0,1,Bolton,1,1,DRAW,M Messias,9,12,4,4,2,9,12,23,0,2,0,0,1,1,false,false,true
+2004-2005_ARSENAL_LIVERPOOL,2004-2005,38,2005-05-08 00:00:00.000,Arsenal,Liverpool,2,0,Arsenal,3,1,Arsenal,G Poll,11,11,8,6,1,4,13,10,0,2,0,0,3,0,true,false,false
+2004-2005_MAN UNITED_CHELSEA,2004-2005,38,2005-05-10 00:00:00.000,Man United,Chelsea,1,1,DRAW,1,3,Chelsea,G Poll,15,7,9,6,7,0,11,14,2,3,0,0,0,3,false,true,false
+2004-2005_ARSENAL_EVERTON,2004-2005,38,2005-05-11 00:00:00.000,Arsenal,Everton,3,0,Arsenal,7,0,Arsenal,A Wiley,19,7,12,3,4,2,9,12,2,0,0,0,3,0,true,false,false
+2004-2005_BIRMINGHAM_ARSENAL,2004-2005,39,2005-05-15 00:00:00.000,Birmingham,Arsenal,0,0,DRAW,2,1,Birmingham,D Gallagher,9,11,4,5,3,2,10,8,1,0,0,0,3,0,true,false,false
+2004-2005_BOLTON_EVERTON,2004-2005,39,2005-05-15 00:00:00.000,Bolton,Everton,0,1,Everton,3,2,Bolton,N Barry,16,10,9,5,5,6,12,17,2,1,1,0,3,0,true,false,false
+2004-2005_CHARLTON_CRYSTAL PALACE,2004-2005,39,2005-05-15 00:00:00.000,Charlton,Crystal Palace,1,0,Charlton,2,2,DRAW,M Clattenburg,8,9,5,6,3,8,14,14,2,2,0,0,1,1,false,false,true
+2004-2005_FULHAM_NORWICH,2004-2005,39,2005-05-15 00:00:00.000,Fulham,Norwich,2,0,Fulham,6,0,Fulham,S Dunn,13,2,9,0,4,13,11,12,0,1,0,0,3,0,true,false,false
+2004-2005_LIVERPOOL_ASTON VILLA,2004-2005,39,2005-05-15 00:00:00.000,Liverpool,Aston Villa,2,0,Liverpool,2,1,Liverpool,B Knight,15,13,7,4,9,5,10,16,0,0,0,0,3,0,true,false,false
+2004-2005_MAN CITY_MIDDLESBROUGH,2004-2005,39,2005-05-15 00:00:00.000,Man City,Middlesbrough,0,1,Middlesbrough,1,1,DRAW,R Styles,10,4,5,3,10,3,12,15,2,4,0,0,1,1,false,false,true
+2004-2005_NEWCASTLE_CHELSEA,2004-2005,39,2005-05-15 00:00:00.000,Newcastle,Chelsea,1,1,DRAW,1,1,DRAW,H Webb,8,12,4,7,6,4,11,17,4,4,0,0,1,1,false,false,true
+2004-2005_SOUTHAMPTON_MAN UNITED,2004-2005,39,2005-05-15 00:00:00.000,Southampton,Man United,1,1,DRAW,1,2,Man United,S Bennett,11,16,3,8,5,3,14,13,1,2,0,0,0,3,false,true,false
+2004-2005_TOTTENHAM_BLACKBURN,2004-2005,39,2005-05-15 00:00:00.000,Tottenham,Blackburn,0,0,DRAW,0,0,DRAW,A Wiley,11,12,7,8,5,7,10,14,2,2,0,0,1,1,false,false,true
+2004-2005_WEST BROM_PORTSMOUTH,2004-2005,39,2005-05-15 00:00:00.000,West Brom,Portsmouth,0,0,DRAW,2,0,West Brom,M Riley,9,8,5,2,6,1,12,13,0,1,0,0,3,0,true,false,false

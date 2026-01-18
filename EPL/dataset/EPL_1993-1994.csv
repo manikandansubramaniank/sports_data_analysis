@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+1993-1994_ARSENAL_COVENTRY,1993-1994,1,1993-08-14 00:00:00.000,Arsenal,Coventry,,,,0,3,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_ASTON VILLA_QPR,1993-1994,1,1993-08-14 00:00:00.000,Aston Villa,QPR,,,,4,1,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_CHELSEA_BLACKBURN,1993-1994,1,1993-08-14 00:00:00.000,Chelsea,Blackburn,,,,1,2,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_LIVERPOOL_SHEFFIELD WEDS,1993-1994,1,1993-08-14 00:00:00.000,Liverpool,Sheffield Weds,,,,2,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN CITY_LEEDS,1993-1994,1,1993-08-14 00:00:00.000,Man City,Leeds,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_NEWCASTLE_TOTTENHAM,1993-1994,1,1993-08-14 00:00:00.000,Newcastle,Tottenham,,,,0,1,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_OLDHAM_IPSWICH,1993-1994,1,1993-08-14 00:00:00.000,Oldham,Ipswich,,,,0,3,Ipswich,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SHEFFIELD UNITED_SWINDON,1993-1994,1,1993-08-14 00:00:00.000,Sheffield United,Swindon,,,,3,1,Sheffield United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SOUTHAMPTON_EVERTON,1993-1994,1,1993-08-14 00:00:00.000,Southampton,Everton,,,,0,2,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_WEST HAM_WIMBLEDON,1993-1994,1,1993-08-14 00:00:00.000,West Ham,Wimbledon,,,,0,2,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_NORWICH_MAN UNITED,1993-1994,1,1993-08-15 00:00:00.000,Norwich,Man United,,,,0,2,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_TOTTENHAM_ARSENAL,1993-1994,1,1993-08-16 00:00:00.000,Tottenham,Arsenal,,,,0,1,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_EVERTON_MAN CITY,1993-1994,1,1993-08-17 00:00:00.000,Everton,Man City,,,,1,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_IPSWICH_SOUTHAMPTON,1993-1994,1,1993-08-17 00:00:00.000,Ipswich,Southampton,,,,1,0,Ipswich,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_LEEDS_WEST HAM,1993-1994,1,1993-08-17 00:00:00.000,Leeds,West Ham,,,,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_WIMBLEDON_CHELSEA,1993-1994,1,1993-08-17 00:00:00.000,Wimbledon,Chelsea,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_BLACKBURN_NORWICH,1993-1994,1,1993-08-18 00:00:00.000,Blackburn,Norwich,,,,2,3,Norwich,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_COVENTRY_NEWCASTLE,1993-1994,1,1993-08-18 00:00:00.000,Coventry,Newcastle,,,,2,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN UNITED_SHEFFIELD UNITED,1993-1994,1,1993-08-18 00:00:00.000,Man United,Sheffield United,,,,3,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_QPR_LIVERPOOL,1993-1994,1,1993-08-18 00:00:00.000,QPR,Liverpool,,,,1,3,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SHEFFIELD WEDS_ASTON VILLA,1993-1994,1,1993-08-18 00:00:00.000,Sheffield Weds,Aston Villa,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SWINDON_OLDHAM,1993-1994,1,1993-08-18 00:00:00.000,Swindon,Oldham,,,,0,1,Oldham,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_BLACKBURN_OLDHAM,1993-1994,2,1993-08-21 00:00:00.000,Blackburn,Oldham,,,,1,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_COVENTRY_WEST HAM,1993-1994,2,1993-08-21 00:00:00.000,Coventry,West Ham,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_EVERTON_SHEFFIELD UNITED,1993-1994,2,1993-08-21 00:00:00.000,Everton,Sheffield United,,,,4,2,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_IPSWICH_CHELSEA,1993-1994,2,1993-08-21 00:00:00.000,Ipswich,Chelsea,,,,1,0,Ipswich,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_LEEDS_NORWICH,1993-1994,2,1993-08-21 00:00:00.000,Leeds,Norwich,,,,0,4,Norwich,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_MAN UNITED_NEWCASTLE,1993-1994,2,1993-08-21 00:00:00.000,Man United,Newcastle,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_QPR_SOUTHAMPTON,1993-1994,2,1993-08-21 00:00:00.000,QPR,Southampton,,,,2,1,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SHEFFIELD WEDS_ARSENAL,1993-1994,2,1993-08-21 00:00:00.000,Sheffield Weds,Arsenal,,,,0,1,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_TOTTENHAM_MAN CITY,1993-1994,2,1993-08-21 00:00:00.000,Tottenham,Man City,,,,1,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_WIMBLEDON_ASTON VILLA,1993-1994,2,1993-08-21 00:00:00.000,Wimbledon,Aston Villa,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SWINDON_LIVERPOOL,1993-1994,2,1993-08-22 00:00:00.000,Swindon,Liverpool,,,,0,5,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_ASTON VILLA_MAN UNITED,1993-1994,2,1993-08-23 00:00:00.000,Aston Villa,Man United,,,,1,2,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_ARSENAL_LEEDS,1993-1994,2,1993-08-24 00:00:00.000,Arsenal,Leeds,,,,2,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN CITY_BLACKBURN,1993-1994,2,1993-08-24 00:00:00.000,Man City,Blackburn,,,,0,2,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_OLDHAM_COVENTRY,1993-1994,2,1993-08-24 00:00:00.000,Oldham,Coventry,,,,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SHEFFIELD UNITED_WIMBLEDON,1993-1994,2,1993-08-24 00:00:00.000,Sheffield United,Wimbledon,,,,2,1,Sheffield United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_CHELSEA_QPR,1993-1994,2,1993-08-25 00:00:00.000,Chelsea,QPR,,,,2,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_LIVERPOOL_TOTTENHAM,1993-1994,2,1993-08-25 00:00:00.000,Liverpool,Tottenham,,,,1,2,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_NEWCASTLE_EVERTON,1993-1994,2,1993-08-25 00:00:00.000,Newcastle,Everton,,,,1,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NORWICH_IPSWICH,1993-1994,2,1993-08-25 00:00:00.000,Norwich,Ipswich,,,,1,0,Norwich,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SOUTHAMPTON_SWINDON,1993-1994,2,1993-08-25 00:00:00.000,Southampton,Swindon,,,,5,1,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_WEST HAM_SHEFFIELD WEDS,1993-1994,2,1993-08-25 00:00:00.000,West Ham,Sheffield Weds,,,,2,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN CITY_COVENTRY,1993-1994,3,1993-08-27 00:00:00.000,Man City,Coventry,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_ARSENAL_EVERTON,1993-1994,3,1993-08-28 00:00:00.000,Arsenal,Everton,,,,2,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_ASTON VILLA_TOTTENHAM,1993-1994,3,1993-08-28 00:00:00.000,Aston Villa,Tottenham,,,,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_CHELSEA_SHEFFIELD WEDS,1993-1994,3,1993-08-28 00:00:00.000,Chelsea,Sheffield Weds,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_LIVERPOOL_LEEDS,1993-1994,3,1993-08-28 00:00:00.000,Liverpool,Leeds,,,,2,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NORWICH_SWINDON,1993-1994,3,1993-08-28 00:00:00.000,Norwich,Swindon,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_OLDHAM_WIMBLEDON,1993-1994,3,1993-08-28 00:00:00.000,Oldham,Wimbledon,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SHEFFIELD UNITED_IPSWICH,1993-1994,3,1993-08-28 00:00:00.000,Sheffield United,Ipswich,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SOUTHAMPTON_MAN UNITED,1993-1994,3,1993-08-28 00:00:00.000,Southampton,Man United,,,,1,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_WEST HAM_QPR,1993-1994,3,1993-08-28 00:00:00.000,West Ham,QPR,,,,0,4,QPR,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_NEWCASTLE_BLACKBURN,1993-1994,3,1993-08-29 00:00:00.000,Newcastle,Blackburn,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_LEEDS_OLDHAM,1993-1994,3,1993-08-30 00:00:00.000,Leeds,Oldham,,,,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_EVERTON_ASTON VILLA,1993-1994,3,1993-08-31 00:00:00.000,Everton,Aston Villa,,,,0,1,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_IPSWICH_NEWCASTLE,1993-1994,3,1993-08-31 00:00:00.000,Ipswich,Newcastle,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_WIMBLEDON_SOUTHAMPTON,1993-1994,3,1993-08-31 00:00:00.000,Wimbledon,Southampton,,,,1,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_BLACKBURN_ARSENAL,1993-1994,3,1993-09-01 00:00:00.000,Blackburn,Arsenal,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_COVENTRY_LIVERPOOL,1993-1994,3,1993-09-01 00:00:00.000,Coventry,Liverpool,,,,1,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN UNITED_WEST HAM,1993-1994,3,1993-09-01 00:00:00.000,Man United,West Ham,,,,3,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_QPR_SHEFFIELD UNITED,1993-1994,3,1993-09-01 00:00:00.000,QPR,Sheffield United,,,,2,1,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SHEFFIELD WEDS_NORWICH,1993-1994,3,1993-09-01 00:00:00.000,Sheffield Weds,Norwich,,,,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SWINDON_MAN CITY,1993-1994,3,1993-09-01 00:00:00.000,Swindon,Man City,,,,1,3,Man City,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_TOTTENHAM_CHELSEA,1993-1994,3,1993-09-01 00:00:00.000,Tottenham,Chelsea,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_ARSENAL_IPSWICH,1993-1994,4,1993-09-11 00:00:00.000,Arsenal,Ipswich,,,,4,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_ASTON VILLA_COVENTRY,1993-1994,4,1993-09-11 00:00:00.000,Aston Villa,Coventry,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_CHELSEA_MAN UNITED,1993-1994,4,1993-09-11 00:00:00.000,Chelsea,Man United,,,,1,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN CITY_QPR,1993-1994,4,1993-09-11 00:00:00.000,Man City,QPR,,,,3,0,Man City,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NORWICH_WIMBLEDON,1993-1994,4,1993-09-11 00:00:00.000,Norwich,Wimbledon,,,,0,1,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_OLDHAM_EVERTON,1993-1994,4,1993-09-11 00:00:00.000,Oldham,Everton,,,,0,1,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SHEFFIELD UNITED_TOTTENHAM,1993-1994,4,1993-09-11 00:00:00.000,Sheffield United,Tottenham,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SOUTHAMPTON_LEEDS,1993-1994,4,1993-09-11 00:00:00.000,Southampton,Leeds,,,,0,2,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_WEST HAM_SWINDON,1993-1994,4,1993-09-11 00:00:00.000,West Ham,Swindon,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_LIVERPOOL_BLACKBURN,1993-1994,4,1993-09-12 00:00:00.000,Liverpool,Blackburn,,,,0,1,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_NEWCASTLE_SHEFFIELD WEDS,1993-1994,4,1993-09-13 00:00:00.000,Newcastle,Sheffield Weds,,,,4,2,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_BLACKBURN_WEST HAM,1993-1994,5,1993-09-18 00:00:00.000,Blackburn,West Ham,,,,0,2,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_COVENTRY_CHELSEA,1993-1994,5,1993-09-18 00:00:00.000,Coventry,Chelsea,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_EVERTON_LIVERPOOL,1993-1994,5,1993-09-18 00:00:00.000,Everton,Liverpool,,,,2,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_IPSWICH_ASTON VILLA,1993-1994,5,1993-09-18 00:00:00.000,Ipswich,Aston Villa,,,,1,2,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_LEEDS_SHEFFIELD UNITED,1993-1994,5,1993-09-18 00:00:00.000,Leeds,Sheffield United,,,,2,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_QPR_NORWICH,1993-1994,5,1993-09-18 00:00:00.000,QPR,Norwich,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SHEFFIELD WEDS_SOUTHAMPTON,1993-1994,5,1993-09-18 00:00:00.000,Sheffield Weds,Southampton,,,,2,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SWINDON_NEWCASTLE,1993-1994,5,1993-09-18 00:00:00.000,Swindon,Newcastle,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_TOTTENHAM_OLDHAM,1993-1994,5,1993-09-18 00:00:00.000,Tottenham,Oldham,,,,5,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN UNITED_ARSENAL,1993-1994,5,1993-09-19 00:00:00.000,Man United,Arsenal,,,,1,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_WIMBLEDON_MAN CITY,1993-1994,5,1993-09-20 00:00:00.000,Wimbledon,Man City,,,,1,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_ARSENAL_SOUTHAMPTON,1993-1994,6,1993-09-25 00:00:00.000,Arsenal,Southampton,,,,1,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_BLACKBURN_SHEFFIELD WEDS,1993-1994,6,1993-09-25 00:00:00.000,Blackburn,Sheffield Weds,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_CHELSEA_LIVERPOOL,1993-1994,6,1993-09-25 00:00:00.000,Chelsea,Liverpool,,,,1,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_COVENTRY_LEEDS,1993-1994,6,1993-09-25 00:00:00.000,Coventry,Leeds,,,,0,2,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_EVERTON_NORWICH,1993-1994,6,1993-09-25 00:00:00.000,Everton,Norwich,,,,1,5,Norwich,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_MAN UNITED_SWINDON,1993-1994,6,1993-09-25 00:00:00.000,Man United,Swindon,,,,4,2,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NEWCASTLE_WEST HAM,1993-1994,6,1993-09-25 00:00:00.000,Newcastle,West Ham,,,,2,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_OLDHAM_ASTON VILLA,1993-1994,6,1993-09-25 00:00:00.000,Oldham,Aston Villa,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SHEFFIELD UNITED_MAN CITY,1993-1994,6,1993-09-25 00:00:00.000,Sheffield United,Man City,,,,0,1,Man City,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_IPSWICH_TOTTENHAM,1993-1994,6,1993-09-26 00:00:00.000,Ipswich,Tottenham,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_WIMBLEDON_QPR,1993-1994,6,1993-09-27 00:00:00.000,Wimbledon,QPR,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_ASTON VILLA_NEWCASTLE,1993-1994,7,1993-10-02 00:00:00.000,Aston Villa,Newcastle,,,,0,2,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_LEEDS_WIMBLEDON,1993-1994,7,1993-10-02 00:00:00.000,Leeds,Wimbledon,,,,4,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_LIVERPOOL_ARSENAL,1993-1994,7,1993-10-02 00:00:00.000,Liverpool,Arsenal,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_NORWICH_COVENTRY,1993-1994,7,1993-10-02 00:00:00.000,Norwich,Coventry,,,,1,0,Norwich,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_QPR_IPSWICH,1993-1994,7,1993-10-02 00:00:00.000,QPR,Ipswich,,,,3,0,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SHEFFIELD WEDS_MAN UNITED,1993-1994,7,1993-10-02 00:00:00.000,Sheffield Weds,Man United,,,,2,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SOUTHAMPTON_SHEFFIELD UNITED,1993-1994,7,1993-10-02 00:00:00.000,Southampton,Sheffield United,,,,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SWINDON_BLACKBURN,1993-1994,7,1993-10-02 00:00:00.000,Swindon,Blackburn,,,,1,3,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_WEST HAM_CHELSEA,1993-1994,7,1993-10-02 00:00:00.000,West Ham,Chelsea,,,,1,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_TOTTENHAM_EVERTON,1993-1994,7,1993-10-03 00:00:00.000,Tottenham,Everton,,,,3,2,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN CITY_OLDHAM,1993-1994,7,1993-10-04 00:00:00.000,Man City,Oldham,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_ARSENAL_MAN CITY,1993-1994,8,1993-10-16 00:00:00.000,Arsenal,Man City,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_CHELSEA_NORWICH,1993-1994,8,1993-10-16 00:00:00.000,Chelsea,Norwich,,,,1,2,Norwich,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_COVENTRY_SOUTHAMPTON,1993-1994,8,1993-10-16 00:00:00.000,Coventry,Southampton,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_LIVERPOOL_OLDHAM,1993-1994,8,1993-10-16 00:00:00.000,Liverpool,Oldham,,,,2,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN UNITED_TOTTENHAM,1993-1994,8,1993-10-16 00:00:00.000,Man United,Tottenham,,,,2,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NEWCASTLE_QPR,1993-1994,8,1993-10-16 00:00:00.000,Newcastle,QPR,,,,1,2,QPR,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SHEFFIELD WEDS_WIMBLEDON,1993-1994,8,1993-10-16 00:00:00.000,Sheffield Weds,Wimbledon,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SWINDON_EVERTON,1993-1994,8,1993-10-16 00:00:00.000,Swindon,Everton,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_WEST HAM_ASTON VILLA,1993-1994,8,1993-10-16 00:00:00.000,West Ham,Aston Villa,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_IPSWICH_LEEDS,1993-1994,8,1993-10-17 00:00:00.000,Ipswich,Leeds,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_BLACKBURN_SHEFFIELD UNITED,1993-1994,8,1993-10-18 00:00:00.000,Blackburn,Sheffield United,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_ASTON VILLA_CHELSEA,1993-1994,9,1993-10-23 00:00:00.000,Aston Villa,Chelsea,,,,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_EVERTON_MAN UNITED,1993-1994,9,1993-10-23 00:00:00.000,Everton,Man United,,,,0,1,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_LEEDS_BLACKBURN,1993-1994,9,1993-10-23 00:00:00.000,Leeds,Blackburn,,,,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_MAN CITY_LIVERPOOL,1993-1994,9,1993-10-23 00:00:00.000,Man City,Liverpool,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_NORWICH_WEST HAM,1993-1994,9,1993-10-23 00:00:00.000,Norwich,West Ham,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_OLDHAM_ARSENAL,1993-1994,9,1993-10-23 00:00:00.000,Oldham,Arsenal,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_QPR_COVENTRY,1993-1994,9,1993-10-23 00:00:00.000,QPR,Coventry,,,,5,1,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SHEFFIELD UNITED_SHEFFIELD WEDS,1993-1994,9,1993-10-23 00:00:00.000,Sheffield United,Sheffield Weds,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_TOTTENHAM_SWINDON,1993-1994,9,1993-10-23 00:00:00.000,Tottenham,Swindon,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SOUTHAMPTON_NEWCASTLE,1993-1994,9,1993-10-24 00:00:00.000,Southampton,Newcastle,,,,2,1,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_WIMBLEDON_IPSWICH,1993-1994,9,1993-10-25 00:00:00.000,Wimbledon,Ipswich,,,,0,2,Ipswich,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_ARSENAL_NORWICH,1993-1994,10,1993-10-30 00:00:00.000,Arsenal,Norwich,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_BLACKBURN_TOTTENHAM,1993-1994,10,1993-10-30 00:00:00.000,Blackburn,Tottenham,,,,1,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_CHELSEA_OLDHAM,1993-1994,10,1993-10-30 00:00:00.000,Chelsea,Oldham,,,,0,1,Oldham,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_IPSWICH_EVERTON,1993-1994,10,1993-10-30 00:00:00.000,Ipswich,Everton,,,,0,2,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_LIVERPOOL_SOUTHAMPTON,1993-1994,10,1993-10-30 00:00:00.000,Liverpool,Southampton,,,,4,2,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN UNITED_QPR,1993-1994,10,1993-10-30 00:00:00.000,Man United,QPR,,,,2,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NEWCASTLE_WIMBLEDON,1993-1994,10,1993-10-30 00:00:00.000,Newcastle,Wimbledon,,,,4,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SHEFFIELD WEDS_LEEDS,1993-1994,10,1993-10-30 00:00:00.000,Sheffield Weds,Leeds,,,,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SWINDON_ASTON VILLA,1993-1994,10,1993-10-30 00:00:00.000,Swindon,Aston Villa,,,,1,2,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_COVENTRY_SHEFFIELD UNITED,1993-1994,10,1993-10-31 00:00:00.000,Coventry,Sheffield United,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_WEST HAM_MAN CITY,1993-1994,10,1993-11-01 00:00:00.000,West Ham,Man City,,,,3,1,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_ARSENAL_ASTON VILLA,1993-1994,11,1993-11-06 00:00:00.000,Arsenal,Aston Villa,,,,1,2,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_COVENTRY_EVERTON,1993-1994,11,1993-11-06 00:00:00.000,Coventry,Everton,,,,2,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_IPSWICH_SHEFFIELD WEDS,1993-1994,11,1993-11-06 00:00:00.000,Ipswich,Sheffield Weds,,,,1,4,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_LEEDS_CHELSEA,1993-1994,11,1993-11-06 00:00:00.000,Leeds,Chelsea,,,,4,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_LIVERPOOL_WEST HAM,1993-1994,11,1993-11-06 00:00:00.000,Liverpool,West Ham,,,,2,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_QPR_BLACKBURN,1993-1994,11,1993-11-06 00:00:00.000,QPR,Blackburn,,,,1,0,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SHEFFIELD UNITED_NORWICH,1993-1994,11,1993-11-06 00:00:00.000,Sheffield United,Norwich,,,,1,2,Norwich,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SOUTHAMPTON_TOTTENHAM,1993-1994,11,1993-11-06 00:00:00.000,Southampton,Tottenham,,,,1,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_WIMBLEDON_SWINDON,1993-1994,11,1993-11-06 00:00:00.000,Wimbledon,Swindon,,,,3,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN CITY_MAN UNITED,1993-1994,11,1993-11-07 00:00:00.000,Man City,Man United,,,,2,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_OLDHAM_NEWCASTLE,1993-1994,11,1993-11-08 00:00:00.000,Oldham,Newcastle,,,,1,3,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_ASTON VILLA_SHEFFIELD UNITED,1993-1994,12,1993-11-20 00:00:00.000,Aston Villa,Sheffield United,,,,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_BLACKBURN_SOUTHAMPTON,1993-1994,12,1993-11-20 00:00:00.000,Blackburn,Southampton,,,,2,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_CHELSEA_ARSENAL,1993-1994,12,1993-11-20 00:00:00.000,Chelsea,Arsenal,,,,0,2,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_EVERTON_QPR,1993-1994,12,1993-11-20 00:00:00.000,Everton,QPR,,,,0,3,QPR,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_MAN UNITED_WIMBLEDON,1993-1994,12,1993-11-20 00:00:00.000,Man United,Wimbledon,,,,3,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NORWICH_MAN CITY,1993-1994,12,1993-11-20 00:00:00.000,Norwich,Man City,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SHEFFIELD WEDS_COVENTRY,1993-1994,12,1993-11-20 00:00:00.000,Sheffield Weds,Coventry,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SWINDON_IPSWICH,1993-1994,12,1993-11-20 00:00:00.000,Swindon,Ipswich,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_TOTTENHAM_LEEDS,1993-1994,12,1993-11-20 00:00:00.000,Tottenham,Leeds,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_WEST HAM_OLDHAM,1993-1994,12,1993-11-20 00:00:00.000,West Ham,Oldham,,,,2,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NEWCASTLE_LIVERPOOL,1993-1994,12,1993-11-21 00:00:00.000,Newcastle,Liverpool,,,,3,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_CHELSEA_MAN CITY,1993-1994,12,1993-11-22 00:00:00.000,Chelsea,Man City,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_BLACKBURN_COVENTRY,1993-1994,12,1993-11-23 00:00:00.000,Blackburn,Coventry,,,,2,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_EVERTON_LEEDS,1993-1994,12,1993-11-23 00:00:00.000,Everton,Leeds,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_ASTON VILLA_SOUTHAMPTON,1993-1994,12,1993-11-24 00:00:00.000,Aston Villa,Southampton,,,,0,2,Southampton,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_MAN UNITED_IPSWICH,1993-1994,12,1993-11-24 00:00:00.000,Man United,Ipswich,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_NEWCASTLE_SHEFFIELD UNITED,1993-1994,12,1993-11-24 00:00:00.000,Newcastle,Sheffield United,,,,4,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SHEFFIELD WEDS_OLDHAM,1993-1994,12,1993-11-24 00:00:00.000,Sheffield Weds,Oldham,,,,3,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SWINDON_QPR,1993-1994,12,1993-11-24 00:00:00.000,Swindon,QPR,,,,1,0,Swindon,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_TOTTENHAM_WIMBLEDON,1993-1994,12,1993-11-24 00:00:00.000,Tottenham,Wimbledon,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_WEST HAM_ARSENAL,1993-1994,12,1993-11-24 00:00:00.000,West Ham,Arsenal,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_ARSENAL_NEWCASTLE,1993-1994,13,1993-11-27 00:00:00.000,Arsenal,Newcastle,,,,2,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_COVENTRY_MAN UNITED,1993-1994,13,1993-11-27 00:00:00.000,Coventry,Man United,,,,0,1,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_IPSWICH_BLACKBURN,1993-1994,13,1993-11-27 00:00:00.000,Ipswich,Blackburn,,,,1,0,Ipswich,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_LEEDS_SWINDON,1993-1994,13,1993-11-27 00:00:00.000,Leeds,Swindon,,,,3,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN CITY_SHEFFIELD WEDS,1993-1994,13,1993-11-27 00:00:00.000,Man City,Sheffield Weds,,,,1,3,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_OLDHAM_NORWICH,1993-1994,13,1993-11-27 00:00:00.000,Oldham,Norwich,,,,2,1,Oldham,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_QPR_TOTTENHAM,1993-1994,13,1993-11-27 00:00:00.000,QPR,Tottenham,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SHEFFIELD UNITED_CHELSEA,1993-1994,13,1993-11-27 00:00:00.000,Sheffield United,Chelsea,,,,1,0,Sheffield United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_WIMBLEDON_EVERTON,1993-1994,13,1993-11-27 00:00:00.000,Wimbledon,Everton,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_LIVERPOOL_ASTON VILLA,1993-1994,13,1993-11-28 00:00:00.000,Liverpool,Aston Villa,,,,2,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SOUTHAMPTON_WEST HAM,1993-1994,13,1993-11-29 00:00:00.000,Southampton,West Ham,,,,0,2,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_COVENTRY_ARSENAL,1993-1994,14,1993-12-04 00:00:00.000,Coventry,Arsenal,,,,1,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_EVERTON_SOUTHAMPTON,1993-1994,14,1993-12-04 00:00:00.000,Everton,Southampton,,,,1,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_IPSWICH_OLDHAM,1993-1994,14,1993-12-04 00:00:00.000,Ipswich,Oldham,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_LEEDS_MAN CITY,1993-1994,14,1993-12-04 00:00:00.000,Leeds,Man City,,,,3,2,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN UNITED_NORWICH,1993-1994,14,1993-12-04 00:00:00.000,Man United,Norwich,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_QPR_ASTON VILLA,1993-1994,14,1993-12-04 00:00:00.000,QPR,Aston Villa,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SHEFFIELD WEDS_LIVERPOOL,1993-1994,14,1993-12-04 00:00:00.000,Sheffield Weds,Liverpool,,,,3,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SWINDON_SHEFFIELD UNITED,1993-1994,14,1993-12-04 00:00:00.000,Swindon,Sheffield United,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_TOTTENHAM_NEWCASTLE,1993-1994,14,1993-12-04 00:00:00.000,Tottenham,Newcastle,,,,1,2,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_WIMBLEDON_WEST HAM,1993-1994,14,1993-12-04 00:00:00.000,Wimbledon,West Ham,,,,1,2,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_BLACKBURN_CHELSEA,1993-1994,14,1993-12-05 00:00:00.000,Blackburn,Chelsea,,,,2,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_ARSENAL_TOTTENHAM,1993-1994,14,1993-12-06 00:00:00.000,Arsenal,Tottenham,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_OLDHAM_SWINDON,1993-1994,14,1993-12-07 00:00:00.000,Oldham,Swindon,,,,2,1,Oldham,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SHEFFIELD UNITED_MAN UNITED,1993-1994,14,1993-12-07 00:00:00.000,Sheffield United,Man United,,,,0,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_ASTON VILLA_SHEFFIELD WEDS,1993-1994,14,1993-12-08 00:00:00.000,Aston Villa,Sheffield Weds,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_LIVERPOOL_QPR,1993-1994,14,1993-12-08 00:00:00.000,Liverpool,QPR,,,,3,2,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN CITY_EVERTON,1993-1994,14,1993-12-08 00:00:00.000,Man City,Everton,,,,1,0,Man City,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SOUTHAMPTON_IPSWICH,1993-1994,14,1993-12-08 00:00:00.000,Southampton,Ipswich,,,,0,1,Ipswich,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_WEST HAM_LEEDS,1993-1994,14,1993-12-08 00:00:00.000,West Ham,Leeds,,,,0,1,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_ASTON VILLA_WIMBLEDON,1993-1994,15,1993-12-11 00:00:00.000,Aston Villa,Wimbledon,,,,0,1,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_CHELSEA_IPSWICH,1993-1994,15,1993-12-11 00:00:00.000,Chelsea,Ipswich,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_LIVERPOOL_SWINDON,1993-1994,15,1993-12-11 00:00:00.000,Liverpool,Swindon,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_MAN CITY_TOTTENHAM,1993-1994,15,1993-12-11 00:00:00.000,Man City,Tottenham,,,,0,2,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_NEWCASTLE_MAN UNITED,1993-1994,15,1993-12-11 00:00:00.000,Newcastle,Man United,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_OLDHAM_BLACKBURN,1993-1994,15,1993-12-11 00:00:00.000,Oldham,Blackburn,,,,1,2,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SHEFFIELD UNITED_EVERTON,1993-1994,15,1993-12-11 00:00:00.000,Sheffield United,Everton,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SOUTHAMPTON_QPR,1993-1994,15,1993-12-11 00:00:00.000,Southampton,QPR,,,,0,1,QPR,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_WEST HAM_COVENTRY,1993-1994,15,1993-12-11 00:00:00.000,West Ham,Coventry,,,,3,2,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_ARSENAL_SHEFFIELD WEDS,1993-1994,15,1993-12-12 00:00:00.000,Arsenal,Sheffield Weds,,,,1,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NORWICH_LEEDS,1993-1994,15,1993-12-13 00:00:00.000,Norwich,Leeds,,,,2,1,Norwich,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_BLACKBURN_MAN CITY,1993-1994,16,1993-12-18 00:00:00.000,Blackburn,Man City,,,,2,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_COVENTRY_OLDHAM,1993-1994,16,1993-12-18 00:00:00.000,Coventry,Oldham,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_EVERTON_NEWCASTLE,1993-1994,16,1993-12-18 00:00:00.000,Everton,Newcastle,,,,0,2,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_IPSWICH_NORWICH,1993-1994,16,1993-12-18 00:00:00.000,Ipswich,Norwich,,,,2,1,Ipswich,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_LEEDS_ARSENAL,1993-1994,16,1993-12-18 00:00:00.000,Leeds,Arsenal,,,,2,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SHEFFIELD WEDS_WEST HAM,1993-1994,16,1993-12-18 00:00:00.000,Sheffield Weds,West Ham,,,,5,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SWINDON_SOUTHAMPTON,1993-1994,16,1993-12-18 00:00:00.000,Swindon,Southampton,,,,2,1,Swindon,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_TOTTENHAM_LIVERPOOL,1993-1994,16,1993-12-18 00:00:00.000,Tottenham,Liverpool,,,,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_WIMBLEDON_SHEFFIELD UNITED,1993-1994,16,1993-12-18 00:00:00.000,Wimbledon,Sheffield United,,,,2,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN UNITED_ASTON VILLA,1993-1994,16,1993-12-19 00:00:00.000,Man United,Aston Villa,,,,3,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NEWCASTLE_LEEDS,1993-1994,16,1993-12-22 00:00:00.000,Newcastle,Leeds,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_MAN UNITED_BLACKBURN,1993-1994,17,1993-12-26 00:00:00.000,Man United,Blackburn,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SHEFFIELD UNITED_LIVERPOOL,1993-1994,17,1993-12-26 00:00:00.000,Sheffield United,Liverpool,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_WIMBLEDON_COVENTRY,1993-1994,17,1993-12-26 00:00:00.000,Wimbledon,Coventry,,,,1,2,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_EVERTON_SHEFFIELD WEDS,1993-1994,17,1993-12-27 00:00:00.000,Everton,Sheffield Weds,,,,0,2,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_IPSWICH_WEST HAM,1993-1994,17,1993-12-27 00:00:00.000,Ipswich,West Ham,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_QPR_OLDHAM,1993-1994,17,1993-12-27 00:00:00.000,QPR,Oldham,,,,2,0,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SOUTHAMPTON_CHELSEA,1993-1994,17,1993-12-27 00:00:00.000,Southampton,Chelsea,,,,3,1,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SWINDON_ARSENAL,1993-1994,17,1993-12-27 00:00:00.000,Swindon,Arsenal,,,,0,4,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_TOTTENHAM_NORWICH,1993-1994,17,1993-12-27 00:00:00.000,Tottenham,Norwich,,,,1,3,Norwich,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_CHELSEA_NEWCASTLE,1993-1994,17,1993-12-28 00:00:00.000,Chelsea,Newcastle,,,,1,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_LIVERPOOL_WIMBLEDON,1993-1994,17,1993-12-28 00:00:00.000,Liverpool,Wimbledon,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_MAN CITY_SOUTHAMPTON,1993-1994,17,1993-12-28 00:00:00.000,Man City,Southampton,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_WEST HAM_TOTTENHAM,1993-1994,17,1993-12-28 00:00:00.000,West Ham,Tottenham,,,,1,3,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_ARSENAL_SHEFFIELD UNITED,1993-1994,17,1993-12-29 00:00:00.000,Arsenal,Sheffield United,,,,3,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_BLACKBURN_EVERTON,1993-1994,17,1993-12-29 00:00:00.000,Blackburn,Everton,,,,2,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_LEEDS_QPR,1993-1994,17,1993-12-29 00:00:00.000,Leeds,QPR,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_NORWICH_ASTON VILLA,1993-1994,17,1993-12-29 00:00:00.000,Norwich,Aston Villa,,,,1,2,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_OLDHAM_MAN UNITED,1993-1994,17,1993-12-29 00:00:00.000,Oldham,Man United,,,,2,5,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SHEFFIELD WEDS_SWINDON,1993-1994,17,1993-12-29 00:00:00.000,Sheffield Weds,Swindon,,,,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_ASTON VILLA_BLACKBURN,1993-1994,18,1994-01-01 00:00:00.000,Aston Villa,Blackburn,,,,0,1,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_EVERTON_WEST HAM,1993-1994,18,1994-01-01 00:00:00.000,Everton,West Ham,,,,0,1,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_IPSWICH_LIVERPOOL,1993-1994,18,1994-01-01 00:00:00.000,Ipswich,Liverpool,,,,1,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_MAN UNITED_LEEDS,1993-1994,18,1994-01-01 00:00:00.000,Man United,Leeds,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_NEWCASTLE_MAN CITY,1993-1994,18,1994-01-01 00:00:00.000,Newcastle,Man City,,,,2,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_QPR_SHEFFIELD WEDS,1993-1994,18,1994-01-01 00:00:00.000,QPR,Sheffield Weds,,,,1,2,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SHEFFIELD UNITED_OLDHAM,1993-1994,18,1994-01-01 00:00:00.000,Sheffield United,Oldham,,,,2,1,Sheffield United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SOUTHAMPTON_NORWICH,1993-1994,18,1994-01-01 00:00:00.000,Southampton,Norwich,,,,0,1,Norwich,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SWINDON_CHELSEA,1993-1994,18,1994-01-01 00:00:00.000,Swindon,Chelsea,,,,1,3,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_TOTTENHAM_COVENTRY,1993-1994,18,1994-01-01 00:00:00.000,Tottenham,Coventry,,,,1,2,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_WIMBLEDON_ARSENAL,1993-1994,18,1994-01-01 00:00:00.000,Wimbledon,Arsenal,,,,0,3,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_ARSENAL_QPR,1993-1994,19,1994-01-03 00:00:00.000,Arsenal,QPR,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_CHELSEA_EVERTON,1993-1994,19,1994-01-03 00:00:00.000,Chelsea,Everton,,,,4,2,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_COVENTRY_SWINDON,1993-1994,19,1994-01-03 00:00:00.000,Coventry,Swindon,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SHEFFIELD WEDS_TOTTENHAM,1993-1994,19,1994-01-03 00:00:00.000,Sheffield Weds,Tottenham,,,,1,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_WEST HAM_SHEFFIELD UNITED,1993-1994,19,1994-01-03 00:00:00.000,West Ham,Sheffield United,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_LIVERPOOL_MAN UNITED,1993-1994,19,1994-01-04 00:00:00.000,Liverpool,Man United,,,,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_NORWICH_NEWCASTLE,1993-1994,19,1994-01-04 00:00:00.000,Norwich,Newcastle,,,,1,2,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_ASTON VILLA_WEST HAM,1993-1994,20,1994-01-15 00:00:00.000,Aston Villa,West Ham,,,,3,1,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_EVERTON_SWINDON,1993-1994,20,1994-01-15 00:00:00.000,Everton,Swindon,,,,6,2,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_LEEDS_IPSWICH,1993-1994,20,1994-01-15 00:00:00.000,Leeds,Ipswich,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_MAN CITY_ARSENAL,1993-1994,20,1994-01-15 00:00:00.000,Man City,Arsenal,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_NORWICH_CHELSEA,1993-1994,20,1994-01-15 00:00:00.000,Norwich,Chelsea,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_OLDHAM_LIVERPOOL,1993-1994,20,1994-01-15 00:00:00.000,Oldham,Liverpool,,,,0,3,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SHEFFIELD UNITED_BLACKBURN,1993-1994,20,1994-01-15 00:00:00.000,Sheffield United,Blackburn,,,,1,2,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SOUTHAMPTON_COVENTRY,1993-1994,20,1994-01-15 00:00:00.000,Southampton,Coventry,,,,1,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_TOTTENHAM_MAN UNITED,1993-1994,20,1994-01-15 00:00:00.000,Tottenham,Man United,,,,0,1,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_WIMBLEDON_SHEFFIELD WEDS,1993-1994,20,1994-01-15 00:00:00.000,Wimbledon,Sheffield Weds,,,,2,1,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_QPR_NEWCASTLE,1993-1994,20,1994-01-16 00:00:00.000,QPR,Newcastle,,,,1,2,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_ARSENAL_OLDHAM,1993-1994,21,1994-01-22 00:00:00.000,Arsenal,Oldham,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_CHELSEA_ASTON VILLA,1993-1994,21,1994-01-22 00:00:00.000,Chelsea,Aston Villa,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_COVENTRY_QPR,1993-1994,21,1994-01-22 00:00:00.000,Coventry,QPR,,,,0,1,QPR,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_IPSWICH_WIMBLEDON,1993-1994,21,1994-01-22 00:00:00.000,Ipswich,Wimbledon,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_LIVERPOOL_MAN CITY,1993-1994,21,1994-01-22 00:00:00.000,Liverpool,Man City,,,,2,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN UNITED_EVERTON,1993-1994,21,1994-01-22 00:00:00.000,Man United,Everton,,,,1,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NEWCASTLE_SOUTHAMPTON,1993-1994,21,1994-01-22 00:00:00.000,Newcastle,Southampton,,,,1,2,Southampton,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SHEFFIELD WEDS_SHEFFIELD UNITED,1993-1994,21,1994-01-22 00:00:00.000,Sheffield Weds,Sheffield United,,,,3,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SWINDON_TOTTENHAM,1993-1994,21,1994-01-22 00:00:00.000,Swindon,Tottenham,,,,2,1,Swindon,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_BLACKBURN_LEEDS,1993-1994,21,1994-01-23 00:00:00.000,Blackburn,Leeds,,,,2,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_WEST HAM_NORWICH,1993-1994,21,1994-01-24 00:00:00.000,West Ham,Norwich,,,,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_COVENTRY_IPSWICH,1993-1994,21,1994-02-02 00:00:00.000,Coventry,Ipswich,,,,1,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_BLACKBURN_WIMBLEDON,1993-1994,22,1994-02-05 00:00:00.000,Blackburn,Wimbledon,,,,3,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_EVERTON_CHELSEA,1993-1994,22,1994-02-05 00:00:00.000,Everton,Chelsea,,,,4,2,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN CITY_IPSWICH,1993-1994,22,1994-02-05 00:00:00.000,Man City,Ipswich,,,,2,1,Man City,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NORWICH_LIVERPOOL,1993-1994,22,1994-02-05 00:00:00.000,Norwich,Liverpool,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_OLDHAM_SOUTHAMPTON,1993-1994,22,1994-02-05 00:00:00.000,Oldham,Southampton,,,,2,1,Oldham,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_QPR_MAN UNITED,1993-1994,22,1994-02-05 00:00:00.000,QPR,Man United,,,,2,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SWINDON_COVENTRY,1993-1994,22,1994-02-05 00:00:00.000,Swindon,Coventry,,,,3,1,Swindon,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_TOTTENHAM_SHEFFIELD WEDS,1993-1994,22,1994-02-05 00:00:00.000,Tottenham,Sheffield Weds,,,,1,3,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_ASTON VILLA_LEEDS,1993-1994,22,1994-02-06 00:00:00.000,Aston Villa,Leeds,,,,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_ASTON VILLA_SWINDON,1993-1994,23,1994-02-12 00:00:00.000,Aston Villa,Swindon,,,,5,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_EVERTON_IPSWICH,1993-1994,23,1994-02-12 00:00:00.000,Everton,Ipswich,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_MAN CITY_WEST HAM,1993-1994,23,1994-02-12 00:00:00.000,Man City,West Ham,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_OLDHAM_CHELSEA,1993-1994,23,1994-02-12 00:00:00.000,Oldham,Chelsea,,,,2,1,Oldham,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SHEFFIELD UNITED_COVENTRY,1993-1994,23,1994-02-12 00:00:00.000,Sheffield United,Coventry,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_TOTTENHAM_BLACKBURN,1993-1994,23,1994-02-12 00:00:00.000,Tottenham,Blackburn,,,,0,2,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_WIMBLEDON_NEWCASTLE,1993-1994,23,1994-02-12 00:00:00.000,Wimbledon,Newcastle,,,,4,2,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NORWICH_ARSENAL,1993-1994,23,1994-02-13 00:00:00.000,Norwich,Arsenal,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SOUTHAMPTON_LIVERPOOL,1993-1994,23,1994-02-14 00:00:00.000,Southampton,Liverpool,,,,4,2,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_BLACKBURN_NEWCASTLE,1993-1994,24,1994-02-19 00:00:00.000,Blackburn,Newcastle,,,,1,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_COVENTRY_MAN CITY,1993-1994,24,1994-02-19 00:00:00.000,Coventry,Man City,,,,4,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_EVERTON_ARSENAL,1993-1994,24,1994-02-19 00:00:00.000,Everton,Arsenal,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_LEEDS_LIVERPOOL,1993-1994,24,1994-02-19 00:00:00.000,Leeds,Liverpool,,,,2,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SWINDON_NORWICH,1993-1994,24,1994-02-19 00:00:00.000,Swindon,Norwich,,,,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_ASTON VILLA_MAN CITY,1993-1994,25,1994-02-22 00:00:00.000,Aston Villa,Man City,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_NORWICH_BLACKBURN,1993-1994,25,1994-02-22 00:00:00.000,Norwich,Blackburn,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_NEWCASTLE_COVENTRY,1993-1994,25,1994-02-23 00:00:00.000,Newcastle,Coventry,,,,4,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_ARSENAL_BLACKBURN,1993-1994,26,1994-02-26 00:00:00.000,Arsenal,Blackburn,,,,1,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_IPSWICH_SHEFFIELD UNITED,1993-1994,26,1994-02-26 00:00:00.000,Ipswich,Sheffield United,,,,3,2,Ipswich,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_LIVERPOOL_COVENTRY,1993-1994,26,1994-02-26 00:00:00.000,Liverpool,Coventry,,,,1,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN CITY_SWINDON,1993-1994,26,1994-02-26 00:00:00.000,Man City,Swindon,,,,2,1,Man City,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NORWICH_SHEFFIELD WEDS,1993-1994,26,1994-02-26 00:00:00.000,Norwich,Sheffield Weds,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SOUTHAMPTON_WIMBLEDON,1993-1994,26,1994-02-26 00:00:00.000,Southampton,Wimbledon,,,,1,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_WEST HAM_MAN UNITED,1993-1994,26,1994-02-26 00:00:00.000,West Ham,Man United,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_CHELSEA_TOTTENHAM,1993-1994,26,1994-02-27 00:00:00.000,Chelsea,Tottenham,,,,4,3,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_OLDHAM_LEEDS,1993-1994,26,1994-02-28 00:00:00.000,Oldham,Leeds,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_TOTTENHAM_ASTON VILLA,1993-1994,26,1994-03-02 00:00:00.000,Tottenham,Aston Villa,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_BLACKBURN_LIVERPOOL,1993-1994,27,1994-03-05 00:00:00.000,Blackburn,Liverpool,,,,2,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_EVERTON_OLDHAM,1993-1994,27,1994-03-05 00:00:00.000,Everton,Oldham,,,,2,1,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_IPSWICH_ARSENAL,1993-1994,27,1994-03-05 00:00:00.000,Ipswich,Arsenal,,,,1,5,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_LEEDS_SOUTHAMPTON,1993-1994,27,1994-03-05 00:00:00.000,Leeds,Southampton,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_MAN UNITED_CHELSEA,1993-1994,27,1994-03-05 00:00:00.000,Man United,Chelsea,,,,0,1,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_QPR_MAN CITY,1993-1994,27,1994-03-05 00:00:00.000,QPR,Man City,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SHEFFIELD WEDS_NEWCASTLE,1993-1994,27,1994-03-05 00:00:00.000,Sheffield Weds,Newcastle,,,,0,1,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SWINDON_WEST HAM,1993-1994,27,1994-03-05 00:00:00.000,Swindon,West Ham,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_TOTTENHAM_SHEFFIELD UNITED,1993-1994,27,1994-03-05 00:00:00.000,Tottenham,Sheffield United,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_WIMBLEDON_NORWICH,1993-1994,27,1994-03-05 00:00:00.000,Wimbledon,Norwich,,,,3,1,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_COVENTRY_ASTON VILLA,1993-1994,27,1994-03-06 00:00:00.000,Coventry,Aston Villa,,,,0,1,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_ASTON VILLA_IPSWICH,1993-1994,28,1994-03-12 00:00:00.000,Aston Villa,Ipswich,,,,0,1,Ipswich,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_MAN CITY_WIMBLEDON,1993-1994,28,1994-03-12 00:00:00.000,Man City,Wimbledon,,,,0,1,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_NEWCASTLE_SWINDON,1993-1994,28,1994-03-12 00:00:00.000,Newcastle,Swindon,,,,7,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_NORWICH_QPR,1993-1994,28,1994-03-12 00:00:00.000,Norwich,QPR,,,,3,4,QPR,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SOUTHAMPTON_SHEFFIELD WEDS,1993-1994,28,1994-03-12 00:00:00.000,Southampton,Sheffield Weds,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_LIVERPOOL_EVERTON,1993-1994,28,1994-03-13 00:00:00.000,Liverpool,Everton,,,,2,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SHEFFIELD UNITED_LEEDS,1993-1994,28,1994-03-13 00:00:00.000,Sheffield United,Leeds,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_CHELSEA_WIMBLEDON,1993-1994,29,1994-03-16 00:00:00.000,Chelsea,Wimbledon,,,,2,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_LEEDS_ASTON VILLA,1993-1994,29,1994-03-16 00:00:00.000,Leeds,Aston Villa,,,,2,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN UNITED_SHEFFIELD WEDS,1993-1994,29,1994-03-16 00:00:00.000,Man United,Sheffield Weds,,,,5,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SHEFFIELD UNITED_QPR,1993-1994,29,1994-03-16 00:00:00.000,Sheffield United,QPR,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_ASTON VILLA_OLDHAM,1993-1994,30,1994-03-19 00:00:00.000,Aston Villa,Oldham,,,,1,2,Oldham,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_LEEDS_COVENTRY,1993-1994,30,1994-03-19 00:00:00.000,Leeds,Coventry,,,,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_LIVERPOOL_CHELSEA,1993-1994,30,1994-03-19 00:00:00.000,Liverpool,Chelsea,,,,2,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_MAN CITY_SHEFFIELD UNITED,1993-1994,30,1994-03-19 00:00:00.000,Man City,Sheffield United,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_QPR_WIMBLEDON,1993-1994,30,1994-03-19 00:00:00.000,QPR,Wimbledon,,,,1,0,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SOUTHAMPTON_ARSENAL,1993-1994,30,1994-03-19 00:00:00.000,Southampton,Arsenal,,,,0,4,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SWINDON_MAN UNITED,1993-1994,30,1994-03-19 00:00:00.000,Swindon,Man United,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_TOTTENHAM_IPSWICH,1993-1994,30,1994-03-19 00:00:00.000,Tottenham,Ipswich,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_WEST HAM_NEWCASTLE,1993-1994,30,1994-03-19 00:00:00.000,West Ham,Newcastle,,,,2,4,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_SHEFFIELD WEDS_BLACKBURN,1993-1994,30,1994-03-20 00:00:00.000,Sheffield Weds,Blackburn,,,,1,2,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_NORWICH_EVERTON,1993-1994,30,1994-03-21 00:00:00.000,Norwich,Everton,,,,3,0,Norwich,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_ARSENAL_MAN UNITED,1993-1994,30,1994-03-22 00:00:00.000,Arsenal,Man United,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_NEWCASTLE_IPSWICH,1993-1994,30,1994-03-22 00:00:00.000,Newcastle,Ipswich,,,,2,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_ARSENAL_LIVERPOOL,1993-1994,31,1994-03-26 00:00:00.000,Arsenal,Liverpool,,,,1,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_BLACKBURN_SWINDON,1993-1994,31,1994-03-26 00:00:00.000,Blackburn,Swindon,,,,3,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_CHELSEA_WEST HAM,1993-1994,31,1994-03-26 00:00:00.000,Chelsea,West Ham,,,,2,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_COVENTRY_NORWICH,1993-1994,31,1994-03-26 00:00:00.000,Coventry,Norwich,,,,2,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_EVERTON_TOTTENHAM,1993-1994,31,1994-03-26 00:00:00.000,Everton,Tottenham,,,,0,1,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_IPSWICH_QPR,1993-1994,31,1994-03-26 00:00:00.000,Ipswich,QPR,,,,1,3,QPR,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_OLDHAM_MAN CITY,1993-1994,31,1994-03-26 00:00:00.000,Oldham,Man City,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_SHEFFIELD UNITED_SOUTHAMPTON,1993-1994,31,1994-03-26 00:00:00.000,Sheffield United,Southampton,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_WIMBLEDON_LEEDS,1993-1994,31,1994-03-27 00:00:00.000,Wimbledon,Leeds,,,,1,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SHEFFIELD UNITED_WEST HAM,1993-1994,32,1994-03-28 00:00:00.000,Sheffield United,West Ham,,,,3,2,Sheffield United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_IPSWICH_MAN CITY,1993-1994,32,1994-03-29 00:00:00.000,Ipswich,Man City,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_NEWCASTLE_NORWICH,1993-1994,32,1994-03-29 00:00:00.000,Newcastle,Norwich,,,,3,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_WIMBLEDON_BLACKBURN,1993-1994,32,1994-03-29 00:00:00.000,Wimbledon,Blackburn,,,,4,1,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_ASTON VILLA_EVERTON,1993-1994,32,1994-03-30 00:00:00.000,Aston Villa,Everton,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_MAN UNITED_LIVERPOOL,1993-1994,32,1994-03-30 00:00:00.000,Man United,Liverpool,,,,1,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SHEFFIELD WEDS_CHELSEA,1993-1994,32,1994-03-30 00:00:00.000,Sheffield Weds,Chelsea,,,,3,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_SOUTHAMPTON_OLDHAM,1993-1994,32,1994-03-30 00:00:00.000,Southampton,Oldham,,,,1,3,Oldham,,,,,,,,,,,,,,0,3,false,true,false
+1993-1994_LEEDS_NEWCASTLE,1993-1994,33,1994-04-01 00:00:00.000,Leeds,Newcastle,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_ARSENAL_SWINDON,1993-1994,33,1994-04-02 00:00:00.000,Arsenal,Swindon,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1993-1994_BLACKBURN_MAN UNITED,1993-1994,33,1994-04-02 00:00:00.000,Blackburn,Man United,,,,2,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_CHELSEA_SOUTHAMPTON,1993-1994,33,1994-04-02 00:00:00.000,Chelsea,Southampton,,,,2,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1993-1994_COVENTRY_WIMBLEDON,1993-1994,33,1994-04-02 00:00:00.000,Coventry,Wimbledon,,,,1,2,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false

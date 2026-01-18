@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+2013-2014_ARSENAL_ASTON VILLA,2013-2014,1,2013-08-17 00:00:00.000,Arsenal,Aston Villa,1,1,DRAW,1,3,Aston Villa,A Taylor,16,9,4,4,4,3,15,18,4,5,1,0,0,3,false,true,false
+2013-2014_LIVERPOOL_STOKE,2013-2014,1,2013-08-17 00:00:00.000,Liverpool,Stoke,1,0,Liverpool,1,0,Liverpool,M Atkinson,26,10,11,4,12,6,11,11,1,1,0,0,3,0,true,false,false
+2013-2014_NORWICH_EVERTON,2013-2014,1,2013-08-17 00:00:00.000,Norwich,Everton,0,0,DRAW,2,2,DRAW,M Oliver,8,19,2,6,6,8,13,10,2,0,0,0,1,1,false,false,true
+2013-2014_SUNDERLAND_FULHAM,2013-2014,1,2013-08-17 00:00:00.000,Sunderland,Fulham,0,0,DRAW,0,1,Fulham,N Swarbrick,20,5,3,1,6,1,14,14,0,3,0,0,0,3,false,true,false
+2013-2014_SWANSEA_MAN UNITED,2013-2014,1,2013-08-17 00:00:00.000,Swansea,Man United,0,2,Man United,1,4,Man United,P Dowd,17,15,6,7,7,4,13,10,1,3,0,0,0,3,false,true,false
+2013-2014_WEST BROM_SOUTHAMPTON,2013-2014,1,2013-08-17 00:00:00.000,West Brom,Southampton,0,0,DRAW,0,1,Southampton,K Friend,11,7,1,2,4,8,14,24,4,0,0,0,0,3,false,true,false
+2013-2014_WEST HAM_CARDIFF,2013-2014,1,2013-08-17 00:00:00.000,West Ham,Cardiff,1,0,West Ham,2,0,West Ham,H Webb,18,12,4,1,4,3,10,7,0,1,0,0,3,0,true,false,false
+2013-2014_CHELSEA_HULL,2013-2014,1,2013-08-18 00:00:00.000,Chelsea,Hull,2,0,Chelsea,2,0,Chelsea,J Moss,22,7,5,2,5,1,7,16,0,1,0,0,3,0,true,false,false
+2013-2014_CRYSTAL PALACE_TOTTENHAM,2013-2014,1,2013-08-18 00:00:00.000,Crystal Palace,Tottenham,0,0,DRAW,0,1,Tottenham,M Clattenburg,5,17,3,2,3,7,6,9,1,0,0,0,0,3,false,true,false
+2013-2014_MAN CITY_NEWCASTLE,2013-2014,1,2013-08-19 00:00:00.000,Man City,Newcastle,2,0,Man City,4,0,Man City,A Marriner,20,5,11,1,8,1,9,7,2,3,0,1,3,0,true,false,false
+2013-2014_CHELSEA_ASTON VILLA,2013-2014,1,2013-08-21 00:00:00.000,Chelsea,Aston Villa,1,1,DRAW,2,1,Chelsea,K Friend,15,7,3,3,1,2,12,13,1,4,0,0,3,0,true,false,false
+2013-2014_ASTON VILLA_LIVERPOOL,2013-2014,2,2013-08-24 00:00:00.000,Aston Villa,Liverpool,0,1,Liverpool,0,1,Liverpool,M Clattenburg,17,5,3,1,8,2,9,8,3,3,0,0,0,3,false,true,false
+2013-2014_EVERTON_WEST BROM,2013-2014,2,2013-08-24 00:00:00.000,Everton,West Brom,0,0,DRAW,0,0,DRAW,R East,22,7,8,2,11,1,14,15,1,1,0,0,1,1,false,false,true
+2013-2014_FULHAM_ARSENAL,2013-2014,2,2013-08-24 00:00:00.000,Fulham,Arsenal,0,2,Arsenal,1,3,Arsenal,H Webb,16,18,7,7,1,8,10,8,2,2,0,0,0,3,false,true,false
+2013-2014_HULL_NORWICH,2013-2014,2,2013-08-24 00:00:00.000,Hull,Norwich,1,0,Hull,1,0,Hull,M Jones,6,13,1,4,1,5,14,19,1,1,1,0,3,0,true,false,false
+2013-2014_NEWCASTLE_WEST HAM,2013-2014,2,2013-08-24 00:00:00.000,Newcastle,West Ham,0,0,DRAW,0,0,DRAW,P Dowd,16,6,0,1,5,4,12,14,0,1,0,0,1,1,false,false,true
+2013-2014_SOUTHAMPTON_SUNDERLAND,2013-2014,2,2013-08-24 00:00:00.000,Southampton,Sunderland,0,1,Sunderland,1,1,DRAW,L Mason,17,8,6,3,5,2,12,13,2,2,0,0,1,1,false,false,true
+2013-2014_STOKE_CRYSTAL PALACE,2013-2014,2,2013-08-24 00:00:00.000,Stoke,Crystal Palace,0,1,Crystal Palace,2,1,Stoke,A Marriner,14,14,5,5,7,0,13,6,3,0,0,0,3,0,true,false,false
+2013-2014_CARDIFF_MAN CITY,2013-2014,2,2013-08-25 00:00:00.000,Cardiff,Man City,0,0,DRAW,3,2,Cardiff,L Probert,9,16,6,5,3,8,2,9,0,0,0,0,3,0,true,false,false
+2013-2014_TOTTENHAM_SWANSEA,2013-2014,2,2013-08-25 00:00:00.000,Tottenham,Swansea,0,0,DRAW,1,0,Tottenham,N Swarbrick,19,7,5,5,8,3,10,15,1,4,0,0,3,0,true,false,false
+2013-2014_MAN UNITED_CHELSEA,2013-2014,2,2013-08-26 00:00:00.000,Man United,Chelsea,0,0,DRAW,0,0,DRAW,M Atkinson,13,8,3,4,4,1,9,9,0,2,0,0,1,1,false,false,true
+2013-2014_CARDIFF_EVERTON,2013-2014,3,2013-08-31 00:00:00.000,Cardiff,Everton,0,0,DRAW,0,0,DRAW,A Taylor,4,13,1,3,4,5,11,9,1,1,0,0,1,1,false,false,true
+2013-2014_CRYSTAL PALACE_SUNDERLAND,2013-2014,3,2013-08-31 00:00:00.000,Crystal Palace,Sunderland,1,0,Crystal Palace,3,1,Crystal Palace,L Probert,17,10,6,2,6,6,6,6,1,0,0,1,3,0,true,false,false
+2013-2014_MAN CITY_HULL,2013-2014,3,2013-08-31 00:00:00.000,Man City,Hull,0,0,DRAW,2,0,Man City,P Dowd,12,7,6,2,7,4,15,14,2,3,0,0,3,0,true,false,false
+2013-2014_NEWCASTLE_FULHAM,2013-2014,3,2013-08-31 00:00:00.000,Newcastle,Fulham,0,0,DRAW,1,0,Newcastle,C Foy,24,3,9,2,13,2,13,9,2,2,0,0,3,0,true,false,false
+2013-2014_NORWICH_SOUTHAMPTON,2013-2014,3,2013-08-31 00:00:00.000,Norwich,Southampton,0,0,DRAW,1,0,Norwich,H Webb,15,11,4,2,5,5,11,15,0,0,0,0,3,0,true,false,false
+2013-2014_WEST HAM_STOKE,2013-2014,3,2013-08-31 00:00:00.000,West Ham,Stoke,0,0,DRAW,0,1,Stoke,J Moss,9,15,0,5,3,4,10,12,2,1,0,0,0,3,false,true,false
+2013-2014_ARSENAL_TOTTENHAM,2013-2014,3,2013-09-01 00:00:00.000,Arsenal,Tottenham,1,0,Arsenal,1,0,Arsenal,M Oliver,12,14,5,4,3,6,15,14,2,2,0,0,3,0,true,false,false
+2013-2014_LIVERPOOL_MAN UNITED,2013-2014,3,2013-09-01 00:00:00.000,Liverpool,Man United,1,0,Liverpool,1,0,Liverpool,A Marriner,10,10,5,4,2,7,15,15,2,4,0,0,3,0,true,false,false
+2013-2014_WEST BROM_SWANSEA,2013-2014,3,2013-09-01 00:00:00.000,West Brom,Swansea,0,1,Swansea,0,2,Swansea,M Dean,10,12,1,4,2,3,10,14,4,3,0,0,0,3,false,true,false
+2013-2014_ASTON VILLA_NEWCASTLE,2013-2014,4,2013-09-14 00:00:00.000,Aston Villa,Newcastle,0,1,Newcastle,1,2,Newcastle,M Dean,10,17,1,8,4,2,9,11,1,4,0,0,0,3,false,true,false
+2013-2014_EVERTON_CHELSEA,2013-2014,4,2013-09-14 00:00:00.000,Everton,Chelsea,1,0,Everton,1,0,Everton,H Webb,11,22,5,5,5,7,10,12,0,4,0,0,3,0,true,false,false
+2013-2014_FULHAM_WEST BROM,2013-2014,4,2013-09-14 00:00:00.000,Fulham,West Brom,1,0,Fulham,1,1,DRAW,L Probert,12,12,2,4,4,5,9,12,0,1,0,0,1,1,false,false,true
+2013-2014_HULL_CARDIFF,2013-2014,4,2013-09-14 00:00:00.000,Hull,Cardiff,1,0,Hull,1,1,DRAW,R Madley,18,10,5,2,6,2,8,8,1,2,0,0,1,1,false,false,true
+2013-2014_MAN UNITED_CRYSTAL PALACE,2013-2014,4,2013-09-14 00:00:00.000,Man United,Crystal Palace,1,0,Man United,2,0,Man United,J Moss,19,4,7,0,10,1,8,11,1,2,0,1,3,0,true,false,false
+2013-2014_STOKE_MAN CITY,2013-2014,4,2013-09-14 00:00:00.000,Stoke,Man City,0,0,DRAW,0,0,DRAW,M Clattenburg,11,10,3,3,2,4,13,11,1,1,0,0,1,1,false,false,true
+2013-2014_SUNDERLAND_ARSENAL,2013-2014,4,2013-09-14 00:00:00.000,Sunderland,Arsenal,0,1,Arsenal,1,3,Arsenal,M Atkinson,17,14,2,6,6,7,12,10,1,2,0,0,0,3,false,true,false
+2013-2014_TOTTENHAM_NORWICH,2013-2014,4,2013-09-14 00:00:00.000,Tottenham,Norwich,1,0,Tottenham,2,0,Tottenham,L Mason,23,4,7,1,8,1,2,12,1,3,0,0,3,0,true,false,false
+2013-2014_SOUTHAMPTON_WEST HAM,2013-2014,4,2013-09-15 00:00:00.000,Southampton,West Ham,0,0,DRAW,0,0,DRAW,A Marriner,15,6,5,1,10,4,12,10,1,3,0,0,1,1,false,false,true
+2013-2014_SWANSEA_LIVERPOOL,2013-2014,4,2013-09-16 00:00:00.000,Swansea,Liverpool,1,2,Liverpool,2,2,DRAW,M Oliver,17,12,8,5,3,7,7,10,2,3,0,0,1,1,false,false,true
+2013-2014_CHELSEA_FULHAM,2013-2014,5,2013-09-21 00:00:00.000,Chelsea,Fulham,0,0,DRAW,2,0,Chelsea,A Marriner,26,4,10,1,13,3,11,9,0,0,0,0,3,0,true,false,false
+2013-2014_LIVERPOOL_SOUTHAMPTON,2013-2014,5,2013-09-21 00:00:00.000,Liverpool,Southampton,0,0,DRAW,0,1,Southampton,N Swarbrick,10,12,5,7,6,6,6,9,0,1,0,0,0,3,false,true,false
+2013-2014_NEWCASTLE_HULL,2013-2014,5,2013-09-21 00:00:00.000,Newcastle,Hull,2,1,Newcastle,2,3,Hull,M Atkinson,15,12,2,5,3,3,11,8,1,1,0,0,0,3,false,true,false
+2013-2014_NORWICH_ASTON VILLA,2013-2014,5,2013-09-21 00:00:00.000,Norwich,Aston Villa,0,1,Aston Villa,0,1,Aston Villa,C Foy,12,16,1,4,7,4,15,10,1,0,0,0,0,3,false,true,false
+2013-2014_WEST BROM_SUNDERLAND,2013-2014,5,2013-09-21 00:00:00.000,West Brom,Sunderland,1,0,West Brom,3,0,West Brom,P Dowd,13,7,4,0,5,6,9,10,0,2,0,0,3,0,true,false,false
+2013-2014_WEST HAM_EVERTON,2013-2014,5,2013-09-21 00:00:00.000,West Ham,Everton,1,0,West Ham,2,3,Everton,L Mason,9,10,1,4,5,5,16,12,2,1,1,0,0,3,false,true,false
+2013-2014_ARSENAL_STOKE,2013-2014,5,2013-09-22 00:00:00.000,Arsenal,Stoke,2,1,Arsenal,3,1,Arsenal,M Dean,16,9,8,3,6,7,8,15,0,2,0,0,3,0,true,false,false
+2013-2014_CARDIFF_TOTTENHAM,2013-2014,5,2013-09-22 00:00:00.000,Cardiff,Tottenham,0,0,DRAW,0,1,Tottenham,M Clattenburg,6,29,0,12,2,12,5,7,1,4,0,0,0,3,false,true,false
+2013-2014_CRYSTAL PALACE_SWANSEA,2013-2014,5,2013-09-22 00:00:00.000,Crystal Palace,Swansea,0,1,Swansea,0,2,Swansea,K Friend,9,15,1,7,6,7,13,9,2,2,0,0,0,3,false,true,false
+2013-2014_MAN CITY_MAN UNITED,2013-2014,5,2013-09-22 00:00:00.000,Man City,Man United,2,0,Man City,4,1,Man City,H Webb,18,14,5,3,8,4,8,12,1,2,0,0,3,0,true,false,false
+2013-2014_ASTON VILLA_MAN CITY,2013-2014,6,2013-09-28 00:00:00.000,Aston Villa,Man City,0,1,Man City,3,2,Aston Villa,M Jones,8,20,4,7,2,13,13,9,1,1,0,0,3,0,true,false,false
+2013-2014_FULHAM_CARDIFF,2013-2014,6,2013-09-28 00:00:00.000,Fulham,Cardiff,1,1,DRAW,1,2,Cardiff,C Pawson,9,22,5,4,11,10,14,13,1,1,0,0,0,3,false,true,false
+2013-2014_HULL_WEST HAM,2013-2014,6,2013-09-28 00:00:00.000,Hull,West Ham,1,0,Hull,1,0,Hull,K Friend,9,18,2,5,6,6,11,12,1,2,0,0,3,0,true,false,false
+2013-2014_MAN UNITED_WEST BROM,2013-2014,6,2013-09-28 00:00:00.000,Man United,West Brom,0,0,DRAW,1,2,West Brom,M Oliver,14,12,6,4,5,8,10,14,3,2,0,0,0,3,false,true,false
+2013-2014_SOUTHAMPTON_CRYSTAL PALACE,2013-2014,6,2013-09-28 00:00:00.000,Southampton,Crystal Palace,0,0,DRAW,2,0,Southampton,M Atkinson,12,8,3,0,8,2,11,12,1,2,0,0,3,0,true,false,false
+2013-2014_SWANSEA_ARSENAL,2013-2014,6,2013-09-28 00:00:00.000,Swansea,Arsenal,0,0,DRAW,1,2,Arsenal,M Clattenburg,10,10,3,4,4,3,5,11,3,2,0,0,0,3,false,true,false
+2013-2014_TOTTENHAM_CHELSEA,2013-2014,6,2013-09-28 00:00:00.000,Tottenham,Chelsea,1,0,Tottenham,1,1,DRAW,M Dean,12,11,4,5,4,5,14,14,5,1,0,1,1,1,false,false,true
+2013-2014_STOKE_NORWICH,2013-2014,6,2013-09-29 00:00:00.000,Stoke,Norwich,0,1,Norwich,0,1,Norwich,A Taylor,8,8,1,3,7,3,14,12,2,1,0,0,0,3,false,true,false
+2013-2014_SUNDERLAND_LIVERPOOL,2013-2014,6,2013-09-29 00:00:00.000,Sunderland,Liverpool,0,2,Liverpool,1,3,Liverpool,H Webb,23,15,5,6,10,8,8,10,2,1,0,0,0,3,false,true,false
+2013-2014_EVERTON_NEWCASTLE,2013-2014,6,2013-09-30 00:00:00.000,Everton,Newcastle,3,0,Everton,3,2,Everton,P Dowd,18,15,7,6,1,1,5,15,3,1,0,0,3,0,true,false,false
+2013-2014_CARDIFF_NEWCASTLE,2013-2014,7,2013-10-05 00:00:00.000,Cardiff,Newcastle,0,2,Newcastle,1,2,Newcastle,K Friend,8,20,2,10,3,3,11,8,1,0,0,0,0,3,false,true,false
+2013-2014_FULHAM_STOKE,2013-2014,7,2013-10-05 00:00:00.000,Fulham,Stoke,0,0,DRAW,1,0,Fulham,R East,9,16,2,3,7,5,11,13,3,2,0,0,3,0,true,false,false
+2013-2014_HULL_ASTON VILLA,2013-2014,7,2013-10-05 00:00:00.000,Hull,Aston Villa,0,0,DRAW,0,0,DRAW,M Clattenburg,6,18,1,4,7,7,7,11,2,1,0,0,1,1,false,false,true
+2013-2014_LIVERPOOL_CRYSTAL PALACE,2013-2014,7,2013-10-05 00:00:00.000,Liverpool,Crystal Palace,3,0,Liverpool,3,1,Liverpool,A Taylor,13,11,7,2,11,3,11,6,2,1,0,0,3,0,true,false,false
+2013-2014_MAN CITY_EVERTON,2013-2014,7,2013-10-05 00:00:00.000,Man City,Everton,2,1,Man City,3,1,Man City,J Moss,12,6,6,4,8,1,15,10,5,4,0,0,3,0,true,false,false
+2013-2014_SUNDERLAND_MAN UNITED,2013-2014,7,2013-10-05 00:00:00.000,Sunderland,Man United,1,0,Sunderland,1,2,Man United,C Foy,6,13,2,6,4,4,15,13,2,4,0,0,0,3,false,true,false
+2013-2014_NORWICH_CHELSEA,2013-2014,7,2013-10-06 00:00:00.000,Norwich,Chelsea,0,1,Chelsea,1,3,Chelsea,N Swarbrick,14,22,3,8,4,6,12,9,1,1,0,0,0,3,false,true,false
+2013-2014_SOUTHAMPTON_SWANSEA,2013-2014,7,2013-10-06 00:00:00.000,Southampton,Swansea,1,0,Southampton,2,0,Southampton,M Dean,12,17,4,7,7,4,13,8,3,1,0,0,3,0,true,false,false
+2013-2014_TOTTENHAM_WEST HAM,2013-2014,7,2013-10-06 00:00:00.000,Tottenham,West Ham,0,0,DRAW,0,3,West Ham,L Probert,14,16,4,5,6,7,5,9,0,0,0,0,0,3,false,true,false
+2013-2014_WEST BROM_ARSENAL,2013-2014,7,2013-10-06 00:00:00.000,West Brom,Arsenal,1,0,West Brom,1,1,DRAW,L Mason,12,14,4,5,6,2,6,11,1,2,0,0,1,1,false,false,true
+2013-2014_ARSENAL_NORWICH,2013-2014,8,2013-10-19 00:00:00.000,Arsenal,Norwich,1,0,Arsenal,4,1,Arsenal,L Probert,20,12,11,6,10,1,8,7,0,0,0,0,3,0,true,false,false
+2013-2014_CHELSEA_CARDIFF,2013-2014,8,2013-10-19 00:00:00.000,Chelsea,Cardiff,1,1,DRAW,4,1,Chelsea,A Taylor,20,13,7,3,6,9,12,5,1,2,0,0,3,0,true,false,false
+2013-2014_EVERTON_HULL,2013-2014,8,2013-10-19 00:00:00.000,Everton,Hull,1,1,DRAW,2,1,Everton,N Swarbrick,14,9,6,1,5,7,7,17,3,1,0,0,3,0,true,false,false
+2013-2014_MAN UNITED_SOUTHAMPTON,2013-2014,8,2013-10-19 00:00:00.000,Man United,Southampton,1,0,Man United,1,1,DRAW,M Jones,12,18,5,7,4,4,10,19,2,3,0,0,1,1,false,false,true
+2013-2014_NEWCASTLE_LIVERPOOL,2013-2014,8,2013-10-19 00:00:00.000,Newcastle,Liverpool,1,1,DRAW,2,2,DRAW,A Marriner,14,23,4,7,3,13,8,10,2,3,1,0,1,1,false,false,true
+2013-2014_STOKE_WEST BROM,2013-2014,8,2013-10-19 00:00:00.000,Stoke,West Brom,0,0,DRAW,0,0,DRAW,H Webb,9,12,3,5,6,6,12,10,1,0,0,0,1,1,false,false,true
+2013-2014_SWANSEA_SUNDERLAND,2013-2014,8,2013-10-19 00:00:00.000,Swansea,Sunderland,0,0,DRAW,4,0,Swansea,C Pawson,14,6,6,1,7,2,12,13,1,2,0,0,3,0,true,false,false
+2013-2014_WEST HAM_MAN CITY,2013-2014,8,2013-10-19 00:00:00.000,West Ham,Man City,0,1,Man City,1,3,Man City,M Oliver,11,16,2,9,5,5,7,12,1,2,0,0,0,3,false,true,false
+2013-2014_ASTON VILLA_TOTTENHAM,2013-2014,8,2013-10-20 00:00:00.000,Aston Villa,Tottenham,0,1,Tottenham,0,2,Tottenham,P Dowd,15,13,2,6,4,7,13,12,3,4,0,0,0,3,false,true,false
+2013-2014_CRYSTAL PALACE_FULHAM,2013-2014,8,2013-10-21 00:00:00.000,Crystal Palace,Fulham,1,2,Fulham,1,4,Fulham,L Mason,14,9,4,6,5,7,10,13,0,1,0,0,0,3,false,true,false
+2013-2014_ASTON VILLA_EVERTON,2013-2014,9,2013-10-26 00:00:00.000,Aston Villa,Everton,0,0,DRAW,0,2,Everton,A Taylor,14,15,3,4,8,6,14,8,0,2,0,0,0,3,false,true,false
+2013-2014_CRYSTAL PALACE_ARSENAL,2013-2014,9,2013-10-26 00:00:00.000,Crystal Palace,Arsenal,0,0,DRAW,0,2,Arsenal,C Foy,13,10,4,4,4,3,12,8,0,0,0,1,0,3,false,true,false
+2013-2014_LIVERPOOL_WEST BROM,2013-2014,9,2013-10-26 00:00:00.000,Liverpool,West Brom,2,0,Liverpool,4,1,Liverpool,J Moss,18,15,7,3,3,9,14,11,0,2,0,0,3,0,true,false,false
+2013-2014_MAN UNITED_STOKE,2013-2014,9,2013-10-26 00:00:00.000,Man United,Stoke,1,2,Stoke,3,2,Man United,L Mason,19,10,5,5,12,2,8,18,2,6,0,0,3,0,true,false,false
+2013-2014_NORWICH_CARDIFF,2013-2014,9,2013-10-26 00:00:00.000,Norwich,Cardiff,0,0,DRAW,0,0,DRAW,M Jones,31,6,10,4,13,2,8,10,1,1,0,0,1,1,false,false,true
+2013-2014_SOUTHAMPTON_FULHAM,2013-2014,9,2013-10-26 00:00:00.000,Southampton,Fulham,2,0,Southampton,2,0,Southampton,A Marriner,20,1,6,0,10,3,12,8,0,2,0,0,3,0,true,false,false
+2013-2014_CHELSEA_MAN CITY,2013-2014,9,2013-10-27 00:00:00.000,Chelsea,Man City,1,0,Chelsea,2,1,Chelsea,H Webb,12,15,4,6,3,6,11,15,2,3,0,0,3,0,true,false,false
+2013-2014_SUNDERLAND_NEWCASTLE,2013-2014,9,2013-10-27 00:00:00.000,Sunderland,Newcastle,1,0,Sunderland,2,1,Sunderland,L Probert,8,16,4,4,5,3,13,14,1,1,0,0,3,0,true,false,false
+2013-2014_SWANSEA_WEST HAM,2013-2014,9,2013-10-27 00:00:00.000,Swansea,West Ham,0,0,DRAW,0,0,DRAW,P Dowd,10,15,5,4,9,6,12,14,1,3,0,0,1,1,false,false,true
+2013-2014_TOTTENHAM_HULL,2013-2014,9,2013-10-27 00:00:00.000,Tottenham,Hull,0,0,DRAW,1,0,Tottenham,M Oliver,15,10,6,4,6,4,13,10,3,3,0,0,3,0,true,false,false
+2013-2014_ARSENAL_LIVERPOOL,2013-2014,10,2013-11-02 00:00:00.000,Arsenal,Liverpool,1,0,Arsenal,2,0,Arsenal,M Atkinson,12,12,7,4,3,5,11,7,2,1,0,0,3,0,true,false,false
+2013-2014_FULHAM_MAN UNITED,2013-2014,10,2013-11-02 00:00:00.000,Fulham,Man United,0,3,Man United,1,3,Man United,L Probert,15,10,6,4,4,4,6,12,2,1,0,0,0,3,false,true,false
+2013-2014_HULL_SUNDERLAND,2013-2014,10,2013-11-02 00:00:00.000,Hull,Sunderland,1,0,Hull,1,0,Hull,A Marriner,25,9,2,1,4,2,17,11,2,0,0,2,3,0,true,false,false
+2013-2014_MAN CITY_NORWICH,2013-2014,10,2013-11-02 00:00:00.000,Man City,Norwich,4,0,Man City,7,0,Man City,P Dowd,27,7,9,1,10,3,6,9,1,1,0,0,3,0,true,false,false
+2013-2014_NEWCASTLE_CHELSEA,2013-2014,10,2013-11-02 00:00:00.000,Newcastle,Chelsea,0,0,DRAW,2,0,Newcastle,L Mason,15,13,8,2,3,8,13,11,2,2,0,0,3,0,true,false,false
+2013-2014_STOKE_SOUTHAMPTON,2013-2014,10,2013-11-02 00:00:00.000,Stoke,Southampton,1,1,DRAW,1,1,DRAW,C Foy,9,10,3,2,5,5,13,13,3,1,0,0,1,1,false,false,true
+2013-2014_WEST BROM_CRYSTAL PALACE,2013-2014,10,2013-11-02 00:00:00.000,West Brom,Crystal Palace,1,0,West Brom,2,0,West Brom,N Swarbrick,9,12,4,4,10,3,11,9,0,1,0,0,3,0,true,false,false
+2013-2014_WEST HAM_ASTON VILLA,2013-2014,10,2013-11-02 00:00:00.000,West Ham,Aston Villa,0,0,DRAW,0,0,DRAW,H Webb,17,8,4,2,5,1,8,15,0,2,0,0,1,1,false,false,true
+2013-2014_CARDIFF_SWANSEA,2013-2014,10,2013-11-03 00:00:00.000,Cardiff,Swansea,0,0,DRAW,1,0,Cardiff,M Dean,9,10,3,3,6,3,11,7,1,1,0,1,3,0,true,false,false
+2013-2014_EVERTON_TOTTENHAM,2013-2014,10,2013-11-03 00:00:00.000,Everton,Tottenham,0,0,DRAW,0,0,DRAW,K Friend,8,16,1,6,7,4,11,9,4,1,0,0,1,1,false,false,true
+2013-2014_ASTON VILLA_CARDIFF,2013-2014,11,2013-11-09 00:00:00.000,Aston Villa,Cardiff,0,0,DRAW,2,0,Aston Villa,M Atkinson,17,8,6,2,5,3,10,3,1,1,0,0,3,0,true,false,false
+2013-2014_CHELSEA_WEST BROM,2013-2014,11,2013-11-09 00:00:00.000,Chelsea,West Brom,1,0,Chelsea,2,2,DRAW,L Probert,17,11,7,3,9,4,11,15,3,7,0,0,1,1,false,false,true
+2013-2014_CRYSTAL PALACE_EVERTON,2013-2014,11,2013-11-09 00:00:00.000,Crystal Palace,Everton,0,0,DRAW,0,0,DRAW,C Pawson,9,15,2,2,4,7,16,8,1,0,0,0,1,1,false,false,true
+2013-2014_LIVERPOOL_FULHAM,2013-2014,11,2013-11-09 00:00:00.000,Liverpool,Fulham,3,0,Liverpool,4,0,Liverpool,M Jones,32,4,10,1,9,3,13,9,0,1,0,0,3,0,true,false,false
+2013-2014_NORWICH_WEST HAM,2013-2014,11,2013-11-09 00:00:00.000,Norwich,West Ham,0,1,West Ham,3,1,Norwich,J Moss,15,12,6,4,4,2,12,11,1,1,0,0,3,0,true,false,false
+2013-2014_SOUTHAMPTON_HULL,2013-2014,11,2013-11-09 00:00:00.000,Southampton,Hull,3,0,Southampton,4,1,Southampton,H Webb,15,10,7,2,6,5,10,15,1,2,0,0,3,0,true,false,false
+2013-2014_MAN UNITED_ARSENAL,2013-2014,11,2013-11-10 00:00:00.000,Man United,Arsenal,1,0,Man United,1,0,Man United,M Oliver,5,10,2,2,5,6,12,11,2,3,0,0,3,0,true,false,false
+2013-2014_SUNDERLAND_MAN CITY,2013-2014,11,2013-11-10 00:00:00.000,Sunderland,Man City,1,0,Sunderland,1,0,Sunderland,M Dean,5,24,2,4,0,14,6,13,0,1,0,0,3,0,true,false,false
+2013-2014_SWANSEA_STOKE,2013-2014,11,2013-11-10 00:00:00.000,Swansea,Stoke,0,2,Stoke,3,3,DRAW,R Madley,17,6,6,3,14,3,12,15,5,3,0,0,1,1,false,false,true
+2013-2014_TOTTENHAM_NEWCASTLE,2013-2014,11,2013-11-10 00:00:00.000,Tottenham,Newcastle,0,1,Newcastle,0,1,Newcastle,C Foy,31,8,14,4,11,4,5,15,1,2,0,0,0,3,false,true,false
+2013-2014_ARSENAL_SOUTHAMPTON,2013-2014,12,2013-11-23 00:00:00.000,Arsenal,Southampton,1,0,Arsenal,2,0,Arsenal,M Clattenburg,9,10,4,4,5,6,10,14,0,3,0,0,3,0,true,false,false
+2013-2014_EVERTON_LIVERPOOL,2013-2014,12,2013-11-23 00:00:00.000,Everton,Liverpool,1,2,Liverpool,3,3,DRAW,P Dowd,18,11,12,5,6,7,16,15,4,3,0,0,1,1,false,false,true
+2013-2014_FULHAM_SWANSEA,2013-2014,12,2013-11-23 00:00:00.000,Fulham,Swansea,0,0,DRAW,1,2,Swansea,A Marriner,9,21,3,5,8,8,11,9,3,1,0,0,0,3,false,true,false
+2013-2014_HULL_CRYSTAL PALACE,2013-2014,12,2013-11-23 00:00:00.000,Hull,Crystal Palace,0,0,DRAW,0,1,Crystal Palace,A Taylor,15,9,2,2,11,4,8,11,2,1,0,1,0,3,false,true,false
+2013-2014_NEWCASTLE_NORWICH,2013-2014,12,2013-11-23 00:00:00.000,Newcastle,Norwich,2,0,Newcastle,2,1,Newcastle,M Dean,21,10,5,2,6,5,8,7,0,1,0,0,3,0,true,false,false
+2013-2014_STOKE_SUNDERLAND,2013-2014,12,2013-11-23 00:00:00.000,Stoke,Sunderland,1,0,Stoke,2,0,Stoke,K Friend,17,11,5,3,3,7,11,5,2,1,0,1,3,0,true,false,false
+2013-2014_WEST HAM_CHELSEA,2013-2014,12,2013-11-23 00:00:00.000,West Ham,Chelsea,0,2,Chelsea,0,3,Chelsea,C Foy,8,20,1,8,8,4,12,10,0,0,0,0,0,3,false,true,false
+2013-2014_CARDIFF_MAN UNITED,2013-2014,12,2013-11-24 00:00:00.000,Cardiff,Man United,1,2,Man United,2,2,DRAW,N Swarbrick,14,16,4,5,2,8,15,14,4,2,0,0,1,1,false,false,true
+2013-2014_MAN CITY_TOTTENHAM,2013-2014,12,2013-11-24 00:00:00.000,Man City,Tottenham,3,0,Man City,6,0,Man City,M Atkinson,15,13,10,5,4,7,7,11,1,3,0,0,3,0,true,false,false
+2013-2014_WEST BROM_ASTON VILLA,2013-2014,12,2013-11-25 00:00:00.000,West Brom,Aston Villa,2,0,West Brom,2,2,DRAW,M Oliver,11,15,4,7,4,2,9,14,1,2,0,0,1,1,false,false,true
+2013-2014_ASTON VILLA_SUNDERLAND,2013-2014,13,2013-11-30 00:00:00.000,Aston Villa,Sunderland,0,0,DRAW,0,0,DRAW,N Swarbrick,13,7,4,1,7,6,14,12,2,1,0,0,1,1,false,false,true
+2013-2014_CARDIFF_ARSENAL,2013-2014,13,2013-11-30 00:00:00.000,Cardiff,Arsenal,0,1,Arsenal,0,3,Arsenal,L Mason,10,15,4,6,3,3,6,8,0,3,0,0,0,3,false,true,false
+2013-2014_EVERTON_STOKE,2013-2014,13,2013-11-30 00:00:00.000,Everton,Stoke,1,0,Everton,4,0,Everton,M Jones,22,4,12,3,9,3,9,16,0,3,0,0,3,0,true,false,false
+2013-2014_NEWCASTLE_WEST BROM,2013-2014,13,2013-11-30 00:00:00.000,Newcastle,West Brom,1,0,Newcastle,2,1,Newcastle,P Dowd,14,14,6,1,3,3,15,15,1,2,0,0,3,0,true,false,false
+2013-2014_NORWICH_CRYSTAL PALACE,2013-2014,13,2013-11-30 00:00:00.000,Norwich,Crystal Palace,1,0,Norwich,1,0,Norwich,C Foy,10,13,3,3,5,4,12,14,1,2,0,0,3,0,true,false,false
+2013-2014_WEST HAM_FULHAM,2013-2014,13,2013-11-30 00:00:00.000,West Ham,Fulham,0,0,DRAW,3,0,West Ham,M Atkinson,23,10,12,0,6,3,11,8,3,2,0,0,3,0,true,false,false
+2013-2014_CHELSEA_SOUTHAMPTON,2013-2014,13,2013-12-01 00:00:00.000,Chelsea,Southampton,0,1,Southampton,3,1,Chelsea,M Oliver,16,9,7,1,8,4,15,14,1,4,0,0,3,0,true,false,false
+2013-2014_HULL_LIVERPOOL,2013-2014,13,2013-12-01 00:00:00.000,Hull,Liverpool,1,1,DRAW,3,1,Hull,H Webb,12,9,4,4,2,6,10,16,2,0,0,0,3,0,true,false,false
+2013-2014_MAN CITY_SWANSEA,2013-2014,13,2013-12-01 00:00:00.000,Man City,Swansea,1,0,Man City,3,0,Man City,M Clattenburg,22,9,7,4,5,4,7,8,1,0,0,0,3,0,true,false,false
+2013-2014_TOTTENHAM_MAN UNITED,2013-2014,13,2013-12-01 00:00:00.000,Tottenham,Man United,1,1,DRAW,2,2,DRAW,M Dean,10,8,4,3,7,7,9,15,1,3,0,0,1,1,false,false,true
+2013-2014_CRYSTAL PALACE_WEST HAM,2013-2014,14,2013-12-03 00:00:00.000,Crystal Palace,West Ham,1,0,Crystal Palace,1,0,Crystal Palace,L Mason,10,11,5,2,3,4,10,9,1,2,0,0,3,0,true,false,false
+2013-2014_ARSENAL_HULL,2013-2014,14,2013-12-04 00:00:00.000,Arsenal,Hull,1,0,Arsenal,2,0,Arsenal,A Marriner,20,7,7,2,11,1,9,6,0,0,0,0,3,0,true,false,false
+2013-2014_FULHAM_TOTTENHAM,2013-2014,14,2013-12-04 00:00:00.000,Fulham,Tottenham,0,0,DRAW,1,2,Tottenham,M Clattenburg,16,18,6,5,9,7,7,16,2,1,0,0,0,3,false,true,false
+2013-2014_LIVERPOOL_NORWICH,2013-2014,14,2013-12-04 00:00:00.000,Liverpool,Norwich,3,0,Liverpool,5,1,Liverpool,A Taylor,28,14,12,5,4,0,10,6,3,1,0,0,3,0,true,false,false
+2013-2014_MAN UNITED_EVERTON,2013-2014,14,2013-12-04 00:00:00.000,Man United,Everton,0,0,DRAW,0,1,Everton,M Atkinson,18,15,6,4,7,4,12,12,2,0,0,0,0,3,false,true,false
+2013-2014_SOUTHAMPTON_ASTON VILLA,2013-2014,14,2013-12-04 00:00:00.000,Southampton,Aston Villa,0,1,Aston Villa,2,3,Aston Villa,J Moss,21,6,9,3,8,2,9,13,3,2,0,0,0,3,false,true,false
+2013-2014_STOKE_CARDIFF,2013-2014,14,2013-12-04 00:00:00.000,Stoke,Cardiff,0,0,DRAW,0,0,DRAW,M Oliver,17,14,2,3,2,5,11,12,2,2,0,0,1,1,false,false,true
+2013-2014_SUNDERLAND_CHELSEA,2013-2014,14,2013-12-04 00:00:00.000,Sunderland,Chelsea,1,2,Chelsea,3,4,Chelsea,P Dowd,12,19,3,5,6,5,15,14,4,3,0,0,0,3,false,true,false
+2013-2014_SWANSEA_NEWCASTLE,2013-2014,14,2013-12-04 00:00:00.000,Swansea,Newcastle,1,0,Swansea,3,0,Swansea,H Webb,13,14,5,3,5,1,4,8,0,2,0,0,3,0,true,false,false
+2013-2014_WEST BROM_MAN CITY,2013-2014,14,2013-12-04 00:00:00.000,West Brom,Man City,0,2,Man City,2,3,Man City,C Foy,12,15,1,5,3,3,8,10,1,1,0,0,0,3,false,true,false
+2013-2014_CRYSTAL PALACE_CARDIFF,2013-2014,15,2013-12-07 00:00:00.000,Crystal Palace,Cardiff,1,0,Crystal Palace,2,0,Crystal Palace,M Jones,19,10,5,2,8,3,9,12,0,0,0,0,3,0,true,false,false
+2013-2014_LIVERPOOL_WEST HAM,2013-2014,15,2013-12-07 00:00:00.000,Liverpool,West Ham,1,0,Liverpool,4,1,Liverpool,M Oliver,32,8,9,1,8,4,9,12,0,3,0,1,3,0,true,false,false
+2013-2014_MAN UNITED_NEWCASTLE,2013-2014,15,2013-12-07 00:00:00.000,Man United,Newcastle,0,0,DRAW,0,1,Newcastle,A Marriner,8,9,4,3,4,4,11,18,0,2,0,0,0,3,false,true,false
+2013-2014_SOUTHAMPTON_MAN CITY,2013-2014,15,2013-12-07 00:00:00.000,Southampton,Man City,1,1,DRAW,1,1,DRAW,A Taylor,15,13,4,3,5,4,6,9,0,2,0,0,1,1,false,false,true
+2013-2014_STOKE_CHELSEA,2013-2014,15,2013-12-07 00:00:00.000,Stoke,Chelsea,1,1,DRAW,3,2,Stoke,J Moss,9,15,3,6,5,2,14,8,4,1,0,0,3,0,true,false,false
+2013-2014_SUNDERLAND_TOTTENHAM,2013-2014,15,2013-12-07 00:00:00.000,Sunderland,Tottenham,1,1,DRAW,1,2,Tottenham,L Mason,11,22,4,5,4,10,14,9,2,0,0,0,0,3,false,true,false
+2013-2014_WEST BROM_NORWICH,2013-2014,15,2013-12-07 00:00:00.000,West Brom,Norwich,0,1,Norwich,0,2,Norwich,M Clattenburg,26,8,12,3,10,3,10,6,1,3,0,0,0,3,false,true,false
+2013-2014_ARSENAL_EVERTON,2013-2014,15,2013-12-08 00:00:00.000,Arsenal,Everton,0,0,DRAW,1,1,DRAW,H Webb,11,12,5,4,3,2,13,11,0,4,0,0,1,1,false,false,true
+2013-2014_FULHAM_ASTON VILLA,2013-2014,15,2013-12-08 00:00:00.000,Fulham,Aston Villa,2,0,Fulham,2,0,Fulham,M Dean,22,10,10,2,4,7,12,13,0,2,0,0,3,0,true,false,false
+2013-2014_SWANSEA_HULL,2013-2014,15,2013-12-09 00:00:00.000,Swansea,Hull,0,1,Hull,1,1,DRAW,M Atkinson,11,9,2,2,12,1,8,7,3,3,0,0,1,1,false,false,true
+2013-2014_CARDIFF_WEST BROM,2013-2014,16,2013-12-14 00:00:00.000,Cardiff,West Brom,0,0,DRAW,1,0,Cardiff,H Webb,11,12,3,2,8,6,16,12,2,1,0,0,3,0,true,false,false
+2013-2014_CHELSEA_CRYSTAL PALACE,2013-2014,16,2013-12-14 00:00:00.000,Chelsea,Crystal Palace,2,1,Chelsea,2,1,Chelsea,M Clattenburg,16,10,7,5,3,1,13,7,2,1,0,0,3,0,true,false,false
+2013-2014_EVERTON_FULHAM,2013-2014,16,2013-12-14 00:00:00.000,Everton,Fulham,1,0,Everton,4,1,Everton,A Taylor,22,16,7,3,12,2,10,7,1,2,0,0,3,0,true,false,false
+2013-2014_HULL_STOKE,2013-2014,16,2013-12-14 00:00:00.000,Hull,Stoke,0,0,DRAW,0,0,DRAW,M Dean,13,11,4,2,7,5,11,13,1,0,0,0,1,1,false,false,true
+2013-2014_MAN CITY_ARSENAL,2013-2014,16,2013-12-14 00:00:00.000,Man City,Arsenal,2,1,Man City,6,3,Man City,M Atkinson,22,12,7,6,8,8,12,6,2,1,0,0,3,0,true,false,false
+2013-2014_NEWCASTLE_SOUTHAMPTON,2013-2014,16,2013-12-14 00:00:00.000,Newcastle,Southampton,1,0,Newcastle,1,1,DRAW,M Jones,16,8,5,3,11,3,10,16,1,2,0,0,1,1,false,false,true
+2013-2014_WEST HAM_SUNDERLAND,2013-2014,16,2013-12-14 00:00:00.000,West Ham,Sunderland,0,0,DRAW,0,0,DRAW,A Marriner,11,19,2,6,2,9,11,5,1,0,0,0,1,1,false,false,true
+2013-2014_ASTON VILLA_MAN UNITED,2013-2014,16,2013-12-15 00:00:00.000,Aston Villa,Man United,0,2,Man United,0,3,Man United,C Foy,17,14,6,5,3,4,15,8,4,2,0,0,0,3,false,true,false
+2013-2014_NORWICH_SWANSEA,2013-2014,16,2013-12-15 00:00:00.000,Norwich,Swansea,1,1,DRAW,1,1,DRAW,M Oliver,16,10,3,2,8,5,12,11,0,3,0,0,1,1,false,false,true
+2013-2014_TOTTENHAM_LIVERPOOL,2013-2014,16,2013-12-15 00:00:00.000,Tottenham,Liverpool,0,2,Liverpool,0,5,Liverpool,J Moss,9,21,0,10,2,9,17,15,3,0,1,0,0,3,false,true,false
+2013-2014_CRYSTAL PALACE_NEWCASTLE,2013-2014,17,2013-12-21 00:00:00.000,Crystal Palace,Newcastle,0,2,Newcastle,0,3,Newcastle,N Swarbrick,9,13,4,6,3,7,11,14,1,2,0,0,0,3,false,true,false
+2013-2014_FULHAM_MAN CITY,2013-2014,17,2013-12-21 00:00:00.000,Fulham,Man City,0,2,Man City,2,4,Man City,K Friend,12,17,5,10,4,4,7,15,1,1,0,0,0,3,false,true,false
+2013-2014_LIVERPOOL_CARDIFF,2013-2014,17,2013-12-21 00:00:00.000,Liverpool,Cardiff,3,0,Liverpool,3,1,Liverpool,L Probert,27,10,7,3,9,5,11,13,2,0,0,0,3,0,true,false,false
+2013-2014_MAN UNITED_WEST HAM,2013-2014,17,2013-12-21 00:00:00.000,Man United,West Ham,2,0,Man United,3,1,Man United,M Jones,21,4,8,1,8,2,7,16,1,4,0,0,3,0,true,false,false
+2013-2014_STOKE_ASTON VILLA,2013-2014,17,2013-12-21 00:00:00.000,Stoke,Aston Villa,0,0,DRAW,2,1,Stoke,C Pawson,12,14,2,4,6,7,13,17,1,5,0,0,3,0,true,false,false
+2013-2014_SUNDERLAND_NORWICH,2013-2014,17,2013-12-21 00:00:00.000,Sunderland,Norwich,0,0,DRAW,0,0,DRAW,M Atkinson,18,14,4,5,6,7,13,10,2,1,1,0,1,1,false,false,true
+2013-2014_WEST BROM_HULL,2013-2014,17,2013-12-21 00:00:00.000,West Brom,Hull,0,1,Hull,1,1,DRAW,J Moss,14,6,3,3,9,2,8,15,2,1,0,0,1,1,false,false,true
+2013-2014_SOUTHAMPTON_TOTTENHAM,2013-2014,17,2013-12-22 00:00:00.000,Southampton,Tottenham,1,1,DRAW,2,3,Tottenham,C Foy,12,13,5,3,2,5,10,18,1,1,0,0,0,3,false,true,false
+2013-2014_SWANSEA_EVERTON,2013-2014,17,2013-12-22 00:00:00.000,Swansea,Everton,0,0,DRAW,1,2,Everton,L Mason,13,14,3,6,4,8,11,10,1,0,0,0,0,3,false,true,false
+2013-2014_ARSENAL_CHELSEA,2013-2014,17,2013-12-23 00:00:00.000,Arsenal,Chelsea,0,0,DRAW,0,0,DRAW,M Dean,7,13,2,4,8,6,7,11,2,1,0,0,1,1,false,false,true
+2013-2014_ASTON VILLA_CRYSTAL PALACE,2013-2014,18,2013-12-26 00:00:00.000,Aston Villa,Crystal Palace,0,0,DRAW,0,1,Crystal Palace,H Webb,10,12,4,7,7,5,11,8,2,2,0,0,0,3,false,true,false
+2013-2014_CARDIFF_SOUTHAMPTON,2013-2014,18,2013-12-26 00:00:00.000,Cardiff,Southampton,0,3,Southampton,0,3,Southampton,A Marriner,9,11,0,6,6,3,11,13,1,2,0,0,0,3,false,true,false
+2013-2014_CHELSEA_SWANSEA,2013-2014,18,2013-12-26 00:00:00.000,Chelsea,Swansea,1,0,Chelsea,1,0,Chelsea,M Jones,19,8,7,1,13,7,14,9,1,0,0,0,3,0,true,false,false
+2013-2014_EVERTON_SUNDERLAND,2013-2014,18,2013-12-26 00:00:00.000,Everton,Sunderland,0,1,Sunderland,0,1,Sunderland,L Probert,26,13,9,6,11,2,11,7,1,0,1,0,0,3,false,true,false
+2013-2014_HULL_MAN UNITED,2013-2014,18,2013-12-26 00:00:00.000,Hull,Man United,2,2,DRAW,2,3,Man United,M Oliver,17,13,5,4,6,5,12,14,2,2,0,1,0,3,false,true,false
+2013-2014_MAN CITY_LIVERPOOL,2013-2014,18,2013-12-26 00:00:00.000,Man City,Liverpool,2,1,Man City,2,1,Man City,L Mason,20,12,6,5,7,6,10,9,1,3,0,0,3,0,true,false,false
+2013-2014_NEWCASTLE_STOKE,2013-2014,18,2013-12-26 00:00:00.000,Newcastle,Stoke,1,1,DRAW,5,1,Newcastle,M Atkinson,27,11,8,3,8,2,10,8,1,1,0,2,3,0,true,false,false
+2013-2014_NORWICH_FULHAM,2013-2014,18,2013-12-26 00:00:00.000,Norwich,Fulham,1,1,DRAW,1,2,Fulham,J Moss,12,15,3,7,5,4,14,10,3,0,0,0,0,3,false,true,false
+2013-2014_TOTTENHAM_WEST BROM,2013-2014,18,2013-12-26 00:00:00.000,Tottenham,West Brom,1,1,DRAW,1,1,DRAW,A Taylor,20,7,3,4,12,2,8,12,3,2,0,0,1,1,false,false,true
+2013-2014_WEST HAM_ARSENAL,2013-2014,18,2013-12-26 00:00:00.000,West Ham,Arsenal,0,0,DRAW,1,3,Arsenal,P Dowd,12,29,5,8,0,10,11,6,1,1,0,0,0,3,false,true,false
+2013-2014_ASTON VILLA_SWANSEA,2013-2014,19,2013-12-28 00:00:00.000,Aston Villa,Swansea,1,1,DRAW,1,1,DRAW,R East,7,17,3,3,2,8,13,9,3,2,0,0,1,1,false,false,true
+2013-2014_CARDIFF_SUNDERLAND,2013-2014,19,2013-12-28 00:00:00.000,Cardiff,Sunderland,1,0,Cardiff,2,2,DRAW,C Foy,16,21,7,9,6,6,14,10,3,2,0,0,1,1,false,false,true
+2013-2014_HULL_FULHAM,2013-2014,19,2013-12-28 00:00:00.000,Hull,Fulham,0,0,DRAW,6,0,Hull,R Madley,21,5,13,2,6,1,11,9,0,0,0,0,3,0,true,false,false
+2013-2014_MAN CITY_CRYSTAL PALACE,2013-2014,19,2013-12-28 00:00:00.000,Man City,Crystal Palace,0,0,DRAW,1,0,Man City,A Marriner,23,9,4,4,12,5,12,7,1,1,0,0,3,0,true,false,false
+2013-2014_NORWICH_MAN UNITED,2013-2014,19,2013-12-28 00:00:00.000,Norwich,Man United,0,0,DRAW,0,1,Man United,P Dowd,15,7,4,3,8,3,11,10,4,3,0,0,0,3,false,true,false
+2013-2014_WEST HAM_WEST BROM,2013-2014,19,2013-12-28 00:00:00.000,West Ham,West Brom,1,2,West Brom,3,3,DRAW,M Dean,16,22,6,7,6,5,10,13,3,2,0,0,1,1,false,false,true
+2013-2014_CHELSEA_LIVERPOOL,2013-2014,19,2013-12-29 00:00:00.000,Chelsea,Liverpool,2,1,Chelsea,2,1,Chelsea,H Webb,11,8,5,4,4,2,17,17,4,1,0,0,3,0,true,false,false
+2013-2014_EVERTON_SOUTHAMPTON,2013-2014,19,2013-12-29 00:00:00.000,Everton,Southampton,1,0,Everton,2,1,Everton,M Clattenburg,9,12,4,2,2,3,9,14,2,4,0,0,3,0,true,false,false
+2013-2014_NEWCASTLE_ARSENAL,2013-2014,19,2013-12-29 00:00:00.000,Newcastle,Arsenal,0,0,DRAW,0,1,Arsenal,L Probert,11,11,3,5,4,1,10,8,0,3,0,0,0,3,false,true,false
+2013-2014_TOTTENHAM_STOKE,2013-2014,19,2013-12-29 00:00:00.000,Tottenham,Stoke,1,0,Tottenham,3,0,Tottenham,K Friend,20,2,7,1,6,1,6,14,2,2,0,0,3,0,true,false,false
+2013-2014_ARSENAL_CARDIFF,2013-2014,20,2014-01-01 00:00:00.000,Arsenal,Cardiff,0,0,DRAW,2,0,Arsenal,J Moss,28,8,6,2,12,2,6,11,1,2,0,0,3,0,true,false,false
+2013-2014_CRYSTAL PALACE_NORWICH,2013-2014,20,2014-01-01 00:00:00.000,Crystal Palace,Norwich,1,1,DRAW,1,1,DRAW,M Dean,13,8,4,5,9,4,12,10,2,1,0,1,1,1,false,false,true
+2013-2014_FULHAM_WEST HAM,2013-2014,20,2014-01-01 00:00:00.000,Fulham,West Ham,1,1,DRAW,2,1,Fulham,M Clattenburg,30,11,11,3,12,4,6,5,2,1,0,1,3,0,true,false,false
+2013-2014_LIVERPOOL_HULL,2013-2014,20,2014-01-01 00:00:00.000,Liverpool,Hull,1,0,Liverpool,2,0,Liverpool,C Pawson,17,10,6,0,3,4,15,15,1,2,0,0,3,0,true,false,false
+2013-2014_MAN UNITED_TOTTENHAM,2013-2014,20,2014-01-01 00:00:00.000,Man United,Tottenham,0,1,Tottenham,1,2,Tottenham,H Webb,16,9,6,4,13,2,7,7,2,1,0,0,0,3,false,true,false
+2013-2014_SOUTHAMPTON_CHELSEA,2013-2014,20,2014-01-01 00:00:00.000,Southampton,Chelsea,0,0,DRAW,0,3,Chelsea,M Atkinson,12,11,2,5,6,8,13,10,4,1,0,0,0,3,false,true,false
+2013-2014_STOKE_EVERTON,2013-2014,20,2014-01-01 00:00:00.000,Stoke,Everton,0,0,DRAW,1,1,DRAW,A Marriner,10,16,4,4,2,5,16,11,4,1,0,0,1,1,false,false,true
+2013-2014_SUNDERLAND_ASTON VILLA,2013-2014,20,2014-01-01 00:00:00.000,Sunderland,Aston Villa,0,1,Aston Villa,0,1,Aston Villa,M Jones,17,13,1,5,10,2,8,11,4,3,0,0,0,3,false,true,false
+2013-2014_SWANSEA_MAN CITY,2013-2014,20,2014-01-01 00:00:00.000,Swansea,Man City,1,1,DRAW,2,3,Man City,P Dowd,15,14,4,4,8,6,5,10,2,5,0,0,0,3,false,true,false
+2013-2014_WEST BROM_NEWCASTLE,2013-2014,20,2014-01-01 00:00:00.000,West Brom,Newcastle,0,0,DRAW,1,0,West Brom,L Mason,13,9,4,3,3,4,7,15,0,0,0,1,3,0,true,false,false
+2013-2014_CARDIFF_WEST HAM,2013-2014,21,2014-01-11 00:00:00.000,Cardiff,West Ham,0,1,West Ham,0,2,West Ham,L Mason,19,10,7,3,8,7,7,16,1,3,0,1,0,3,false,true,false
+2013-2014_EVERTON_NORWICH,2013-2014,21,2014-01-11 00:00:00.000,Everton,Norwich,1,0,Everton,2,0,Everton,K Friend,23,12,5,3,10,5,7,14,1,2,0,0,3,0,true,false,false
+2013-2014_FULHAM_SUNDERLAND,2013-2014,21,2014-01-11 00:00:00.000,Fulham,Sunderland,0,2,Sunderland,1,4,Sunderland,M Dean,17,10,5,6,10,6,15,13,3,3,0,0,0,3,false,true,false
+2013-2014_HULL_CHELSEA,2013-2014,21,2014-01-11 00:00:00.000,Hull,Chelsea,0,0,DRAW,0,2,Chelsea,M Clattenburg,10,14,2,5,1,7,12,7,2,1,0,0,0,3,false,true,false
+2013-2014_MAN UNITED_SWANSEA,2013-2014,21,2014-01-11 00:00:00.000,Man United,Swansea,0,0,DRAW,2,0,Man United,C Foy,16,13,5,2,3,5,9,10,0,2,0,0,3,0,true,false,false
+2013-2014_SOUTHAMPTON_WEST BROM,2013-2014,21,2014-01-11 00:00:00.000,Southampton,West Brom,0,0,DRAW,1,0,Southampton,H Webb,18,4,5,2,4,4,11,17,1,2,0,0,3,0,true,false,false
+2013-2014_TOTTENHAM_CRYSTAL PALACE,2013-2014,21,2014-01-11 00:00:00.000,Tottenham,Crystal Palace,0,0,DRAW,2,0,Tottenham,M Oliver,10,14,4,2,5,11,12,12,1,2,0,0,3,0,true,false,false
+2013-2014_NEWCASTLE_MAN CITY,2013-2014,21,2014-01-12 00:00:00.000,Newcastle,Man City,0,1,Man City,0,2,Man City,M Jones,13,14,5,6,5,6,18,15,4,2,0,0,0,3,false,true,false
+2013-2014_STOKE_LIVERPOOL,2013-2014,21,2014-01-12 00:00:00.000,Stoke,Liverpool,2,2,DRAW,3,5,Liverpool,A Taylor,13,13,4,9,11,2,10,8,1,1,0,0,0,3,false,true,false
+2013-2014_ASTON VILLA_ARSENAL,2013-2014,21,2014-01-13 00:00:00.000,Aston Villa,Arsenal,0,2,Arsenal,1,2,Arsenal,N Swarbrick,11,8,5,4,3,5,12,9,2,2,0,0,0,3,false,true,false
+2013-2014_ARSENAL_FULHAM,2013-2014,22,2014-01-18 00:00:00.000,Arsenal,Fulham,0,0,DRAW,2,0,Arsenal,L Probert,22,8,8,2,4,4,5,7,0,0,0,0,3,0,true,false,false
+2013-2014_CRYSTAL PALACE_STOKE,2013-2014,22,2014-01-18 00:00:00.000,Crystal Palace,Stoke,0,0,DRAW,1,0,Crystal Palace,M Clattenburg,12,17,6,2,4,3,9,13,0,2,0,0,3,0,true,false,false
+2013-2014_LIVERPOOL_ASTON VILLA,2013-2014,22,2014-01-18 00:00:00.000,Liverpool,Aston Villa,1,2,Aston Villa,2,2,DRAW,J Moss,14,12,6,3,2,3,14,18,1,4,0,0,1,1,false,false,true
+2013-2014_MAN CITY_CARDIFF,2013-2014,22,2014-01-18 00:00:00.000,Man City,Cardiff,2,1,Man City,4,2,Man City,N Swarbrick,24,7,9,6,10,7,6,5,2,0,0,0,3,0,true,false,false
+2013-2014_NORWICH_HULL,2013-2014,22,2014-01-18 00:00:00.000,Norwich,Hull,0,0,DRAW,1,0,Norwich,H Webb,25,10,4,0,10,8,8,16,1,2,0,1,3,0,true,false,false
+2013-2014_SUNDERLAND_SOUTHAMPTON,2013-2014,22,2014-01-18 00:00:00.000,Sunderland,Southampton,1,2,Southampton,2,2,DRAW,C Foy,10,17,5,8,4,7,8,8,2,0,0,0,1,1,false,false,true
+2013-2014_WEST HAM_NEWCASTLE,2013-2014,22,2014-01-18 00:00:00.000,West Ham,Newcastle,1,2,Newcastle,1,3,Newcastle,A Marriner,11,19,2,9,4,3,9,6,0,0,0,0,0,3,false,true,false
+2013-2014_CHELSEA_MAN UNITED,2013-2014,22,2014-01-19 00:00:00.000,Chelsea,Man United,2,0,Chelsea,3,1,Chelsea,P Dowd,13,10,6,4,5,4,15,21,1,3,0,1,3,0,true,false,false
+2013-2014_SWANSEA_TOTTENHAM,2013-2014,22,2014-01-19 00:00:00.000,Swansea,Tottenham,0,1,Tottenham,1,3,Tottenham,M Atkinson,13,11,3,5,8,2,6,9,2,1,0,0,0,3,false,true,false
+2013-2014_WEST BROM_EVERTON,2013-2014,22,2014-01-20 00:00:00.000,West Brom,Everton,0,1,Everton,1,1,DRAW,M Oliver,14,13,6,4,4,2,16,12,3,2,0,0,1,1,false,false,true
+2013-2014_CRYSTAL PALACE_HULL,2013-2014,23,2014-01-28 00:00:00.000,Crystal Palace,Hull,1,0,Crystal Palace,1,0,Crystal Palace,R East,13,13,3,4,8,3,14,8,4,0,0,1,3,0,true,false,false
+2013-2014_LIVERPOOL_EVERTON,2013-2014,23,2014-01-28 00:00:00.000,Liverpool,Everton,3,0,Liverpool,4,0,Liverpool,M Atkinson,20,18,9,4,5,8,11,13,0,3,0,0,3,0,true,false,false
+2013-2014_MAN UNITED_CARDIFF,2013-2014,23,2014-01-28 00:00:00.000,Man United,Cardiff,1,0,Man United,2,0,Man United,C Pawson,17,7,5,1,5,5,9,9,0,1,0,0,3,0,true,false,false
+2013-2014_NORWICH_NEWCASTLE,2013-2014,23,2014-01-28 00:00:00.000,Norwich,Newcastle,0,0,DRAW,0,0,DRAW,C Foy,9,22,2,3,7,7,13,7,1,1,1,1,1,1,false,false,true
+2013-2014_SOUTHAMPTON_ARSENAL,2013-2014,23,2014-01-28 00:00:00.000,Southampton,Arsenal,1,0,Southampton,2,2,DRAW,L Mason,13,7,5,4,7,5,11,4,1,1,0,1,1,1,false,false,true
+2013-2014_SWANSEA_FULHAM,2013-2014,23,2014-01-28 00:00:00.000,Swansea,Fulham,0,0,DRAW,2,0,Swansea,M Oliver,14,15,7,4,5,8,14,9,1,1,0,0,3,0,true,false,false
+2013-2014_ASTON VILLA_WEST BROM,2013-2014,23,2014-01-29 00:00:00.000,Aston Villa,West Brom,3,3,DRAW,4,3,Aston Villa,M Clattenburg,10,12,6,4,3,3,15,10,1,3,0,0,3,0,true,false,false
+2013-2014_CHELSEA_WEST HAM,2013-2014,23,2014-01-29 00:00:00.000,Chelsea,West Ham,0,0,DRAW,0,0,DRAW,N Swarbrick,39,1,9,1,13,3,12,11,1,3,0,0,1,1,false,false,true
+2013-2014_SUNDERLAND_STOKE,2013-2014,23,2014-01-29 00:00:00.000,Sunderland,Stoke,1,0,Sunderland,1,0,Sunderland,R Madley,16,14,6,5,2,3,16,15,2,2,0,1,3,0,true,false,false
+2013-2014_TOTTENHAM_MAN CITY,2013-2014,23,2014-01-29 00:00:00.000,Tottenham,Man City,0,1,Man City,1,5,Man City,A Marriner,4,24,2,10,3,5,11,10,1,4,1,0,0,3,false,true,false
+2013-2014_CARDIFF_NORWICH,2013-2014,24,2014-02-01 00:00:00.000,Cardiff,Norwich,0,1,Norwich,2,1,Cardiff,M Clattenburg,14,27,5,6,7,14,8,9,1,4,0,0,3,0,true,false,false
+2013-2014_EVERTON_ASTON VILLA,2013-2014,24,2014-02-01 00:00:00.000,Everton,Aston Villa,0,1,Aston Villa,2,1,Everton,R Madley,13,4,6,1,13,1,4,18,1,0,0,0,3,0,true,false,false
+2013-2014_FULHAM_SOUTHAMPTON,2013-2014,24,2014-02-01 00:00:00.000,Fulham,Southampton,0,0,DRAW,0,3,Southampton,M Jones,8,17,4,5,4,5,10,9,0,3,0,0,0,3,false,true,false
+2013-2014_HULL_TOTTENHAM,2013-2014,24,2014-02-01 00:00:00.000,Hull,Tottenham,1,0,Hull,1,1,DRAW,A Taylor,9,19,4,3,4,10,13,9,1,1,0,0,1,1,false,false,true
+2013-2014_NEWCASTLE_SUNDERLAND,2013-2014,24,2014-02-01 00:00:00.000,Newcastle,Sunderland,0,2,Sunderland,0,3,Sunderland,P Dowd,28,16,10,5,7,3,18,13,2,2,0,0,0,3,false,true,false
+2013-2014_STOKE_MAN UNITED,2013-2014,24,2014-02-01 00:00:00.000,Stoke,Man United,1,0,Stoke,2,1,Stoke,N Swarbrick,13,19,6,4,7,10,18,7,2,2,0,0,3,0,true,false,false
+2013-2014_WEST HAM_SWANSEA,2013-2014,24,2014-02-01 00:00:00.000,West Ham,Swansea,2,0,West Ham,2,0,West Ham,H Webb,11,20,4,0,8,11,7,7,1,0,1,0,3,0,true,false,false
+2013-2014_ARSENAL_CRYSTAL PALACE,2013-2014,24,2014-02-02 00:00:00.000,Arsenal,Crystal Palace,0,0,DRAW,2,0,Arsenal,J Moss,11,10,6,2,6,5,9,14,1,2,0,0,3,0,true,false,false
+2013-2014_WEST BROM_LIVERPOOL,2013-2014,24,2014-02-02 00:00:00.000,West Brom,Liverpool,0,1,Liverpool,1,1,DRAW,K Friend,12,12,4,3,3,4,13,15,4,2,0,0,1,1,false,false,true
+2013-2014_MAN CITY_CHELSEA,2013-2014,24,2014-02-03 00:00:00.000,Man City,Chelsea,0,1,Chelsea,0,1,Chelsea,M Dean,25,18,3,6,12,6,11,13,3,3,0,0,0,3,false,true,false
+2013-2014_ASTON VILLA_WEST HAM,2013-2014,25,2014-02-08 00:00:00.000,Aston Villa,West Ham,0,0,DRAW,0,2,West Ham,M Dean,16,10,1,2,8,10,9,8,0,2,0,0,0,3,false,true,false
+2013-2014_CHELSEA_NEWCASTLE,2013-2014,25,2014-02-08 00:00:00.000,Chelsea,Newcastle,2,0,Chelsea,3,0,Chelsea,H Webb,18,12,8,6,6,5,7,10,0,3,0,0,3,0,true,false,false
+2013-2014_CRYSTAL PALACE_WEST BROM,2013-2014,25,2014-02-08 00:00:00.000,Crystal Palace,West Brom,2,0,Crystal Palace,3,1,Crystal Palace,C Foy,10,16,6,6,4,7,13,13,0,3,0,0,3,0,true,false,false
+2013-2014_LIVERPOOL_ARSENAL,2013-2014,25,2014-02-08 00:00:00.000,Liverpool,Arsenal,4,0,Liverpool,5,1,Liverpool,M Oliver,22,11,12,6,6,6,14,14,1,2,0,0,3,0,true,false,false
+2013-2014_NORWICH_MAN CITY,2013-2014,25,2014-02-08 00:00:00.000,Norwich,Man City,0,0,DRAW,0,0,DRAW,J Moss,7,15,2,2,4,14,7,6,2,1,0,0,1,1,false,false,true
+2013-2014_SOUTHAMPTON_STOKE,2013-2014,25,2014-02-08 00:00:00.000,Southampton,Stoke,2,2,DRAW,2,2,DRAW,C Pawson,17,5,5,4,7,4,7,14,0,4,0,0,1,1,false,false,true
+2013-2014_SUNDERLAND_HULL,2013-2014,25,2014-02-08 00:00:00.000,Sunderland,Hull,0,1,Hull,0,2,Hull,M Jones,7,25,3,9,2,6,12,16,1,3,1,0,0,3,false,true,false
+2013-2014_SWANSEA_CARDIFF,2013-2014,25,2014-02-08 00:00:00.000,Swansea,Cardiff,0,0,DRAW,3,0,Swansea,A Marriner,17,7,6,1,5,1,7,8,1,1,0,0,3,0,true,false,false
+2013-2014_MAN UNITED_FULHAM,2013-2014,25,2014-02-09 00:00:00.000,Man United,Fulham,0,1,Fulham,2,2,DRAW,K Friend,31,6,9,3,10,1,3,6,0,0,0,0,1,1,false,false,true
+2013-2014_TOTTENHAM_EVERTON,2013-2014,25,2014-02-09 00:00:00.000,Tottenham,Everton,0,0,DRAW,1,0,Tottenham,M Clattenburg,8,11,2,3,9,7,9,13,1,0,0,0,3,0,true,false,false
+2013-2014_CARDIFF_ASTON VILLA,2013-2014,26,2014-02-11 00:00:00.000,Cardiff,Aston Villa,0,0,DRAW,0,0,DRAW,C Foy,12,18,3,6,7,9,5,9,0,0,0,0,1,1,false,false,true
+2013-2014_HULL_SOUTHAMPTON,2013-2014,26,2014-02-11 00:00:00.000,Hull,Southampton,0,0,DRAW,0,1,Southampton,M Atkinson,12,16,4,7,2,2,6,8,0,3,0,0,0,3,false,true,false
+2013-2014_WEST BROM_CHELSEA,2013-2014,26,2014-02-11 00:00:00.000,West Brom,Chelsea,0,1,Chelsea,1,1,DRAW,A Taylor,12,15,1,4,5,8,9,13,3,4,0,0,1,1,false,false,true
+2013-2014_WEST HAM_NORWICH,2013-2014,26,2014-02-11 00:00:00.000,West Ham,Norwich,0,0,DRAW,2,0,West Ham,M Oliver,12,13,7,6,5,5,12,16,1,3,0,0,3,0,true,false,false
+2013-2014_ARSENAL_MAN UNITED,2013-2014,26,2014-02-12 00:00:00.000,Arsenal,Man United,0,0,DRAW,0,0,DRAW,M Clattenburg,17,6,5,2,5,5,10,14,1,2,0,0,1,1,false,false,true
+2013-2014_FULHAM_LIVERPOOL,2013-2014,26,2014-02-12 00:00:00.000,Fulham,Liverpool,1,1,DRAW,2,3,Liverpool,P Dowd,10,21,3,7,7,5,7,9,4,3,0,0,0,3,false,true,false
+2013-2014_NEWCASTLE_TOTTENHAM,2013-2014,26,2014-02-12 00:00:00.000,Newcastle,Tottenham,0,1,Tottenham,0,4,Tottenham,N Swarbrick,13,15,5,8,8,6,6,11,0,0,0,0,0,3,false,true,false
+2013-2014_STOKE_SWANSEA,2013-2014,26,2014-02-12 00:00:00.000,Stoke,Swansea,1,0,Stoke,1,1,DRAW,J Moss,7,13,4,3,2,5,11,12,2,2,0,0,1,1,false,false,true
+2013-2014_ARSENAL_SUNDERLAND,2013-2014,27,2014-02-22 00:00:00.000,Arsenal,Sunderland,3,0,Arsenal,4,1,Arsenal,A Marriner,12,7,9,3,7,3,10,11,0,1,0,0,3,0,true,false,false
+2013-2014_CARDIFF_HULL,2013-2014,27,2014-02-22 00:00:00.000,Cardiff,Hull,0,2,Hull,0,4,Hull,H Webb,23,12,5,6,9,2,4,11,1,1,0,0,0,3,false,true,false
+2013-2014_CHELSEA_EVERTON,2013-2014,27,2014-02-22 00:00:00.000,Chelsea,Everton,0,0,DRAW,1,0,Chelsea,L Probert,25,8,8,2,8,8,15,12,1,2,0,0,3,0,true,false,false
+2013-2014_CRYSTAL PALACE_MAN UNITED,2013-2014,27,2014-02-22 00:00:00.000,Crystal Palace,Man United,0,0,DRAW,0,2,Man United,M Oliver,15,14,6,5,6,4,12,10,0,2,0,0,0,3,false,true,false
+2013-2014_MAN CITY_STOKE,2013-2014,27,2014-02-22 00:00:00.000,Man City,Stoke,0,0,DRAW,1,0,Man City,C Foy,19,7,7,2,8,3,16,13,3,1,0,0,3,0,true,false,false
+2013-2014_WEST BROM_FULHAM,2013-2014,27,2014-02-22 00:00:00.000,West Brom,Fulham,0,1,Fulham,1,1,DRAW,M Dean,16,7,5,3,8,2,13,15,3,3,0,0,1,1,false,false,true
+2013-2014_WEST HAM_SOUTHAMPTON,2013-2014,27,2014-02-22 00:00:00.000,West Ham,Southampton,2,1,West Ham,3,1,West Ham,M Clattenburg,10,25,5,5,5,11,10,8,0,1,0,0,3,0,true,false,false
+2013-2014_LIVERPOOL_SWANSEA,2013-2014,27,2014-02-23 00:00:00.000,Liverpool,Swansea,3,2,Liverpool,4,3,Liverpool,M Jones,21,14,10,5,3,5,9,11,1,0,0,0,3,0,true,false,false
+2013-2014_NEWCASTLE_ASTON VILLA,2013-2014,27,2014-02-23 00:00:00.000,Newcastle,Aston Villa,0,0,DRAW,1,0,Newcastle,M Atkinson,23,10,5,2,10,1,12,10,2,2,0,0,3,0,true,false,false
+2013-2014_NORWICH_TOTTENHAM,2013-2014,27,2014-02-23 00:00:00.000,Norwich,Tottenham,0,0,DRAW,1,0,Norwich,C Pawson,13,9,3,2,5,3,8,15,1,3,0,0,3,0,true,false,false
+2013-2014_EVERTON_WEST HAM,2013-2014,28,2014-03-01 00:00:00.000,Everton,West Ham,0,0,DRAW,1,0,Everton,J Moss,22,6,3,1,11,5,9,8,1,1,0,0,3,0,true,false,false
+2013-2014_FULHAM_CHELSEA,2013-2014,28,2014-03-01 00:00:00.000,Fulham,Chelsea,0,0,DRAW,1,3,Chelsea,M Clattenburg,7,17,3,8,5,4,14,13,2,1,0,0,0,3,false,true,false
+2013-2014_HULL_NEWCASTLE,2013-2014,28,2014-03-01 00:00:00.000,Hull,Newcastle,0,2,Newcastle,1,4,Newcastle,K Friend,13,17,3,7,6,3,13,10,3,2,0,0,0,3,false,true,false
+2013-2014_SOUTHAMPTON_LIVERPOOL,2013-2014,28,2014-03-01 00:00:00.000,Southampton,Liverpool,0,1,Liverpool,0,3,Liverpool,L Probert,13,12,2,5,3,6,10,6,1,2,0,0,0,3,false,true,false
+2013-2014_STOKE_ARSENAL,2013-2014,28,2014-03-01 00:00:00.000,Stoke,Arsenal,0,0,DRAW,1,0,Stoke,M Jones,8,10,4,2,3,4,13,11,3,1,0,0,3,0,true,false,false
+2013-2014_ASTON VILLA_NORWICH,2013-2014,28,2014-03-02 00:00:00.000,Aston Villa,Norwich,4,1,Aston Villa,4,1,Aston Villa,A Taylor,10,7,4,4,6,2,12,10,0,3,0,0,3,0,true,false,false
+2013-2014_SWANSEA_CRYSTAL PALACE,2013-2014,28,2014-03-02 00:00:00.000,Swansea,Crystal Palace,1,0,Swansea,1,1,DRAW,M Dean,7,7,5,4,1,4,8,11,1,4,1,0,1,1,false,false,true
+2013-2014_TOTTENHAM_CARDIFF,2013-2014,28,2014-03-02 00:00:00.000,Tottenham,Cardiff,1,0,Tottenham,1,0,Tottenham,P Dowd,15,8,6,2,4,7,11,12,1,3,0,0,3,0,true,false,false
+2013-2014_CARDIFF_FULHAM,2013-2014,29,2014-03-08 00:00:00.000,Cardiff,Fulham,1,0,Cardiff,3,1,Cardiff,M Atkinson,19,14,9,6,7,6,9,12,1,0,0,0,3,0,true,false,false
+2013-2014_CHELSEA_TOTTENHAM,2013-2014,29,2014-03-08 00:00:00.000,Chelsea,Tottenham,0,0,DRAW,4,0,Chelsea,M Oliver,12,6,4,2,5,4,11,18,2,3,0,1,3,0,true,false,false
+2013-2014_CRYSTAL PALACE_SOUTHAMPTON,2013-2014,29,2014-03-08 00:00:00.000,Crystal Palace,Southampton,0,1,Southampton,0,1,Southampton,H Webb,6,11,1,3,8,3,14,18,1,5,0,0,0,3,false,true,false
+2013-2014_NORWICH_STOKE,2013-2014,29,2014-03-08 00:00:00.000,Norwich,Stoke,0,0,DRAW,1,1,DRAW,A Marriner,13,6,5,3,3,1,9,12,0,2,0,1,1,1,false,false,true
+2013-2014_WEST BROM_MAN UNITED,2013-2014,29,2014-03-08 00:00:00.000,West Brom,Man United,0,1,Man United,0,3,Man United,J Moss,14,14,3,5,3,5,11,10,1,2,0,0,0,3,false,true,false
+2013-2014_ASTON VILLA_CHELSEA,2013-2014,30,2014-03-15 00:00:00.000,Aston Villa,Chelsea,0,0,DRAW,1,0,Aston Villa,C Foy,13,15,4,2,4,5,14,8,4,0,0,2,3,0,true,false,false
+2013-2014_EVERTON_CARDIFF,2013-2014,30,2014-03-15 00:00:00.000,Everton,Cardiff,0,0,DRAW,2,1,Everton,R East,19,10,6,3,10,5,10,10,1,3,0,0,3,0,true,false,false
+2013-2014_FULHAM_NEWCASTLE,2013-2014,30,2014-03-15 00:00:00.000,Fulham,Newcastle,0,0,DRAW,1,0,Fulham,H Webb,12,12,3,3,9,7,11,6,1,0,0,0,3,0,true,false,false
+2013-2014_HULL_MAN CITY,2013-2014,30,2014-03-15 00:00:00.000,Hull,Man City,0,1,Man City,0,2,Man City,L Mason,15,8,5,3,3,4,9,14,2,2,0,1,0,3,false,true,false
+2013-2014_SOUTHAMPTON_NORWICH,2013-2014,30,2014-03-15 00:00:00.000,Southampton,Norwich,1,0,Southampton,4,2,Southampton,K Friend,16,6,6,3,6,1,11,17,1,2,0,0,3,0,true,false,false
+2013-2014_STOKE_WEST HAM,2013-2014,30,2014-03-15 00:00:00.000,Stoke,West Ham,1,1,DRAW,3,1,Stoke,C Pawson,17,8,9,2,6,4,13,13,1,1,0,0,3,0,true,false,false
+2013-2014_SUNDERLAND_CRYSTAL PALACE,2013-2014,30,2014-03-15 00:00:00.000,Sunderland,Crystal Palace,0,0,DRAW,0,0,DRAW,N Swarbrick,19,12,2,5,6,2,16,14,4,4,0,0,1,1,false,false,true
+2013-2014_SWANSEA_WEST BROM,2013-2014,30,2014-03-15 00:00:00.000,Swansea,West Brom,1,0,Swansea,1,2,West Brom,M Atkinson,15,13,4,4,4,1,7,13,1,3,0,0,0,3,false,true,false
+2013-2014_MAN UNITED_LIVERPOOL,2013-2014,30,2014-03-16 00:00:00.000,Man United,Liverpool,0,1,Liverpool,0,3,Liverpool,M Clattenburg,13,17,1,7,3,4,13,12,1,4,1,0,0,3,false,true,false
+2013-2014_TOTTENHAM_ARSENAL,2013-2014,30,2014-03-16 00:00:00.000,Tottenham,Arsenal,0,1,Arsenal,0,1,Arsenal,M Dean,17,7,2,3,5,2,18,11,5,3,0,0,0,3,false,true,false
+2013-2014_CARDIFF_LIVERPOOL,2013-2014,31,2014-03-22 00:00:00.000,Cardiff,Liverpool,2,2,DRAW,3,6,Liverpool,N Swarbrick,9,19,3,9,4,6,14,11,2,3,0,0,0,3,false,true,false
+2013-2014_CHELSEA_ARSENAL,2013-2014,31,2014-03-22 00:00:00.000,Chelsea,Arsenal,4,0,Chelsea,6,0,Chelsea,A Marriner,21,12,11,5,7,1,14,8,0,1,0,1,3,0,true,false,false
+2013-2014_EVERTON_SWANSEA,2013-2014,31,2014-03-22 00:00:00.000,Everton,Swansea,1,1,DRAW,3,2,Everton,M Oliver,9,21,6,7,5,12,9,6,0,0,0,0,3,0,true,false,false
+2013-2014_HULL_WEST BROM,2013-2014,31,2014-03-22 00:00:00.000,Hull,West Brom,2,0,Hull,2,0,Hull,C Foy,12,17,5,4,4,5,18,13,2,0,0,0,3,0,true,false,false
+2013-2014_MAN CITY_FULHAM,2013-2014,31,2014-03-22 00:00:00.000,Man City,Fulham,1,0,Man City,5,0,Man City,J Moss,22,6,12,0,13,2,8,15,0,3,0,1,3,0,true,false,false
+2013-2014_NEWCASTLE_CRYSTAL PALACE,2013-2014,31,2014-03-22 00:00:00.000,Newcastle,Crystal Palace,0,0,DRAW,1,0,Newcastle,L Probert,21,8,8,1,9,5,4,8,0,1,0,0,3,0,true,false,false
+2013-2014_NORWICH_SUNDERLAND,2013-2014,31,2014-03-22 00:00:00.000,Norwich,Sunderland,2,0,Norwich,2,0,Norwich,P Dowd,14,10,8,2,8,5,16,20,2,4,0,1,3,0,true,false,false
+2013-2014_WEST HAM_MAN UNITED,2013-2014,31,2014-03-22 00:00:00.000,West Ham,Man United,0,2,Man United,0,2,Man United,L Mason,10,16,1,7,12,7,8,8,2,1,0,0,0,3,false,true,false
+2013-2014_ASTON VILLA_STOKE,2013-2014,31,2014-03-23 00:00:00.000,Aston Villa,Stoke,1,3,Stoke,1,4,Stoke,M Clattenburg,12,10,3,5,5,3,16,10,5,1,0,0,0,3,false,true,false
+2013-2014_TOTTENHAM_SOUTHAMPTON,2013-2014,31,2014-03-23 00:00:00.000,Tottenham,Southampton,1,2,Southampton,3,2,Tottenham,A Taylor,15,12,6,4,7,3,9,9,1,2,0,0,3,0,true,false,false
+2013-2014_ARSENAL_SWANSEA,2013-2014,32,2014-03-25 00:00:00.000,Arsenal,Swansea,0,1,Swansea,2,2,DRAW,L Probert,13,8,4,2,7,0,11,12,0,1,0,0,1,1,false,false,true
+2013-2014_MAN UNITED_MAN CITY,2013-2014,32,2014-03-25 00:00:00.000,Man United,Man City,0,1,Man City,0,3,Man City,M Oliver,10,13,4,4,5,8,12,8,2,2,0,0,0,3,false,true,false
+2013-2014_NEWCASTLE_EVERTON,2013-2014,32,2014-03-25 00:00:00.000,Newcastle,Everton,0,1,Everton,0,3,Everton,L Mason,16,8,3,6,9,8,8,10,0,1,0,0,0,3,false,true,false
+2013-2014_LIVERPOOL_SUNDERLAND,2013-2014,32,2014-03-26 00:00:00.000,Liverpool,Sunderland,1,0,Liverpool,2,1,Liverpool,K Friend,21,12,7,4,3,4,5,15,0,2,0,0,3,0,true,false,false
+2013-2014_WEST HAM_HULL,2013-2014,32,2014-03-26 00:00:00.000,West Ham,Hull,1,0,West Ham,2,1,West Ham,M Dean,9,10,3,3,4,5,12,9,0,1,0,1,3,0,true,false,false
+2013-2014_ARSENAL_MAN CITY,2013-2014,33,2014-03-29 00:00:00.000,Arsenal,Man City,0,1,Man City,1,1,DRAW,M Dean,10,15,3,4,6,6,8,11,1,4,0,0,1,1,false,false,true
+2013-2014_CRYSTAL PALACE_CHELSEA,2013-2014,33,2014-03-29 00:00:00.000,Crystal Palace,Chelsea,0,0,DRAW,1,0,Crystal Palace,L Mason,14,21,4,2,2,13,10,4,4,1,0,0,3,0,true,false,false
+2013-2014_MAN UNITED_ASTON VILLA,2013-2014,33,2014-03-29 00:00:00.000,Man United,Aston Villa,2,1,Man United,4,1,Man United,M Atkinson,9,10,6,1,0,5,10,16,2,4,0,0,3,0,true,false,false
+2013-2014_SOUTHAMPTON_NEWCASTLE,2013-2014,33,2014-03-29 00:00:00.000,Southampton,Newcastle,1,0,Southampton,4,0,Southampton,A Marriner,23,5,11,2,7,5,5,6,0,1,0,0,3,0,true,false,false
+2013-2014_STOKE_HULL,2013-2014,33,2014-03-29 00:00:00.000,Stoke,Hull,0,0,DRAW,1,0,Stoke,N Swarbrick,15,5,3,3,8,1,9,9,2,0,0,0,3,0,true,false,false
+2013-2014_SWANSEA_NORWICH,2013-2014,33,2014-03-29 00:00:00.000,Swansea,Norwich,2,0,Swansea,3,0,Swansea,J Moss,16,8,7,4,7,4,15,9,1,2,0,0,3,0,true,false,false
+2013-2014_WEST BROM_CARDIFF,2013-2014,33,2014-03-29 00:00:00.000,West Brom,Cardiff,2,1,West Brom,3,3,DRAW,M Oliver,16,11,6,5,4,1,12,13,1,1,0,0,1,1,false,false,true
+2013-2014_FULHAM_EVERTON,2013-2014,33,2014-03-30 00:00:00.000,Fulham,Everton,0,0,DRAW,1,3,Everton,A Taylor,23,14,8,7,5,6,7,4,1,2,0,0,0,3,false,true,false
+2013-2014_LIVERPOOL_TOTTENHAM,2013-2014,33,2014-03-30 00:00:00.000,Liverpool,Tottenham,2,0,Liverpool,4,0,Liverpool,P Dowd,11,15,5,4,5,7,9,9,0,2,0,0,3,0,true,false,false
+2013-2014_SUNDERLAND_WEST HAM,2013-2014,33,2014-03-31 00:00:00.000,Sunderland,West Ham,0,1,West Ham,1,2,West Ham,H Webb,26,11,7,6,8,3,11,14,2,4,0,0,0,3,false,true,false
+2013-2014_ASTON VILLA_FULHAM,2013-2014,34,2014-04-05 00:00:00.000,Aston Villa,Fulham,0,0,DRAW,1,2,Fulham,M Oliver,12,16,6,8,2,7,10,13,3,2,0,0,0,3,false,true,false
+2013-2014_CARDIFF_CRYSTAL PALACE,2013-2014,34,2014-04-05 00:00:00.000,Cardiff,Crystal Palace,0,1,Crystal Palace,0,3,Crystal Palace,P Dowd,13,13,4,8,10,3,5,13,2,4,0,0,0,3,false,true,false
+2013-2014_CHELSEA_STOKE,2013-2014,34,2014-04-05 00:00:00.000,Chelsea,Stoke,1,0,Chelsea,3,0,Chelsea,L Probert,18,4,8,2,7,3,8,18,0,0,0,0,3,0,true,false,false
+2013-2014_HULL_SWANSEA,2013-2014,34,2014-04-05 00:00:00.000,Hull,Swansea,1,0,Hull,1,0,Hull,H Webb,8,12,4,2,7,2,6,18,0,2,0,0,3,0,true,false,false
+2013-2014_MAN CITY_SOUTHAMPTON,2013-2014,34,2014-04-05 00:00:00.000,Man City,Southampton,3,1,Man City,4,1,Man City,C Foy,15,5,8,1,5,9,9,15,3,0,0,0,3,0,true,false,false
+2013-2014_NEWCASTLE_MAN UNITED,2013-2014,34,2014-04-05 00:00:00.000,Newcastle,Man United,0,1,Man United,0,4,Man United,K Friend,14,8,4,4,4,5,16,6,1,0,0,0,0,3,false,true,false
+2013-2014_NORWICH_WEST BROM,2013-2014,34,2014-04-05 00:00:00.000,Norwich,West Brom,0,1,West Brom,0,1,West Brom,M Clattenburg,12,8,4,5,7,3,10,11,1,0,0,0,0,3,false,true,false
+2013-2014_EVERTON_ARSENAL,2013-2014,34,2014-04-06 00:00:00.000,Everton,Arsenal,2,0,Everton,3,0,Everton,M Atkinson,14,15,8,5,3,6,6,5,1,2,0,0,3,0,true,false,false
+2013-2014_WEST HAM_LIVERPOOL,2013-2014,34,2014-04-06 00:00:00.000,West Ham,Liverpool,1,1,DRAW,1,2,Liverpool,A Taylor,11,17,1,8,4,4,10,9,4,0,0,0,0,3,false,true,false
+2013-2014_TOTTENHAM_SUNDERLAND,2013-2014,34,2014-04-07 00:00:00.000,Tottenham,Sunderland,1,1,DRAW,5,1,Tottenham,L Mason,29,8,11,4,8,2,12,8,0,2,0,0,3,0,true,false,false
+2013-2014_CRYSTAL PALACE_ASTON VILLA,2013-2014,35,2014-04-12 00:00:00.000,Crystal Palace,Aston Villa,0,0,DRAW,1,0,Crystal Palace,H Webb,14,7,4,4,2,4,7,12,0,2,0,0,3,0,true,false,false
+2013-2014_FULHAM_NORWICH,2013-2014,35,2014-04-12 00:00:00.000,Fulham,Norwich,1,0,Fulham,1,0,Fulham,M Dean,14,13,3,3,8,8,10,12,1,3,0,0,3,0,true,false,false
+2013-2014_SOUTHAMPTON_CARDIFF,2013-2014,35,2014-04-12 00:00:00.000,Southampton,Cardiff,0,0,DRAW,0,1,Cardiff,J Moss,19,6,7,4,5,5,9,7,0,0,0,0,0,3,false,true,false
+2013-2014_STOKE_NEWCASTLE,2013-2014,35,2014-04-12 00:00:00.000,Stoke,Newcastle,1,0,Stoke,1,0,Stoke,M Jones,10,13,3,1,4,5,12,11,1,1,0,0,3,0,true,false,false
+2013-2014_SUNDERLAND_EVERTON,2013-2014,35,2014-04-12 00:00:00.000,Sunderland,Everton,0,0,DRAW,0,1,Everton,L Probert,24,20,6,3,6,6,17,15,3,1,0,0,0,3,false,true,false
+2013-2014_WEST BROM_TOTTENHAM,2013-2014,35,2014-04-12 00:00:00.000,West Brom,Tottenham,3,1,West Brom,3,3,DRAW,N Swarbrick,6,20,5,8,2,2,11,8,4,2,0,0,1,1,false,false,true
+2013-2014_LIVERPOOL_MAN CITY,2013-2014,35,2014-04-13 00:00:00.000,Liverpool,Man City,2,0,Liverpool,3,2,Liverpool,M Clattenburg,10,13,4,5,7,7,7,9,1,3,1,0,3,0,true,false,false
+2013-2014_SWANSEA_CHELSEA,2013-2014,35,2014-04-13 00:00:00.000,Swansea,Chelsea,0,0,DRAW,0,1,Chelsea,P Dowd,7,26,4,3,5,12,8,13,0,2,1,0,0,3,false,true,false
+2013-2014_ARSENAL_WEST HAM,2013-2014,36,2014-04-15 00:00:00.000,Arsenal,West Ham,1,1,DRAW,3,1,Arsenal,K Friend,14,12,8,2,4,3,14,12,2,2,0,0,3,0,true,false,false
+2013-2014_EVERTON_CRYSTAL PALACE,2013-2014,36,2014-04-16 00:00:00.000,Everton,Crystal Palace,0,1,Crystal Palace,2,3,Crystal Palace,A Marriner,17,7,5,4,13,3,6,10,1,2,0,0,0,3,false,true,false
+2013-2014_MAN CITY_SUNDERLAND,2013-2014,36,2014-04-16 00:00:00.000,Man City,Sunderland,1,0,Man City,2,2,DRAW,M Atkinson,16,11,4,3,3,6,14,10,1,2,0,0,1,1,false,false,true
+2013-2014_ASTON VILLA_SOUTHAMPTON,2013-2014,37,2014-04-19 00:00:00.000,Aston Villa,Southampton,0,0,DRAW,0,0,DRAW,L Mason,6,3,1,2,5,3,11,11,0,2,0,0,1,1,false,false,true
+2013-2014_CARDIFF_STOKE,2013-2014,37,2014-04-19 00:00:00.000,Cardiff,Stoke,0,1,Stoke,1,1,DRAW,H Webb,13,14,4,5,12,7,6,12,2,3,0,0,1,1,false,false,true
+2013-2014_CHELSEA_SUNDERLAND,2013-2014,37,2014-04-19 00:00:00.000,Chelsea,Sunderland,1,1,DRAW,1,2,Sunderland,M Dean,31,7,15,3,10,4,11,14,1,2,0,0,0,3,false,true,false
+2013-2014_NEWCASTLE_SWANSEA,2013-2014,37,2014-04-19 00:00:00.000,Newcastle,Swansea,1,1,DRAW,1,2,Swansea,C Foy,14,10,4,2,2,8,6,9,2,0,0,0,0,3,false,true,false
+2013-2014_TOTTENHAM_FULHAM,2013-2014,37,2014-04-19 00:00:00.000,Tottenham,Fulham,1,1,DRAW,3,1,Tottenham,L Probert,14,11,5,4,4,5,8,11,0,1,0,0,3,0,true,false,false
+2013-2014_WEST HAM_CRYSTAL PALACE,2013-2014,37,2014-04-19 00:00:00.000,West Ham,Crystal Palace,0,0,DRAW,0,1,Crystal Palace,M Atkinson,13,11,4,3,3,11,7,16,1,1,0,0,0,3,false,true,false
+2013-2014_EVERTON_MAN UNITED,2013-2014,37,2014-04-20 00:00:00.000,Everton,Man United,2,0,Everton,2,0,Everton,M Clattenburg,17,9,5,2,6,5,9,8,2,2,0,0,3,0,true,false,false
+2013-2014_HULL_ARSENAL,2013-2014,37,2014-04-20 00:00:00.000,Hull,Arsenal,0,2,Arsenal,0,3,Arsenal,J Moss,13,12,4,6,7,0,10,7,1,1,0,0,0,3,false,true,false
+2013-2014_NORWICH_LIVERPOOL,2013-2014,37,2014-04-20 00:00:00.000,Norwich,Liverpool,0,2,Liverpool,2,3,Liverpool,A Marriner,13,14,5,6,8,3,16,10,3,2,0,0,0,3,false,true,false
+2013-2014_MAN CITY_WEST BROM,2013-2014,37,2014-04-21 00:00:00.000,Man City,West Brom,3,1,Man City,3,1,Man City,P Dowd,19,10,6,3,8,2,9,7,1,1,0,0,3,0,true,false,false
+2013-2014_FULHAM_HULL,2013-2014,38,2014-04-26 00:00:00.000,Fulham,Hull,0,0,DRAW,2,2,DRAW,L Mason,10,8,3,4,7,2,8,7,1,3,0,0,1,1,false,false,true
+2013-2014_MAN UNITED_NORWICH,2013-2014,38,2014-04-26 00:00:00.000,Man United,Norwich,1,0,Man United,4,0,Man United,L Probert,25,9,11,2,5,3,13,9,1,1,0,0,3,0,true,false,false
+2013-2014_SOUTHAMPTON_EVERTON,2013-2014,38,2014-04-26 00:00:00.000,Southampton,Everton,2,0,Southampton,2,0,Southampton,M Oliver,14,9,4,2,4,7,13,12,0,2,0,0,3,0,true,false,false
+2013-2014_STOKE_TOTTENHAM,2013-2014,38,2014-04-26 00:00:00.000,Stoke,Tottenham,0,1,Tottenham,0,1,Tottenham,A Marriner,17,16,3,4,4,3,11,6,1,2,1,0,0,3,false,true,false
+2013-2014_SWANSEA_ASTON VILLA,2013-2014,38,2014-04-26 00:00:00.000,Swansea,Aston Villa,2,1,Swansea,4,1,Swansea,M Clattenburg,11,11,8,3,9,6,9,12,1,3,0,0,3,0,true,false,false
+2013-2014_WEST BROM_WEST HAM,2013-2014,38,2014-04-26 00:00:00.000,West Brom,West Ham,1,0,West Brom,1,0,West Brom,M Dean,19,9,6,3,7,6,14,8,0,1,0,0,3,0,true,false,false
+2013-2014_CRYSTAL PALACE_MAN CITY,2013-2014,38,2014-04-27 00:00:00.000,Crystal Palace,Man City,0,2,Man City,0,2,Man City,H Webb,3,16,2,6,4,8,9,10,3,1,0,0,0,3,false,true,false
+2013-2014_LIVERPOOL_CHELSEA,2013-2014,38,2014-04-27 00:00:00.000,Liverpool,Chelsea,0,1,Chelsea,0,2,Chelsea,M Atkinson,26,11,8,4,14,3,9,7,0,4,0,0,0,3,false,true,false
+2013-2014_SUNDERLAND_CARDIFF,2013-2014,38,2014-04-27 00:00:00.000,Sunderland,Cardiff,2,0,Sunderland,4,0,Sunderland,P Dowd,21,6,7,1,11,5,10,11,5,3,0,1,3,0,true,false,false
+2013-2014_ARSENAL_NEWCASTLE,2013-2014,38,2014-04-28 00:00:00.000,Arsenal,Newcastle,2,0,Arsenal,3,0,Arsenal,N Swarbrick,20,8,8,3,14,0,9,8,3,2,0,0,3,0,true,false,false
+2013-2014_ASTON VILLA_HULL,2013-2014,39,2014-05-03 00:00:00.000,Aston Villa,Hull,3,1,Aston Villa,3,1,Aston Villa,M Dean,15,7,9,2,8,5,14,9,0,0,0,0,3,0,true,false,false
+2013-2014_EVERTON_MAN CITY,2013-2014,39,2014-05-03 00:00:00.000,Everton,Man City,1,2,Man City,2,3,Man City,L Probert,9,18,4,6,4,3,3,9,0,3,0,0,0,3,false,true,false
+2013-2014_MAN UNITED_SUNDERLAND,2013-2014,39,2014-05-03 00:00:00.000,Man United,Sunderland,0,1,Sunderland,0,1,Sunderland,H Webb,17,8,2,1,8,0,11,12,2,1,0,0,0,3,false,true,false
+2013-2014_NEWCASTLE_CARDIFF,2013-2014,39,2014-05-03 00:00:00.000,Newcastle,Cardiff,1,0,Newcastle,3,0,Newcastle,M Atkinson,22,16,6,3,10,6,9,6,1,0,0,0,3,0,true,false,false
+2013-2014_STOKE_FULHAM,2013-2014,39,2014-05-03 00:00:00.000,Stoke,Fulham,1,0,Stoke,4,1,Stoke,C Foy,23,10,8,2,3,5,9,13,0,2,0,0,3,0,true,false,false
+2013-2014_SWANSEA_SOUTHAMPTON,2013-2014,39,2014-05-03 00:00:00.000,Swansea,Southampton,0,0,DRAW,0,1,Southampton,A Taylor,12,18,3,4,3,5,11,5,1,1,0,0,0,3,false,true,false
+2013-2014_WEST HAM_TOTTENHAM,2013-2014,39,2014-05-03 00:00:00.000,West Ham,Tottenham,2,0,West Ham,2,0,West Ham,P Dowd,20,12,8,3,10,6,10,16,0,4,0,1,3,0,true,false,false
+2013-2014_ARSENAL_WEST BROM,2013-2014,39,2014-05-04 00:00:00.000,Arsenal,West Brom,1,0,Arsenal,1,0,Arsenal,M Jones,15,11,4,1,9,10,9,6,2,2,0,0,3,0,true,false,false
+2013-2014_CHELSEA_NORWICH,2013-2014,39,2014-05-04 00:00:00.000,Chelsea,Norwich,0,0,DRAW,0,0,DRAW,N Swarbrick,23,6,4,3,5,2,9,17,1,3,0,0,1,1,false,false,true
+2013-2014_CRYSTAL PALACE_LIVERPOOL,2013-2014,39,2014-05-05 00:00:00.000,Crystal Palace,Liverpool,0,1,Liverpool,3,3,DRAW,M Clattenburg,10,26,6,9,7,7,7,12,2,3,0,0,1,1,false,false,true
+2013-2014_MAN UNITED_HULL,2013-2014,39,2014-05-06 00:00:00.000,Man United,Hull,1,0,Man United,3,1,Man United,C Pawson,18,2,7,2,8,0,13,9,1,1,0,0,3,0,true,false,false
+2013-2014_MAN CITY_ASTON VILLA,2013-2014,39,2014-05-07 00:00:00.000,Man City,Aston Villa,0,0,DRAW,4,0,Man City,M Oliver,18,5,9,0,7,2,8,9,1,2,0,0,3,0,true,false,false
+2013-2014_SUNDERLAND_WEST BROM,2013-2014,39,2014-05-07 00:00:00.000,Sunderland,West Brom,2,0,Sunderland,2,0,Sunderland,L Mason,10,13,4,3,5,0,14,12,0,0,0,0,3,0,true,false,false
+2013-2014_CARDIFF_CHELSEA,2013-2014,40,2014-05-11 00:00:00.000,Cardiff,Chelsea,1,0,Cardiff,1,2,Chelsea,M Oliver,10,28,4,7,3,8,7,9,1,2,0,0,0,3,false,true,false
+2013-2014_FULHAM_CRYSTAL PALACE,2013-2014,40,2014-05-11 00:00:00.000,Fulham,Crystal Palace,0,1,Crystal Palace,2,2,DRAW,K Friend,15,15,5,6,6,4,11,15,3,1,0,0,1,1,false,false,true
+2013-2014_HULL_EVERTON,2013-2014,40,2014-05-11 00:00:00.000,Hull,Everton,0,1,Everton,0,2,Everton,H Webb,12,11,3,4,6,4,8,8,0,1,0,0,0,3,false,true,false
+2013-2014_LIVERPOOL_NEWCASTLE,2013-2014,40,2014-05-11 00:00:00.000,Liverpool,Newcastle,0,1,Newcastle,2,1,Liverpool,P Dowd,13,8,5,2,6,2,8,16,1,3,0,2,3,0,true,false,false
+2013-2014_MAN CITY_WEST HAM,2013-2014,40,2014-05-11 00:00:00.000,Man City,West Ham,1,0,Man City,2,0,Man City,M Atkinson,28,3,7,0,12,1,7,9,2,2,0,0,3,0,true,false,false
+2013-2014_NORWICH_ARSENAL,2013-2014,40,2014-05-11 00:00:00.000,Norwich,Arsenal,0,0,DRAW,0,2,Arsenal,L Mason,11,14,5,8,4,4,6,5,1,0,0,0,0,3,false,true,false
+2013-2014_SOUTHAMPTON_MAN UNITED,2013-2014,40,2014-05-11 00:00:00.000,Southampton,Man United,1,0,Southampton,1,1,DRAW,M Dean,15,8,6,2,6,2,16,5,3,2,0,0,1,1,false,false,true
+2013-2014_SUNDERLAND_SWANSEA,2013-2014,40,2014-05-11 00:00:00.000,Sunderland,Swansea,0,2,Swansea,1,3,Swansea,C Foy,20,8,4,4,6,3,14,15,2,3,0,0,0,3,false,true,false
+2013-2014_TOTTENHAM_ASTON VILLA,2013-2014,40,2014-05-11 00:00:00.000,Tottenham,Aston Villa,3,0,Tottenham,3,0,Tottenham,J Moss,12,4,6,1,5,1,11,11,1,0,0,0,3,0,true,false,false
+2013-2014_WEST BROM_STOKE,2013-2014,40,2014-05-11 00:00:00.000,West Brom,Stoke,0,1,Stoke,1,2,Stoke,L Probert,17,15,4,4,11,6,4,7,0,0,0,0,0,3,false,true,false

@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+2006-2007_ARSENAL_ASTON VILLA,2006-2007,1,2006-08-19 00:00:00.000,Arsenal,Aston Villa,0,0,DRAW,1,1,DRAW,G Poll,19,5,11,3,18,1,10,19,1,2,0,0,1,1,false,false,true
+2006-2007_BOLTON_TOTTENHAM,2006-2007,1,2006-08-19 00:00:00.000,Bolton,Tottenham,2,0,Bolton,2,0,Bolton,P Dowd,8,9,6,6,6,3,19,22,0,1,0,0,3,0,true,false,false
+2006-2007_EVERTON_WATFORD,2006-2007,1,2006-08-19 00:00:00.000,Everton,Watford,1,0,Everton,2,1,Everton,P Walton,6,12,2,8,0,6,12,13,2,2,0,0,3,0,true,false,false
+2006-2007_NEWCASTLE_WIGAN,2006-2007,1,2006-08-19 00:00:00.000,Newcastle,Wigan,1,0,Newcastle,2,1,Newcastle,M Atkinson,9,14,8,9,4,11,17,20,1,2,0,0,3,0,true,false,false
+2006-2007_PORTSMOUTH_BLACKBURN,2006-2007,1,2006-08-19 00:00:00.000,Portsmouth,Blackburn,1,0,Portsmouth,3,0,Portsmouth,A Wiley,21,9,16,7,6,2,20,17,2,1,0,2,3,0,true,false,false
+2006-2007_READING_MIDDLESBROUGH,2006-2007,1,2006-08-19 00:00:00.000,Reading,Middlesbrough,2,2,DRAW,3,2,Reading,M Halsey,14,7,9,5,8,2,8,15,1,3,0,0,3,0,true,false,false
+2006-2007_SHEFFIELD UNITED_LIVERPOOL,2006-2007,1,2006-08-19 00:00:00.000,Sheffield United,Liverpool,0,0,DRAW,1,1,DRAW,R Styles,5,12,3,7,0,12,10,16,1,2,0,0,1,1,false,false,true
+2006-2007_WEST HAM_CHARLTON,2006-2007,1,2006-08-19 00:00:00.000,West Ham,Charlton,0,1,Charlton,3,1,West Ham,H Webb,16,4,5,2,6,0,14,14,2,2,0,1,3,0,true,false,false
+2006-2007_CHELSEA_MAN CITY,2006-2007,1,2006-08-20 00:00:00.000,Chelsea,Man City,2,0,Chelsea,3,0,Chelsea,S Bennett,10,5,4,2,5,2,7,15,1,3,0,1,3,0,true,false,false
+2006-2007_MAN UNITED_FULHAM,2006-2007,1,2006-08-20 00:00:00.000,Man United,Fulham,4,1,Man United,5,1,Man United,A Marriner,15,12,7,8,5,2,14,20,1,1,0,0,3,0,true,false,false
+2006-2007_TOTTENHAM_SHEFFIELD UNITED,2006-2007,2,2006-08-22 00:00:00.000,Tottenham,Sheffield United,2,0,Tottenham,2,0,Tottenham,P Walton,18,6,13,3,6,4,5,9,0,1,0,0,3,0,true,false,false
+2006-2007_WATFORD_WEST HAM,2006-2007,2,2006-08-22 00:00:00.000,Watford,West Ham,0,0,DRAW,1,1,DRAW,M Atkinson,11,8,4,4,5,1,12,12,0,0,0,0,1,1,false,false,true
+2006-2007_ASTON VILLA_READING,2006-2007,2,2006-08-23 00:00:00.000,Aston Villa,Reading,1,1,DRAW,2,1,Aston Villa,L Mason,11,5,6,3,2,7,9,6,2,1,0,1,3,0,true,false,false
+2006-2007_BLACKBURN_EVERTON,2006-2007,2,2006-08-23 00:00:00.000,Blackburn,Everton,0,0,DRAW,1,1,DRAW,U Rennie,10,10,5,4,5,3,22,20,4,3,0,0,1,1,false,false,true
+2006-2007_CHARLTON_MAN UNITED,2006-2007,2,2006-08-23 00:00:00.000,Charlton,Man United,0,0,DRAW,0,3,Man United,C Foy,8,21,2,11,4,11,14,11,1,1,0,0,0,3,false,true,false
+2006-2007_FULHAM_BOLTON,2006-2007,2,2006-08-23 00:00:00.000,Fulham,Bolton,0,0,DRAW,1,1,DRAW,A Wiley,11,4,4,1,1,6,9,16,0,2,0,0,1,1,false,false,true
+2006-2007_MAN CITY_PORTSMOUTH,2006-2007,2,2006-08-23 00:00:00.000,Man City,Portsmouth,0,0,DRAW,0,0,DRAW,D Gallagher,6,3,3,1,8,0,15,13,2,1,0,0,1,1,false,false,true
+2006-2007_MIDDLESBROUGH_CHELSEA,2006-2007,2,2006-08-23 00:00:00.000,Middlesbrough,Chelsea,0,1,Chelsea,2,1,Middlesbrough,H Webb,9,8,2,5,3,3,15,7,2,2,0,0,3,0,true,false,false
+2006-2007_CHARLTON_BOLTON,2006-2007,3,2006-08-26 00:00:00.000,Charlton,Bolton,0,0,DRAW,2,0,Charlton,M Dean,9,7,5,2,6,5,11,17,1,4,1,1,3,0,true,false,false
+2006-2007_FULHAM_SHEFFIELD UNITED,2006-2007,3,2006-08-26 00:00:00.000,Fulham,Sheffield United,1,0,Fulham,1,0,Fulham,G Poll,10,9,5,1,9,5,17,17,3,3,0,0,3,0,true,false,false
+2006-2007_LIVERPOOL_WEST HAM,2006-2007,3,2006-08-26 00:00:00.000,Liverpool,West Ham,2,1,Liverpool,2,1,Liverpool,A Wiley,19,8,8,3,6,1,15,6,1,0,0,0,3,0,true,false,false
+2006-2007_MAN CITY_ARSENAL,2006-2007,3,2006-08-26 00:00:00.000,Man City,Arsenal,1,0,Man City,1,0,Man City,U Rennie,10,17,3,6,2,8,16,8,1,1,0,0,3,0,true,false,false
+2006-2007_TOTTENHAM_EVERTON,2006-2007,3,2006-08-26 00:00:00.000,Tottenham,Everton,0,0,DRAW,0,2,Everton,M Halsey,15,6,6,2,7,2,9,12,1,1,0,1,0,3,false,true,false
+2006-2007_WATFORD_MAN UNITED,2006-2007,3,2006-08-26 00:00:00.000,Watford,Man United,1,1,DRAW,1,2,Man United,P Dowd,8,19,7,10,4,7,20,14,1,1,0,0,0,3,false,true,false
+2006-2007_WIGAN_READING,2006-2007,3,2006-08-26 00:00:00.000,Wigan,Reading,1,0,Wigan,1,0,Wigan,M Riley,15,5,5,3,4,10,12,14,2,2,0,0,3,0,true,false,false
+2006-2007_ASTON VILLA_NEWCASTLE,2006-2007,3,2006-08-27 00:00:00.000,Aston Villa,Newcastle,2,0,Aston Villa,2,0,Aston Villa,H Webb,9,8,7,5,2,3,14,12,2,2,0,0,3,0,true,false,false
+2006-2007_BLACKBURN_CHELSEA,2006-2007,3,2006-08-27 00:00:00.000,Blackburn,Chelsea,0,0,DRAW,0,2,Chelsea,M Clattenburg,12,14,3,8,7,3,10,15,3,1,0,0,0,3,false,true,false
+2006-2007_MIDDLESBROUGH_PORTSMOUTH,2006-2007,3,2006-08-28 00:00:00.000,Middlesbrough,Portsmouth,0,1,Portsmouth,0,4,Portsmouth,C Foy,19,10,8,7,8,6,15,9,2,1,0,0,0,3,false,true,false
+2006-2007_ARSENAL_MIDDLESBROUGH,2006-2007,4,2006-09-09 00:00:00.000,Arsenal,Middlesbrough,0,1,Middlesbrough,1,1,DRAW,R Styles,20,1,12,1,15,0,5,17,1,6,0,1,1,1,false,false,true
+2006-2007_BOLTON_WATFORD,2006-2007,4,2006-09-09 00:00:00.000,Bolton,Watford,0,0,DRAW,1,0,Bolton,M Clattenburg,7,15,2,6,6,6,13,15,3,1,0,0,3,0,true,false,false
+2006-2007_CHELSEA_CHARLTON,2006-2007,4,2006-09-09 00:00:00.000,Chelsea,Charlton,1,0,Chelsea,2,1,Chelsea,A Wiley,19,3,6,2,6,3,12,7,2,1,0,0,3,0,true,false,false
+2006-2007_EVERTON_LIVERPOOL,2006-2007,4,2006-09-09 00:00:00.000,Everton,Liverpool,2,0,Everton,3,0,Everton,G Poll,8,21,6,5,2,11,22,13,1,3,0,0,3,0,true,false,false
+2006-2007_MAN UNITED_TOTTENHAM,2006-2007,4,2006-09-09 00:00:00.000,Man United,Tottenham,1,0,Man United,1,0,Man United,M Riley,10,9,5,4,5,4,12,17,2,2,0,0,3,0,true,false,false
+2006-2007_NEWCASTLE_FULHAM,2006-2007,4,2006-09-09 00:00:00.000,Newcastle,Fulham,0,0,DRAW,1,2,Fulham,C Foy,15,8,7,5,4,7,16,12,1,1,0,0,0,3,false,true,false
+2006-2007_PORTSMOUTH_WIGAN,2006-2007,4,2006-09-09 00:00:00.000,Portsmouth,Wigan,0,0,DRAW,1,0,Portsmouth,P Walton,9,11,7,5,6,9,14,5,0,1,0,0,3,0,true,false,false
+2006-2007_SHEFFIELD UNITED_BLACKBURN,2006-2007,4,2006-09-09 00:00:00.000,Sheffield United,Blackburn,0,0,DRAW,0,0,DRAW,M Dean,14,12,9,1,7,6,12,11,2,2,0,0,1,1,false,false,true
+2006-2007_WEST HAM_ASTON VILLA,2006-2007,4,2006-09-10 00:00:00.000,West Ham,Aston Villa,0,1,Aston Villa,1,1,DRAW,S Bennett,7,10,1,6,3,5,15,9,2,2,0,0,1,1,false,false,true
+2006-2007_READING_MAN CITY,2006-2007,4,2006-09-11 00:00:00.000,Reading,Man City,1,0,Reading,1,0,Reading,H Webb,12,15,7,8,6,4,6,16,0,4,0,1,3,0,true,false,false
+2006-2007_BOLTON_MIDDLESBROUGH,2006-2007,5,2006-09-16 00:00:00.000,Bolton,Middlesbrough,0,0,DRAW,0,0,DRAW,S Bennett,13,14,3,7,9,4,7,19,0,1,0,0,1,1,false,false,true
+2006-2007_CHARLTON_PORTSMOUTH,2006-2007,5,2006-09-16 00:00:00.000,Charlton,Portsmouth,0,0,DRAW,0,1,Portsmouth,P Dowd,18,12,5,5,9,4,6,10,0,2,0,0,0,3,false,true,false
+2006-2007_EVERTON_WIGAN,2006-2007,5,2006-09-16 00:00:00.000,Everton,Wigan,0,0,DRAW,2,2,DRAW,A Wiley,14,10,9,7,4,2,14,23,1,5,0,0,1,1,false,false,true
+2006-2007_SHEFFIELD UNITED_READING,2006-2007,5,2006-09-16 00:00:00.000,Sheffield United,Reading,0,2,Reading,1,2,Reading,A Marriner,14,8,7,2,8,7,12,6,2,1,0,0,0,3,false,true,false
+2006-2007_WATFORD_ASTON VILLA,2006-2007,5,2006-09-16 00:00:00.000,Watford,Aston Villa,0,0,DRAW,0,0,DRAW,M Dean,12,9,5,4,7,1,12,10,1,0,0,0,1,1,false,false,true
+2006-2007_BLACKBURN_MAN CITY,2006-2007,5,2006-09-17 00:00:00.000,Blackburn,Man City,2,2,DRAW,4,2,Blackburn,M Atkinson,11,15,5,8,4,3,11,11,2,3,0,0,3,0,true,false,false
+2006-2007_CHELSEA_LIVERPOOL,2006-2007,5,2006-09-17 00:00:00.000,Chelsea,Liverpool,1,0,Chelsea,1,0,Chelsea,M Riley,4,9,3,6,1,3,13,17,3,2,1,0,3,0,true,false,false
+2006-2007_MAN UNITED_ARSENAL,2006-2007,5,2006-09-17 00:00:00.000,Man United,Arsenal,0,0,DRAW,0,1,Arsenal,G Poll,17,14,9,7,10,5,11,11,2,2,0,0,0,3,false,true,false
+2006-2007_TOTTENHAM_FULHAM,2006-2007,5,2006-09-17 00:00:00.000,Tottenham,Fulham,0,0,DRAW,0,0,DRAW,M Clattenburg,18,8,8,3,12,2,11,20,2,2,0,0,1,1,false,false,true
+2006-2007_WEST HAM_NEWCASTLE,2006-2007,5,2006-09-17 00:00:00.000,West Ham,Newcastle,0,0,DRAW,0,2,Newcastle,R Styles,10,16,7,9,5,6,11,11,3,3,0,0,0,3,false,true,false
+2006-2007_LIVERPOOL_NEWCASTLE,2006-2007,5,2006-09-20 00:00:00.000,Liverpool,Newcastle,1,0,Liverpool,2,0,Liverpool,M Halsey,22,11,11,6,8,6,12,13,1,1,0,0,3,0,true,false,false
+2006-2007_ARSENAL_SHEFFIELD UNITED,2006-2007,6,2006-09-23 00:00:00.000,Arsenal,Sheffield United,0,0,DRAW,3,0,Arsenal,A Wiley,14,5,11,4,7,2,11,8,2,1,0,0,3,0,true,false,false
+2006-2007_ASTON VILLA_CHARLTON,2006-2007,6,2006-09-23 00:00:00.000,Aston Villa,Charlton,1,0,Aston Villa,2,0,Aston Villa,M Riley,12,8,5,3,4,4,10,14,0,1,0,0,3,0,true,false,false
+2006-2007_FULHAM_CHELSEA,2006-2007,6,2006-09-23 00:00:00.000,Fulham,Chelsea,0,0,DRAW,0,2,Chelsea,M Halsey,7,13,4,5,5,7,19,9,2,1,0,0,0,3,false,true,false
+2006-2007_LIVERPOOL_TOTTENHAM,2006-2007,6,2006-09-23 00:00:00.000,Liverpool,Tottenham,0,0,DRAW,3,0,Liverpool,H Webb,14,5,6,1,6,0,12,9,1,0,0,0,3,0,true,false,false
+2006-2007_MAN CITY_WEST HAM,2006-2007,6,2006-09-23 00:00:00.000,Man City,West Ham,0,0,DRAW,2,0,Man City,C Foy,17,4,8,0,4,6,12,15,0,0,0,0,3,0,true,false,false
+2006-2007_MIDDLESBROUGH_BLACKBURN,2006-2007,6,2006-09-23 00:00:00.000,Middlesbrough,Blackburn,0,1,Blackburn,0,1,Blackburn,G Poll,13,13,7,7,6,7,14,17,1,3,0,0,0,3,false,true,false
+2006-2007_READING_MAN UNITED,2006-2007,6,2006-09-23 00:00:00.000,Reading,Man United,0,0,DRAW,1,1,DRAW,P Walton,3,18,1,8,2,6,6,10,0,0,0,0,1,1,false,false,true
+2006-2007_WIGAN_WATFORD,2006-2007,6,2006-09-23 00:00:00.000,Wigan,Watford,1,0,Wigan,1,1,DRAW,R Styles,8,10,4,4,4,3,15,15,2,2,0,0,1,1,false,false,true
+2006-2007_NEWCASTLE_EVERTON,2006-2007,6,2006-09-24 00:00:00.000,Newcastle,Everton,1,1,DRAW,1,1,DRAW,S Bennett,21,12,13,5,9,6,12,18,2,4,1,1,1,1,false,false,true
+2006-2007_PORTSMOUTH_BOLTON,2006-2007,6,2006-09-25 00:00:00.000,Portsmouth,Bolton,0,1,Bolton,0,1,Bolton,U Rennie,13,4,5,3,11,2,8,13,2,2,0,0,0,3,false,true,false
+2006-2007_BOLTON_LIVERPOOL,2006-2007,7,2006-09-30 00:00:00.000,Bolton,Liverpool,1,0,Bolton,2,0,Bolton,P Dowd,4,13,3,6,1,10,15,12,2,1,0,0,3,0,true,false,false
+2006-2007_CHARLTON_ARSENAL,2006-2007,7,2006-09-30 00:00:00.000,Charlton,Arsenal,1,1,DRAW,1,2,Arsenal,M Clattenburg,10,21,6,12,4,7,19,8,4,4,0,0,0,3,false,true,false
+2006-2007_CHELSEA_ASTON VILLA,2006-2007,7,2006-09-30 00:00:00.000,Chelsea,Aston Villa,1,1,DRAW,1,1,DRAW,G Poll,18,9,10,5,7,5,13,14,0,2,0,0,1,1,false,false,true
+2006-2007_EVERTON_MAN CITY,2006-2007,7,2006-09-30 00:00:00.000,Everton,Man City,1,0,Everton,1,1,DRAW,A Marriner,14,11,10,5,8,4,14,17,2,2,0,0,1,1,false,false,true
+2006-2007_SHEFFIELD UNITED_MIDDLESBROUGH,2006-2007,7,2006-09-30 00:00:00.000,Sheffield United,Middlesbrough,1,0,Sheffield United,2,1,Sheffield United,P Walton,13,7,7,2,10,4,8,12,1,3,0,0,3,0,true,false,false
+2006-2007_BLACKBURN_WIGAN,2006-2007,7,2006-10-01 00:00:00.000,Blackburn,Wigan,1,1,DRAW,2,1,Blackburn,H Webb,12,11,8,6,5,4,16,17,3,4,0,0,3,0,true,false,false
+2006-2007_MAN UNITED_NEWCASTLE,2006-2007,7,2006-10-01 00:00:00.000,Man United,Newcastle,1,0,Man United,2,0,Man United,M Dean,24,3,11,3,8,3,5,13,1,3,0,0,3,0,true,false,false
+2006-2007_TOTTENHAM_PORTSMOUTH,2006-2007,7,2006-10-01 00:00:00.000,Tottenham,Portsmouth,2,1,Tottenham,2,1,Tottenham,C Foy,8,9,6,6,6,10,8,10,0,0,0,0,3,0,true,false,false
+2006-2007_WEST HAM_READING,2006-2007,7,2006-10-01 00:00:00.000,West Ham,Reading,0,1,Reading,0,1,Reading,U Rennie,13,2,8,1,10,5,8,7,4,2,0,0,0,3,false,true,false
+2006-2007_WATFORD_FULHAM,2006-2007,7,2006-10-02 00:00:00.000,Watford,Fulham,1,0,Watford,3,3,DRAW,M Riley,9,9,4,3,3,2,24,12,1,3,0,0,1,1,false,false,true
+2006-2007_ARSENAL_WATFORD,2006-2007,8,2006-10-14 00:00:00.000,Arsenal,Watford,2,0,Arsenal,3,0,Arsenal,H Webb,15,9,7,3,8,4,6,14,0,1,0,0,3,0,true,false,false
+2006-2007_ASTON VILLA_TOTTENHAM,2006-2007,8,2006-10-14 00:00:00.000,Aston Villa,Tottenham,0,0,DRAW,1,1,DRAW,M Atkinson,12,10,6,5,2,2,13,11,0,1,0,1,1,1,false,false,true
+2006-2007_LIVERPOOL_BLACKBURN,2006-2007,8,2006-10-14 00:00:00.000,Liverpool,Blackburn,0,1,Blackburn,1,1,DRAW,M Clattenburg,18,5,9,3,8,1,6,15,1,3,0,0,1,1,false,false,true
+2006-2007_MAN CITY_SHEFFIELD UNITED,2006-2007,8,2006-10-14 00:00:00.000,Man City,Sheffield United,0,0,DRAW,0,0,DRAW,M Dean,14,7,6,3,3,4,14,12,0,1,0,0,1,1,false,false,true
+2006-2007_MIDDLESBROUGH_EVERTON,2006-2007,8,2006-10-14 00:00:00.000,Middlesbrough,Everton,1,0,Middlesbrough,2,1,Middlesbrough,M Halsey,9,12,6,8,10,13,12,9,1,0,0,0,3,0,true,false,false
+2006-2007_PORTSMOUTH_WEST HAM,2006-2007,8,2006-10-14 00:00:00.000,Portsmouth,West Ham,1,0,Portsmouth,2,0,Portsmouth,G Poll,18,6,6,3,4,4,20,11,4,4,0,0,3,0,true,false,false
+2006-2007_READING_CHELSEA,2006-2007,8,2006-10-14 00:00:00.000,Reading,Chelsea,0,1,Chelsea,0,1,Chelsea,M Riley,5,7,0,4,8,5,16,7,3,2,1,1,0,3,false,true,false
+2006-2007_WIGAN_MAN UNITED,2006-2007,8,2006-10-14 00:00:00.000,Wigan,Man United,1,0,Wigan,1,3,Man United,S Bennett,6,12,2,5,2,5,7,8,0,2,0,0,0,3,false,true,false
+2006-2007_NEWCASTLE_BOLTON,2006-2007,8,2006-10-15 00:00:00.000,Newcastle,Bolton,1,0,Newcastle,1,2,Bolton,A Wiley,10,7,3,5,3,3,21,15,3,3,0,0,0,3,false,true,false
+2006-2007_FULHAM_CHARLTON,2006-2007,8,2006-10-16 00:00:00.000,Fulham,Charlton,0,0,DRAW,2,1,Fulham,R Styles,11,10,6,3,3,6,9,12,1,3,0,0,3,0,true,false,false
+2006-2007_ASTON VILLA_FULHAM,2006-2007,9,2006-10-21 00:00:00.000,Aston Villa,Fulham,1,1,DRAW,1,1,DRAW,C Foy,3,5,1,2,4,1,12,13,0,2,0,0,1,1,false,false,true
+2006-2007_CHARLTON_WATFORD,2006-2007,9,2006-10-21 00:00:00.000,Charlton,Watford,0,0,DRAW,0,0,DRAW,L Mason,16,8,8,3,9,9,13,17,2,0,0,0,1,1,false,false,true
+2006-2007_CHELSEA_PORTSMOUTH,2006-2007,9,2006-10-21 00:00:00.000,Chelsea,Portsmouth,0,0,DRAW,2,1,Chelsea,M Clattenburg,26,10,18,1,9,5,6,12,3,2,0,0,3,0,true,false,false
+2006-2007_EVERTON_SHEFFIELD UNITED,2006-2007,9,2006-10-21 00:00:00.000,Everton,Sheffield United,2,0,Everton,2,0,Everton,D Gallagher,13,10,5,4,4,3,13,11,0,1,0,1,3,0,true,false,false
+2006-2007_WIGAN_MAN CITY,2006-2007,9,2006-10-21 00:00:00.000,Wigan,Man City,2,0,Wigan,4,0,Wigan,P Dowd,12,9,5,4,3,5,14,13,1,1,0,0,3,0,true,false,false
+2006-2007_BLACKBURN_BOLTON,2006-2007,9,2006-10-22 00:00:00.000,Blackburn,Bolton,0,0,DRAW,0,1,Bolton,M Dean,24,8,11,7,7,8,12,16,2,2,0,1,0,3,false,true,false
+2006-2007_MAN UNITED_LIVERPOOL,2006-2007,9,2006-10-22 00:00:00.000,Man United,Liverpool,1,0,Man United,2,0,Man United,G Poll,10,13,8,5,5,5,14,21,1,3,0,0,3,0,true,false,false
+2006-2007_MIDDLESBROUGH_NEWCASTLE,2006-2007,9,2006-10-22 00:00:00.000,Middlesbrough,Newcastle,0,0,DRAW,1,0,Middlesbrough,M Atkinson,19,13,8,4,8,4,17,13,2,0,0,0,3,0,true,false,false
+2006-2007_READING_ARSENAL,2006-2007,9,2006-10-22 00:00:00.000,Reading,Arsenal,0,2,Arsenal,0,4,Arsenal,A Wiley,3,16,1,9,10,2,6,6,0,0,0,0,0,3,false,true,false
+2006-2007_TOTTENHAM_WEST HAM,2006-2007,9,2006-10-22 00:00:00.000,Tottenham,West Ham,1,0,Tottenham,1,0,Tottenham,S Bennett,13,5,5,2,9,9,14,15,3,4,0,0,3,0,true,false,false
+2006-2007_ARSENAL_EVERTON,2006-2007,10,2006-10-28 00:00:00.000,Arsenal,Everton,0,1,Everton,1,1,DRAW,M Riley,26,2,12,2,16,3,6,21,2,3,0,0,1,1,false,false,true
+2006-2007_BOLTON_MAN UNITED,2006-2007,10,2006-10-28 00:00:00.000,Bolton,Man United,0,2,Man United,0,4,Man United,R Styles,8,15,3,10,7,2,18,11,2,2,0,0,0,3,false,true,false
+2006-2007_FULHAM_WIGAN,2006-2007,10,2006-10-28 00:00:00.000,Fulham,Wigan,0,0,DRAW,0,1,Wigan,G Poll,4,15,1,7,5,4,11,12,1,2,0,0,0,3,false,true,false
+2006-2007_LIVERPOOL_ASTON VILLA,2006-2007,10,2006-10-28 00:00:00.000,Liverpool,Aston Villa,3,0,Liverpool,3,1,Liverpool,S Bennett,19,7,6,5,8,4,11,17,0,1,0,0,3,0,true,false,false
+2006-2007_NEWCASTLE_CHARLTON,2006-2007,10,2006-10-28 00:00:00.000,Newcastle,Charlton,0,0,DRAW,0,0,DRAW,M Dean,20,8,10,4,10,3,12,9,1,1,0,0,1,1,false,false,true
+2006-2007_PORTSMOUTH_READING,2006-2007,10,2006-10-28 00:00:00.000,Portsmouth,Reading,1,0,Portsmouth,3,1,Portsmouth,P Dowd,18,8,12,4,5,13,18,6,0,0,0,0,3,0,true,false,false
+2006-2007_SHEFFIELD UNITED_CHELSEA,2006-2007,10,2006-10-28 00:00:00.000,Sheffield United,Chelsea,0,1,Chelsea,0,2,Chelsea,M Atkinson,6,10,2,7,8,7,15,12,2,0,0,0,0,3,false,true,false
+2006-2007_WATFORD_TOTTENHAM,2006-2007,10,2006-10-28 00:00:00.000,Watford,Tottenham,0,0,DRAW,0,0,DRAW,U Rennie,9,11,2,8,7,7,14,14,3,1,0,0,1,1,false,false,true
+2006-2007_WEST HAM_BLACKBURN,2006-2007,10,2006-10-29 00:00:00.000,West Ham,Blackburn,1,0,West Ham,2,1,West Ham,A Wiley,9,13,5,7,5,8,16,10,1,1,0,0,3,0,true,false,false
+2006-2007_MAN CITY_MIDDLESBROUGH,2006-2007,10,2006-10-30 00:00:00.000,Man City,Middlesbrough,1,0,Man City,1,0,Man City,H Webb,14,4,5,0,9,1,16,22,2,4,0,0,3,0,true,false,false
+2006-2007_BOLTON_WIGAN,2006-2007,11,2006-11-04 00:00:00.000,Bolton,Wigan,0,0,DRAW,0,1,Wigan,M Clattenburg,13,9,5,3,5,3,15,14,1,2,0,0,0,3,false,true,false
+2006-2007_CHARLTON_MAN CITY,2006-2007,11,2006-11-04 00:00:00.000,Charlton,Man City,1,0,Charlton,1,0,Charlton,C Foy,18,15,11,9,5,12,10,9,1,2,0,0,3,0,true,false,false
+2006-2007_FULHAM_EVERTON,2006-2007,11,2006-11-04 00:00:00.000,Fulham,Everton,0,0,DRAW,1,0,Fulham,M Atkinson,5,5,3,3,4,10,8,17,0,1,0,0,3,0,true,false,false
+2006-2007_LIVERPOOL_READING,2006-2007,11,2006-11-04 00:00:00.000,Liverpool,Reading,1,0,Liverpool,2,0,Liverpool,U Rennie,21,5,10,2,9,6,8,14,0,2,0,0,3,0,true,false,false
+2006-2007_MAN UNITED_PORTSMOUTH,2006-2007,11,2006-11-04 00:00:00.000,Man United,Portsmouth,2,0,Man United,3,0,Man United,M Dean,18,8,11,5,9,5,6,9,0,1,0,0,3,0,true,false,false
+2006-2007_NEWCASTLE_SHEFFIELD UNITED,2006-2007,11,2006-11-04 00:00:00.000,Newcastle,Sheffield United,0,0,DRAW,0,1,Sheffield United,S Bennett,11,12,3,6,7,0,16,12,3,2,0,0,0,3,false,true,false
+2006-2007_WATFORD_MIDDLESBROUGH,2006-2007,11,2006-11-04 00:00:00.000,Watford,Middlesbrough,1,0,Watford,2,0,Watford,D Gallagher,14,5,6,2,10,4,15,15,1,1,0,0,3,0,true,false,false
+2006-2007_ASTON VILLA_BLACKBURN,2006-2007,11,2006-11-05 00:00:00.000,Aston Villa,Blackburn,1,0,Aston Villa,2,0,Aston Villa,H Webb,8,5,5,3,4,3,15,13,1,3,0,0,3,0,true,false,false
+2006-2007_TOTTENHAM_CHELSEA,2006-2007,11,2006-11-05 00:00:00.000,Tottenham,Chelsea,1,1,DRAW,2,1,Tottenham,G Poll,8,17,3,10,7,10,15,15,3,5,0,1,3,0,true,false,false
+2006-2007_WEST HAM_ARSENAL,2006-2007,11,2006-11-05 00:00:00.000,West Ham,Arsenal,0,0,DRAW,1,0,West Ham,R Styles,11,11,5,5,8,3,11,8,3,2,0,0,3,0,true,false,false
+2006-2007_BLACKBURN_MAN UNITED,2006-2007,12,2006-11-11 00:00:00.000,Blackburn,Man United,0,0,DRAW,0,1,Man United,M Riley,9,14,4,7,6,4,17,8,4,3,0,0,0,3,false,true,false
+2006-2007_CHELSEA_WATFORD,2006-2007,12,2006-11-11 00:00:00.000,Chelsea,Watford,2,0,Chelsea,4,0,Chelsea,H Webb,14,2,8,1,9,4,13,14,1,1,0,0,3,0,true,false,false
+2006-2007_EVERTON_ASTON VILLA,2006-2007,12,2006-11-11 00:00:00.000,Everton,Aston Villa,0,1,Aston Villa,0,1,Aston Villa,P Dowd,10,17,4,9,6,2,16,19,2,3,0,0,0,3,false,true,false
+2006-2007_MAN CITY_NEWCASTLE,2006-2007,12,2006-11-11 00:00:00.000,Man City,Newcastle,0,0,DRAW,0,0,DRAW,G Poll,15,8,8,3,6,5,18,11,1,3,0,0,1,1,false,false,true
+2006-2007_MIDDLESBROUGH_WEST HAM,2006-2007,12,2006-11-11 00:00:00.000,Middlesbrough,West Ham,0,0,DRAW,1,0,Middlesbrough,M Halsey,11,11,8,7,7,1,7,10,1,3,0,0,3,0,true,false,false
+2006-2007_PORTSMOUTH_FULHAM,2006-2007,12,2006-11-11 00:00:00.000,Portsmouth,Fulham,0,0,DRAW,1,1,DRAW,S Bennett,23,7,12,4,19,5,11,7,0,3,0,0,1,1,false,false,true
+2006-2007_SHEFFIELD UNITED_BOLTON,2006-2007,12,2006-11-11 00:00:00.000,Sheffield United,Bolton,0,1,Bolton,2,2,DRAW,A Wiley,8,6,4,4,4,5,5,6,1,1,0,0,1,1,false,false,true
+2006-2007_WIGAN_CHARLTON,2006-2007,12,2006-11-11 00:00:00.000,Wigan,Charlton,2,0,Wigan,3,2,Wigan,D Gallagher,8,7,5,4,2,3,18,11,2,0,0,0,3,0,true,false,false
+2006-2007_ARSENAL_LIVERPOOL,2006-2007,12,2006-11-12 00:00:00.000,Arsenal,Liverpool,1,0,Arsenal,3,0,Arsenal,M Clattenburg,7,10,7,4,2,6,7,12,2,3,0,0,3,0,true,false,false
+2006-2007_READING_TOTTENHAM,2006-2007,12,2006-11-12 00:00:00.000,Reading,Tottenham,2,1,Reading,3,1,Reading,R Styles,8,9,4,3,7,2,14,7,1,1,0,0,3,0,true,false,false
+2006-2007_ARSENAL_NEWCASTLE,2006-2007,13,2006-11-18 00:00:00.000,Arsenal,Newcastle,0,1,Newcastle,1,1,DRAW,M Atkinson,23,2,10,1,11,1,10,9,2,5,0,0,1,1,false,false,true
+2006-2007_CHELSEA_WEST HAM,2006-2007,13,2006-11-18 00:00:00.000,Chelsea,West Ham,1,0,Chelsea,1,0,Chelsea,M Dean,19,7,9,1,5,6,10,8,1,4,0,0,3,0,true,false,false
+2006-2007_EVERTON_BOLTON,2006-2007,13,2006-11-18 00:00:00.000,Everton,Bolton,0,0,DRAW,1,0,Everton,U Rennie,9,13,2,2,5,8,18,14,3,0,0,0,3,0,true,false,false
+2006-2007_MAN CITY_FULHAM,2006-2007,13,2006-11-18 00:00:00.000,Man City,Fulham,3,0,Man City,3,1,Man City,A Wiley,15,7,7,2,5,0,22,12,1,1,0,0,3,0,true,false,false
+2006-2007_MIDDLESBROUGH_LIVERPOOL,2006-2007,13,2006-11-18 00:00:00.000,Middlesbrough,Liverpool,0,0,DRAW,0,0,DRAW,L Mason,1,17,1,10,2,12,14,3,0,0,0,0,1,1,false,false,true
+2006-2007_PORTSMOUTH_WATFORD,2006-2007,13,2006-11-18 00:00:00.000,Portsmouth,Watford,1,1,DRAW,2,1,Portsmouth,C Foy,17,8,11,4,9,5,14,18,1,3,0,0,3,0,true,false,false
+2006-2007_READING_CHARLTON,2006-2007,13,2006-11-18 00:00:00.000,Reading,Charlton,1,0,Reading,2,0,Reading,G Poll,11,4,4,2,4,9,6,11,0,3,0,0,3,0,true,false,false
+2006-2007_SHEFFIELD UNITED_MAN UNITED,2006-2007,13,2006-11-18 00:00:00.000,Sheffield United,Man United,1,1,DRAW,1,2,Man United,M Clattenburg,5,22,3,15,0,14,19,10,1,1,0,0,0,3,false,true,false
+2006-2007_BLACKBURN_TOTTENHAM,2006-2007,13,2006-11-19 00:00:00.000,Blackburn,Tottenham,1,0,Blackburn,1,1,DRAW,P Dowd,6,13,3,5,4,5,17,16,0,1,1,1,1,1,false,false,true
+2006-2007_WIGAN_ASTON VILLA,2006-2007,13,2006-11-19 00:00:00.000,Wigan,Aston Villa,0,0,DRAW,0,0,DRAW,S Bennett,14,7,5,3,6,6,6,11,1,0,0,0,1,1,false,false,true
+2006-2007_ASTON VILLA_MIDDLESBROUGH,2006-2007,14,2006-11-25 00:00:00.000,Aston Villa,Middlesbrough,1,1,DRAW,1,1,DRAW,P Walton,11,9,4,4,9,4,18,11,1,3,0,0,1,1,false,false,true
+2006-2007_BOLTON_ARSENAL,2006-2007,14,2006-11-25 00:00:00.000,Bolton,Arsenal,2,1,Bolton,3,1,Bolton,M Dean,10,14,8,7,7,11,11,8,3,4,0,0,3,0,true,false,false
+2006-2007_CHARLTON_EVERTON,2006-2007,14,2006-11-25 00:00:00.000,Charlton,Everton,0,0,DRAW,1,1,DRAW,A Wiley,16,9,8,6,6,7,16,13,2,0,0,0,1,1,false,false,true
+2006-2007_FULHAM_READING,2006-2007,14,2006-11-25 00:00:00.000,Fulham,Reading,0,1,Reading,0,1,Reading,D Gallagher,10,8,4,2,4,3,6,14,0,3,1,0,0,3,false,true,false
+2006-2007_LIVERPOOL_MAN CITY,2006-2007,14,2006-11-25 00:00:00.000,Liverpool,Man City,0,0,DRAW,1,0,Liverpool,R Styles,12,6,6,2,8,2,9,20,2,1,0,0,3,0,true,false,false
+2006-2007_WEST HAM_SHEFFIELD UNITED,2006-2007,14,2006-11-25 00:00:00.000,West Ham,Sheffield United,1,0,West Ham,1,0,West Ham,M Riley,12,13,7,5,5,9,16,22,2,4,0,0,3,0,true,false,false
+2006-2007_MAN UNITED_CHELSEA,2006-2007,14,2006-11-26 00:00:00.000,Man United,Chelsea,1,0,Man United,1,1,DRAW,H Webb,8,13,5,7,3,2,16,12,1,3,0,0,1,1,false,false,true
+2006-2007_NEWCASTLE_PORTSMOUTH,2006-2007,14,2006-11-26 00:00:00.000,Newcastle,Portsmouth,0,0,DRAW,1,0,Newcastle,M Halsey,13,7,10,2,10,3,13,12,2,2,0,0,3,0,true,false,false
+2006-2007_TOTTENHAM_WIGAN,2006-2007,14,2006-11-26 00:00:00.000,Tottenham,Wigan,2,1,Tottenham,3,1,Tottenham,M Clattenburg,11,10,6,5,3,2,12,17,2,4,0,0,3,0,true,false,false
+2006-2007_WATFORD_SHEFFIELD UNITED,2006-2007,15,2006-11-28 00:00:00.000,Watford,Sheffield United,0,0,DRAW,0,1,Sheffield United,M Atkinson,9,17,6,7,6,1,20,10,3,1,1,0,0,3,false,true,false
+2006-2007_ASTON VILLA_MAN CITY,2006-2007,15,2006-11-29 00:00:00.000,Aston Villa,Man City,0,2,Man City,1,3,Man City,M Dean,6,11,4,8,1,5,15,11,1,0,0,0,0,3,false,true,false
+2006-2007_BOLTON_CHELSEA,2006-2007,15,2006-11-29 00:00:00.000,Bolton,Chelsea,0,1,Chelsea,0,1,Chelsea,S Bennett,9,16,3,10,3,5,13,13,3,1,0,0,0,3,false,true,false
+2006-2007_FULHAM_ARSENAL,2006-2007,15,2006-11-29 00:00:00.000,Fulham,Arsenal,2,1,Fulham,2,1,Fulham,H Webb,13,7,7,2,6,6,17,15,4,5,0,1,3,0,true,false,false
+2006-2007_LIVERPOOL_PORTSMOUTH,2006-2007,15,2006-11-29 00:00:00.000,Liverpool,Portsmouth,0,0,DRAW,0,0,DRAW,A Wiley,15,3,4,1,5,1,13,13,1,3,0,0,1,1,false,false,true
+2006-2007_MAN UNITED_EVERTON,2006-2007,15,2006-11-29 00:00:00.000,Man United,Everton,1,0,Man United,3,0,Man United,M Halsey,18,7,6,4,3,2,15,15,1,1,0,0,3,0,true,false,false
+2006-2007_ARSENAL_TOTTENHAM,2006-2007,16,2006-12-02 00:00:00.000,Arsenal,Tottenham,2,0,Arsenal,3,0,Arsenal,G Poll,6,7,5,4,3,2,15,15,1,2,0,0,3,0,true,false,false
+2006-2007_BLACKBURN_FULHAM,2006-2007,16,2006-12-02 00:00:00.000,Blackburn,Fulham,2,0,Blackburn,2,0,Blackburn,S Bennett,10,4,6,2,3,3,19,13,2,2,0,0,3,0,true,false,false
+2006-2007_MIDDLESBROUGH_MAN UNITED,2006-2007,16,2006-12-02 00:00:00.000,Middlesbrough,Man United,0,1,Man United,1,2,Man United,C Foy,13,11,5,7,6,9,12,16,2,3,0,0,0,3,false,true,false
+2006-2007_PORTSMOUTH_ASTON VILLA,2006-2007,16,2006-12-02 00:00:00.000,Portsmouth,Aston Villa,0,1,Aston Villa,2,2,DRAW,U Rennie,18,8,6,4,6,7,14,19,2,4,1,0,1,1,false,false,true
+2006-2007_READING_BOLTON,2006-2007,16,2006-12-02 00:00:00.000,Reading,Bolton,1,0,Reading,1,0,Reading,A Wiley,10,12,3,7,5,4,11,15,0,3,0,0,3,0,true,false,false
+2006-2007_SHEFFIELD UNITED_CHARLTON,2006-2007,16,2006-12-02 00:00:00.000,Sheffield United,Charlton,0,1,Charlton,2,1,Sheffield United,P Dowd,26,8,10,4,12,3,11,14,1,1,0,0,3,0,true,false,false
+2006-2007_WIGAN_LIVERPOOL,2006-2007,16,2006-12-02 00:00:00.000,Wigan,Liverpool,0,4,Liverpool,0,4,Liverpool,M Riley,15,9,6,6,8,2,9,14,2,2,0,0,0,3,false,true,false
+2006-2007_EVERTON_WEST HAM,2006-2007,16,2006-12-03 00:00:00.000,Everton,West Ham,0,0,DRAW,2,0,Everton,M Atkinson,8,16,5,11,3,14,16,9,2,2,0,0,3,0,true,false,false
+2006-2007_MAN CITY_WATFORD,2006-2007,16,2006-12-04 00:00:00.000,Man City,Watford,0,0,DRAW,0,0,DRAW,M Clattenburg,14,6,12,4,9,8,12,16,1,3,0,0,1,1,false,false,true
+2006-2007_CHARLTON_BLACKBURN,2006-2007,16,2006-12-05 00:00:00.000,Charlton,Blackburn,0,0,DRAW,1,0,Charlton,C Foy,13,5,10,3,5,4,10,12,1,2,0,0,3,0,true,false,false
+2006-2007_TOTTENHAM_MIDDLESBROUGH,2006-2007,16,2006-12-05 00:00:00.000,Tottenham,Middlesbrough,0,0,DRAW,2,1,Tottenham,M Halsey,22,6,11,3,7,5,10,16,0,3,1,1,3,0,true,false,false
+2006-2007_NEWCASTLE_READING,2006-2007,16,2006-12-06 00:00:00.000,Newcastle,Reading,1,2,Reading,3,2,Newcastle,R Styles,14,14,8,5,1,8,11,13,1,1,0,0,3,0,true,false,false
+2006-2007_WEST HAM_WIGAN,2006-2007,16,2006-12-06 00:00:00.000,West Ham,Wigan,0,0,DRAW,0,2,Wigan,A Wiley,13,9,6,4,7,9,12,16,0,3,0,0,0,3,false,true,false
+2006-2007_BLACKBURN_NEWCASTLE,2006-2007,17,2006-12-09 00:00:00.000,Blackburn,Newcastle,0,2,Newcastle,1,3,Newcastle,D Gallagher,13,16,7,8,7,4,10,5,1,2,1,0,0,3,false,true,false
+2006-2007_BOLTON_WEST HAM,2006-2007,17,2006-12-09 00:00:00.000,Bolton,West Ham,1,0,Bolton,4,0,Bolton,H Webb,17,3,10,1,4,3,11,11,2,2,0,0,3,0,true,false,false
+2006-2007_LIVERPOOL_FULHAM,2006-2007,17,2006-12-09 00:00:00.000,Liverpool,Fulham,0,0,DRAW,4,0,Liverpool,U Rennie,32,5,19,3,14,1,7,8,1,1,0,0,3,0,true,false,false
+2006-2007_MAN UNITED_MAN CITY,2006-2007,17,2006-12-09 00:00:00.000,Man United,Man City,2,0,Man United,3,1,Man United,G Poll,20,15,11,7,7,4,15,19,1,3,0,1,3,0,true,false,false
+2006-2007_MIDDLESBROUGH_WIGAN,2006-2007,17,2006-12-09 00:00:00.000,Middlesbrough,Wigan,0,1,Wigan,1,1,DRAW,S Bennett,13,8,7,3,7,4,10,7,2,1,0,0,1,1,false,false,true
+2006-2007_PORTSMOUTH_EVERTON,2006-2007,17,2006-12-09 00:00:00.000,Portsmouth,Everton,2,0,Portsmouth,2,0,Portsmouth,M Clattenburg,13,12,8,5,6,4,20,11,2,4,0,0,3,0,true,false,false
+2006-2007_TOTTENHAM_CHARLTON,2006-2007,17,2006-12-09 00:00:00.000,Tottenham,Charlton,2,1,Tottenham,5,1,Tottenham,M Dean,13,12,9,3,5,9,7,11,2,4,0,0,3,0,true,false,false
+2006-2007_WATFORD_READING,2006-2007,17,2006-12-09 00:00:00.000,Watford,Reading,0,0,DRAW,0,0,DRAW,C Foy,8,6,5,1,2,5,14,12,0,1,0,0,1,1,false,false,true
+2006-2007_CHELSEA_ARSENAL,2006-2007,17,2006-12-10 00:00:00.000,Chelsea,Arsenal,0,0,DRAW,1,1,DRAW,A Wiley,20,11,7,4,4,5,16,16,2,2,0,0,1,1,false,false,true
+2006-2007_SHEFFIELD UNITED_ASTON VILLA,2006-2007,17,2006-12-11 00:00:00.000,Sheffield United,Aston Villa,0,1,Aston Villa,2,2,DRAW,M Halsey,16,7,10,5,10,4,11,16,2,1,0,0,1,1,false,false,true
+2006-2007_CHELSEA_NEWCASTLE,2006-2007,17,2006-12-13 00:00:00.000,Chelsea,Newcastle,0,0,DRAW,1,0,Chelsea,P Dowd,15,6,8,1,7,2,16,13,2,2,0,0,3,0,true,false,false
+2006-2007_WIGAN_ARSENAL,2006-2007,17,2006-12-13 00:00:00.000,Wigan,Arsenal,0,0,DRAW,0,1,Arsenal,R Styles,15,9,7,3,4,7,10,7,1,0,0,0,0,3,false,true,false
+2006-2007_ARSENAL_PORTSMOUTH,2006-2007,18,2006-12-16 00:00:00.000,Arsenal,Portsmouth,0,1,Portsmouth,2,2,DRAW,S Bennett,14,7,8,5,7,4,13,13,0,2,0,0,1,1,false,false,true
+2006-2007_ASTON VILLA_BOLTON,2006-2007,18,2006-12-16 00:00:00.000,Aston Villa,Bolton,0,0,DRAW,0,1,Bolton,M Clattenburg,15,7,9,3,8,2,16,19,0,4,0,0,0,3,false,true,false
+2006-2007_CHARLTON_LIVERPOOL,2006-2007,18,2006-12-16 00:00:00.000,Charlton,Liverpool,0,1,Liverpool,0,3,Liverpool,H Webb,7,22,2,10,2,8,9,5,1,1,0,0,0,3,false,true,false
+2006-2007_NEWCASTLE_WATFORD,2006-2007,18,2006-12-16 00:00:00.000,Newcastle,Watford,0,0,DRAW,2,1,Newcastle,M Atkinson,11,11,6,8,4,8,7,18,0,0,0,0,3,0,true,false,false
+2006-2007_READING_BLACKBURN,2006-2007,18,2006-12-16 00:00:00.000,Reading,Blackburn,1,0,Reading,1,2,Blackburn,G Poll,10,10,5,7,9,3,17,8,1,2,0,0,0,3,false,true,false
+2006-2007_WIGAN_SHEFFIELD UNITED,2006-2007,18,2006-12-16 00:00:00.000,Wigan,Sheffield United,0,1,Sheffield United,0,1,Sheffield United,P Walton,14,11,6,7,6,2,10,12,0,2,0,0,0,3,false,true,false
+2006-2007_EVERTON_CHELSEA,2006-2007,18,2006-12-17 00:00:00.000,Everton,Chelsea,1,0,Everton,2,3,Chelsea,M Halsey,3,18,1,9,5,6,17,8,1,1,0,0,0,3,false,true,false
+2006-2007_MAN CITY_TOTTENHAM,2006-2007,18,2006-12-17 00:00:00.000,Man City,Tottenham,0,2,Tottenham,1,2,Tottenham,R Styles,10,11,4,7,6,3,13,11,1,0,0,0,0,3,false,true,false
+2006-2007_WEST HAM_MAN UNITED,2006-2007,18,2006-12-17 00:00:00.000,West Ham,Man United,0,0,DRAW,1,0,West Ham,P Dowd,10,19,4,11,1,11,25,10,3,2,0,0,3,0,true,false,false
+2006-2007_FULHAM_MIDDLESBROUGH,2006-2007,18,2006-12-18 00:00:00.000,Fulham,Middlesbrough,2,0,Fulham,2,1,Fulham,M Dean,11,16,6,10,5,6,19,16,0,0,0,0,3,0,true,false,false
+2006-2007_ARSENAL_BLACKBURN,2006-2007,19,2006-12-23 00:00:00.000,Arsenal,Blackburn,3,1,Arsenal,6,2,Arsenal,H Webb,18,11,12,7,7,6,14,14,3,3,0,0,3,0,true,false,false
+2006-2007_ASTON VILLA_MAN UNITED,2006-2007,19,2006-12-23 00:00:00.000,Aston Villa,Man United,0,0,DRAW,0,3,Man United,S Bennett,11,14,3,10,6,8,12,11,2,2,0,0,0,3,false,true,false
+2006-2007_FULHAM_WEST HAM,2006-2007,19,2006-12-23 00:00:00.000,Fulham,West Ham,0,0,DRAW,0,0,DRAW,C Foy,11,13,7,4,2,7,17,17,1,2,0,1,1,1,false,false,true
+2006-2007_LIVERPOOL_WATFORD,2006-2007,19,2006-12-23 00:00:00.000,Liverpool,Watford,0,0,DRAW,2,0,Liverpool,P Dowd,15,7,10,4,7,6,10,17,0,0,0,0,3,0,true,false,false
+2006-2007_MAN CITY_BOLTON,2006-2007,19,2006-12-23 00:00:00.000,Man City,Bolton,0,2,Bolton,0,2,Bolton,M Riley,5,9,3,3,8,2,23,16,1,3,1,0,0,3,false,true,false
+2006-2007_MIDDLESBROUGH_CHARLTON,2006-2007,19,2006-12-23 00:00:00.000,Middlesbrough,Charlton,1,0,Middlesbrough,2,0,Middlesbrough,R Styles,16,8,9,6,11,4,1,9,0,1,0,0,3,0,true,false,false
+2006-2007_NEWCASTLE_TOTTENHAM,2006-2007,19,2006-12-23 00:00:00.000,Newcastle,Tottenham,3,1,Newcastle,3,1,Newcastle,A Wiley,12,17,9,6,5,5,12,18,1,1,0,0,3,0,true,false,false
+2006-2007_PORTSMOUTH_SHEFFIELD UNITED,2006-2007,19,2006-12-23 00:00:00.000,Portsmouth,Sheffield United,0,1,Sheffield United,3,1,Portsmouth,G Poll,13,11,6,6,6,3,14,6,0,2,0,0,3,0,true,false,false
+2006-2007_READING_EVERTON,2006-2007,19,2006-12-23 00:00:00.000,Reading,Everton,0,1,Everton,0,2,Everton,S Tanner,11,10,7,7,12,4,10,6,0,0,0,0,0,3,false,true,false
+2006-2007_WIGAN_CHELSEA,2006-2007,19,2006-12-23 00:00:00.000,Wigan,Chelsea,1,2,Chelsea,2,3,Chelsea,M Dean,14,8,6,5,3,6,10,10,3,4,0,0,0,3,false,true,false
+2006-2007_BLACKBURN_LIVERPOOL,2006-2007,20,2006-12-26 00:00:00.000,Blackburn,Liverpool,0,0,DRAW,1,0,Blackburn,R Styles,8,18,4,12,3,5,13,6,3,2,0,0,3,0,true,false,false
+2006-2007_BOLTON_NEWCASTLE,2006-2007,20,2006-12-26 00:00:00.000,Bolton,Newcastle,1,1,DRAW,2,1,Bolton,H Webb,10,10,7,5,5,2,15,14,3,3,0,0,3,0,true,false,false
+2006-2007_CHELSEA_READING,2006-2007,20,2006-12-26 00:00:00.000,Chelsea,Reading,1,0,Chelsea,2,2,DRAW,A Wiley,16,6,5,1,6,7,14,9,1,1,0,0,1,1,false,false,true
+2006-2007_EVERTON_MIDDLESBROUGH,2006-2007,20,2006-12-26 00:00:00.000,Everton,Middlesbrough,0,0,DRAW,0,0,DRAW,P Dowd,10,7,4,2,12,2,12,17,2,1,0,0,1,1,false,false,true
+2006-2007_MAN UNITED_WIGAN,2006-2007,20,2006-12-26 00:00:00.000,Man United,Wigan,0,0,DRAW,3,1,Man United,M Riley,17,6,8,3,8,1,12,14,0,0,0,0,3,0,true,false,false
+2006-2007_SHEFFIELD UNITED_MAN CITY,2006-2007,20,2006-12-26 00:00:00.000,Sheffield United,Man City,0,0,DRAW,0,1,Man City,M Clattenburg,19,11,13,8,8,5,7,9,2,1,0,0,0,3,false,true,false
+2006-2007_TOTTENHAM_ASTON VILLA,2006-2007,20,2006-12-26 00:00:00.000,Tottenham,Aston Villa,0,0,DRAW,2,1,Tottenham,U Rennie,12,9,10,7,4,4,12,14,1,2,0,0,3,0,true,false,false
+2006-2007_WATFORD_ARSENAL,2006-2007,20,2006-12-26 00:00:00.000,Watford,Arsenal,1,1,DRAW,1,2,Arsenal,M Dean,6,16,3,8,7,5,11,6,2,0,0,0,0,3,false,true,false
+2006-2007_WEST HAM_PORTSMOUTH,2006-2007,20,2006-12-26 00:00:00.000,West Ham,Portsmouth,0,2,Portsmouth,1,2,Portsmouth,M Atkinson,14,12,7,6,6,4,12,13,2,1,0,0,0,3,false,true,false
+2006-2007_CHARLTON_FULHAM,2006-2007,20,2006-12-27 00:00:00.000,Charlton,Fulham,2,1,Charlton,2,2,DRAW,G Poll,12,15,7,9,4,9,14,15,0,0,0,0,1,1,false,false,true
+2006-2007_BLACKBURN_MIDDLESBROUGH,2006-2007,21,2006-12-30 00:00:00.000,Blackburn,Middlesbrough,1,0,Blackburn,2,1,Blackburn,M Atkinson,14,8,7,5,6,3,16,21,1,3,0,0,3,0,true,false,false
+2006-2007_BOLTON_PORTSMOUTH,2006-2007,21,2006-12-30 00:00:00.000,Bolton,Portsmouth,2,1,Bolton,3,2,Bolton,P Walton,12,14,7,7,8,7,11,13,0,1,0,0,3,0,true,false,false
+2006-2007_CHARLTON_ASTON VILLA,2006-2007,21,2006-12-30 00:00:00.000,Charlton,Aston Villa,0,1,Aston Villa,2,1,Charlton,R Styles,14,6,8,2,7,4,10,10,2,1,0,1,3,0,true,false,false
+2006-2007_CHELSEA_FULHAM,2006-2007,21,2006-12-30 00:00:00.000,Chelsea,Fulham,1,1,DRAW,2,2,DRAW,H Webb,15,11,4,6,5,5,14,11,1,1,0,0,1,1,false,false,true
+2006-2007_EVERTON_NEWCASTLE,2006-2007,21,2006-12-30 00:00:00.000,Everton,Newcastle,1,0,Everton,3,0,Everton,D Gallagher,16,7,9,3,7,12,7,11,2,3,0,0,3,0,true,false,false
+2006-2007_MAN UNITED_READING,2006-2007,21,2006-12-30 00:00:00.000,Man United,Reading,1,1,DRAW,3,2,Man United,M Dean,28,7,12,3,13,4,9,11,1,2,0,1,3,0,true,false,false
+2006-2007_SHEFFIELD UNITED_ARSENAL,2006-2007,21,2006-12-30 00:00:00.000,Sheffield United,Arsenal,1,0,Sheffield United,1,0,Sheffield United,L Mason,11,9,5,4,5,9,11,5,2,3,0,0,3,0,true,false,false
+2006-2007_TOTTENHAM_LIVERPOOL,2006-2007,21,2006-12-30 00:00:00.000,Tottenham,Liverpool,0,1,Liverpool,0,1,Liverpool,M Halsey,9,10,3,5,2,3,5,21,0,0,0,0,0,3,false,true,false
+2006-2007_WEST HAM_MAN CITY,2006-2007,21,2006-12-30 00:00:00.000,West Ham,Man City,0,0,DRAW,0,1,Man City,S Bennett,12,7,6,5,6,2,12,15,1,2,0,0,0,3,false,true,false
+2006-2007_FULHAM_WATFORD,2006-2007,22,2007-01-01 00:00:00.000,Fulham,Watford,0,0,DRAW,0,0,DRAW,S Bennett,16,13,4,5,6,7,6,17,1,2,0,1,1,1,false,false,true
+2006-2007_LIVERPOOL_BOLTON,2006-2007,22,2007-01-01 00:00:00.000,Liverpool,Bolton,0,0,DRAW,3,0,Liverpool,G Poll,19,1,9,0,8,8,18,12,0,3,0,0,3,0,true,false,false
+2006-2007_MAN CITY_EVERTON,2006-2007,22,2007-01-01 00:00:00.000,Man City,Everton,0,0,DRAW,2,1,Man City,U Rennie,11,15,7,5,4,6,13,13,2,3,0,0,3,0,true,false,false
+2006-2007_MIDDLESBROUGH_SHEFFIELD UNITED,2006-2007,22,2007-01-01 00:00:00.000,Middlesbrough,Sheffield United,1,1,DRAW,3,1,Middlesbrough,C Foy,13,6,7,3,7,3,10,11,2,1,0,0,3,0,true,false,false
+2006-2007_NEWCASTLE_MAN UNITED,2006-2007,22,2007-01-01 00:00:00.000,Newcastle,Man United,1,1,DRAW,2,2,DRAW,R Styles,8,20,8,8,1,10,11,10,1,2,0,0,1,1,false,false,true
+2006-2007_PORTSMOUTH_TOTTENHAM,2006-2007,22,2007-01-01 00:00:00.000,Portsmouth,Tottenham,1,0,Portsmouth,1,1,DRAW,A Marriner,15,9,9,7,10,6,12,12,1,4,0,0,1,1,false,false,true
+2006-2007_READING_WEST HAM,2006-2007,22,2007-01-01 00:00:00.000,Reading,West Ham,4,0,Reading,6,0,Reading,L Mason,18,9,9,3,3,3,6,13,1,0,0,0,3,0,true,false,false
+2006-2007_WIGAN_BLACKBURN,2006-2007,22,2007-01-01 00:00:00.000,Wigan,Blackburn,0,1,Blackburn,0,3,Blackburn,M Clattenburg,14,8,5,5,5,5,10,16,0,5,0,0,0,3,false,true,false
+2006-2007_ARSENAL_CHARLTON,2006-2007,22,2007-01-02 00:00:00.000,Arsenal,Charlton,2,0,Arsenal,4,0,Arsenal,M Riley,16,4,10,2,8,2,13,9,0,1,0,1,3,0,true,false,false
+2006-2007_ASTON VILLA_CHELSEA,2006-2007,22,2007-01-02 00:00:00.000,Aston Villa,Chelsea,0,0,DRAW,0,0,DRAW,P Dowd,4,22,2,12,5,8,7,13,1,3,0,0,1,1,false,false,true
+2006-2007_BLACKBURN_ARSENAL,2006-2007,23,2007-01-13 00:00:00.000,Blackburn,Arsenal,0,1,Arsenal,0,2,Arsenal,C Foy,13,6,7,4,8,2,15,5,4,0,0,1,0,3,false,true,false
+2006-2007_BOLTON_MAN CITY,2006-2007,23,2007-01-13 00:00:00.000,Bolton,Man City,0,0,DRAW,0,0,DRAW,A Marriner,8,7,4,0,5,2,14,13,2,2,0,0,1,1,false,false,true
+2006-2007_CHARLTON_MIDDLESBROUGH,2006-2007,23,2007-01-13 00:00:00.000,Charlton,Middlesbrough,1,1,DRAW,1,3,Middlesbrough,M Dean,16,12,9,9,5,3,12,15,3,1,0,0,0,3,false,true,false
+2006-2007_CHELSEA_WIGAN,2006-2007,23,2007-01-13 00:00:00.000,Chelsea,Wigan,1,0,Chelsea,4,0,Chelsea,M Atkinson,12,2,6,1,7,3,15,17,1,3,0,0,3,0,true,false,false
+2006-2007_MAN UNITED_ASTON VILLA,2006-2007,23,2007-01-13 00:00:00.000,Man United,Aston Villa,3,0,Man United,3,1,Man United,H Webb,27,7,17,5,8,4,8,15,1,1,0,0,3,0,true,false,false
+2006-2007_SHEFFIELD UNITED_PORTSMOUTH,2006-2007,23,2007-01-13 00:00:00.000,Sheffield United,Portsmouth,1,0,Sheffield United,1,1,DRAW,L Probert,6,13,3,6,2,10,14,19,0,2,0,0,1,1,false,false,true
+2006-2007_WATFORD_LIVERPOOL,2006-2007,23,2007-01-13 00:00:00.000,Watford,Liverpool,0,2,Liverpool,0,3,Liverpool,M Clattenburg,8,22,4,13,3,12,9,10,0,0,0,0,0,3,false,true,false
+2006-2007_WEST HAM_FULHAM,2006-2007,23,2007-01-13 00:00:00.000,West Ham,Fulham,1,1,DRAW,3,3,DRAW,G Poll,10,9,7,6,8,5,20,21,3,6,1,0,1,1,false,false,true
+2006-2007_EVERTON_READING,2006-2007,23,2007-01-14 00:00:00.000,Everton,Reading,0,1,Reading,1,1,DRAW,M Riley,14,7,7,3,8,5,12,17,2,2,0,0,1,1,false,false,true
+2006-2007_TOTTENHAM_NEWCASTLE,2006-2007,23,2007-01-14 00:00:00.000,Tottenham,Newcastle,1,1,DRAW,2,3,Newcastle,S Bennett,25,12,17,7,5,3,8,9,1,4,0,0,0,3,false,true,false
+2006-2007_ASTON VILLA_WATFORD,2006-2007,24,2007-01-20 00:00:00.000,Aston Villa,Watford,0,0,DRAW,2,0,Aston Villa,P Walton,17,11,6,6,7,6,11,20,2,0,0,0,3,0,true,false,false
+2006-2007_FULHAM_TOTTENHAM,2006-2007,24,2007-01-20 00:00:00.000,Fulham,Tottenham,0,0,DRAW,1,1,DRAW,M Dean,9,9,3,4,5,6,14,16,3,2,1,0,1,1,false,false,true
+2006-2007_LIVERPOOL_CHELSEA,2006-2007,24,2007-01-20 00:00:00.000,Liverpool,Chelsea,2,0,Liverpool,2,0,Liverpool,R Styles,17,11,8,3,3,7,10,17,0,1,0,0,3,0,true,false,false
+2006-2007_MAN CITY_BLACKBURN,2006-2007,24,2007-01-20 00:00:00.000,Man City,Blackburn,0,1,Blackburn,0,3,Blackburn,P Dowd,13,12,9,5,6,3,14,11,1,3,0,0,0,3,false,true,false
+2006-2007_MIDDLESBROUGH_BOLTON,2006-2007,24,2007-01-20 00:00:00.000,Middlesbrough,Bolton,4,1,Middlesbrough,5,1,Middlesbrough,A Wiley,10,11,5,5,1,8,12,13,1,3,0,1,3,0,true,false,false
+2006-2007_NEWCASTLE_WEST HAM,2006-2007,24,2007-01-20 00:00:00.000,Newcastle,West Ham,1,2,West Ham,2,2,DRAW,U Rennie,14,12,7,7,10,2,16,26,3,4,0,0,1,1,false,false,true
+2006-2007_PORTSMOUTH_CHARLTON,2006-2007,24,2007-01-20 00:00:00.000,Portsmouth,Charlton,0,0,DRAW,0,1,Charlton,M Clattenburg,9,8,3,5,10,7,9,11,0,3,0,0,0,3,false,true,false
+2006-2007_READING_SHEFFIELD UNITED,2006-2007,24,2007-01-20 00:00:00.000,Reading,Sheffield United,1,0,Reading,3,1,Reading,M Halsey,17,4,10,1,7,2,12,8,1,1,0,1,3,0,true,false,false
+2006-2007_ARSENAL_MAN UNITED,2006-2007,24,2007-01-21 00:00:00.000,Arsenal,Man United,0,0,DRAW,2,1,Arsenal,S Bennett,18,10,11,6,8,6,13,11,1,3,0,0,3,0,true,false,false
+2006-2007_WIGAN_EVERTON,2006-2007,24,2007-01-21 00:00:00.000,Wigan,Everton,0,0,DRAW,0,2,Everton,H Webb,13,8,6,5,6,6,11,17,0,1,0,0,0,3,false,true,false
+2006-2007_WATFORD_BLACKBURN,2006-2007,24,2007-01-23 00:00:00.000,Watford,Blackburn,1,1,DRAW,2,1,Watford,D Gallagher,15,15,7,3,9,6,14,7,2,0,0,0,3,0,true,false,false
+2006-2007_PORTSMOUTH_MIDDLESBROUGH,2006-2007,25,2007-01-30 00:00:00.000,Portsmouth,Middlesbrough,0,0,DRAW,0,0,DRAW,D Gallagher,15,3,4,3,10,5,10,10,0,1,0,0,1,1,false,false,true
+2006-2007_READING_WIGAN,2006-2007,25,2007-01-30 00:00:00.000,Reading,Wigan,1,1,DRAW,3,2,Reading,S Bennett,19,21,12,14,4,3,11,11,1,1,0,0,3,0,true,false,false
+2006-2007_SHEFFIELD UNITED_FULHAM,2006-2007,25,2007-01-30 00:00:00.000,Sheffield United,Fulham,2,0,Sheffield United,2,0,Sheffield United,L Mason,16,7,8,0,5,4,14,10,1,1,0,0,3,0,true,false,false
+2006-2007_WEST HAM_LIVERPOOL,2006-2007,25,2007-01-30 00:00:00.000,West Ham,Liverpool,0,0,DRAW,1,2,Liverpool,M Atkinson,13,15,6,9,4,9,11,8,1,1,0,0,0,3,false,true,false
+2006-2007_BOLTON_CHARLTON,2006-2007,25,2007-01-31 00:00:00.000,Bolton,Charlton,1,1,DRAW,1,1,DRAW,L Probert,12,4,7,2,10,0,7,11,0,1,0,0,1,1,false,false,true
+2006-2007_CHELSEA_BLACKBURN,2006-2007,25,2007-01-31 00:00:00.000,Chelsea,Blackburn,1,0,Chelsea,3,0,Chelsea,G Poll,18,6,15,4,3,9,12,11,0,1,0,0,3,0,true,false,false
+2006-2007_MAN UNITED_WATFORD,2006-2007,25,2007-01-31 00:00:00.000,Man United,Watford,1,0,Man United,4,0,Man United,M Dean,21,2,10,1,7,2,11,11,2,2,0,0,3,0,true,false,false
+2006-2007_NEWCASTLE_ASTON VILLA,2006-2007,25,2007-01-31 00:00:00.000,Newcastle,Aston Villa,2,1,Newcastle,3,1,Newcastle,H Webb,8,14,4,9,3,7,15,15,1,1,0,0,3,0,true,false,false
+2006-2007_ASTON VILLA_WEST HAM,2006-2007,26,2007-02-03 00:00:00.000,Aston Villa,West Ham,1,0,Aston Villa,1,0,Aston Villa,C Foy,17,7,6,2,9,6,13,21,0,1,0,0,3,0,true,false,false
+2006-2007_BLACKBURN_SHEFFIELD UNITED,2006-2007,26,2007-02-03 00:00:00.000,Blackburn,Sheffield United,1,1,DRAW,2,1,Blackburn,A Marriner,11,11,6,5,7,6,18,19,1,4,1,0,3,0,true,false,false
+2006-2007_CHARLTON_CHELSEA,2006-2007,26,2007-02-03 00:00:00.000,Charlton,Chelsea,0,1,Chelsea,0,1,Chelsea,M Halsey,8,17,5,8,6,5,7,8,0,1,0,0,0,3,false,true,false
+2006-2007_FULHAM_NEWCASTLE,2006-2007,26,2007-02-03 00:00:00.000,Fulham,Newcastle,0,0,DRAW,2,1,Fulham,P Dowd,15,8,9,4,8,6,12,13,1,3,0,0,3,0,true,false,false
+2006-2007_LIVERPOOL_EVERTON,2006-2007,26,2007-02-03 00:00:00.000,Liverpool,Everton,0,0,DRAW,0,0,DRAW,A Wiley,25,6,10,4,6,4,13,18,0,3,0,0,1,1,false,false,true
+2006-2007_MAN CITY_READING,2006-2007,26,2007-02-03 00:00:00.000,Man City,Reading,0,0,DRAW,0,2,Reading,H Webb,16,7,7,3,5,6,12,13,0,0,0,0,0,3,false,true,false
+2006-2007_MIDDLESBROUGH_ARSENAL,2006-2007,26,2007-02-03 00:00:00.000,Middlesbrough,Arsenal,0,0,DRAW,1,1,DRAW,M Riley,3,11,1,4,3,6,14,5,2,1,0,1,1,1,false,false,true
+2006-2007_WATFORD_BOLTON,2006-2007,26,2007-02-03 00:00:00.000,Watford,Bolton,0,0,DRAW,0,1,Bolton,R Styles,7,7,3,4,5,4,8,9,0,3,0,0,0,3,false,true,false
+2006-2007_WIGAN_PORTSMOUTH,2006-2007,26,2007-02-03 00:00:00.000,Wigan,Portsmouth,0,0,DRAW,1,0,Wigan,G Poll,15,5,8,4,6,6,10,8,1,0,0,0,3,0,true,false,false
+2006-2007_TOTTENHAM_MAN UNITED,2006-2007,26,2007-02-04 00:00:00.000,Tottenham,Man United,0,1,Man United,0,4,Man United,M Clattenburg,10,12,5,7,5,7,8,16,2,3,0,0,0,3,false,true,false
+2006-2007_CHELSEA_MIDDLESBROUGH,2006-2007,27,2007-02-10 00:00:00.000,Chelsea,Middlesbrough,1,0,Chelsea,3,0,Chelsea,C Foy,15,3,5,0,5,1,6,11,0,1,0,0,3,0,true,false,false
+2006-2007_EVERTON_BLACKBURN,2006-2007,27,2007-02-10 00:00:00.000,Everton,Blackburn,1,0,Everton,1,0,Everton,R Styles,15,8,8,4,3,10,15,13,2,1,0,0,3,0,true,false,false
+2006-2007_MAN UNITED_CHARLTON,2006-2007,27,2007-02-10 00:00:00.000,Man United,Charlton,1,0,Man United,2,0,Man United,M Riley,18,8,11,2,5,3,11,8,0,1,0,0,3,0,true,false,false
+2006-2007_NEWCASTLE_LIVERPOOL,2006-2007,27,2007-02-10 00:00:00.000,Newcastle,Liverpool,1,1,DRAW,2,1,Newcastle,M Halsey,7,13,3,9,3,4,9,14,1,1,0,0,3,0,true,false,false
+2006-2007_PORTSMOUTH_MAN CITY,2006-2007,27,2007-02-10 00:00:00.000,Portsmouth,Man City,1,0,Portsmouth,2,1,Portsmouth,M Dean,17,6,10,3,13,8,12,12,3,3,0,0,3,0,true,false,false
+2006-2007_READING_ASTON VILLA,2006-2007,27,2007-02-10 00:00:00.000,Reading,Aston Villa,1,0,Reading,2,0,Reading,M Clattenburg,12,17,9,7,12,8,13,11,2,1,0,0,3,0,true,false,false
+2006-2007_SHEFFIELD UNITED_TOTTENHAM,2006-2007,27,2007-02-10 00:00:00.000,Sheffield United,Tottenham,1,1,DRAW,2,1,Sheffield United,M Atkinson,16,6,5,1,13,3,14,11,3,5,0,0,3,0,true,false,false
+2006-2007_WEST HAM_WATFORD,2006-2007,27,2007-02-10 00:00:00.000,West Ham,Watford,0,1,Watford,0,1,Watford,A Wiley,23,8,10,5,10,4,17,23,4,2,0,0,0,3,false,true,false
+2006-2007_ARSENAL_WIGAN,2006-2007,27,2007-02-11 00:00:00.000,Arsenal,Wigan,0,1,Wigan,2,1,Arsenal,P Dowd,10,8,3,2,10,1,9,15,6,3,0,0,3,0,true,false,false
+2006-2007_BOLTON_FULHAM,2006-2007,27,2007-02-11 00:00:00.000,Bolton,Fulham,1,0,Bolton,2,1,Bolton,H Webb,7,7,4,6,9,8,14,11,1,4,0,0,3,0,true,false,false
+2006-2007_EVERTON_TOTTENHAM,2006-2007,27,2007-02-21 00:00:00.000,Everton,Tottenham,1,1,DRAW,1,2,Tottenham,U Rennie,10,8,3,4,5,1,7,14,2,1,0,0,0,3,false,true,false
+2006-2007_WATFORD_WIGAN,2006-2007,27,2007-02-21 00:00:00.000,Watford,Wigan,1,1,DRAW,1,1,DRAW,R Styles,10,16,6,13,8,3,11,11,1,1,0,1,1,1,false,false,true
+2006-2007_CHARLTON_WEST HAM,2006-2007,28,2007-02-24 00:00:00.000,Charlton,West Ham,3,0,Charlton,4,0,Charlton,R Styles,12,11,5,8,7,6,13,7,3,2,0,0,3,0,true,false,false
+2006-2007_FULHAM_MAN UNITED,2006-2007,28,2007-02-24 00:00:00.000,Fulham,Man United,1,1,DRAW,1,2,Man United,P Walton,16,16,6,8,3,7,16,12,3,2,0,0,0,3,false,true,false
+2006-2007_LIVERPOOL_SHEFFIELD UNITED,2006-2007,28,2007-02-24 00:00:00.000,Liverpool,Sheffield United,2,0,Liverpool,4,0,Liverpool,S Bennett,8,6,4,2,5,1,12,9,0,2,0,0,3,0,true,false,false
+2006-2007_MIDDLESBROUGH_READING,2006-2007,28,2007-02-24 00:00:00.000,Middlesbrough,Reading,1,0,Middlesbrough,2,1,Middlesbrough,M Halsey,9,10,6,4,9,5,9,12,1,1,0,0,3,0,true,false,false
+2006-2007_WATFORD_EVERTON,2006-2007,28,2007-02-24 00:00:00.000,Watford,Everton,0,2,Everton,0,3,Everton,L Mason,11,13,3,5,5,9,10,17,2,1,0,0,0,3,false,true,false
+2006-2007_BLACKBURN_PORTSMOUTH,2006-2007,28,2007-02-25 00:00:00.000,Blackburn,Portsmouth,2,0,Blackburn,3,0,Blackburn,M Clattenburg,13,13,11,6,7,4,11,16,2,3,0,0,3,0,true,false,false
+2006-2007_TOTTENHAM_BOLTON,2006-2007,28,2007-02-25 00:00:00.000,Tottenham,Bolton,3,1,Tottenham,4,1,Tottenham,G Poll,14,10,10,6,5,5,2,17,0,4,1,0,3,0,true,false,false
+2006-2007_WIGAN_NEWCASTLE,2006-2007,28,2007-02-25 00:00:00.000,Wigan,Newcastle,1,0,Wigan,1,0,Wigan,A Wiley,7,5,4,2,8,6,11,12,6,2,0,0,3,0,true,false,false
+2006-2007_ARSENAL_READING,2006-2007,29,2007-03-03 00:00:00.000,Arsenal,Reading,0,0,DRAW,2,1,Arsenal,C Foy,16,7,9,4,16,7,8,14,1,1,0,0,3,0,true,false,false
+2006-2007_FULHAM_ASTON VILLA,2006-2007,29,2007-03-03 00:00:00.000,Fulham,Aston Villa,1,1,DRAW,1,1,DRAW,L Mason,13,9,7,4,5,8,10,21,0,2,0,0,1,1,false,false,true
+2006-2007_LIVERPOOL_MAN UNITED,2006-2007,29,2007-03-03 00:00:00.000,Liverpool,Man United,0,0,DRAW,0,1,Man United,M Atkinson,15,5,8,3,12,2,11,12,2,2,0,1,0,3,false,true,false
+2006-2007_MAN CITY_WIGAN,2006-2007,29,2007-03-03 00:00:00.000,Man City,Wigan,0,1,Wigan,0,1,Wigan,H Webb,4,9,3,5,9,4,13,14,3,2,0,0,0,3,false,true,false
+2006-2007_NEWCASTLE_MIDDLESBROUGH,2006-2007,29,2007-03-03 00:00:00.000,Newcastle,Middlesbrough,0,0,DRAW,0,0,DRAW,S Bennett,11,7,8,4,8,2,12,14,0,3,0,0,1,1,false,false,true
+2006-2007_PORTSMOUTH_CHELSEA,2006-2007,29,2007-03-03 00:00:00.000,Portsmouth,Chelsea,0,1,Chelsea,0,2,Chelsea,M Halsey,8,10,5,5,7,5,8,10,0,2,0,0,0,3,false,true,false
+2006-2007_SHEFFIELD UNITED_EVERTON,2006-2007,29,2007-03-03 00:00:00.000,Sheffield United,Everton,0,0,DRAW,1,1,DRAW,M Riley,8,7,6,2,5,6,18,10,3,2,0,0,1,1,false,false,true
+2006-2007_WATFORD_CHARLTON,2006-2007,29,2007-03-03 00:00:00.000,Watford,Charlton,2,0,Watford,2,2,DRAW,P Walton,14,13,10,5,8,1,18,10,2,2,0,0,1,1,false,false,true
+2006-2007_BOLTON_BLACKBURN,2006-2007,29,2007-03-04 00:00:00.000,Bolton,Blackburn,0,0,DRAW,1,2,Blackburn,R Styles,15,10,10,2,8,0,14,8,1,0,0,0,0,3,false,true,false
+2006-2007_WEST HAM_TOTTENHAM,2006-2007,29,2007-03-04 00:00:00.000,West Ham,Tottenham,2,0,West Ham,3,4,Tottenham,M Dean,12,12,6,7,6,3,15,12,6,1,0,0,0,3,false,true,false
+2006-2007_ASTON VILLA_ARSENAL,2006-2007,29,2007-03-14 00:00:00.000,Aston Villa,Arsenal,0,1,Arsenal,0,1,Arsenal,M Atkinson,11,10,6,5,6,4,12,14,1,1,0,0,0,3,false,true,false
+2006-2007_MAN CITY_CHELSEA,2006-2007,29,2007-03-14 00:00:00.000,Man City,Chelsea,0,1,Chelsea,0,1,Chelsea,A Wiley,8,5,2,3,5,4,10,13,3,2,0,0,0,3,false,true,false
+2006-2007_BLACKBURN_WEST HAM,2006-2007,30,2007-03-17 00:00:00.000,Blackburn,West Ham,0,0,DRAW,1,2,West Ham,H Webb,9,10,3,7,10,9,18,22,4,4,1,0,0,3,false,true,false
+2006-2007_CHELSEA_SHEFFIELD UNITED,2006-2007,30,2007-03-17 00:00:00.000,Chelsea,Sheffield United,2,0,Chelsea,3,0,Chelsea,C Foy,13,7,8,4,5,1,7,10,0,0,0,0,3,0,true,false,false
+2006-2007_MAN UNITED_BOLTON,2006-2007,30,2007-03-17 00:00:00.000,Man United,Bolton,3,0,Man United,4,1,Man United,A Wiley,15,7,7,0,1,5,14,13,1,2,0,0,3,0,true,false,false
+2006-2007_MIDDLESBROUGH_MAN CITY,2006-2007,30,2007-03-17 00:00:00.000,Middlesbrough,Man City,0,0,DRAW,0,2,Man City,K Stroud,11,14,5,8,10,3,13,21,1,2,0,0,0,3,false,true,false
+2006-2007_READING_PORTSMOUTH,2006-2007,30,2007-03-17 00:00:00.000,Reading,Portsmouth,0,0,DRAW,0,0,DRAW,S Bennett,5,10,0,5,10,4,11,15,1,1,0,0,1,1,false,false,true
+2006-2007_TOTTENHAM_WATFORD,2006-2007,30,2007-03-17 00:00:00.000,Tottenham,Watford,1,0,Tottenham,3,1,Tottenham,M Halsey,17,2,11,2,5,4,5,8,0,0,0,0,3,0,true,false,false
+2006-2007_WIGAN_FULHAM,2006-2007,30,2007-03-17 00:00:00.000,Wigan,Fulham,0,0,DRAW,0,0,DRAW,S Tanner,6,3,3,0,7,1,13,6,1,0,0,0,1,1,false,false,true
+2006-2007_ASTON VILLA_LIVERPOOL,2006-2007,30,2007-03-18 00:00:00.000,Aston Villa,Liverpool,0,0,DRAW,0,0,DRAW,L Mason,9,7,3,3,2,6,11,12,2,3,0,0,1,1,false,false,true
+2006-2007_CHARLTON_NEWCASTLE,2006-2007,30,2007-03-18 00:00:00.000,Charlton,Newcastle,0,0,DRAW,2,0,Charlton,D Gallagher,10,12,4,6,5,5,14,20,1,2,0,0,3,0,true,false,false
+2006-2007_EVERTON_ARSENAL,2006-2007,30,2007-03-18 00:00:00.000,Everton,Arsenal,0,0,DRAW,1,0,Everton,M Clattenburg,11,18,4,9,5,4,17,13,6,0,0,0,3,0,true,false,false
+2006-2007_BOLTON_SHEFFIELD UNITED,2006-2007,31,2007-03-31 00:00:00.000,Bolton,Sheffield United,0,0,DRAW,1,0,Bolton,M Clattenburg,19,7,12,4,11,4,8,12,1,3,0,0,3,0,true,false,false
+2006-2007_CHARLTON_WIGAN,2006-2007,31,2007-03-31 00:00:00.000,Charlton,Wigan,0,0,DRAW,1,0,Charlton,P Walton,4,6,1,1,4,9,10,15,1,3,0,0,3,0,true,false,false
+2006-2007_FULHAM_PORTSMOUTH,2006-2007,31,2007-03-31 00:00:00.000,Fulham,Portsmouth,0,1,Portsmouth,1,1,DRAW,M Riley,13,10,9,7,6,4,14,22,1,0,0,0,1,1,false,false,true
+2006-2007_LIVERPOOL_ARSENAL,2006-2007,31,2007-03-31 00:00:00.000,Liverpool,Arsenal,2,0,Liverpool,4,1,Liverpool,S Bennett,12,11,7,3,2,7,17,8,1,3,0,0,3,0,true,false,false
+2006-2007_MAN UNITED_BLACKBURN,2006-2007,31,2007-03-31 00:00:00.000,Man United,Blackburn,0,1,Blackburn,4,1,Man United,C Foy,27,6,17,3,8,1,7,12,1,3,0,0,3,0,true,false,false
+2006-2007_NEWCASTLE_MAN CITY,2006-2007,31,2007-03-31 00:00:00.000,Newcastle,Man City,0,0,DRAW,0,1,Man City,G Poll,15,7,6,5,8,1,9,16,1,3,0,0,0,3,false,true,false
+2006-2007_WATFORD_CHELSEA,2006-2007,31,2007-03-31 00:00:00.000,Watford,Chelsea,0,0,DRAW,0,1,Chelsea,U Rennie,12,13,6,8,5,10,18,9,1,3,0,0,0,3,false,true,false
+2006-2007_WEST HAM_MIDDLESBROUGH,2006-2007,31,2007-03-31 00:00:00.000,West Ham,Middlesbrough,2,0,West Ham,2,0,West Ham,M Halsey,9,10,6,3,3,4,11,17,0,1,0,0,3,0,true,false,false
+2006-2007_TOTTENHAM_READING,2006-2007,31,2007-04-01 00:00:00.000,Tottenham,Reading,1,0,Tottenham,1,0,Tottenham,A Wiley,18,6,7,3,5,7,7,6,1,0,0,0,3,0,true,false,false
+2006-2007_ASTON VILLA_EVERTON,2006-2007,31,2007-04-02 00:00:00.000,Aston Villa,Everton,0,1,Everton,1,1,DRAW,H Webb,17,18,10,8,5,6,18,16,3,3,0,0,1,1,false,false,true
+2006-2007_EVERTON_FULHAM,2006-2007,32,2007-04-06 00:00:00.000,Everton,Fulham,3,1,Everton,4,1,Everton,D Gallagh,14,15,10,8,4,10,18,12,0,0,0,0,3,0,true,false,false
+2006-2007_MAN CITY_CHARLTON,2006-2007,32,2007-04-06 00:00:00.000,Man City,Charlton,0,0,DRAW,0,0,DRAW,A Wiley,13,3,6,1,14,7,12,11,0,0,0,0,1,1,false,false,true
+2006-2007_ARSENAL_WEST HAM,2006-2007,32,2007-04-07 00:00:00.000,Arsenal,West Ham,0,1,West Ham,0,1,West Ham,G Poll,29,6,15,5,14,1,10,15,0,1,0,0,0,3,false,true,false
+2006-2007_BLACKBURN_ASTON VILLA,2006-2007,32,2007-04-07 00:00:00.000,Blackburn,Aston Villa,1,1,DRAW,1,2,Aston Villa,M Atkinson,10,9,3,7,4,10,17,12,2,1,0,0,0,3,false,true,false
+2006-2007_CHELSEA_TOTTENHAM,2006-2007,32,2007-04-07 00:00:00.000,Chelsea,Tottenham,0,0,DRAW,1,0,Chelsea,R Styles,11,6,8,5,11,7,13,11,2,1,0,0,3,0,true,false,false
+2006-2007_MIDDLESBROUGH_WATFORD,2006-2007,32,2007-04-07 00:00:00.000,Middlesbrough,Watford,2,1,Middlesbrough,4,1,Middlesbrough,C Foy,24,6,14,3,9,3,7,14,0,0,0,0,3,0,true,false,false
+2006-2007_PORTSMOUTH_MAN UNITED,2006-2007,32,2007-04-07 00:00:00.000,Portsmouth,Man United,1,0,Portsmouth,2,1,Portsmouth,M Clattenburg,14,15,9,7,8,7,13,2,3,1,0,0,3,0,true,false,false
+2006-2007_READING_LIVERPOOL,2006-2007,32,2007-04-07 00:00:00.000,Reading,Liverpool,0,1,Liverpool,1,2,Liverpool,P Walton,8,4,4,3,7,6,10,16,2,1,0,0,0,3,false,true,false
+2006-2007_SHEFFIELD UNITED_NEWCASTLE,2006-2007,32,2007-04-07 00:00:00.000,Sheffield United,Newcastle,0,1,Newcastle,1,2,Newcastle,M Halsey,17,10,11,3,5,4,11,13,1,1,0,0,0,3,false,true,false
+2006-2007_WIGAN_BOLTON,2006-2007,32,2007-04-07 00:00:00.000,Wigan,Bolton,1,1,DRAW,1,3,Bolton,U Rennie,17,10,9,9,9,5,7,13,0,3,0,0,0,3,false,true,false
+2006-2007_ASTON VILLA_WIGAN,2006-2007,33,2007-04-09 00:00:00.000,Aston Villa,Wigan,0,1,Wigan,1,1,DRAW,M Halsey,13,2,7,1,13,1,11,11,2,3,0,1,1,1,false,false,true
+2006-2007_BOLTON_EVERTON,2006-2007,33,2007-04-09 00:00:00.000,Bolton,Everton,1,1,DRAW,1,1,DRAW,M Atkinson,7,9,4,7,7,7,16,19,3,1,0,0,1,1,false,false,true
+2006-2007_CHARLTON_READING,2006-2007,33,2007-04-09 00:00:00.000,Charlton,Reading,0,0,DRAW,0,0,DRAW,G Poll,8,14,5,6,1,11,13,13,1,0,0,0,1,1,false,false,true
+2006-2007_FULHAM_MAN CITY,2006-2007,33,2007-04-09 00:00:00.000,Fulham,Man City,0,2,Man City,1,3,Man City,S Bennett,12,7,5,5,7,4,12,15,1,3,0,0,0,3,false,true,false
+2006-2007_NEWCASTLE_ARSENAL,2006-2007,33,2007-04-09 00:00:00.000,Newcastle,Arsenal,0,0,DRAW,0,0,DRAW,H Webb,8,6,4,2,3,6,13,14,1,2,0,0,1,1,false,false,true
+2006-2007_WATFORD_PORTSMOUTH,2006-2007,33,2007-04-09 00:00:00.000,Watford,Portsmouth,2,1,Watford,4,2,Watford,L Mason,15,10,10,6,6,2,13,15,0,0,0,0,3,0,true,false,false
+2006-2007_ARSENAL_BOLTON,2006-2007,34,2007-04-14 00:00:00.000,Arsenal,Bolton,1,1,DRAW,2,1,Arsenal,R Styles,19,6,9,2,2,5,7,18,2,3,0,1,3,0,true,false,false
+2006-2007_MAN CITY_LIVERPOOL,2006-2007,34,2007-04-14 00:00:00.000,Man City,Liverpool,0,0,DRAW,0,0,DRAW,U Rennie,7,11,1,3,4,4,12,15,1,2,0,0,1,1,false,false,true
+2006-2007_MIDDLESBROUGH_ASTON VILLA,2006-2007,34,2007-04-14 00:00:00.000,Middlesbrough,Aston Villa,1,1,DRAW,1,3,Aston Villa,D Gallagher,13,9,5,7,2,4,20,8,2,1,0,0,0,3,false,true,false
+2006-2007_PORTSMOUTH_NEWCASTLE,2006-2007,34,2007-04-14 00:00:00.000,Portsmouth,Newcastle,1,0,Portsmouth,2,1,Portsmouth,C Foy,21,7,7,3,10,5,13,8,2,0,0,0,3,0,true,false,false
+2006-2007_READING_FULHAM,2006-2007,34,2007-04-14 00:00:00.000,Reading,Fulham,1,0,Reading,1,0,Reading,L Mason,12,13,6,5,10,6,8,7,2,1,0,0,3,0,true,false,false
+2006-2007_SHEFFIELD UNITED_WEST HAM,2006-2007,34,2007-04-14 00:00:00.000,Sheffield United,West Ham,1,0,Sheffield United,3,0,Sheffield United,S Bennett,6,11,5,3,4,2,11,8,2,3,0,0,3,0,true,false,false
+2006-2007_EVERTON_CHARLTON,2006-2007,34,2007-04-15 00:00:00.000,Everton,Charlton,0,0,DRAW,2,1,Everton,M Halsey,18,7,11,4,7,4,7,15,0,3,0,0,3,0,true,false,false
+2006-2007_WIGAN_TOTTENHAM,2006-2007,34,2007-04-15 00:00:00.000,Wigan,Tottenham,2,2,DRAW,3,3,DRAW,G Poll,21,10,11,6,5,5,18,6,3,0,0,0,1,1,false,false,true
+2006-2007_ARSENAL_MAN CITY,2006-2007,35,2007-04-17 00:00:00.000,Arsenal,Man City,1,1,DRAW,3,1,Arsenal,M Halsey,12,9,10,6,7,3,8,8,0,0,0,0,3,0,true,false,false
+2006-2007_MAN UNITED_SHEFFIELD UNITED,2006-2007,35,2007-04-17 00:00:00.000,Man United,Sheffield United,1,0,Man United,2,0,Man United,R Styles,13,10,10,3,4,1,10,13,5,3,0,0,3,0,true,false,false
+2006-2007_BLACKBURN_WATFORD,2006-2007,35,2007-04-18 00:00:00.000,Blackburn,Watford,3,1,Blackburn,3,1,Blackburn,C Foy,18,4,10,4,5,4,8,14,0,0,0,0,3,0,true,false,false
+2006-2007_LIVERPOOL_MIDDLESBROUGH,2006-2007,35,2007-04-18 00:00:00.000,Liverpool,Middlesbrough,0,0,DRAW,2,0,Liverpool,G Poll,18,5,7,2,8,2,8,13,0,1,0,0,3,0,true,false,false
+2006-2007_WEST HAM_CHELSEA,2006-2007,35,2007-04-18 00:00:00.000,West Ham,Chelsea,1,2,Chelsea,1,4,Chelsea,M Dean,14,14,10,7,9,5,21,9,5,2,0,0,0,3,false,true,false
+2006-2007_BOLTON_READING,2006-2007,36,2007-04-21 00:00:00.000,Bolton,Reading,0,0,DRAW,1,3,Reading,H Webb,18,10,15,7,7,4,17,13,0,2,0,0,0,3,false,true,false
+2006-2007_CHARLTON_SHEFFIELD UNITED,2006-2007,36,2007-04-21 00:00:00.000,Charlton,Sheffield United,0,0,DRAW,1,1,DRAW,A Wiley,10,15,2,10,8,3,16,13,5,3,0,0,1,1,false,false,true
+2006-2007_FULHAM_BLACKBURN,2006-2007,36,2007-04-21 00:00:00.000,Fulham,Blackburn,1,0,Fulham,1,1,DRAW,G Poll,13,18,6,9,7,11,17,15,1,1,0,0,1,1,false,false,true
+2006-2007_LIVERPOOL_WIGAN,2006-2007,36,2007-04-21 00:00:00.000,Liverpool,Wigan,1,0,Liverpool,2,0,Liverpool,M Riley,23,4,12,3,12,3,10,10,2,2,0,0,3,0,true,false,false
+2006-2007_MAN UNITED_MIDDLESBROUGH,2006-2007,36,2007-04-21 00:00:00.000,Man United,Middlesbrough,1,1,DRAW,1,1,DRAW,P Walton,21,10,9,5,6,7,10,17,2,5,0,0,1,1,false,false,true
+2006-2007_TOTTENHAM_ARSENAL,2006-2007,36,2007-04-21 00:00:00.000,Tottenham,Arsenal,1,0,Tottenham,2,2,DRAW,M Dean,7,17,3,5,4,6,10,6,2,2,0,0,1,1,false,false,true
+2006-2007_WATFORD_MAN CITY,2006-2007,36,2007-04-21 00:00:00.000,Watford,Man City,0,0,DRAW,1,1,DRAW,R Styles,4,4,1,1,5,3,9,6,1,1,0,0,1,1,false,false,true
+2006-2007_WEST HAM_EVERTON,2006-2007,36,2007-04-21 00:00:00.000,West Ham,Everton,1,0,West Ham,1,0,West Ham,M Clattenburg,15,10,7,2,5,7,16,10,2,1,0,0,3,0,true,false,false
+2006-2007_ASTON VILLA_PORTSMOUTH,2006-2007,36,2007-04-22 00:00:00.000,Aston Villa,Portsmouth,0,0,DRAW,0,0,DRAW,M Atkinson,17,5,8,2,15,3,10,20,0,1,0,0,1,1,false,false,true
+2006-2007_NEWCASTLE_CHELSEA,2006-2007,36,2007-04-22 00:00:00.000,Newcastle,Chelsea,0,0,DRAW,0,0,DRAW,M Halsey,11,12,3,4,4,2,15,16,0,3,0,0,1,1,false,false,true
+2006-2007_BLACKBURN_CHARLTON,2006-2007,37,2007-04-28 00:00:00.000,Blackburn,Charlton,0,0,DRAW,4,1,Blackburn,M Dean,16,8,9,3,7,2,14,5,1,1,0,1,3,0,true,false,false
+2006-2007_CHELSEA_BOLTON,2006-2007,37,2007-04-28 00:00:00.000,Chelsea,Bolton,2,1,Chelsea,2,2,DRAW,R Styles,11,6,3,3,11,2,8,10,0,3,0,0,1,1,false,false,true
+2006-2007_EVERTON_MAN UNITED,2006-2007,37,2007-04-28 00:00:00.000,Everton,Man United,1,0,Everton,2,4,Man United,A Wiley,8,18,3,12,4,9,17,11,1,1,0,0,0,3,false,true,false
+2006-2007_MAN CITY_ASTON VILLA,2006-2007,37,2007-04-28 00:00:00.000,Man City,Aston Villa,0,1,Aston Villa,0,2,Aston Villa,M Halsey,14,15,7,7,5,6,14,8,1,0,0,0,0,3,false,true,false
+2006-2007_MIDDLESBROUGH_TOTTENHAM,2006-2007,37,2007-04-28 00:00:00.000,Middlesbrough,Tottenham,0,1,Tottenham,2,3,Tottenham,L Mason,16,11,8,5,7,3,11,9,1,1,0,0,0,3,false,true,false
+2006-2007_PORTSMOUTH_LIVERPOOL,2006-2007,37,2007-04-28 00:00:00.000,Portsmouth,Liverpool,2,0,Portsmouth,2,1,Portsmouth,P Walton,9,11,7,4,7,6,12,7,1,1,0,0,3,0,true,false,false
+2006-2007_SHEFFIELD UNITED_WATFORD,2006-2007,37,2007-04-28 00:00:00.000,Sheffield United,Watford,1,0,Sheffield United,1,0,Sheffield United,M Atkinson,11,13,6,3,5,7,13,17,1,4,0,0,3,0,true,false,false
+2006-2007_WIGAN_WEST HAM,2006-2007,37,2007-04-28 00:00:00.000,Wigan,West Ham,0,1,West Ham,0,3,West Ham,G Poll,9,12,6,7,5,1,5,17,1,2,0,0,0,3,false,true,false
+2006-2007_ARSENAL_FULHAM,2006-2007,37,2007-04-29 00:00:00.000,Arsenal,Fulham,1,0,Arsenal,3,1,Arsenal,M Clattenburg,10,7,5,1,7,6,6,10,2,4,0,0,3,0,true,false,false
+2006-2007_READING_NEWCASTLE,2006-2007,37,2007-04-30 00:00:00.000,Reading,Newcastle,0,0,DRAW,1,0,Reading,M Riley,13,18,8,11,8,10,14,11,2,0,0,0,3,0,true,false,false
+2006-2007_ASTON VILLA_SHEFFIELD UNITED,2006-2007,38,2007-05-05 00:00:00.000,Aston Villa,Sheffield United,2,0,Aston Villa,3,0,Aston Villa,P Walton,19,9,11,2,13,5,14,14,2,2,0,0,3,0,true,false,false
+2006-2007_EVERTON_PORTSMOUTH,2006-2007,38,2007-05-05 00:00:00.000,Everton,Portsmouth,0,0,DRAW,3,0,Everton,H Webb,13,12,7,5,9,8,9,19,3,3,0,0,3,0,true,false,false
+2006-2007_FULHAM_LIVERPOOL,2006-2007,38,2007-05-05 00:00:00.000,Fulham,Liverpool,0,0,DRAW,1,0,Fulham,S Bennett,7,9,5,5,4,14,17,15,2,2,1,0,3,0,true,false,false
+2006-2007_MAN CITY_MAN UNITED,2006-2007,38,2007-05-05 00:00:00.000,Man City,Man United,0,1,Man United,0,1,Man United,R Styles,4,6,3,3,5,3,13,10,2,2,0,0,0,3,false,true,false
+2006-2007_NEWCASTLE_BLACKBURN,2006-2007,38,2007-05-05 00:00:00.000,Newcastle,Blackburn,0,1,Blackburn,0,2,Blackburn,M Atkinson,14,8,6,6,5,2,12,20,1,3,0,0,0,3,false,true,false
+2006-2007_READING_WATFORD,2006-2007,38,2007-05-05 00:00:00.000,Reading,Watford,0,0,DRAW,0,2,Watford,D Gallaghe,15,4,7,4,14,2,10,16,0,2,0,0,0,3,false,true,false
+2006-2007_WEST HAM_BOLTON,2006-2007,38,2007-05-05 00:00:00.000,West Ham,Bolton,3,0,West Ham,3,1,West Ham,M Riley,9,8,6,3,5,3,17,21,2,5,0,0,3,0,true,false,false
+2006-2007_WIGAN_MIDDLESBROUGH,2006-2007,38,2007-05-05 00:00:00.000,Wigan,Middlesbrough,0,1,Middlesbrough,0,1,Middlesbrough,M Clattenburg,15,7,7,3,5,3,17,8,3,0,0,0,0,3,false,true,false
+2006-2007_ARSENAL_CHELSEA,2006-2007,38,2007-05-06 00:00:00.000,Arsenal,Chelsea,1,0,Arsenal,1,1,DRAW,A Wiley,7,9,4,4,3,7,19,13,1,2,0,1,1,1,false,false,true
+2006-2007_CHARLTON_TOTTENHAM,2006-2007,38,2007-05-07 00:00:00.000,Charlton,Tottenham,0,1,Tottenham,0,2,Tottenham,G Poll,7,9,4,6,11,5,7,4,0,0,0,0,0,3,false,true,false
+2006-2007_CHELSEA_MAN UNITED,2006-2007,38,2007-05-09 00:00:00.000,Chelsea,Man United,0,0,DRAW,0,0,DRAW,G Poll,15,5,10,0,8,1,12,20,3,4,0,0,1,1,false,false,true
+2006-2007_TOTTENHAM_BLACKBURN,2006-2007,38,2007-05-10 00:00:00.000,Tottenham,Blackburn,0,1,Blackburn,1,1,DRAW,R Styles,15,10,7,4,6,6,4,17,0,3,0,1,1,1,false,false,true
+2006-2007_BLACKBURN_READING,2006-2007,39,2007-05-13 00:00:00.000,Blackburn,Reading,1,1,DRAW,3,3,DRAW,A Wiley,15,12,6,7,5,10,16,7,2,0,0,0,1,1,false,false,true
+2006-2007_BOLTON_ASTON VILLA,2006-2007,39,2007-05-13 00:00:00.000,Bolton,Aston Villa,1,1,DRAW,2,2,DRAW,M Clattenburg,10,8,2,3,7,6,10,11,2,1,0,0,1,1,false,false,true
+2006-2007_CHELSEA_EVERTON,2006-2007,39,2007-05-13 00:00:00.000,Chelsea,Everton,0,0,DRAW,1,1,DRAW,M Halsey,14,8,10,5,9,2,13,5,2,1,0,0,1,1,false,false,true
+2006-2007_LIVERPOOL_CHARLTON,2006-2007,39,2007-05-13 00:00:00.000,Liverpool,Charlton,0,1,Charlton,2,2,DRAW,D Gallagher,22,8,7,4,9,2,5,12,0,0,0,0,1,1,false,false,true
+2006-2007_MAN UNITED_WEST HAM,2006-2007,39,2007-05-13 00:00:00.000,Man United,West Ham,0,1,West Ham,0,1,West Ham,M Atkinson,28,6,20,4,14,3,13,11,0,2,0,0,0,3,false,true,false
+2006-2007_MIDDLESBROUGH_FULHAM,2006-2007,39,2007-05-13 00:00:00.000,Middlesbrough,Fulham,2,1,Middlesbrough,3,1,Middlesbrough,M Riley,21,8,10,5,10,3,11,12,1,0,0,0,3,0,true,false,false
+2006-2007_PORTSMOUTH_ARSENAL,2006-2007,39,2007-05-13 00:00:00.000,Portsmouth,Arsenal,0,0,DRAW,0,0,DRAW,G Poll,9,14,4,6,2,6,18,15,0,0,0,0,1,1,false,false,true
+2006-2007_SHEFFIELD UNITED_WIGAN,2006-2007,39,2007-05-13 00:00:00.000,Sheffield United,Wigan,1,2,Wigan,1,2,Wigan,M Dean,9,9,5,3,10,3,11,15,3,5,0,1,0,3,false,true,false
+2006-2007_TOTTENHAM_MAN CITY,2006-2007,39,2007-05-13 00:00:00.000,Tottenham,Man City,2,1,Tottenham,2,1,Tottenham,S Bennett,8,10,3,5,6,6,11,13,1,1,0,0,3,0,true,false,false
+2006-2007_WATFORD_NEWCASTLE,2006-2007,39,2007-05-13 00:00:00.000,Watford,Newcastle,0,1,Newcastle,1,1,DRAW,R Styles,11,1,2,1,8,5,13,6,2,4,0,0,1,1,false,false,true

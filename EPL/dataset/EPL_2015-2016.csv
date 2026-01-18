@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+2015-2016_BOURNEMOUTH_ASTON VILLA,2015-2016,1,2015-08-08 00:00:00.000,Bournemouth,Aston Villa,0,0,DRAW,0,1,Aston Villa,M Clattenburg,11,7,2,3,6,3,13,13,3,4,0,0,0,3,false,true,false
+2015-2016_CHELSEA_SWANSEA,2015-2016,1,2015-08-08 00:00:00.000,Chelsea,Swansea,2,1,Chelsea,2,2,DRAW,M Oliver,11,18,3,10,4,8,15,16,1,3,1,0,1,1,false,false,true
+2015-2016_EVERTON_WATFORD,2015-2016,1,2015-08-08 00:00:00.000,Everton,Watford,0,1,Watford,2,2,DRAW,M Jones,10,11,5,5,8,2,7,13,1,2,0,0,1,1,false,false,true
+2015-2016_LEICESTER_SUNDERLAND,2015-2016,1,2015-08-08 00:00:00.000,Leicester,Sunderland,3,0,Leicester,4,2,Leicester,L Mason,19,10,8,5,6,3,13,17,2,4,0,0,3,0,true,false,false
+2015-2016_MAN UNITED_TOTTENHAM,2015-2016,1,2015-08-08 00:00:00.000,Man United,Tottenham,1,0,Man United,1,0,Man United,J Moss,9,9,1,4,1,2,12,12,2,3,0,0,3,0,true,false,false
+2015-2016_NORWICH_CRYSTAL PALACE,2015-2016,1,2015-08-08 00:00:00.000,Norwich,Crystal Palace,0,1,Crystal Palace,1,3,Crystal Palace,S Hooper,17,11,6,7,1,4,14,20,1,0,0,0,0,3,false,true,false
+2015-2016_ARSENAL_WEST HAM,2015-2016,1,2015-08-09 00:00:00.000,Arsenal,West Ham,0,1,West Ham,0,2,West Ham,M Atkinson,22,8,6,4,5,4,12,9,1,3,0,0,0,3,false,true,false
+2015-2016_NEWCASTLE_SOUTHAMPTON,2015-2016,1,2015-08-09 00:00:00.000,Newcastle,Southampton,1,1,DRAW,2,2,DRAW,C Pawson,9,15,4,5,6,6,9,12,2,4,0,0,1,1,false,false,true
+2015-2016_STOKE_LIVERPOOL,2015-2016,1,2015-08-09 00:00:00.000,Stoke,Liverpool,0,0,DRAW,0,1,Liverpool,A Taylor,7,8,1,3,3,5,9,16,2,4,0,0,0,3,false,true,false
+2015-2016_WEST BROM_MAN CITY,2015-2016,1,2015-08-10 00:00:00.000,West Brom,Man City,0,2,Man City,0,3,Man City,M Dean,9,19,2,7,6,6,12,9,4,1,0,0,0,3,false,true,false
+2015-2016_ASTON VILLA_MAN UNITED,2015-2016,2,2015-08-14 00:00:00.000,Aston Villa,Man United,0,1,Man United,0,1,Man United,M Dean,5,9,1,2,3,5,14,10,2,2,0,0,0,3,false,true,false
+2015-2016_SOUTHAMPTON_EVERTON,2015-2016,2,2015-08-15 00:00:00.000,Southampton,Everton,0,2,Everton,0,3,Everton,M Oliver,17,10,4,4,9,9,11,10,4,2,0,0,0,3,false,true,false
+2015-2016_SUNDERLAND_NORWICH,2015-2016,2,2015-08-15 00:00:00.000,Sunderland,Norwich,0,2,Norwich,1,3,Norwich,K Friend,6,19,2,6,6,6,7,7,1,2,0,0,0,3,false,true,false
+2015-2016_SWANSEA_NEWCASTLE,2015-2016,2,2015-08-15 00:00:00.000,Swansea,Newcastle,1,0,Swansea,2,0,Swansea,M Jones,19,4,6,2,4,4,11,8,2,1,0,1,3,0,true,false,false
+2015-2016_TOTTENHAM_STOKE,2015-2016,2,2015-08-15 00:00:00.000,Tottenham,Stoke,2,0,Tottenham,2,2,DRAW,R Madley,13,16,7,7,4,3,15,11,2,2,0,0,1,1,false,false,true
+2015-2016_WATFORD_WEST BROM,2015-2016,2,2015-08-15 00:00:00.000,Watford,West Brom,0,0,DRAW,0,0,DRAW,P Tierney,16,6,5,0,2,4,13,10,1,2,0,0,1,1,false,false,true
+2015-2016_WEST HAM_LEICESTER,2015-2016,2,2015-08-15 00:00:00.000,West Ham,Leicester,0,2,Leicester,1,2,Leicester,A Taylor,10,11,3,6,8,4,11,12,1,3,1,0,0,3,false,true,false
+2015-2016_CRYSTAL PALACE_ARSENAL,2015-2016,2,2015-08-16 00:00:00.000,Crystal Palace,Arsenal,1,1,DRAW,1,2,Arsenal,L Mason,11,20,4,7,6,6,14,12,1,1,0,0,0,3,false,true,false
+2015-2016_MAN CITY_CHELSEA,2015-2016,2,2015-08-16 00:00:00.000,Man City,Chelsea,1,0,Man City,3,0,Man City,M Atkinson,18,10,8,3,5,1,19,13,4,2,0,0,3,0,true,false,false
+2015-2016_LIVERPOOL_BOURNEMOUTH,2015-2016,2,2015-08-17 00:00:00.000,Liverpool,Bournemouth,1,0,Liverpool,1,0,Liverpool,C Pawson,18,13,2,2,6,8,11,18,1,4,0,0,3,0,true,false,false
+2015-2016_CRYSTAL PALACE_ASTON VILLA,2015-2016,3,2015-08-22 00:00:00.000,Crystal Palace,Aston Villa,0,0,DRAW,2,1,Crystal Palace,K Stroud,16,11,6,2,6,4,12,15,3,3,0,0,3,0,true,false,false
+2015-2016_LEICESTER_TOTTENHAM,2015-2016,3,2015-08-22 00:00:00.000,Leicester,Tottenham,0,0,DRAW,1,1,DRAW,M Atkinson,13,19,2,6,2,7,7,14,1,4,0,0,1,1,false,false,true
+2015-2016_MAN UNITED_NEWCASTLE,2015-2016,3,2015-08-22 00:00:00.000,Man United,Newcastle,0,0,DRAW,0,0,DRAW,C Pawson,20,7,8,0,11,5,15,11,2,2,0,0,1,1,false,false,true
+2015-2016_NORWICH_STOKE,2015-2016,3,2015-08-22 00:00:00.000,Norwich,Stoke,1,1,DRAW,1,1,DRAW,M Dean,21,6,7,1,9,0,16,5,4,1,0,0,1,1,false,false,true
+2015-2016_SUNDERLAND_SWANSEA,2015-2016,3,2015-08-22 00:00:00.000,Sunderland,Swansea,0,1,Swansea,1,1,DRAW,N Swarbrick,10,20,2,9,3,4,16,9,4,2,0,0,1,1,false,false,true
+2015-2016_WEST HAM_BOURNEMOUTH,2015-2016,3,2015-08-22 00:00:00.000,West Ham,Bournemouth,0,2,Bournemouth,3,4,Bournemouth,J Moss,10,15,4,7,5,4,8,11,0,0,1,0,0,3,false,true,false
+2015-2016_EVERTON_MAN CITY,2015-2016,3,2015-08-23 00:00:00.000,Everton,Man City,0,0,DRAW,0,2,Man City,A Taylor,10,16,1,9,8,7,5,7,0,3,0,0,0,3,false,true,false
+2015-2016_WATFORD_SOUTHAMPTON,2015-2016,3,2015-08-23 00:00:00.000,Watford,Southampton,0,0,DRAW,0,0,DRAW,A Marriner,13,14,0,5,5,2,10,11,0,2,0,0,1,1,false,false,true
+2015-2016_WEST BROM_CHELSEA,2015-2016,3,2015-08-23 00:00:00.000,West Brom,Chelsea,1,3,Chelsea,2,3,Chelsea,M Clattenburg,15,15,6,5,8,7,9,12,2,1,0,1,0,3,false,true,false
+2015-2016_ARSENAL_LIVERPOOL,2015-2016,3,2015-08-24 00:00:00.000,Arsenal,Liverpool,0,0,DRAW,0,0,DRAW,M Oliver,19,15,5,8,7,8,2,13,1,4,0,0,1,1,false,false,true
+2015-2016_ASTON VILLA_SUNDERLAND,2015-2016,4,2015-08-29 00:00:00.000,Aston Villa,Sunderland,2,1,Aston Villa,2,2,DRAW,R Madley,21,7,6,3,5,4,10,14,2,1,0,0,1,1,false,false,true
+2015-2016_BOURNEMOUTH_LEICESTER,2015-2016,4,2015-08-29 00:00:00.000,Bournemouth,Leicester,1,0,Bournemouth,1,1,DRAW,N Swarbrick,5,4,2,2,4,4,9,19,2,4,0,0,1,1,false,false,true
+2015-2016_CHELSEA_CRYSTAL PALACE,2015-2016,4,2015-08-29 00:00:00.000,Chelsea,Crystal Palace,0,0,DRAW,1,2,Crystal Palace,C Pawson,26,13,9,6,7,7,9,15,1,1,0,0,0,3,false,true,false
+2015-2016_LIVERPOOL_WEST HAM,2015-2016,4,2015-08-29 00:00:00.000,Liverpool,West Ham,0,2,West Ham,0,3,West Ham,K Friend,13,12,1,5,5,7,17,11,3,1,1,1,0,3,false,true,false
+2015-2016_MAN CITY_WATFORD,2015-2016,4,2015-08-29 00:00:00.000,Man City,Watford,0,0,DRAW,2,0,Man City,M Clattenburg,18,7,5,0,9,3,9,12,1,2,0,0,3,0,true,false,false
+2015-2016_NEWCASTLE_ARSENAL,2015-2016,4,2015-08-29 00:00:00.000,Newcastle,Arsenal,0,0,DRAW,0,1,Arsenal,A Marriner,1,22,0,9,0,9,15,8,6,1,1,0,0,3,false,true,false
+2015-2016_STOKE_WEST BROM,2015-2016,4,2015-08-29 00:00:00.000,Stoke,West Brom,0,1,West Brom,0,1,West Brom,M Oliver,13,15,5,5,6,5,4,9,1,4,2,0,0,3,false,true,false
+2015-2016_TOTTENHAM_EVERTON,2015-2016,4,2015-08-29 00:00:00.000,Tottenham,Everton,0,0,DRAW,0,0,DRAW,M Jones,20,8,6,3,6,2,20,9,4,1,0,0,1,1,false,false,true
+2015-2016_SOUTHAMPTON_NORWICH,2015-2016,4,2015-08-30 00:00:00.000,Southampton,Norwich,1,0,Southampton,3,0,Southampton,J Moss,23,6,8,1,6,4,4,12,0,0,0,1,3,0,true,false,false
+2015-2016_SWANSEA_MAN UNITED,2015-2016,4,2015-08-30 00:00:00.000,Swansea,Man United,0,0,DRAW,2,1,Swansea,M Atkinson,9,11,4,4,0,1,6,15,2,2,0,0,3,0,true,false,false
+2015-2016_ARSENAL_STOKE,2015-2016,5,2015-09-12 00:00:00.000,Arsenal,Stoke,1,0,Arsenal,2,0,Arsenal,J Moss,29,9,12,4,13,1,6,13,1,1,0,0,3,0,true,false,false
+2015-2016_CRYSTAL PALACE_MAN CITY,2015-2016,5,2015-09-12 00:00:00.000,Crystal Palace,Man City,0,0,DRAW,0,1,Man City,M Jones,10,21,2,7,4,4,13,13,2,3,0,0,0,3,false,true,false
+2015-2016_EVERTON_CHELSEA,2015-2016,5,2015-09-12 00:00:00.000,Everton,Chelsea,2,1,Everton,3,1,Everton,A Marriner,14,15,9,2,7,14,12,12,2,2,0,0,3,0,true,false,false
+2015-2016_MAN UNITED_LIVERPOOL,2015-2016,5,2015-09-12 00:00:00.000,Man United,Liverpool,0,0,DRAW,3,1,Man United,M Oliver,9,8,3,4,4,4,6,11,1,2,0,0,3,0,true,false,false
+2015-2016_NORWICH_BOURNEMOUTH,2015-2016,5,2015-09-12 00:00:00.000,Norwich,Bournemouth,1,0,Norwich,3,1,Norwich,M Atkinson,12,7,4,2,4,4,10,11,2,3,0,0,3,0,true,false,false
+2015-2016_WATFORD_SWANSEA,2015-2016,5,2015-09-12 00:00:00.000,Watford,Swansea,0,0,DRAW,1,0,Watford,R Madley,17,8,6,3,1,3,11,14,1,1,1,0,3,0,true,false,false
+2015-2016_WEST BROM_SOUTHAMPTON,2015-2016,5,2015-09-12 00:00:00.000,West Brom,Southampton,0,0,DRAW,0,0,DRAW,S Attwell,8,14,1,4,4,5,5,5,1,0,0,0,1,1,false,false,true
+2015-2016_LEICESTER_ASTON VILLA,2015-2016,5,2015-09-13 00:00:00.000,Leicester,Aston Villa,0,1,Aston Villa,3,2,Leicester,M Dean,21,11,6,4,4,5,8,13,2,1,0,0,3,0,true,false,false
+2015-2016_SUNDERLAND_TOTTENHAM,2015-2016,5,2015-09-13 00:00:00.000,Sunderland,Tottenham,0,0,DRAW,0,1,Tottenham,C Pawson,12,15,2,4,6,8,11,12,2,1,0,0,0,3,false,true,false
+2015-2016_WEST HAM_NEWCASTLE,2015-2016,5,2015-09-14 00:00:00.000,West Ham,Newcastle,1,0,West Ham,2,0,West Ham,A Taylor,17,14,3,4,6,7,8,11,0,2,0,0,3,0,true,false,false
+2015-2016_ASTON VILLA_WEST BROM,2015-2016,6,2015-09-19 00:00:00.000,Aston Villa,West Brom,0,1,West Brom,0,1,West Brom,M Atkinson,13,11,3,6,2,7,10,11,2,3,0,0,0,3,false,true,false
+2015-2016_BOURNEMOUTH_SUNDERLAND,2015-2016,6,2015-09-19 00:00:00.000,Bournemouth,Sunderland,2,0,Bournemouth,2,0,Bournemouth,K Friend,15,9,5,2,7,3,14,15,2,4,0,1,3,0,true,false,false
+2015-2016_CHELSEA_ARSENAL,2015-2016,6,2015-09-19 00:00:00.000,Chelsea,Arsenal,0,0,DRAW,2,0,Chelsea,M Dean,22,9,7,2,5,5,12,11,3,1,0,2,3,0,true,false,false
+2015-2016_MAN CITY_WEST HAM,2015-2016,6,2015-09-19 00:00:00.000,Man City,West Ham,1,2,West Ham,1,2,West Ham,R Madley,27,6,8,3,16,3,10,7,1,2,0,0,0,3,false,true,false
+2015-2016_NEWCASTLE_WATFORD,2015-2016,6,2015-09-19 00:00:00.000,Newcastle,Watford,0,2,Watford,1,2,Watford,R East,15,13,5,4,5,5,8,12,1,2,0,0,0,3,false,true,false
+2015-2016_STOKE_LEICESTER,2015-2016,6,2015-09-19 00:00:00.000,Stoke,Leicester,2,0,Stoke,2,2,DRAW,A Marriner,11,12,4,5,3,4,7,12,1,4,0,0,1,1,false,false,true
+2015-2016_SWANSEA_EVERTON,2015-2016,6,2015-09-19 00:00:00.000,Swansea,Everton,0,0,DRAW,0,0,DRAW,S Attwell,12,17,3,2,2,4,12,11,2,2,0,1,1,1,false,false,true
+2015-2016_LIVERPOOL_NORWICH,2015-2016,6,2015-09-20 00:00:00.000,Liverpool,Norwich,0,0,DRAW,1,1,DRAW,A Taylor,23,7,7,2,6,2,4,13,1,2,0,0,1,1,false,false,true
+2015-2016_SOUTHAMPTON_MAN UNITED,2015-2016,6,2015-09-20 00:00:00.000,Southampton,Man United,1,1,DRAW,2,3,Man United,M Clattenburg,15,10,8,3,5,5,6,13,2,0,0,0,0,3,false,true,false
+2015-2016_TOTTENHAM_CRYSTAL PALACE,2015-2016,6,2015-09-20 00:00:00.000,Tottenham,Crystal Palace,0,0,DRAW,1,0,Tottenham,M Oliver,22,12,6,4,6,5,9,11,1,2,0,0,3,0,true,false,false
+2015-2016_LEICESTER_ARSENAL,2015-2016,7,2015-09-26 00:00:00.000,Leicester,Arsenal,1,2,Arsenal,2,5,Arsenal,C Pawson,16,26,7,12,6,5,9,12,1,1,0,0,0,3,false,true,false
+2015-2016_LIVERPOOL_ASTON VILLA,2015-2016,7,2015-09-26 00:00:00.000,Liverpool,Aston Villa,1,0,Liverpool,3,2,Liverpool,J Moss,21,10,12,4,11,1,8,13,0,0,0,0,3,0,true,false,false
+2015-2016_MAN UNITED_SUNDERLAND,2015-2016,7,2015-09-26 00:00:00.000,Man United,Sunderland,1,0,Man United,3,0,Man United,M Jones,12,9,7,4,5,2,12,17,0,3,0,0,3,0,true,false,false
+2015-2016_NEWCASTLE_CHELSEA,2015-2016,7,2015-09-26 00:00:00.000,Newcastle,Chelsea,1,0,Newcastle,2,2,DRAW,M Atkinson,11,16,5,4,4,6,12,15,1,2,0,0,1,1,false,false,true
+2015-2016_SOUTHAMPTON_SWANSEA,2015-2016,7,2015-09-26 00:00:00.000,Southampton,Swansea,1,0,Southampton,3,1,Southampton,R East,18,11,7,4,4,3,18,14,3,1,0,0,3,0,true,false,false
+2015-2016_STOKE_BOURNEMOUTH,2015-2016,7,2015-09-26 00:00:00.000,Stoke,Bournemouth,1,0,Stoke,2,1,Stoke,L Mason,8,11,5,6,3,7,13,11,1,0,0,0,3,0,true,false,false
+2015-2016_TOTTENHAM_MAN CITY,2015-2016,7,2015-09-26 00:00:00.000,Tottenham,Man City,1,1,DRAW,4,1,Tottenham,M Clattenburg,15,22,8,8,5,9,17,6,5,1,0,0,3,0,true,false,false
+2015-2016_WEST HAM_NORWICH,2015-2016,7,2015-09-26 00:00:00.000,West Ham,Norwich,1,1,DRAW,2,2,DRAW,M Dean,19,16,7,7,7,5,7,17,0,0,0,0,1,1,false,false,true
+2015-2016_WATFORD_CRYSTAL PALACE,2015-2016,7,2015-09-27 00:00:00.000,Watford,Crystal Palace,0,0,DRAW,0,1,Crystal Palace,A Taylor,15,16,2,3,6,4,17,22,4,4,0,0,0,3,false,true,false
+2015-2016_WEST BROM_EVERTON,2015-2016,7,2015-09-28 00:00:00.000,West Brom,Everton,1,0,West Brom,2,3,Everton,R Madley,9,12,4,4,6,4,9,8,0,3,0,0,0,3,false,true,false
+2015-2016_ASTON VILLA_STOKE,2015-2016,8,2015-10-03 00:00:00.000,Aston Villa,Stoke,0,0,DRAW,0,1,Stoke,M Jones,13,12,2,5,9,5,12,12,1,0,0,0,0,3,false,true,false
+2015-2016_BOURNEMOUTH_WATFORD,2015-2016,8,2015-10-03 00:00:00.000,Bournemouth,Watford,1,1,DRAW,1,1,DRAW,M Oliver,12,11,6,2,5,3,8,13,1,1,0,0,1,1,false,false,true
+2015-2016_CHELSEA_SOUTHAMPTON,2015-2016,8,2015-10-03 00:00:00.000,Chelsea,Southampton,1,1,DRAW,1,3,Southampton,R Madley,10,13,3,5,4,6,14,14,2,5,0,0,0,3,false,true,false
+2015-2016_CRYSTAL PALACE_WEST BROM,2015-2016,8,2015-10-03 00:00:00.000,Crystal Palace,West Brom,0,0,DRAW,2,0,Crystal Palace,J Moss,21,7,8,2,8,3,14,13,3,3,0,0,3,0,true,false,false
+2015-2016_MAN CITY_NEWCASTLE,2015-2016,8,2015-10-03 00:00:00.000,Man City,Newcastle,1,1,DRAW,6,1,Man City,K Friend,23,6,11,4,6,3,13,8,3,1,0,0,3,0,true,false,false
+2015-2016_NORWICH_LEICESTER,2015-2016,8,2015-10-03 00:00:00.000,Norwich,Leicester,0,1,Leicester,1,2,Leicester,M Clattenburg,17,16,2,5,16,8,4,4,0,1,0,0,0,3,false,true,false
+2015-2016_SUNDERLAND_WEST HAM,2015-2016,8,2015-10-03 00:00:00.000,Sunderland,West Ham,2,1,Sunderland,2,2,DRAW,N Swarbrick,12,20,3,6,1,8,14,11,2,4,1,0,1,1,false,false,true
+2015-2016_ARSENAL_MAN UNITED,2015-2016,8,2015-10-04 00:00:00.000,Arsenal,Man United,3,0,Arsenal,3,0,Arsenal,A Taylor,12,9,5,5,3,6,8,17,1,3,0,0,3,0,true,false,false
+2015-2016_EVERTON_LIVERPOOL,2015-2016,8,2015-10-04 00:00:00.000,Everton,Liverpool,1,1,DRAW,1,1,DRAW,M Atkinson,14,13,4,4,5,11,10,19,3,3,0,0,1,1,false,false,true
+2015-2016_SWANSEA_TOTTENHAM,2015-2016,8,2015-10-04 00:00:00.000,Swansea,Tottenham,2,1,Swansea,2,2,DRAW,M Dean,11,19,2,11,5,6,8,19,1,4,0,0,1,1,false,false,true
+2015-2016_CHELSEA_ASTON VILLA,2015-2016,9,2015-10-17 00:00:00.000,Chelsea,Aston Villa,1,0,Chelsea,2,0,Chelsea,R East,9,8,3,1,4,4,22,17,1,3,0,0,3,0,true,false,false
+2015-2016_CRYSTAL PALACE_WEST HAM,2015-2016,9,2015-10-17 00:00:00.000,Crystal Palace,West Ham,1,1,DRAW,1,3,West Ham,M Clattenburg,6,24,1,4,1,9,9,11,1,3,1,0,0,3,false,true,false
+2015-2016_EVERTON_MAN UNITED,2015-2016,9,2015-10-17 00:00:00.000,Everton,Man United,0,2,Man United,0,3,Man United,J Moss,12,10,3,7,5,3,12,14,2,2,0,0,0,3,false,true,false
+2015-2016_MAN CITY_BOURNEMOUTH,2015-2016,9,2015-10-17 00:00:00.000,Man City,Bournemouth,4,1,Man City,5,1,Man City,M Dean,15,5,11,1,1,7,11,5,2,1,0,0,3,0,true,false,false
+2015-2016_SOUTHAMPTON_LEICESTER,2015-2016,9,2015-10-17 00:00:00.000,Southampton,Leicester,2,0,Southampton,2,2,DRAW,P Tierney,14,26,6,7,6,7,16,10,2,0,0,0,1,1,false,false,true
+2015-2016_TOTTENHAM_LIVERPOOL,2015-2016,9,2015-10-17 00:00:00.000,Tottenham,Liverpool,0,0,DRAW,0,0,DRAW,C Pawson,13,12,4,3,8,6,15,11,1,2,0,0,1,1,false,false,true
+2015-2016_WATFORD_ARSENAL,2015-2016,9,2015-10-17 00:00:00.000,Watford,Arsenal,0,0,DRAW,0,3,Arsenal,M Jones,8,17,1,6,3,9,11,12,2,1,0,0,0,3,false,true,false
+2015-2016_WEST BROM_SUNDERLAND,2015-2016,9,2015-10-17 00:00:00.000,West Brom,Sunderland,0,0,DRAW,1,0,West Brom,M Atkinson,8,9,1,2,1,5,12,13,2,2,0,0,3,0,true,false,false
+2015-2016_NEWCASTLE_NORWICH,2015-2016,9,2015-10-18 00:00:00.000,Newcastle,Norwich,3,2,Newcastle,6,2,Newcastle,A Taylor,11,18,6,6,3,7,10,10,1,1,0,0,3,0,true,false,false
+2015-2016_SWANSEA_STOKE,2015-2016,9,2015-10-19 00:00:00.000,Swansea,Stoke,0,1,Stoke,0,1,Stoke,R Madley,14,9,2,2,1,2,6,14,2,2,0,0,0,3,false,true,false
+2015-2016_ARSENAL_EVERTON,2015-2016,10,2015-10-24 00:00:00.000,Arsenal,Everton,2,1,Arsenal,2,1,Arsenal,L Mason,20,10,5,5,7,5,11,14,2,0,0,1,3,0,true,false,false
+2015-2016_ASTON VILLA_SWANSEA,2015-2016,10,2015-10-24 00:00:00.000,Aston Villa,Swansea,0,0,DRAW,1,2,Swansea,N Swarbrick,9,11,3,4,4,6,10,8,2,3,0,0,0,3,false,true,false
+2015-2016_LEICESTER_CRYSTAL PALACE,2015-2016,10,2015-10-24 00:00:00.000,Leicester,Crystal Palace,0,0,DRAW,1,0,Leicester,M Dean,12,9,3,4,3,2,7,11,3,1,0,0,3,0,true,false,false
+2015-2016_NORWICH_WEST BROM,2015-2016,10,2015-10-24 00:00:00.000,Norwich,West Brom,0,0,DRAW,0,1,West Brom,K Friend,16,7,3,4,13,3,11,6,1,2,0,0,0,3,false,true,false
+2015-2016_STOKE_WATFORD,2015-2016,10,2015-10-24 00:00:00.000,Stoke,Watford,0,1,Watford,0,2,Watford,M Atkinson,12,13,1,3,11,5,10,18,3,1,0,0,0,3,false,true,false
+2015-2016_WEST HAM_CHELSEA,2015-2016,10,2015-10-24 00:00:00.000,West Ham,Chelsea,1,0,West Ham,2,1,West Ham,J Moss,12,8,5,4,7,4,10,12,1,5,0,1,3,0,true,false,false
+2015-2016_BOURNEMOUTH_TOTTENHAM,2015-2016,10,2015-10-25 00:00:00.000,Bournemouth,Tottenham,1,3,Tottenham,1,5,Tottenham,R East,11,14,3,9,4,5,8,15,0,1,0,0,0,3,false,true,false
+2015-2016_LIVERPOOL_SOUTHAMPTON,2015-2016,10,2015-10-25 00:00:00.000,Liverpool,Southampton,0,0,DRAW,1,1,DRAW,A Marriner,15,8,2,3,10,7,8,11,1,0,0,1,1,1,false,false,true
+2015-2016_MAN UNITED_MAN CITY,2015-2016,10,2015-10-25 00:00:00.000,Man United,Man City,0,0,DRAW,0,0,DRAW,M Clattenburg,6,6,1,1,6,4,17,13,2,2,0,0,1,1,false,false,true
+2015-2016_SUNDERLAND_NEWCASTLE,2015-2016,10,2015-10-25 00:00:00.000,Sunderland,Newcastle,1,0,Sunderland,3,0,Sunderland,R Madley,9,21,3,8,1,10,12,10,0,2,0,1,3,0,true,false,false
+2015-2016_CHELSEA_LIVERPOOL,2015-2016,11,2015-10-31 00:00:00.000,Chelsea,Liverpool,1,1,DRAW,1,3,Liverpool,M Clattenburg,8,16,2,7,1,7,9,21,1,4,0,0,0,3,false,true,false
+2015-2016_CRYSTAL PALACE_MAN UNITED,2015-2016,11,2015-10-31 00:00:00.000,Crystal Palace,Man United,0,0,DRAW,0,0,DRAW,M Jones,10,5,5,1,7,3,12,15,3,3,0,0,1,1,false,false,true
+2015-2016_MAN CITY_NORWICH,2015-2016,11,2015-10-31 00:00:00.000,Man City,Norwich,0,0,DRAW,2,1,Man City,R Madley,21,5,5,3,12,4,4,13,2,2,0,1,3,0,true,false,false
+2015-2016_NEWCASTLE_STOKE,2015-2016,11,2015-10-31 00:00:00.000,Newcastle,Stoke,0,0,DRAW,0,0,DRAW,R East,15,9,6,2,11,4,6,16,1,3,0,0,1,1,false,false,true
+2015-2016_SWANSEA_ARSENAL,2015-2016,11,2015-10-31 00:00:00.000,Swansea,Arsenal,0,0,DRAW,0,3,Arsenal,K Friend,8,15,3,5,4,4,12,7,2,0,0,0,0,3,false,true,false
+2015-2016_WATFORD_WEST HAM,2015-2016,11,2015-10-31 00:00:00.000,Watford,West Ham,1,0,Watford,2,0,Watford,K Stroud,20,8,5,3,7,2,16,12,3,0,0,1,3,0,true,false,false
+2015-2016_WEST BROM_LEICESTER,2015-2016,11,2015-10-31 00:00:00.000,West Brom,Leicester,1,0,West Brom,2,3,Leicester,A Taylor,14,13,6,5,6,4,3,11,0,2,0,0,0,3,false,true,false
+2015-2016_EVERTON_SUNDERLAND,2015-2016,11,2015-11-01 00:00:00.000,Everton,Sunderland,2,1,Everton,6,2,Everton,A Marriner,15,17,8,9,6,1,6,5,3,2,0,0,3,0,true,false,false
+2015-2016_SOUTHAMPTON_BOURNEMOUTH,2015-2016,11,2015-11-01 00:00:00.000,Southampton,Bournemouth,2,0,Southampton,2,0,Southampton,C Pawson,11,16,2,2,4,6,5,5,0,2,1,0,3,0,true,false,false
+2015-2016_TOTTENHAM_ASTON VILLA,2015-2016,11,2015-11-02 00:00:00.000,Tottenham,Aston Villa,2,0,Tottenham,3,1,Tottenham,M Dean,17,13,6,2,4,3,6,15,0,3,0,0,3,0,true,false,false
+2015-2016_BOURNEMOUTH_NEWCASTLE,2015-2016,12,2015-11-07 00:00:00.000,Bournemouth,Newcastle,0,1,Newcastle,0,1,Newcastle,L Mason,20,2,5,1,16,0,9,11,2,2,0,0,0,3,false,true,false
+2015-2016_LEICESTER_WATFORD,2015-2016,12,2015-11-07 00:00:00.000,Leicester,Watford,0,0,DRAW,2,1,Leicester,R East,12,8,6,4,4,2,10,10,0,1,0,0,3,0,true,false,false
+2015-2016_MAN UNITED_WEST BROM,2015-2016,12,2015-11-07 00:00:00.000,Man United,West Brom,0,0,DRAW,2,0,Man United,M Dean,13,4,3,0,5,1,11,10,1,3,0,1,3,0,true,false,false
+2015-2016_NORWICH_SWANSEA,2015-2016,12,2015-11-07 00:00:00.000,Norwich,Swansea,0,0,DRAW,1,0,Norwich,M Clattenburg,9,8,5,0,5,2,12,7,1,0,0,0,3,0,true,false,false
+2015-2016_STOKE_CHELSEA,2015-2016,12,2015-11-07 00:00:00.000,Stoke,Chelsea,0,0,DRAW,1,0,Stoke,A Taylor,8,19,2,4,1,9,13,10,3,1,0,0,3,0,true,false,false
+2015-2016_SUNDERLAND_SOUTHAMPTON,2015-2016,12,2015-11-07 00:00:00.000,Sunderland,Southampton,0,0,DRAW,0,1,Southampton,M Jones,9,11,3,4,10,11,3,7,1,3,0,0,0,3,false,true,false
+2015-2016_WEST HAM_EVERTON,2015-2016,12,2015-11-07 00:00:00.000,West Ham,Everton,1,1,DRAW,1,1,DRAW,P Tierney,16,13,5,4,3,5,11,12,1,2,0,0,1,1,false,false,true
+2015-2016_ARSENAL_TOTTENHAM,2015-2016,12,2015-11-08 00:00:00.000,Arsenal,Tottenham,0,1,Tottenham,1,1,DRAW,M Atkinson,10,14,4,4,7,6,12,17,0,1,0,0,1,1,false,false,true
+2015-2016_ASTON VILLA_MAN CITY,2015-2016,12,2015-11-08 00:00:00.000,Aston Villa,Man City,0,0,DRAW,0,0,DRAW,C Pawson,3,13,0,3,3,8,7,7,1,1,0,0,1,1,false,false,true
+2015-2016_LIVERPOOL_CRYSTAL PALACE,2015-2016,12,2015-11-08 00:00:00.000,Liverpool,Crystal Palace,1,1,DRAW,1,2,Crystal Palace,N Swarbrick,22,9,4,4,14,6,7,6,1,2,0,0,0,3,false,true,false
+2015-2016_CHELSEA_NORWICH,2015-2016,13,2015-11-21 00:00:00.000,Chelsea,Norwich,0,0,DRAW,1,0,Chelsea,C Pawson,21,4,7,2,6,5,4,12,1,4,0,0,3,0,true,false,false
+2015-2016_EVERTON_ASTON VILLA,2015-2016,13,2015-11-21 00:00:00.000,Everton,Aston Villa,3,0,Everton,4,0,Everton,M Oliver,16,10,9,3,2,3,6,9,0,0,0,0,3,0,true,false,false
+2015-2016_MAN CITY_LIVERPOOL,2015-2016,13,2015-11-21 00:00:00.000,Man City,Liverpool,1,3,Liverpool,1,4,Liverpool,J Moss,11,14,3,9,11,5,5,13,0,3,0,0,0,3,false,true,false
+2015-2016_NEWCASTLE_LEICESTER,2015-2016,13,2015-11-21 00:00:00.000,Newcastle,Leicester,0,1,Leicester,0,3,Leicester,M Jones,9,18,1,7,4,9,9,12,4,1,0,0,0,3,false,true,false
+2015-2016_SOUTHAMPTON_STOKE,2015-2016,13,2015-11-21 00:00:00.000,Southampton,Stoke,0,1,Stoke,0,1,Stoke,L Mason,16,16,1,4,7,3,8,8,2,0,0,0,0,3,false,true,false
+2015-2016_SWANSEA_BOURNEMOUTH,2015-2016,13,2015-11-21 00:00:00.000,Swansea,Bournemouth,2,2,DRAW,2,2,DRAW,A Marriner,11,16,4,4,4,5,7,9,3,2,0,0,1,1,false,false,true
+2015-2016_WATFORD_MAN UNITED,2015-2016,13,2015-11-21 00:00:00.000,Watford,Man United,0,1,Man United,1,2,Man United,R Madley,10,13,5,6,4,10,6,12,1,2,0,0,0,3,false,true,false
+2015-2016_WEST BROM_ARSENAL,2015-2016,13,2015-11-21 00:00:00.000,West Brom,Arsenal,2,1,West Brom,2,1,West Brom,M Clattenburg,4,11,1,3,3,5,14,10,3,2,0,0,3,0,true,false,false
+2015-2016_TOTTENHAM_WEST HAM,2015-2016,13,2015-11-22 00:00:00.000,Tottenham,West Ham,2,0,Tottenham,4,1,Tottenham,A Taylor,22,10,12,4,7,6,13,9,2,2,0,0,3,0,true,false,false
+2015-2016_CRYSTAL PALACE_SUNDERLAND,2015-2016,13,2015-11-23 00:00:00.000,Crystal Palace,Sunderland,0,0,DRAW,0,1,Sunderland,M Atkinson,19,12,7,4,11,2,18,11,1,3,0,0,0,3,false,true,false
+2015-2016_ASTON VILLA_WATFORD,2015-2016,14,2015-11-28 00:00:00.000,Aston Villa,Watford,1,1,DRAW,2,3,Watford,L Mason,12,14,6,6,10,10,6,13,2,3,0,0,0,3,false,true,false
+2015-2016_BOURNEMOUTH_EVERTON,2015-2016,14,2015-11-28 00:00:00.000,Bournemouth,Everton,0,2,Everton,3,3,DRAW,K Friend,19,11,10,6,10,5,6,6,2,0,0,0,1,1,false,false,true
+2015-2016_CRYSTAL PALACE_NEWCASTLE,2015-2016,14,2015-11-28 00:00:00.000,Crystal Palace,Newcastle,3,1,Crystal Palace,5,1,Crystal Palace,S Attwell,19,7,8,2,7,5,7,13,1,1,0,0,3,0,true,false,false
+2015-2016_LEICESTER_MAN UNITED,2015-2016,14,2015-11-28 00:00:00.000,Leicester,Man United,1,1,DRAW,1,1,DRAW,C Pawson,7,10,3,2,1,8,5,7,0,1,0,0,1,1,false,false,true
+2015-2016_MAN CITY_SOUTHAMPTON,2015-2016,14,2015-11-28 00:00:00.000,Man City,Southampton,2,0,Man City,3,1,Man City,R East,16,12,9,8,6,4,14,11,2,1,0,0,3,0,true,false,false
+2015-2016_SUNDERLAND_STOKE,2015-2016,14,2015-11-28 00:00:00.000,Sunderland,Stoke,0,0,DRAW,2,0,Sunderland,M Dean,18,7,5,3,9,5,4,10,0,2,0,1,3,0,true,false,false
+2015-2016_LIVERPOOL_SWANSEA,2015-2016,14,2015-11-29 00:00:00.000,Liverpool,Swansea,0,0,DRAW,1,0,Liverpool,A Taylor,10,8,2,0,8,7,12,6,3,1,0,0,3,0,true,false,false
+2015-2016_NORWICH_ARSENAL,2015-2016,14,2015-11-29 00:00:00.000,Norwich,Arsenal,1,1,DRAW,1,1,DRAW,J Moss,7,12,2,3,3,6,8,6,1,1,0,0,1,1,false,false,true
+2015-2016_TOTTENHAM_CHELSEA,2015-2016,14,2015-11-29 00:00:00.000,Tottenham,Chelsea,0,0,DRAW,0,0,DRAW,M Oliver,9,5,4,1,4,4,14,9,4,2,0,0,1,1,false,false,true
+2015-2016_WEST HAM_WEST BROM,2015-2016,14,2015-11-29 00:00:00.000,West Ham,West Brom,1,0,West Ham,1,1,DRAW,M Atkinson,17,7,6,3,5,2,15,16,0,2,0,0,1,1,false,false,true
+2015-2016_ARSENAL_SUNDERLAND,2015-2016,15,2015-12-05 00:00:00.000,Arsenal,Sunderland,1,1,DRAW,3,1,Arsenal,R Madley,16,11,7,4,3,2,7,11,1,1,0,0,3,0,true,false,false
+2015-2016_CHELSEA_BOURNEMOUTH,2015-2016,15,2015-12-05 00:00:00.000,Chelsea,Bournemouth,0,0,DRAW,0,1,Bournemouth,M Jones,19,15,6,5,11,4,10,13,2,1,0,0,0,3,false,true,false
+2015-2016_MAN UNITED_WEST HAM,2015-2016,15,2015-12-05 00:00:00.000,Man United,West Ham,0,0,DRAW,0,0,DRAW,M Clattenburg,21,9,1,2,6,2,9,13,1,0,0,0,1,1,false,false,true
+2015-2016_SOUTHAMPTON_ASTON VILLA,2015-2016,15,2015-12-05 00:00:00.000,Southampton,Aston Villa,0,1,Aston Villa,1,1,DRAW,A Taylor,23,9,5,2,10,4,4,9,1,2,0,0,1,1,false,false,true
+2015-2016_STOKE_MAN CITY,2015-2016,15,2015-12-05 00:00:00.000,Stoke,Man City,2,0,Stoke,2,0,Stoke,M Atkinson,7,11,4,4,1,6,9,10,0,1,0,0,3,0,true,false,false
+2015-2016_SWANSEA_LEICESTER,2015-2016,15,2015-12-05 00:00:00.000,Swansea,Leicester,0,2,Leicester,0,3,Leicester,M Oliver,10,16,2,5,3,8,3,19,2,3,0,0,0,3,false,true,false
+2015-2016_WATFORD_NORWICH,2015-2016,15,2015-12-05 00:00:00.000,Watford,Norwich,1,0,Watford,2,0,Watford,M Dean,14,6,7,1,4,1,11,10,3,3,0,0,3,0,true,false,false
+2015-2016_WEST BROM_TOTTENHAM,2015-2016,15,2015-12-05 00:00:00.000,West Brom,Tottenham,1,1,DRAW,1,1,DRAW,J Moss,11,9,4,3,3,6,13,10,3,2,0,0,1,1,false,false,true
+2015-2016_NEWCASTLE_LIVERPOOL,2015-2016,15,2015-12-06 00:00:00.000,Newcastle,Liverpool,0,0,DRAW,2,0,Newcastle,A Marriner,6,10,1,1,2,7,6,10,3,1,0,0,3,0,true,false,false
+2015-2016_EVERTON_CRYSTAL PALACE,2015-2016,15,2015-12-07 00:00:00.000,Everton,Crystal Palace,0,0,DRAW,1,1,DRAW,C Pawson,19,14,4,5,13,6,4,11,1,2,0,0,1,1,false,false,true
+2015-2016_BOURNEMOUTH_MAN UNITED,2015-2016,16,2015-12-12 00:00:00.000,Bournemouth,Man United,1,1,DRAW,2,1,Bournemouth,A Taylor,11,11,5,5,5,7,12,12,2,1,0,0,3,0,true,false,false
+2015-2016_CRYSTAL PALACE_SOUTHAMPTON,2015-2016,16,2015-12-12 00:00:00.000,Crystal Palace,Southampton,1,0,Crystal Palace,1,0,Crystal Palace,M Dean,12,15,5,3,8,5,11,13,0,0,0,0,3,0,true,false,false
+2015-2016_MAN CITY_SWANSEA,2015-2016,16,2015-12-12 00:00:00.000,Man City,Swansea,1,0,Man City,2,1,Man City,R Madley,13,13,5,7,5,5,13,15,3,1,0,0,3,0,true,false,false
+2015-2016_NORWICH_EVERTON,2015-2016,16,2015-12-12 00:00:00.000,Norwich,Everton,0,1,Everton,1,1,DRAW,M Atkinson,9,15,2,3,5,4,9,6,1,0,0,0,1,1,false,false,true
+2015-2016_SUNDERLAND_WATFORD,2015-2016,16,2015-12-12 00:00:00.000,Sunderland,Watford,0,1,Watford,0,1,Watford,G Scott,14,13,2,6,8,3,6,9,1,0,0,0,0,3,false,true,false
+2015-2016_WEST HAM_STOKE,2015-2016,16,2015-12-12 00:00:00.000,West Ham,Stoke,0,0,DRAW,0,0,DRAW,A Marriner,22,12,9,3,11,7,7,9,1,2,0,0,1,1,false,false,true
+2015-2016_ASTON VILLA_ARSENAL,2015-2016,16,2015-12-13 00:00:00.000,Aston Villa,Arsenal,0,2,Arsenal,0,2,Arsenal,K Friend,18,8,2,4,5,5,8,7,0,0,0,0,0,3,false,true,false
+2015-2016_LIVERPOOL_WEST BROM,2015-2016,16,2015-12-13 00:00:00.000,Liverpool,West Brom,1,1,DRAW,2,2,DRAW,C Pawson,28,4,8,2,4,4,7,10,0,0,0,0,1,1,false,false,true
+2015-2016_TOTTENHAM_NEWCASTLE,2015-2016,16,2015-12-13 00:00:00.000,Tottenham,Newcastle,1,0,Tottenham,1,2,Newcastle,R East,20,8,8,4,6,2,13,14,2,2,0,0,0,3,false,true,false
+2015-2016_LEICESTER_CHELSEA,2015-2016,16,2015-12-14 00:00:00.000,Leicester,Chelsea,1,0,Leicester,2,1,Leicester,M Clattenburg,9,11,5,5,1,8,16,8,2,0,0,0,3,0,true,false,false
+2015-2016_CHELSEA_SUNDERLAND,2015-2016,17,2015-12-19 00:00:00.000,Chelsea,Sunderland,2,0,Chelsea,3,1,Chelsea,R East,17,11,7,3,2,2,12,12,1,3,0,0,3,0,true,false,false
+2015-2016_EVERTON_LEICESTER,2015-2016,17,2015-12-19 00:00:00.000,Everton,Leicester,1,1,DRAW,2,3,Leicester,J Moss,13,10,5,5,10,2,6,14,2,1,0,0,0,3,false,true,false
+2015-2016_MAN UNITED_NORWICH,2015-2016,17,2015-12-19 00:00:00.000,Man United,Norwich,0,1,Norwich,1,2,Norwich,M Oliver,11,6,2,4,11,0,4,10,0,2,0,0,0,3,false,true,false
+2015-2016_NEWCASTLE_ASTON VILLA,2015-2016,17,2015-12-19 00:00:00.000,Newcastle,Aston Villa,1,0,Newcastle,1,1,DRAW,M Atkinson,8,10,4,7,3,7,9,14,1,3,0,0,1,1,false,false,true
+2015-2016_SOUTHAMPTON_TOTTENHAM,2015-2016,17,2015-12-19 00:00:00.000,Southampton,Tottenham,0,2,Tottenham,0,2,Tottenham,K Friend,11,13,4,6,4,7,18,9,1,1,0,0,0,3,false,true,false
+2015-2016_STOKE_CRYSTAL PALACE,2015-2016,17,2015-12-19 00:00:00.000,Stoke,Crystal Palace,0,1,Crystal Palace,1,2,Crystal Palace,R Madley,26,12,5,3,7,3,6,12,2,0,0,0,0,3,false,true,false
+2015-2016_WEST BROM_BOURNEMOUTH,2015-2016,17,2015-12-19 00:00:00.000,West Brom,Bournemouth,0,0,DRAW,1,2,Bournemouth,M Dean,6,16,2,7,4,8,12,9,2,1,2,0,0,3,false,true,false
+2015-2016_SWANSEA_WEST HAM,2015-2016,17,2015-12-20 00:00:00.000,Swansea,West Ham,0,0,DRAW,0,0,DRAW,L Mason,21,11,2,2,8,9,6,9,0,1,0,0,1,1,false,false,true
+2015-2016_WATFORD_LIVERPOOL,2015-2016,17,2015-12-20 00:00:00.000,Watford,Liverpool,2,0,Watford,3,0,Watford,M Clattenburg,6,12,5,4,7,9,6,9,1,0,0,0,3,0,true,false,false
+2015-2016_ARSENAL_MAN CITY,2015-2016,17,2015-12-21 00:00:00.000,Arsenal,Man City,2,0,Arsenal,2,1,Arsenal,A Marriner,8,20,5,6,4,8,5,16,0,2,0,0,3,0,true,false,false
+2015-2016_ASTON VILLA_WEST HAM,2015-2016,18,2015-12-26 00:00:00.000,Aston Villa,West Ham,0,1,West Ham,1,1,DRAW,M Dean,15,10,8,4,9,6,14,13,3,3,0,0,1,1,false,false,true
+2015-2016_BOURNEMOUTH_CRYSTAL PALACE,2015-2016,18,2015-12-26 00:00:00.000,Bournemouth,Crystal Palace,0,0,DRAW,0,0,DRAW,M Oliver,10,8,4,0,8,9,10,13,1,0,0,0,1,1,false,false,true
+2015-2016_CHELSEA_WATFORD,2015-2016,18,2015-12-26 00:00:00.000,Chelsea,Watford,1,1,DRAW,2,2,DRAW,A Marriner,17,12,2,3,9,4,7,15,1,4,0,0,1,1,false,false,true
+2015-2016_LIVERPOOL_LEICESTER,2015-2016,18,2015-12-26 00:00:00.000,Liverpool,Leicester,0,0,DRAW,1,0,Liverpool,M Atkinson,25,7,4,3,7,6,11,8,2,1,0,0,3,0,true,false,false
+2015-2016_MAN CITY_SUNDERLAND,2015-2016,18,2015-12-26 00:00:00.000,Man City,Sunderland,3,0,Man City,4,1,Man City,A Taylor,19,11,9,3,5,1,10,11,1,1,0,0,3,0,true,false,false
+2015-2016_NEWCASTLE_EVERTON,2015-2016,18,2015-12-26 00:00:00.000,Newcastle,Everton,0,0,DRAW,0,1,Everton,L Mason,10,20,1,7,1,7,16,12,2,2,0,0,0,3,false,true,false
+2015-2016_SOUTHAMPTON_ARSENAL,2015-2016,18,2015-12-26 00:00:00.000,Southampton,Arsenal,1,0,Southampton,4,0,Southampton,J Moss,15,7,5,4,3,4,10,9,1,0,0,0,3,0,true,false,false
+2015-2016_STOKE_MAN UNITED,2015-2016,18,2015-12-26 00:00:00.000,Stoke,Man United,2,0,Stoke,2,0,Stoke,K Friend,13,11,3,6,1,12,13,16,1,2,0,0,3,0,true,false,false
+2015-2016_SWANSEA_WEST BROM,2015-2016,18,2015-12-26 00:00:00.000,Swansea,West Brom,1,0,Swansea,1,0,Swansea,R East,7,9,2,3,0,7,10,13,1,3,0,0,3,0,true,false,false
+2015-2016_TOTTENHAM_NORWICH,2015-2016,18,2015-12-26 00:00:00.000,Tottenham,Norwich,2,0,Tottenham,3,0,Tottenham,M Jones,15,11,10,3,9,4,4,13,1,2,0,0,3,0,true,false,false
+2015-2016_ARSENAL_BOURNEMOUTH,2015-2016,19,2015-12-28 00:00:00.000,Arsenal,Bournemouth,1,0,Arsenal,2,0,Arsenal,R East,13,10,6,3,9,3,7,8,2,0,0,0,3,0,true,false,false
+2015-2016_CRYSTAL PALACE_SWANSEA,2015-2016,19,2015-12-28 00:00:00.000,Crystal Palace,Swansea,0,0,DRAW,0,0,DRAW,N Swarbrick,10,5,2,3,7,4,11,16,3,2,0,0,1,1,false,false,true
+2015-2016_EVERTON_STOKE,2015-2016,19,2015-12-28 00:00:00.000,Everton,Stoke,1,2,Stoke,3,4,Stoke,M Clattenburg,15,8,3,5,6,2,10,12,2,1,0,0,0,3,false,true,false
+2015-2016_MAN UNITED_CHELSEA,2015-2016,19,2015-12-28 00:00:00.000,Man United,Chelsea,0,0,DRAW,0,0,DRAW,M Atkinson,12,8,2,3,5,3,16,6,4,2,0,0,1,1,false,false,true
+2015-2016_NORWICH_ASTON VILLA,2015-2016,19,2015-12-28 00:00:00.000,Norwich,Aston Villa,1,0,Norwich,2,0,Norwich,G Scott,9,6,4,3,3,7,10,21,2,5,0,0,3,0,true,false,false
+2015-2016_WATFORD_TOTTENHAM,2015-2016,19,2015-12-28 00:00:00.000,Watford,Tottenham,1,1,DRAW,1,2,Tottenham,A Taylor,9,10,1,3,5,3,11,13,4,2,1,0,0,3,false,true,false
+2015-2016_WEST BROM_NEWCASTLE,2015-2016,19,2015-12-28 00:00:00.000,West Brom,Newcastle,0,0,DRAW,1,0,West Brom,M Jones,22,7,5,2,18,6,7,13,0,0,0,0,3,0,true,false,false
+2015-2016_WEST HAM_SOUTHAMPTON,2015-2016,19,2015-12-28 00:00:00.000,West Ham,Southampton,0,1,Southampton,2,1,West Ham,M Oliver,13,15,5,4,4,7,6,12,1,3,0,0,3,0,true,false,false
+2015-2016_LEICESTER_MAN CITY,2015-2016,19,2015-12-29 00:00:00.000,Leicester,Man City,0,0,DRAW,0,0,DRAW,C Pawson,11,21,4,5,1,13,11,8,1,3,0,0,1,1,false,false,true
+2015-2016_SUNDERLAND_LIVERPOOL,2015-2016,19,2015-12-30 00:00:00.000,Sunderland,Liverpool,0,0,DRAW,0,1,Liverpool,K Friend,8,17,3,6,6,4,8,16,1,3,0,0,0,3,false,true,false
+2015-2016_ARSENAL_NEWCASTLE,2015-2016,20,2016-01-02 00:00:00.000,Arsenal,Newcastle,0,0,DRAW,1,0,Arsenal,A Taylor,16,15,3,6,7,4,10,9,2,2,0,0,3,0,true,false,false
+2015-2016_LEICESTER_BOURNEMOUTH,2015-2016,20,2016-01-02 00:00:00.000,Leicester,Bournemouth,0,0,DRAW,0,0,DRAW,A Marriner,16,9,2,0,7,1,9,5,1,1,0,1,1,1,false,false,true
+2015-2016_MAN UNITED_SWANSEA,2015-2016,20,2016-01-02 00:00:00.000,Man United,Swansea,0,0,DRAW,2,1,Man United,J Moss,19,9,6,4,4,2,14,10,2,1,0,0,3,0,true,false,false
+2015-2016_NORWICH_SOUTHAMPTON,2015-2016,20,2016-01-02 00:00:00.000,Norwich,Southampton,0,0,DRAW,1,0,Norwich,M Clattenburg,10,10,1,4,4,9,9,7,1,0,0,1,3,0,true,false,false
+2015-2016_SUNDERLAND_ASTON VILLA,2015-2016,20,2016-01-02 00:00:00.000,Sunderland,Aston Villa,1,0,Sunderland,3,1,Sunderland,C Pawson,13,8,6,3,3,3,8,13,3,4,0,0,3,0,true,false,false
+2015-2016_WATFORD_MAN CITY,2015-2016,20,2016-01-02 00:00:00.000,Watford,Man City,0,0,DRAW,1,2,Man City,M Atkinson,11,16,3,5,4,5,6,10,1,0,0,0,0,3,false,true,false
+2015-2016_WEST BROM_STOKE,2015-2016,20,2016-01-02 00:00:00.000,West Brom,Stoke,0,0,DRAW,2,1,West Brom,L Mason,16,10,5,3,4,6,7,15,1,1,0,1,3,0,true,false,false
+2015-2016_WEST HAM_LIVERPOOL,2015-2016,20,2016-01-02 00:00:00.000,West Ham,Liverpool,1,0,West Ham,2,0,West Ham,R Madley,18,23,10,2,3,9,11,8,1,1,0,0,3,0,true,false,false
+2015-2016_CRYSTAL PALACE_CHELSEA,2015-2016,20,2016-01-03 00:00:00.000,Crystal Palace,Chelsea,0,1,Chelsea,0,3,Chelsea,K Friend,8,10,4,4,5,7,12,15,3,0,0,0,0,3,false,true,false
+2015-2016_EVERTON_TOTTENHAM,2015-2016,20,2016-01-03 00:00:00.000,Everton,Tottenham,1,1,DRAW,1,1,DRAW,M Oliver,12,19,3,4,4,4,8,11,1,2,0,0,1,1,false,false,true
+2015-2016_ASTON VILLA_CRYSTAL PALACE,2015-2016,21,2016-01-12 00:00:00.000,Aston Villa,Crystal Palace,0,0,DRAW,1,0,Aston Villa,M Clattenburg,13,9,3,1,9,0,15,9,2,1,0,0,3,0,true,false,false
+2015-2016_BOURNEMOUTH_WEST HAM,2015-2016,21,2016-01-12 00:00:00.000,Bournemouth,West Ham,1,0,Bournemouth,1,3,West Ham,M Atkinson,11,10,4,5,4,7,8,5,1,1,0,0,0,3,false,true,false
+2015-2016_NEWCASTLE_MAN UNITED,2015-2016,21,2016-01-12 00:00:00.000,Newcastle,Man United,1,2,Man United,3,3,DRAW,M Dean,14,12,6,4,5,3,10,12,1,3,0,0,1,1,false,false,true
+2015-2016_CHELSEA_WEST BROM,2015-2016,21,2016-01-13 00:00:00.000,Chelsea,West Brom,1,1,DRAW,2,2,DRAW,A Taylor,14,13,2,6,7,7,13,8,3,3,0,0,1,1,false,false,true
+2015-2016_LIVERPOOL_ARSENAL,2015-2016,21,2016-01-13 00:00:00.000,Liverpool,Arsenal,2,2,DRAW,3,3,DRAW,M Jones,22,14,6,5,9,3,9,7,2,0,0,0,1,1,false,false,true
+2015-2016_MAN CITY_EVERTON,2015-2016,21,2016-01-13 00:00:00.000,Man City,Everton,0,0,DRAW,0,0,DRAW,R East,22,7,5,2,12,5,5,6,0,1,0,0,1,1,false,false,true
+2015-2016_SOUTHAMPTON_WATFORD,2015-2016,21,2016-01-13 00:00:00.000,Southampton,Watford,1,0,Southampton,2,0,Southampton,C Pawson,15,4,7,1,8,1,9,11,1,2,0,0,3,0,true,false,false
+2015-2016_STOKE_NORWICH,2015-2016,21,2016-01-13 00:00:00.000,Stoke,Norwich,0,0,DRAW,3,1,Stoke,N Swarbrick,14,5,4,2,7,3,5,8,0,1,0,1,3,0,true,false,false
+2015-2016_SWANSEA_SUNDERLAND,2015-2016,21,2016-01-13 00:00:00.000,Swansea,Sunderland,2,1,Swansea,2,4,Sunderland,G Scott,10,7,5,5,8,6,9,12,2,0,1,0,0,3,false,true,false
+2015-2016_TOTTENHAM_LEICESTER,2015-2016,21,2016-01-13 00:00:00.000,Tottenham,Leicester,0,0,DRAW,0,1,Leicester,L Mason,21,10,5,2,16,8,13,10,1,0,0,0,0,3,false,true,false
+2015-2016_ASTON VILLA_LEICESTER,2015-2016,22,2016-01-16 00:00:00.000,Aston Villa,Leicester,0,1,Leicester,1,1,DRAW,R East,14,12,5,5,3,4,13,15,3,2,0,0,1,1,false,false,true
+2015-2016_BOURNEMOUTH_NORWICH,2015-2016,22,2016-01-16 00:00:00.000,Bournemouth,Norwich,1,0,Bournemouth,3,0,Bournemouth,R Madley,15,10,8,3,5,3,8,13,1,1,0,0,3,0,true,false,false
+2015-2016_CHELSEA_EVERTON,2015-2016,22,2016-01-16 00:00:00.000,Chelsea,Everton,0,0,DRAW,3,3,DRAW,M Jones,14,9,7,4,6,4,12,5,1,1,0,0,1,1,false,false,true
+2015-2016_MAN CITY_CRYSTAL PALACE,2015-2016,22,2016-01-16 00:00:00.000,Man City,Crystal Palace,2,0,Man City,4,0,Man City,J Moss,17,9,4,3,5,6,10,11,0,2,0,0,3,0,true,false,false
+2015-2016_NEWCASTLE_WEST HAM,2015-2016,22,2016-01-16 00:00:00.000,Newcastle,West Ham,2,0,Newcastle,2,1,Newcastle,N Swarbrick,23,10,10,3,3,3,9,4,1,0,0,0,3,0,true,false,false
+2015-2016_SOUTHAMPTON_WEST BROM,2015-2016,22,2016-01-16 00:00:00.000,Southampton,West Brom,2,0,Southampton,3,0,Southampton,M Atkinson,9,9,5,0,1,3,10,11,0,0,0,0,3,0,true,false,false
+2015-2016_TOTTENHAM_SUNDERLAND,2015-2016,22,2016-01-16 00:00:00.000,Tottenham,Sunderland,1,1,DRAW,4,1,Tottenham,M Dean,26,5,11,2,11,3,8,13,0,2,0,0,3,0,true,false,false
+2015-2016_LIVERPOOL_MAN UNITED,2015-2016,22,2016-01-17 00:00:00.000,Liverpool,Man United,0,0,DRAW,0,1,Man United,M Clattenburg,19,7,4,1,5,4,6,18,0,2,0,0,0,3,false,true,false
+2015-2016_STOKE_ARSENAL,2015-2016,22,2016-01-17 00:00:00.000,Stoke,Arsenal,0,0,DRAW,0,0,DRAW,C Pawson,14,8,6,3,6,6,16,10,0,0,0,0,1,1,false,false,true
+2015-2016_SWANSEA_WATFORD,2015-2016,22,2016-01-18 00:00:00.000,Swansea,Watford,1,0,Swansea,1,0,Swansea,M Oliver,10,13,2,2,6,3,8,11,2,2,0,0,3,0,true,false,false
+2015-2016_CRYSTAL PALACE_TOTTENHAM,2015-2016,23,2016-01-23 00:00:00.000,Crystal Palace,Tottenham,1,0,Crystal Palace,1,3,Tottenham,M Atkinson,11,24,3,11,3,10,11,12,2,2,0,0,0,3,false,true,false
+2015-2016_LEICESTER_STOKE,2015-2016,23,2016-01-23 00:00:00.000,Leicester,Stoke,1,0,Leicester,3,0,Leicester,M Dean,15,3,5,2,8,4,10,13,0,1,0,0,3,0,true,false,false
+2015-2016_MAN UNITED_SOUTHAMPTON,2015-2016,23,2016-01-23 00:00:00.000,Man United,Southampton,0,0,DRAW,0,1,Southampton,M Jones,8,7,1,2,4,4,11,8,0,0,0,0,0,3,false,true,false
+2015-2016_NORWICH_LIVERPOOL,2015-2016,23,2016-01-23 00:00:00.000,Norwich,Liverpool,2,1,Norwich,4,5,Liverpool,L Mason,6,13,5,7,3,3,10,14,0,1,0,0,0,3,false,true,false
+2015-2016_SUNDERLAND_BOURNEMOUTH,2015-2016,23,2016-01-23 00:00:00.000,Sunderland,Bournemouth,1,1,DRAW,1,1,DRAW,R East,10,15,5,5,3,4,5,9,1,1,0,0,1,1,false,false,true
+2015-2016_WATFORD_NEWCASTLE,2015-2016,23,2016-01-23 00:00:00.000,Watford,Newcastle,0,0,DRAW,2,1,Watford,A Marriner,13,11,5,2,2,7,10,12,2,1,0,0,3,0,true,false,false
+2015-2016_WEST BROM_ASTON VILLA,2015-2016,23,2016-01-23 00:00:00.000,West Brom,Aston Villa,0,0,DRAW,0,0,DRAW,R Madley,4,15,0,4,2,6,7,13,0,1,0,0,1,1,false,false,true
+2015-2016_WEST HAM_MAN CITY,2015-2016,23,2016-01-23 00:00:00.000,West Ham,Man City,1,1,DRAW,2,2,DRAW,C Pawson,10,16,3,3,5,2,11,15,2,3,0,0,1,1,false,false,true
+2015-2016_ARSENAL_CHELSEA,2015-2016,23,2016-01-24 00:00:00.000,Arsenal,Chelsea,0,1,Chelsea,0,1,Chelsea,M Clattenburg,9,12,1,6,6,7,14,13,1,3,1,0,0,3,false,true,false
+2015-2016_EVERTON_SWANSEA,2015-2016,23,2016-01-24 00:00:00.000,Everton,Swansea,1,2,Swansea,1,2,Swansea,A Taylor,20,7,2,5,7,1,5,12,0,3,0,0,0,3,false,true,false
+2015-2016_ARSENAL_SOUTHAMPTON,2015-2016,24,2016-02-02 00:00:00.000,Arsenal,Southampton,0,0,DRAW,0,0,DRAW,L Mason,21,14,11,3,13,3,11,19,2,1,0,0,1,1,false,false,true
+2015-2016_CRYSTAL PALACE_BOURNEMOUTH,2015-2016,24,2016-02-02 00:00:00.000,Crystal Palace,Bournemouth,1,1,DRAW,1,2,Bournemouth,M Jones,14,8,3,4,5,3,11,15,3,4,0,0,0,3,false,true,false
+2015-2016_LEICESTER_LIVERPOOL,2015-2016,24,2016-02-02 00:00:00.000,Leicester,Liverpool,0,0,DRAW,2,0,Leicester,A Marriner,13,14,6,2,3,12,6,7,0,1,0,0,3,0,true,false,false
+2015-2016_MAN UNITED_STOKE,2015-2016,24,2016-02-02 00:00:00.000,Man United,Stoke,2,0,Man United,3,0,Man United,R East,15,10,5,0,2,5,13,13,2,1,0,0,3,0,true,false,false
+2015-2016_NORWICH_TOTTENHAM,2015-2016,24,2016-02-02 00:00:00.000,Norwich,Tottenham,0,2,Tottenham,0,3,Tottenham,K Friend,10,17,2,6,6,8,8,9,2,2,0,0,0,3,false,true,false
+2015-2016_SUNDERLAND_MAN CITY,2015-2016,24,2016-02-02 00:00:00.000,Sunderland,Man City,0,1,Man City,0,1,Man City,S Attwell,11,6,2,2,8,4,6,15,1,4,0,0,0,3,false,true,false
+2015-2016_WEST BROM_SWANSEA,2015-2016,24,2016-02-02 00:00:00.000,West Brom,Swansea,0,0,DRAW,1,1,DRAW,N Swarbrick,17,18,7,4,7,7,12,13,0,0,0,0,1,1,false,false,true
+2015-2016_WEST HAM_ASTON VILLA,2015-2016,24,2016-02-02 00:00:00.000,West Ham,Aston Villa,0,0,DRAW,2,0,West Ham,J Moss,25,6,6,2,5,5,9,11,3,0,0,1,3,0,true,false,false
+2015-2016_EVERTON_NEWCASTLE,2015-2016,24,2016-02-03 00:00:00.000,Everton,Newcastle,1,0,Everton,3,0,Everton,C Pawson,18,7,7,3,3,3,8,15,1,2,0,1,3,0,true,false,false
+2015-2016_WATFORD_CHELSEA,2015-2016,24,2016-02-03 00:00:00.000,Watford,Chelsea,0,0,DRAW,0,0,DRAW,M Dean,12,12,3,4,7,7,10,13,2,1,0,0,1,1,false,false,true
+2015-2016_ASTON VILLA_NORWICH,2015-2016,25,2016-02-06 00:00:00.000,Aston Villa,Norwich,1,0,Aston Villa,2,0,Aston Villa,M Atkinson,10,12,3,4,2,11,10,11,0,2,0,0,3,0,true,false,false
+2015-2016_LIVERPOOL_SUNDERLAND,2015-2016,25,2016-02-06 00:00:00.000,Liverpool,Sunderland,0,0,DRAW,2,2,DRAW,R Madley,16,7,5,2,7,2,4,12,1,1,0,0,1,1,false,false,true
+2015-2016_MAN CITY_LEICESTER,2015-2016,25,2016-02-06 00:00:00.000,Man City,Leicester,0,1,Leicester,1,3,Leicester,A Taylor,22,14,4,7,11,4,9,15,2,2,0,0,0,3,false,true,false
+2015-2016_NEWCASTLE_WEST BROM,2015-2016,25,2016-02-06 00:00:00.000,Newcastle,West Brom,1,0,Newcastle,1,0,Newcastle,L Mason,19,7,7,0,8,4,12,12,0,3,0,0,3,0,true,false,false
+2015-2016_SOUTHAMPTON_WEST HAM,2015-2016,25,2016-02-06 00:00:00.000,Southampton,West Ham,1,0,Southampton,1,0,Southampton,M Clattenburg,8,18,2,2,4,5,17,10,1,2,1,0,3,0,true,false,false
+2015-2016_STOKE_EVERTON,2015-2016,25,2016-02-06 00:00:00.000,Stoke,Everton,0,3,Everton,0,3,Everton,A Marriner,11,14,3,6,6,4,11,8,1,0,0,0,0,3,false,true,false
+2015-2016_SWANSEA_CRYSTAL PALACE,2015-2016,25,2016-02-06 00:00:00.000,Swansea,Crystal Palace,1,0,Swansea,1,1,DRAW,M Dean,19,12,3,2,9,5,11,14,1,2,0,0,1,1,false,false,true
+2015-2016_TOTTENHAM_WATFORD,2015-2016,25,2016-02-06 00:00:00.000,Tottenham,Watford,0,0,DRAW,1,0,Tottenham,R East,26,3,9,0,15,1,12,9,0,1,0,0,3,0,true,false,false
+2015-2016_BOURNEMOUTH_ARSENAL,2015-2016,25,2016-02-07 00:00:00.000,Bournemouth,Arsenal,0,2,Arsenal,0,2,Arsenal,K Friend,17,10,4,5,7,3,6,8,0,1,0,0,0,3,false,true,false
+2015-2016_CHELSEA_MAN UNITED,2015-2016,25,2016-02-07 00:00:00.000,Chelsea,Man United,0,0,DRAW,1,1,DRAW,M Oliver,16,17,5,7,10,11,6,9,0,3,0,0,1,1,false,false,true
+2015-2016_BOURNEMOUTH_STOKE,2015-2016,26,2016-02-13 00:00:00.000,Bournemouth,Stoke,0,1,Stoke,1,3,Stoke,G Scott,11,11,2,6,9,2,7,18,4,2,0,0,0,3,false,true,false
+2015-2016_CHELSEA_NEWCASTLE,2015-2016,26,2016-02-13 00:00:00.000,Chelsea,Newcastle,3,0,Chelsea,5,1,Chelsea,R Madley,15,10,5,4,8,3,16,14,0,1,1,0,3,0,true,false,false
+2015-2016_CRYSTAL PALACE_WATFORD,2015-2016,26,2016-02-13 00:00:00.000,Crystal Palace,Watford,1,1,DRAW,1,2,Watford,R East,14,10,7,3,8,5,11,16,0,2,0,0,0,3,false,true,false
+2015-2016_EVERTON_WEST BROM,2015-2016,26,2016-02-13 00:00:00.000,Everton,West Brom,0,1,West Brom,0,1,West Brom,M Oliver,34,5,6,1,14,1,9,12,1,3,0,0,0,3,false,true,false
+2015-2016_NORWICH_WEST HAM,2015-2016,26,2016-02-13 00:00:00.000,Norwich,West Ham,0,0,DRAW,2,2,DRAW,M Jones,13,11,3,6,3,3,16,11,2,2,0,0,1,1,false,false,true
+2015-2016_SUNDERLAND_MAN UNITED,2015-2016,26,2016-02-13 00:00:00.000,Sunderland,Man United,1,1,DRAW,2,1,Sunderland,A Marriner,21,12,5,6,6,8,7,15,2,3,0,0,3,0,true,false,false
+2015-2016_SWANSEA_SOUTHAMPTON,2015-2016,26,2016-02-13 00:00:00.000,Swansea,Southampton,0,0,DRAW,0,1,Southampton,J Moss,13,13,2,5,5,4,10,12,0,3,0,0,0,3,false,true,false
+2015-2016_ARSENAL_LEICESTER,2015-2016,26,2016-02-14 00:00:00.000,Arsenal,Leicester,0,1,Leicester,2,1,Arsenal,M Atkinson,24,7,6,3,11,1,9,10,4,3,0,1,3,0,true,false,false
+2015-2016_ASTON VILLA_LIVERPOOL,2015-2016,26,2016-02-14 00:00:00.000,Aston Villa,Liverpool,0,2,Liverpool,0,6,Liverpool,N Swarbrick,6,11,1,9,0,6,10,9,3,1,0,0,0,3,false,true,false
+2015-2016_MAN CITY_TOTTENHAM,2015-2016,26,2016-02-14 00:00:00.000,Man City,Tottenham,0,0,DRAW,1,2,Tottenham,M Clattenburg,19,6,4,3,7,1,12,17,1,3,0,0,0,3,false,true,false
+2015-2016_LEICESTER_NORWICH,2015-2016,27,2016-02-27 00:00:00.000,Leicester,Norwich,0,0,DRAW,1,0,Leicester,N Swarbrick,13,9,3,1,3,4,9,11,0,2,0,0,3,0,true,false,false
+2015-2016_SOUTHAMPTON_CHELSEA,2015-2016,27,2016-02-27 00:00:00.000,Southampton,Chelsea,1,0,Southampton,1,2,Chelsea,M Atkinson,7,16,2,4,7,8,10,11,3,1,0,0,0,3,false,true,false
+2015-2016_STOKE_ASTON VILLA,2015-2016,27,2016-02-27 00:00:00.000,Stoke,Aston Villa,0,0,DRAW,2,1,Stoke,K Friend,11,5,3,1,11,0,7,15,0,3,0,0,3,0,true,false,false
+2015-2016_WATFORD_BOURNEMOUTH,2015-2016,27,2016-02-27 00:00:00.000,Watford,Bournemouth,0,0,DRAW,0,0,DRAW,A Taylor,14,11,1,3,4,5,14,17,3,1,0,0,1,1,false,false,true
+2015-2016_WEST BROM_CRYSTAL PALACE,2015-2016,27,2016-02-27 00:00:00.000,West Brom,Crystal Palace,3,0,West Brom,3,2,West Brom,J Moss,11,15,5,2,3,6,14,16,2,2,0,0,3,0,true,false,false
+2015-2016_WEST HAM_SUNDERLAND,2015-2016,27,2016-02-27 00:00:00.000,West Ham,Sunderland,1,0,West Ham,1,0,West Ham,M Dean,9,13,3,4,5,6,11,9,1,0,0,0,3,0,true,false,false
+2015-2016_MAN UNITED_ARSENAL,2015-2016,27,2016-02-28 00:00:00.000,Man United,Arsenal,2,1,Man United,3,2,Man United,C Pawson,7,13,5,5,2,3,21,15,4,3,0,0,3,0,true,false,false
+2015-2016_TOTTENHAM_SWANSEA,2015-2016,27,2016-02-28 00:00:00.000,Tottenham,Swansea,0,1,Swansea,2,1,Tottenham,M Jones,34,10,14,4,7,7,11,14,2,3,0,0,3,0,true,false,false
+2015-2016_ASTON VILLA_EVERTON,2015-2016,28,2016-03-01 00:00:00.000,Aston Villa,Everton,0,2,Everton,1,3,Everton,R East,14,10,5,7,9,8,8,7,3,1,0,0,0,3,false,true,false
+2015-2016_BOURNEMOUTH_SOUTHAMPTON,2015-2016,28,2016-03-01 00:00:00.000,Bournemouth,Southampton,1,0,Bournemouth,2,0,Bournemouth,M Dean,9,6,4,1,10,2,11,18,0,0,0,0,3,0,true,false,false
+2015-2016_LEICESTER_WEST BROM,2015-2016,28,2016-03-01 00:00:00.000,Leicester,West Brom,2,1,Leicester,2,2,DRAW,M Clattenburg,22,11,5,3,11,3,10,8,0,2,0,0,1,1,false,false,true
+2015-2016_NORWICH_CHELSEA,2015-2016,28,2016-03-01 00:00:00.000,Norwich,Chelsea,0,2,Chelsea,1,2,Chelsea,L Mason,13,10,2,2,4,4,17,5,3,2,0,0,0,3,false,true,false
+2015-2016_SUNDERLAND_CRYSTAL PALACE,2015-2016,28,2016-03-01 00:00:00.000,Sunderland,Crystal Palace,1,0,Sunderland,2,2,DRAW,A Taylor,17,13,6,5,4,5,11,14,1,1,0,0,1,1,false,false,true
+2015-2016_ARSENAL_SWANSEA,2015-2016,28,2016-03-02 00:00:00.000,Arsenal,Swansea,1,1,DRAW,1,2,Swansea,R Madley,18,11,4,2,7,3,8,11,0,2,0,0,0,3,false,true,false
+2015-2016_LIVERPOOL_MAN CITY,2015-2016,28,2016-03-02 00:00:00.000,Liverpool,Man City,2,0,Liverpool,3,0,Liverpool,M Atkinson,11,4,7,2,3,2,14,14,0,1,0,0,3,0,true,false,false
+2015-2016_MAN UNITED_WATFORD,2015-2016,28,2016-03-02 00:00:00.000,Man United,Watford,0,0,DRAW,1,0,Man United,M Jones,14,13,3,3,9,7,7,17,1,2,0,0,3,0,true,false,false
+2015-2016_STOKE_NEWCASTLE,2015-2016,28,2016-03-02 00:00:00.000,Stoke,Newcastle,0,0,DRAW,1,0,Stoke,N Swarbrick,9,5,2,3,5,2,11,6,1,0,0,0,3,0,true,false,false
+2015-2016_WEST HAM_TOTTENHAM,2015-2016,28,2016-03-02 00:00:00.000,West Ham,Tottenham,1,0,West Ham,1,0,West Ham,A Marriner,14,9,3,2,6,3,10,11,0,3,0,0,3,0,true,false,false
+2015-2016_CHELSEA_STOKE,2015-2016,29,2016-03-05 00:00:00.000,Chelsea,Stoke,1,0,Chelsea,1,1,DRAW,M Clattenburg,20,16,7,5,8,4,9,10,1,2,0,0,1,1,false,false,true
+2015-2016_EVERTON_WEST HAM,2015-2016,29,2016-03-05 00:00:00.000,Everton,West Ham,1,0,Everton,2,3,West Ham,A Taylor,15,17,8,5,9,6,12,13,2,3,1,0,0,3,false,true,false
+2015-2016_MAN CITY_ASTON VILLA,2015-2016,29,2016-03-05 00:00:00.000,Man City,Aston Villa,0,0,DRAW,4,0,Man City,L Mason,22,2,9,1,9,1,10,10,0,1,0,0,3,0,true,false,false
+2015-2016_NEWCASTLE_BOURNEMOUTH,2015-2016,29,2016-03-05 00:00:00.000,Newcastle,Bournemouth,0,1,Bournemouth,1,3,Bournemouth,P Tierney,14,16,3,5,5,4,13,8,1,3,0,0,0,3,false,true,false
+2015-2016_SOUTHAMPTON_SUNDERLAND,2015-2016,29,2016-03-05 00:00:00.000,Southampton,Sunderland,0,0,DRAW,1,1,DRAW,N Swarbrick,16,11,5,3,12,2,9,9,2,1,1,0,1,1,false,false,true
+2015-2016_SWANSEA_NORWICH,2015-2016,29,2016-03-05 00:00:00.000,Swansea,Norwich,0,0,DRAW,1,0,Swansea,C Pawson,10,8,3,3,5,0,14,15,2,5,0,0,3,0,true,false,false
+2015-2016_TOTTENHAM_ARSENAL,2015-2016,29,2016-03-05 00:00:00.000,Tottenham,Arsenal,0,1,Arsenal,2,2,DRAW,M Oliver,26,10,11,4,9,2,9,10,2,2,0,1,1,1,false,false,true
+2015-2016_WATFORD_LEICESTER,2015-2016,29,2016-03-05 00:00:00.000,Watford,Leicester,0,0,DRAW,0,1,Leicester,J Moss,11,14,4,7,3,8,10,11,2,2,0,0,0,3,false,true,false
+2015-2016_CRYSTAL PALACE_LIVERPOOL,2015-2016,29,2016-03-06 00:00:00.000,Crystal Palace,Liverpool,0,0,DRAW,1,2,Liverpool,A Marriner,14,19,4,5,6,6,12,16,1,2,0,1,0,3,false,true,false
+2015-2016_WEST BROM_MAN UNITED,2015-2016,29,2016-03-06 00:00:00.000,West Brom,Man United,0,0,DRAW,1,0,West Brom,M Dean,9,7,2,1,4,5,8,7,1,0,0,1,3,0,true,false,false
+2015-2016_BOURNEMOUTH_SWANSEA,2015-2016,30,2016-03-12 00:00:00.000,Bournemouth,Swansea,1,1,DRAW,3,2,Bournemouth,R East,12,12,4,4,5,3,12,11,1,0,0,0,3,0,true,false,false
+2015-2016_NORWICH_MAN CITY,2015-2016,30,2016-03-12 00:00:00.000,Norwich,Man City,0,0,DRAW,0,0,DRAW,J Moss,5,15,0,3,3,8,15,10,3,1,0,0,1,1,false,false,true
+2015-2016_STOKE_SOUTHAMPTON,2015-2016,30,2016-03-12 00:00:00.000,Stoke,Southampton,0,2,Southampton,1,2,Southampton,L Mason,13,11,2,4,1,4,13,12,1,2,0,1,0,3,false,true,false
+2015-2016_ASTON VILLA_TOTTENHAM,2015-2016,30,2016-03-13 00:00:00.000,Aston Villa,Tottenham,0,1,Tottenham,0,2,Tottenham,A Taylor,11,19,2,8,5,8,6,6,0,0,0,0,0,3,false,true,false
+2015-2016_LEICESTER_NEWCASTLE,2015-2016,30,2016-03-14 00:00:00.000,Leicester,Newcastle,1,0,Leicester,1,0,Leicester,C Pawson,10,13,1,2,8,4,4,9,0,0,0,0,3,0,true,false,false
+2015-2016_CHELSEA_WEST HAM,2015-2016,31,2016-03-19 00:00:00.000,Chelsea,West Ham,1,1,DRAW,2,2,DRAW,R Madley,22,13,5,6,10,9,13,14,3,5,0,0,1,1,false,false,true
+2015-2016_CRYSTAL PALACE_LEICESTER,2015-2016,31,2016-03-19 00:00:00.000,Crystal Palace,Leicester,0,1,Leicester,0,1,Leicester,M Jones,12,8,4,3,10,7,9,13,1,1,0,0,0,3,false,true,false
+2015-2016_EVERTON_ARSENAL,2015-2016,31,2016-03-19 00:00:00.000,Everton,Arsenal,0,2,Arsenal,0,2,Arsenal,M Clattenburg,8,11,2,3,7,5,7,10,0,0,0,0,0,3,false,true,false
+2015-2016_SWANSEA_ASTON VILLA,2015-2016,31,2016-03-19 00:00:00.000,Swansea,Aston Villa,0,0,DRAW,1,0,Swansea,M Dean,10,12,1,2,4,6,9,10,3,2,0,0,3,0,true,false,false
+2015-2016_WATFORD_STOKE,2015-2016,31,2016-03-19 00:00:00.000,Watford,Stoke,0,1,Stoke,1,2,Stoke,C Pawson,9,9,4,6,9,2,10,14,3,1,0,0,0,3,false,true,false
+2015-2016_WEST BROM_NORWICH,2015-2016,31,2016-03-19 00:00:00.000,West Brom,Norwich,0,0,DRAW,0,1,Norwich,A Taylor,10,7,0,1,4,3,8,13,1,2,0,0,0,3,false,true,false
+2015-2016_MAN CITY_MAN UNITED,2015-2016,31,2016-03-20 00:00:00.000,Man City,Man United,0,1,Man United,0,1,Man United,M Oliver,26,5,2,3,11,5,9,12,1,1,0,0,0,3,false,true,false
+2015-2016_NEWCASTLE_SUNDERLAND,2015-2016,31,2016-03-20 00:00:00.000,Newcastle,Sunderland,0,1,Sunderland,1,1,DRAW,M Atkinson,17,14,8,4,2,5,14,7,4,1,0,0,1,1,false,false,true
+2015-2016_SOUTHAMPTON_LIVERPOOL,2015-2016,31,2016-03-20 00:00:00.000,Southampton,Liverpool,0,2,Liverpool,3,2,Southampton,R East,16,18,5,9,3,5,10,13,1,3,0,0,3,0,true,false,false
+2015-2016_TOTTENHAM_BOURNEMOUTH,2015-2016,31,2016-03-20 00:00:00.000,Tottenham,Bournemouth,2,0,Tottenham,3,0,Tottenham,N Swarbrick,17,2,8,0,4,5,11,6,0,1,0,0,3,0,true,false,false
+2015-2016_ARSENAL_WATFORD,2015-2016,32,2016-04-02 00:00:00.000,Arsenal,Watford,2,0,Arsenal,4,0,Arsenal,A Taylor,19,6,12,2,8,3,7,10,1,1,0,0,3,0,true,false,false
+2015-2016_ASTON VILLA_CHELSEA,2015-2016,32,2016-04-02 00:00:00.000,Aston Villa,Chelsea,0,2,Chelsea,0,4,Chelsea,N Swarbrick,15,11,4,8,7,2,12,8,4,1,1,0,0,3,false,true,false
+2015-2016_BOURNEMOUTH_MAN CITY,2015-2016,32,2016-04-02 00:00:00.000,Bournemouth,Man City,0,3,Man City,0,4,Man City,R Madley,11,15,2,7,4,4,9,8,0,1,0,0,0,3,false,true,false
+2015-2016_LIVERPOOL_TOTTENHAM,2015-2016,32,2016-04-02 00:00:00.000,Liverpool,Tottenham,0,0,DRAW,1,1,DRAW,J Moss,15,18,7,5,12,9,11,11,2,0,0,0,1,1,false,false,true
+2015-2016_NORWICH_NEWCASTLE,2015-2016,32,2016-04-02 00:00:00.000,Norwich,Newcastle,1,0,Norwich,3,2,Norwich,M Dean,13,13,6,5,6,5,6,11,0,0,0,0,3,0,true,false,false
+2015-2016_STOKE_SWANSEA,2015-2016,32,2016-04-02 00:00:00.000,Stoke,Swansea,1,0,Stoke,2,2,DRAW,M Atkinson,12,12,5,3,5,5,6,16,0,1,0,0,1,1,false,false,true
+2015-2016_SUNDERLAND_WEST BROM,2015-2016,32,2016-04-02 00:00:00.000,Sunderland,West Brom,0,0,DRAW,0,0,DRAW,R East,22,3,7,0,9,3,11,13,1,1,0,0,1,1,false,false,true
+2015-2016_WEST HAM_CRYSTAL PALACE,2015-2016,32,2016-04-02 00:00:00.000,West Ham,Crystal Palace,2,1,West Ham,2,2,DRAW,M Clattenburg,18,12,6,5,4,5,12,19,2,2,1,0,1,1,false,false,true
+2015-2016_LEICESTER_SOUTHAMPTON,2015-2016,32,2016-04-03 00:00:00.000,Leicester,Southampton,1,0,Leicester,1,0,Leicester,M Oliver,11,10,4,2,7,8,12,13,2,2,0,0,3,0,true,false,false
+2015-2016_MAN UNITED_EVERTON,2015-2016,32,2016-04-03 00:00:00.000,Man United,Everton,0,0,DRAW,1,0,Man United,A Marriner,10,7,2,1,5,5,15,6,2,0,0,0,3,0,true,false,false
+2015-2016_ASTON VILLA_BOURNEMOUTH,2015-2016,33,2016-04-09 00:00:00.000,Aston Villa,Bournemouth,0,1,Bournemouth,1,2,Bournemouth,M Atkinson,6,12,1,3,3,8,13,11,2,2,0,0,0,3,false,true,false
+2015-2016_CRYSTAL PALACE_NORWICH,2015-2016,33,2016-04-09 00:00:00.000,Crystal Palace,Norwich,0,0,DRAW,1,0,Crystal Palace,M Oliver,13,13,6,4,10,4,13,10,2,1,0,0,3,0,true,false,false
+2015-2016_MAN CITY_WEST BROM,2015-2016,33,2016-04-09 00:00:00.000,Man City,West Brom,1,1,DRAW,2,1,Man City,M Jones,13,13,4,2,8,8,10,7,0,1,0,0,3,0,true,false,false
+2015-2016_SOUTHAMPTON_NEWCASTLE,2015-2016,33,2016-04-09 00:00:00.000,Southampton,Newcastle,2,0,Southampton,3,1,Southampton,R Madley,20,5,6,3,11,2,8,7,0,0,0,0,3,0,true,false,false
+2015-2016_SWANSEA_CHELSEA,2015-2016,33,2016-04-09 00:00:00.000,Swansea,Chelsea,1,0,Swansea,1,0,Swansea,A Marriner,12,8,6,2,1,9,15,13,5,4,0,0,3,0,true,false,false
+2015-2016_WATFORD_EVERTON,2015-2016,33,2016-04-09 00:00:00.000,Watford,Everton,1,1,DRAW,1,1,DRAW,K Friend,13,12,5,7,7,6,13,10,2,1,0,0,1,1,false,false,true
+2015-2016_WEST HAM_ARSENAL,2015-2016,33,2016-04-09 00:00:00.000,West Ham,Arsenal,2,2,DRAW,3,3,DRAW,C Pawson,19,11,7,6,7,4,11,8,2,0,0,0,1,1,false,false,true
+2015-2016_LIVERPOOL_STOKE,2015-2016,33,2016-04-10 00:00:00.000,Liverpool,Stoke,2,1,Liverpool,4,1,Liverpool,M Clattenburg,14,10,6,3,6,3,14,14,0,2,0,0,3,0,true,false,false
+2015-2016_SUNDERLAND_LEICESTER,2015-2016,33,2016-04-10 00:00:00.000,Sunderland,Leicester,0,0,DRAW,0,2,Leicester,A Taylor,15,17,1,7,1,7,9,9,1,1,0,0,0,3,false,true,false
+2015-2016_TOTTENHAM_MAN UNITED,2015-2016,33,2016-04-10 00:00:00.000,Tottenham,Man United,0,0,DRAW,3,0,Tottenham,M Dean,16,5,8,1,2,7,10,10,3,3,0,0,3,0,true,false,false
+2015-2016_CRYSTAL PALACE_EVERTON,2015-2016,33,2016-04-13 00:00:00.000,Crystal Palace,Everton,0,0,DRAW,0,0,DRAW,M Jones,18,9,6,5,10,7,7,9,0,1,0,1,1,1,false,false,true
+2015-2016_CHELSEA_MAN CITY,2015-2016,34,2016-04-16 00:00:00.000,Chelsea,Man City,0,1,Man City,0,3,Man City,M Dean,11,11,4,8,11,3,12,15,2,3,1,0,0,3,false,true,false
+2015-2016_EVERTON_SOUTHAMPTON,2015-2016,34,2016-04-16 00:00:00.000,Everton,Southampton,0,0,DRAW,1,1,DRAW,C Pawson,7,18,2,4,3,10,8,14,1,1,0,0,1,1,false,false,true
+2015-2016_MAN UNITED_ASTON VILLA,2015-2016,34,2016-04-16 00:00:00.000,Man United,Aston Villa,1,0,Man United,1,0,Man United,K Friend,13,7,4,1,14,3,9,10,0,1,0,0,3,0,true,false,false
+2015-2016_NEWCASTLE_SWANSEA,2015-2016,34,2016-04-16 00:00:00.000,Newcastle,Swansea,1,0,Newcastle,3,0,Newcastle,L Mason,12,11,7,1,3,7,13,9,2,1,0,0,3,0,true,false,false
+2015-2016_NORWICH_SUNDERLAND,2015-2016,34,2016-04-16 00:00:00.000,Norwich,Sunderland,0,1,Sunderland,0,3,Sunderland,A Marriner,19,8,6,3,14,0,7,11,2,2,0,0,0,3,false,true,false
+2015-2016_WEST BROM_WATFORD,2015-2016,34,2016-04-16 00:00:00.000,West Brom,Watford,0,1,Watford,0,1,Watford,M Oliver,16,11,4,4,9,3,11,17,0,3,0,0,0,3,false,true,false
+2015-2016_ARSENAL_CRYSTAL PALACE,2015-2016,34,2016-04-17 00:00:00.000,Arsenal,Crystal Palace,1,0,Arsenal,1,1,DRAW,R East,21,7,6,2,10,5,7,13,0,2,0,0,1,1,false,false,true
+2015-2016_BOURNEMOUTH_LIVERPOOL,2015-2016,34,2016-04-17 00:00:00.000,Bournemouth,Liverpool,0,2,Liverpool,1,2,Liverpool,M Jones,18,19,5,6,5,4,9,9,0,0,0,0,0,3,false,true,false
+2015-2016_LEICESTER_WEST HAM,2015-2016,34,2016-04-17 00:00:00.000,Leicester,West Ham,1,0,Leicester,2,2,DRAW,J Moss,6,19,2,4,0,5,14,14,1,3,1,0,1,1,false,false,true
+2015-2016_STOKE_TOTTENHAM,2015-2016,34,2016-04-18 00:00:00.000,Stoke,Tottenham,0,1,Tottenham,0,4,Tottenham,N Swarbrick,12,23,2,6,5,3,12,12,2,0,0,0,0,3,false,true,false
+2015-2016_NEWCASTLE_MAN CITY,2015-2016,34,2016-04-19 00:00:00.000,Newcastle,Man City,1,1,DRAW,1,1,DRAW,K Friend,5,9,3,5,5,3,13,8,3,2,0,0,1,1,false,false,true
+2015-2016_LIVERPOOL_EVERTON,2015-2016,34,2016-04-20 00:00:00.000,Liverpool,Everton,2,0,Liverpool,4,0,Liverpool,R Madley,37,3,13,0,9,1,8,11,1,1,0,1,3,0,true,false,false
+2015-2016_MAN UNITED_CRYSTAL PALACE,2015-2016,34,2016-04-20 00:00:00.000,Man United,Crystal Palace,1,0,Man United,2,0,Man United,L Mason,16,5,10,0,10,2,13,7,1,2,0,0,3,0,true,false,false
+2015-2016_WEST HAM_WATFORD,2015-2016,34,2016-04-20 00:00:00.000,West Ham,Watford,2,0,West Ham,3,1,West Ham,M Dean,18,7,7,4,4,2,11,17,0,2,0,1,3,0,true,false,false
+2015-2016_ARSENAL_WEST BROM,2015-2016,34,2016-04-21 00:00:00.000,Arsenal,West Brom,2,0,Arsenal,2,0,Arsenal,J Moss,16,8,7,1,2,6,14,14,0,1,0,0,3,0,true,false,false
+2015-2016_ASTON VILLA_SOUTHAMPTON,2015-2016,35,2016-04-23 00:00:00.000,Aston Villa,Southampton,1,2,Southampton,2,4,Southampton,N Swarbrick,16,17,7,7,6,11,8,9,2,0,0,0,0,3,false,true,false
+2015-2016_BOURNEMOUTH_CHELSEA,2015-2016,35,2016-04-23 00:00:00.000,Bournemouth,Chelsea,1,2,Chelsea,1,4,Chelsea,R East,13,16,4,4,10,7,11,4,1,0,0,0,0,3,false,true,false
+2015-2016_LIVERPOOL_NEWCASTLE,2015-2016,35,2016-04-23 00:00:00.000,Liverpool,Newcastle,2,0,Liverpool,2,2,DRAW,A Marriner,13,6,4,3,5,4,8,17,1,1,0,0,1,1,false,false,true
+2015-2016_MAN CITY_STOKE,2015-2016,35,2016-04-23 00:00:00.000,Man City,Stoke,2,0,Man City,4,0,Man City,R Madley,11,14,6,2,9,4,8,8,0,0,0,0,3,0,true,false,false
+2015-2016_LEICESTER_SWANSEA,2015-2016,35,2016-04-24 00:00:00.000,Leicester,Swansea,2,0,Leicester,4,0,Leicester,M Clattenburg,18,9,9,1,4,6,15,10,1,2,0,0,3,0,true,false,false
+2015-2016_SUNDERLAND_ARSENAL,2015-2016,35,2016-04-24 00:00:00.000,Sunderland,Arsenal,0,0,DRAW,0,0,DRAW,M Dean,12,20,3,7,7,7,10,8,2,4,0,0,1,1,false,false,true
+2015-2016_TOTTENHAM_WEST BROM,2015-2016,35,2016-04-25 00:00:00.000,Tottenham,West Brom,1,0,Tottenham,1,1,DRAW,M Jones,19,16,2,3,9,7,8,13,0,1,0,0,1,1,false,false,true
+2015-2016_ARSENAL_NORWICH,2015-2016,36,2016-04-30 00:00:00.000,Arsenal,Norwich,0,0,DRAW,1,0,Arsenal,M Jones,14,12,3,3,7,3,8,7,1,0,0,0,3,0,true,false,false
+2015-2016_EVERTON_BOURNEMOUTH,2015-2016,36,2016-04-30 00:00:00.000,Everton,Bournemouth,1,1,DRAW,2,1,Everton,N Swarbrick,12,16,5,2,3,5,4,8,1,0,0,0,3,0,true,false,false
+2015-2016_NEWCASTLE_CRYSTAL PALACE,2015-2016,36,2016-04-30 00:00:00.000,Newcastle,Crystal Palace,0,0,DRAW,1,0,Newcastle,M Dean,10,9,4,3,4,8,11,12,2,0,0,0,3,0,true,false,false
+2015-2016_STOKE_SUNDERLAND,2015-2016,36,2016-04-30 00:00:00.000,Stoke,Sunderland,0,0,DRAW,1,1,DRAW,C Pawson,11,14,3,5,2,8,13,13,2,2,0,0,1,1,false,false,true
+2015-2016_WATFORD_ASTON VILLA,2015-2016,36,2016-04-30 00:00:00.000,Watford,Aston Villa,1,1,DRAW,3,2,Watford,A Taylor,18,7,6,2,8,4,14,10,2,3,0,1,3,0,true,false,false
+2015-2016_WEST BROM_WEST HAM,2015-2016,36,2016-04-30 00:00:00.000,West Brom,West Ham,0,2,West Ham,0,3,West Ham,L Mason,15,8,5,4,8,6,14,7,0,0,0,0,0,3,false,true,false
+2015-2016_MAN UNITED_LEICESTER,2015-2016,36,2016-05-01 00:00:00.000,Man United,Leicester,1,1,DRAW,1,1,DRAW,M Oliver,21,14,6,3,6,5,16,10,3,0,0,1,1,1,false,false,true
+2015-2016_SOUTHAMPTON_MAN CITY,2015-2016,36,2016-05-01 00:00:00.000,Southampton,Man City,2,1,Southampton,4,2,Southampton,A Marriner,14,6,7,5,8,2,12,9,2,1,0,0,3,0,true,false,false
+2015-2016_SWANSEA_LIVERPOOL,2015-2016,36,2016-05-01 00:00:00.000,Swansea,Liverpool,2,0,Swansea,3,1,Swansea,R East,18,11,9,3,4,7,12,13,2,2,0,1,3,0,true,false,false
+2015-2016_CHELSEA_TOTTENHAM,2015-2016,36,2016-05-02 00:00:00.000,Chelsea,Tottenham,0,2,Tottenham,2,2,DRAW,M Clattenburg,13,16,5,5,7,8,9,20,3,9,0,0,1,1,false,false,true
+2015-2016_ASTON VILLA_NEWCASTLE,2015-2016,37,2016-05-07 00:00:00.000,Aston Villa,Newcastle,0,0,DRAW,0,0,DRAW,R Madley,2,9,0,3,0,5,8,13,1,1,0,0,1,1,false,false,true
+2015-2016_BOURNEMOUTH_WEST BROM,2015-2016,37,2016-05-07 00:00:00.000,Bournemouth,West Brom,0,1,West Brom,1,1,DRAW,M Clattenburg,12,12,4,4,5,3,5,8,2,1,0,0,1,1,false,false,true
+2015-2016_CRYSTAL PALACE_STOKE,2015-2016,37,2016-05-07 00:00:00.000,Crystal Palace,Stoke,0,1,Stoke,2,1,Crystal Palace,K Friend,17,12,4,3,4,3,8,18,2,3,0,0,3,0,true,false,false
+2015-2016_LEICESTER_EVERTON,2015-2016,37,2016-05-07 00:00:00.000,Leicester,Everton,2,0,Leicester,3,1,Leicester,A Marriner,32,9,8,5,12,4,4,12,0,3,0,0,3,0,true,false,false
+2015-2016_NORWICH_MAN UNITED,2015-2016,37,2016-05-07 00:00:00.000,Norwich,Man United,0,0,DRAW,0,1,Man United,C Pawson,8,15,2,2,1,6,11,10,1,0,0,0,0,3,false,true,false
+2015-2016_SUNDERLAND_CHELSEA,2015-2016,37,2016-05-07 00:00:00.000,Sunderland,Chelsea,1,2,Chelsea,3,2,Sunderland,M Jones,15,9,4,8,3,3,11,9,4,1,0,1,3,0,true,false,false
+2015-2016_WEST HAM_SWANSEA,2015-2016,37,2016-05-07 00:00:00.000,West Ham,Swansea,0,2,Swansea,1,4,Swansea,M Oliver,25,13,7,6,13,3,11,8,3,0,0,0,0,3,false,true,false
+2015-2016_LIVERPOOL_WATFORD,2015-2016,37,2016-05-08 00:00:00.000,Liverpool,Watford,1,0,Liverpool,2,0,Liverpool,L Mason,19,14,5,3,8,8,10,15,1,2,0,0,3,0,true,false,false
+2015-2016_MAN CITY_ARSENAL,2015-2016,37,2016-05-08 00:00:00.000,Man City,Arsenal,1,1,DRAW,2,2,DRAW,A Taylor,14,5,3,2,7,2,16,10,2,1,0,0,1,1,false,false,true
+2015-2016_TOTTENHAM_SOUTHAMPTON,2015-2016,37,2016-05-08 00:00:00.000,Tottenham,Southampton,1,1,DRAW,1,2,Southampton,J Moss,20,10,6,2,10,2,8,16,0,3,0,0,0,3,false,true,false
+2015-2016_WEST HAM_MAN UNITED,2015-2016,37,2016-05-10 00:00:00.000,West Ham,Man United,1,0,West Ham,3,2,West Ham,M Dean,20,3,6,2,6,2,6,18,1,3,0,0,3,0,true,false,false
+2015-2016_LIVERPOOL_CHELSEA,2015-2016,37,2016-05-11 00:00:00.000,Liverpool,Chelsea,0,1,Chelsea,1,1,DRAW,M Oliver,28,13,9,7,7,3,11,12,3,1,0,0,1,1,false,false,true
+2015-2016_NORWICH_WATFORD,2015-2016,37,2016-05-11 00:00:00.000,Norwich,Watford,3,1,Norwich,4,2,Norwich,R East,18,12,6,7,5,1,8,12,2,3,0,0,3,0,true,false,false
+2015-2016_SUNDERLAND_EVERTON,2015-2016,37,2016-05-11 00:00:00.000,Sunderland,Everton,2,0,Sunderland,3,0,Sunderland,A Taylor,14,17,8,6,5,5,15,7,1,0,0,0,3,0,true,false,false
+2015-2016_ARSENAL_ASTON VILLA,2015-2016,38,2016-05-15 00:00:00.000,Arsenal,Aston Villa,1,0,Arsenal,4,0,Arsenal,M Clattenburg,16,5,7,2,5,4,12,6,0,1,0,0,3,0,true,false,false
+2015-2016_CHELSEA_LEICESTER,2015-2016,38,2016-05-15 00:00:00.000,Chelsea,Leicester,0,0,DRAW,1,1,DRAW,C Pawson,17,18,4,5,7,6,4,12,0,0,0,0,1,1,false,false,true
+2015-2016_EVERTON_NORWICH,2015-2016,38,2016-05-15 00:00:00.000,Everton,Norwich,2,0,Everton,3,0,Everton,L Mason,15,10,8,2,4,11,7,11,0,0,0,0,3,0,true,false,false
+2015-2016_NEWCASTLE_TOTTENHAM,2015-2016,38,2016-05-15 00:00:00.000,Newcastle,Tottenham,2,0,Newcastle,5,1,Newcastle,A Taylor,19,17,10,5,3,8,7,6,1,2,1,0,3,0,true,false,false
+2015-2016_SOUTHAMPTON_CRYSTAL PALACE,2015-2016,38,2016-05-15 00:00:00.000,Southampton,Crystal Palace,1,0,Southampton,4,1,Southampton,M Oliver,18,16,5,4,2,5,7,14,1,2,0,0,3,0,true,false,false
+2015-2016_STOKE_WEST HAM,2015-2016,38,2016-05-15 00:00:00.000,Stoke,West Ham,0,1,West Ham,2,1,Stoke,M Jones,7,20,4,7,4,10,8,12,3,1,0,0,3,0,true,false,false
+2015-2016_SWANSEA_MAN CITY,2015-2016,38,2016-05-15 00:00:00.000,Swansea,Man City,1,1,DRAW,1,1,DRAW,M Dean,4,18,1,5,4,4,4,19,1,3,0,0,1,1,false,false,true
+2015-2016_WATFORD_SUNDERLAND,2015-2016,38,2016-05-15 00:00:00.000,Watford,Sunderland,0,1,Sunderland,2,2,DRAW,K Friend,21,6,6,4,7,4,11,10,1,0,0,0,1,1,false,false,true
+2015-2016_WEST BROM_LIVERPOOL,2015-2016,38,2016-05-15 00:00:00.000,West Brom,Liverpool,1,1,DRAW,1,1,DRAW,R Madley,13,7,1,3,7,5,11,14,3,1,0,0,1,1,false,false,true
+2015-2016_MAN UNITED_BOURNEMOUTH,2015-2016,38,2016-05-17 00:00:00.000,Man United,Bournemouth,1,0,Man United,3,1,Man United,J Moss,12,7,5,0,7,1,9,8,1,0,0,0,3,0,true,false,false

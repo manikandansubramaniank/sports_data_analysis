@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+2010-2011_ASTON VILLA_WEST HAM,2010-2011,1,2010-08-14 00:00:00.000,Aston Villa,West Ham,2,0,Aston Villa,3,0,Aston Villa,M Dean,23,12,11,2,16,7,15,15,1,2,0,0,3,0,true,false,false
+2010-2011_BLACKBURN_EVERTON,2010-2011,1,2010-08-14 00:00:00.000,Blackburn,Everton,1,0,Blackburn,1,0,Blackburn,P Dowd,7,17,2,12,1,3,19,14,2,1,0,0,3,0,true,false,false
+2010-2011_BOLTON_FULHAM,2010-2011,1,2010-08-14 00:00:00.000,Bolton,Fulham,0,0,DRAW,0,0,DRAW,S Attwell,13,12,9,7,4,8,12,13,1,3,0,0,1,1,false,false,true
+2010-2011_CHELSEA_WEST BROM,2010-2011,1,2010-08-14 00:00:00.000,Chelsea,West Brom,2,0,Chelsea,6,0,Chelsea,M Clattenburg,18,10,13,4,3,1,10,10,1,0,0,0,3,0,true,false,false
+2010-2011_SUNDERLAND_BIRMINGHAM,2010-2011,1,2010-08-14 00:00:00.000,Sunderland,Birmingham,1,0,Sunderland,2,2,DRAW,A Taylor,6,13,2,7,3,6,13,10,3,3,1,0,1,1,false,false,true
+2010-2011_TOTTENHAM_MAN CITY,2010-2011,1,2010-08-14 00:00:00.000,Tottenham,Man City,0,0,DRAW,0,0,DRAW,A Marriner,22,11,18,7,10,3,13,16,0,2,0,0,1,1,false,false,true
+2010-2011_WIGAN_BLACKPOOL,2010-2011,1,2010-08-14 00:00:00.000,Wigan,Blackpool,0,3,Blackpool,0,4,Blackpool,M Halsey,11,9,6,7,6,4,8,11,1,1,0,0,0,3,false,true,false
+2010-2011_WOLVES_STOKE,2010-2011,1,2010-08-14 00:00:00.000,Wolves,Stoke,2,0,Wolves,2,1,Wolves,L Probert,13,10,7,6,5,5,17,13,0,2,0,0,3,0,true,false,false
+2010-2011_LIVERPOOL_ARSENAL,2010-2011,1,2010-08-15 00:00:00.000,Liverpool,Arsenal,0,0,DRAW,1,1,DRAW,M Atkinson,7,14,4,7,9,11,13,15,1,3,1,1,1,1,false,false,true
+2010-2011_MAN UNITED_NEWCASTLE,2010-2011,1,2010-08-16 00:00:00.000,Man United,Newcastle,2,0,Man United,3,0,Man United,C Foy,18,7,10,3,5,3,9,5,2,2,0,0,3,0,true,false,false
+2010-2011_ARSENAL_BLACKPOOL,2010-2011,2,2010-08-21 00:00:00.000,Arsenal,Blackpool,3,0,Arsenal,6,0,Arsenal,M Jones,26,3,16,1,8,2,9,3,0,0,0,1,3,0,true,false,false
+2010-2011_BIRMINGHAM_BLACKBURN,2010-2011,2,2010-08-21 00:00:00.000,Birmingham,Blackburn,0,0,DRAW,2,1,Birmingham,M Oliver,10,7,7,2,4,12,13,14,2,3,0,0,3,0,true,false,false
+2010-2011_EVERTON_WOLVES,2010-2011,2,2010-08-21 00:00:00.000,Everton,Wolves,1,0,Everton,1,1,DRAW,L Mason,14,9,6,4,3,3,18,15,1,2,0,0,1,1,false,false,true
+2010-2011_STOKE_TOTTENHAM,2010-2011,2,2010-08-21 00:00:00.000,Stoke,Tottenham,1,2,Tottenham,1,2,Tottenham,C Foy,15,7,10,6,6,2,15,4,3,1,0,0,0,3,false,true,false
+2010-2011_WEST BROM_SUNDERLAND,2010-2011,2,2010-08-21 00:00:00.000,West Brom,Sunderland,0,0,DRAW,1,0,West Brom,K Friend,11,10,5,4,4,6,16,12,2,2,0,0,3,0,true,false,false
+2010-2011_WEST HAM_BOLTON,2010-2011,2,2010-08-21 00:00:00.000,West Ham,Bolton,0,0,DRAW,1,3,Bolton,A Marriner,17,12,10,8,8,5,11,18,2,4,0,0,0,3,false,true,false
+2010-2011_WIGAN_CHELSEA,2010-2011,2,2010-08-21 00:00:00.000,Wigan,Chelsea,0,1,Chelsea,0,6,Chelsea,M Dean,17,10,12,8,0,0,12,7,1,2,0,0,0,3,false,true,false
+2010-2011_FULHAM_MAN UNITED,2010-2011,2,2010-08-22 00:00:00.000,Fulham,Man United,0,1,Man United,2,2,DRAW,P Walton,16,14,8,7,5,11,7,6,2,2,0,0,1,1,false,false,true
+2010-2011_NEWCASTLE_ASTON VILLA,2010-2011,2,2010-08-22 00:00:00.000,Newcastle,Aston Villa,3,0,Newcastle,6,0,Newcastle,M Atkinson,20,3,14,1,10,2,15,12,3,1,0,0,3,0,true,false,false
+2010-2011_MAN CITY_LIVERPOOL,2010-2011,2,2010-08-23 00:00:00.000,Man City,Liverpool,1,0,Man City,3,0,Man City,P Dowd,8,13,3,7,5,4,13,12,1,1,0,0,3,0,true,false,false
+2010-2011_BLACKBURN_ARSENAL,2010-2011,3,2010-08-28 00:00:00.000,Blackburn,Arsenal,1,1,DRAW,1,2,Arsenal,C Foy,15,14,7,9,4,8,9,7,1,0,0,0,0,3,false,true,false
+2010-2011_BLACKPOOL_FULHAM,2010-2011,3,2010-08-28 00:00:00.000,Blackpool,Fulham,0,1,Fulham,2,2,DRAW,M Oliver,14,12,5,7,4,5,13,16,1,0,0,0,1,1,false,false,true
+2010-2011_CHELSEA_STOKE,2010-2011,3,2010-08-28 00:00:00.000,Chelsea,Stoke,1,0,Chelsea,2,0,Chelsea,M Atkinson,15,9,6,3,6,1,5,10,0,2,0,0,3,0,true,false,false
+2010-2011_MAN UNITED_WEST HAM,2010-2011,3,2010-08-28 00:00:00.000,Man United,West Ham,1,0,Man United,3,0,Man United,M Clattenburg,18,7,11,2,9,3,6,11,1,2,0,0,3,0,true,false,false
+2010-2011_TOTTENHAM_WIGAN,2010-2011,3,2010-08-28 00:00:00.000,Tottenham,Wigan,0,0,DRAW,0,1,Wigan,P Dowd,12,13,7,5,16,7,10,11,3,2,0,0,0,3,false,true,false
+2010-2011_WOLVES_NEWCASTLE,2010-2011,3,2010-08-28 00:00:00.000,Wolves,Newcastle,1,0,Wolves,1,1,DRAW,S Attwell,5,11,2,6,5,3,20,17,7,4,0,0,1,1,false,false,true
+2010-2011_ASTON VILLA_EVERTON,2010-2011,3,2010-08-29 00:00:00.000,Aston Villa,Everton,1,0,Aston Villa,1,0,Aston Villa,M Jones,12,15,6,9,4,16,19,10,4,0,0,0,3,0,true,false,false
+2010-2011_BOLTON_BIRMINGHAM,2010-2011,3,2010-08-29 00:00:00.000,Bolton,Birmingham,0,1,Birmingham,2,2,DRAW,K Friend,11,9,8,5,6,1,19,17,2,3,1,0,1,1,false,false,true
+2010-2011_LIVERPOOL_WEST BROM,2010-2011,3,2010-08-29 00:00:00.000,Liverpool,West Brom,0,0,DRAW,1,0,Liverpool,L Probert,11,14,7,5,7,6,9,8,0,0,0,1,3,0,true,false,false
+2010-2011_SUNDERLAND_MAN CITY,2010-2011,3,2010-08-29 00:00:00.000,Sunderland,Man City,0,0,DRAW,1,0,Sunderland,M Dean,12,9,4,7,3,7,5,9,0,3,0,0,3,0,true,false,false
+2010-2011_ARSENAL_BOLTON,2010-2011,4,2010-09-11 00:00:00.000,Arsenal,Bolton,1,1,DRAW,4,1,Arsenal,S Attwell,23,7,14,6,9,6,11,11,2,2,0,1,3,0,true,false,false
+2010-2011_EVERTON_MAN UNITED,2010-2011,4,2010-09-11 00:00:00.000,Everton,Man United,1,1,DRAW,3,3,DRAW,M Atkinson,23,13,14,8,7,5,11,18,1,1,0,0,1,1,false,false,true
+2010-2011_FULHAM_WOLVES,2010-2011,4,2010-09-11 00:00:00.000,Fulham,Wolves,0,1,Wolves,2,1,Fulham,P Dowd,13,4,6,2,6,6,9,17,3,6,0,1,3,0,true,false,false
+2010-2011_MAN CITY_BLACKBURN,2010-2011,4,2010-09-11 00:00:00.000,Man City,Blackburn,0,1,Blackburn,1,1,DRAW,M Clattenburg,20,4,14,2,14,2,12,10,2,1,0,0,1,1,false,false,true
+2010-2011_NEWCASTLE_BLACKPOOL,2010-2011,4,2010-09-11 00:00:00.000,Newcastle,Blackpool,0,1,Blackpool,0,2,Blackpool,L Mason,16,7,13,4,3,2,15,14,2,3,0,0,0,3,false,true,false
+2010-2011_WEST BROM_TOTTENHAM,2010-2011,4,2010-09-11 00:00:00.000,West Brom,Tottenham,1,1,DRAW,1,1,DRAW,H Webb,15,16,8,9,9,4,12,9,2,1,0,0,1,1,false,false,true
+2010-2011_WEST HAM_CHELSEA,2010-2011,4,2010-09-11 00:00:00.000,West Ham,Chelsea,0,2,Chelsea,1,3,Chelsea,C Foy,13,17,7,9,1,5,13,10,2,2,0,0,0,3,false,true,false
+2010-2011_WIGAN_SUNDERLAND,2010-2011,4,2010-09-11 00:00:00.000,Wigan,Sunderland,0,0,DRAW,1,1,DRAW,A Marriner,17,4,4,2,5,1,19,11,4,2,0,1,1,1,false,false,true
+2010-2011_BIRMINGHAM_LIVERPOOL,2010-2011,4,2010-09-12 00:00:00.000,Birmingham,Liverpool,0,0,DRAW,0,0,DRAW,M Halsey,15,14,3,8,4,3,8,9,1,0,0,0,1,1,false,false,true
+2010-2011_STOKE_ASTON VILLA,2010-2011,4,2010-09-13 00:00:00.000,Stoke,Aston Villa,0,1,Aston Villa,2,1,Stoke,L Probert,20,10,12,6,8,7,11,14,1,2,0,0,3,0,true,false,false
+2010-2011_ASTON VILLA_BOLTON,2010-2011,5,2010-09-18 00:00:00.000,Aston Villa,Bolton,1,1,DRAW,1,1,DRAW,M Dean,13,13,6,7,8,4,15,8,1,2,0,0,1,1,false,false,true
+2010-2011_BLACKBURN_FULHAM,2010-2011,5,2010-09-18 00:00:00.000,Blackburn,Fulham,1,0,Blackburn,1,1,DRAW,A Taylor,9,9,5,4,3,3,15,10,0,1,0,0,1,1,false,false,true
+2010-2011_EVERTON_NEWCASTLE,2010-2011,5,2010-09-18 00:00:00.000,Everton,Newcastle,0,1,Newcastle,0,1,Newcastle,A Marriner,6,9,3,4,3,6,15,21,2,3,0,0,0,3,false,true,false
+2010-2011_STOKE_WEST HAM,2010-2011,5,2010-09-18 00:00:00.000,Stoke,West Ham,0,1,West Ham,1,1,DRAW,L Mason,9,13,3,6,6,3,14,8,3,2,0,0,1,1,false,false,true
+2010-2011_SUNDERLAND_ARSENAL,2010-2011,5,2010-09-18 00:00:00.000,Sunderland,Arsenal,0,1,Arsenal,1,1,DRAW,P Dowd,16,16,5,7,11,3,11,13,2,2,0,1,1,1,false,false,true
+2010-2011_TOTTENHAM_WOLVES,2010-2011,5,2010-09-18 00:00:00.000,Tottenham,Wolves,0,1,Wolves,3,1,Tottenham,M Jones,20,5,11,2,5,4,7,11,3,3,0,0,3,0,true,false,false
+2010-2011_WEST BROM_BIRMINGHAM,2010-2011,5,2010-09-18 00:00:00.000,West Brom,Birmingham,0,1,Birmingham,3,1,West Brom,C Foy,16,6,10,3,5,0,11,8,1,1,0,0,3,0,true,false,false
+2010-2011_CHELSEA_BLACKPOOL,2010-2011,5,2010-09-19 00:00:00.000,Chelsea,Blackpool,4,0,Chelsea,4,0,Chelsea,M Clattenburg,27,11,15,4,9,6,7,4,1,2,0,0,3,0,true,false,false
+2010-2011_MAN UNITED_LIVERPOOL,2010-2011,5,2010-09-19 00:00:00.000,Man United,Liverpool,1,0,Man United,3,2,Man United,H Webb,16,7,7,1,6,1,15,10,4,1,0,0,3,0,true,false,false
+2010-2011_WIGAN_MAN CITY,2010-2011,5,2010-09-19 00:00:00.000,Wigan,Man City,0,1,Man City,0,2,Man City,L Probert,9,11,3,5,3,1,10,14,1,2,0,0,0,3,false,true,false
+2010-2011_ARSENAL_WEST BROM,2010-2011,6,2010-09-25 00:00:00.000,Arsenal,West Brom,0,0,DRAW,2,3,West Brom,M Oliver,24,7,12,5,16,4,15,14,4,3,0,0,0,3,false,true,false
+2010-2011_BIRMINGHAM_WIGAN,2010-2011,6,2010-09-25 00:00:00.000,Birmingham,Wigan,0,0,DRAW,0,0,DRAW,M Clattenburg,10,17,4,10,3,7,12,18,2,3,1,0,1,1,false,false,true
+2010-2011_BLACKPOOL_BLACKBURN,2010-2011,6,2010-09-25 00:00:00.000,Blackpool,Blackburn,0,1,Blackburn,1,2,Blackburn,M Dean,11,13,8,8,8,8,12,11,2,1,0,0,0,3,false,true,false
+2010-2011_FULHAM_EVERTON,2010-2011,6,2010-09-25 00:00:00.000,Fulham,Everton,0,0,DRAW,0,0,DRAW,H Webb,12,15,2,7,4,5,15,13,2,1,0,0,1,1,false,false,true
+2010-2011_LIVERPOOL_SUNDERLAND,2010-2011,6,2010-09-25 00:00:00.000,Liverpool,Sunderland,1,1,DRAW,2,2,DRAW,S Attwell,13,10,5,1,3,3,15,7,3,1,0,0,1,1,false,false,true
+2010-2011_MAN CITY_CHELSEA,2010-2011,6,2010-09-25 00:00:00.000,Man City,Chelsea,0,0,DRAW,1,0,Man City,A Marriner,8,15,6,4,3,4,10,12,2,3,0,0,3,0,true,false,false
+2010-2011_WEST HAM_TOTTENHAM,2010-2011,6,2010-09-25 00:00:00.000,West Ham,Tottenham,1,0,West Ham,1,0,West Ham,M Atkinson,22,17,15,11,14,7,10,11,2,0,0,0,3,0,true,false,false
+2010-2011_BOLTON_MAN UNITED,2010-2011,6,2010-09-26 00:00:00.000,Bolton,Man United,1,1,DRAW,2,2,DRAW,P Dowd,15,12,9,6,7,12,16,18,1,2,0,0,1,1,false,false,true
+2010-2011_NEWCASTLE_STOKE,2010-2011,6,2010-09-26 00:00:00.000,Newcastle,Stoke,1,0,Newcastle,1,2,Stoke,M Jones,11,8,7,2,3,4,8,11,0,1,0,0,0,3,false,true,false
+2010-2011_WOLVES_ASTON VILLA,2010-2011,6,2010-09-26 00:00:00.000,Wolves,Aston Villa,0,1,Aston Villa,1,2,Aston Villa,M Halsey,14,10,12,8,5,4,15,19,1,2,0,0,0,3,false,true,false
+2010-2011_BIRMINGHAM_EVERTON,2010-2011,7,2010-10-02 00:00:00.000,Birmingham,Everton,0,0,DRAW,0,2,Everton,P Dowd,6,11,3,6,6,5,5,11,0,0,0,0,0,3,false,true,false
+2010-2011_STOKE_BLACKBURN,2010-2011,7,2010-10-02 00:00:00.000,Stoke,Blackburn,0,0,DRAW,1,0,Stoke,H Webb,18,7,11,4,8,6,8,13,2,3,0,0,3,0,true,false,false
+2010-2011_SUNDERLAND_MAN UNITED,2010-2011,7,2010-10-02 00:00:00.000,Sunderland,Man United,0,0,DRAW,0,0,DRAW,C Foy,14,10,8,4,10,4,10,6,1,2,0,0,1,1,false,false,true
+2010-2011_TOTTENHAM_ASTON VILLA,2010-2011,7,2010-10-02 00:00:00.000,Tottenham,Aston Villa,1,1,DRAW,2,1,Tottenham,M Clattenburg,19,13,10,4,10,4,12,19,1,3,0,0,3,0,true,false,false
+2010-2011_WEST BROM_BOLTON,2010-2011,7,2010-10-02 00:00:00.000,West Brom,Bolton,0,0,DRAW,1,1,DRAW,P Walton,17,10,9,5,7,4,8,10,3,2,0,0,1,1,false,false,true
+2010-2011_WEST HAM_FULHAM,2010-2011,7,2010-10-02 00:00:00.000,West Ham,Fulham,0,1,Fulham,1,1,DRAW,A Marriner,12,17,5,5,2,3,15,8,3,1,0,0,1,1,false,false,true
+2010-2011_WIGAN_WOLVES,2010-2011,7,2010-10-02 00:00:00.000,Wigan,Wolves,0,0,DRAW,2,0,Wigan,L Mason,24,2,17,0,3,3,9,12,1,2,0,1,3,0,true,false,false
+2010-2011_CHELSEA_ARSENAL,2010-2011,7,2010-10-03 00:00:00.000,Chelsea,Arsenal,1,0,Chelsea,2,0,Chelsea,M Dean,11,13,6,5,10,10,7,12,1,1,0,0,3,0,true,false,false
+2010-2011_LIVERPOOL_BLACKPOOL,2010-2011,7,2010-10-03 00:00:00.000,Liverpool,Blackpool,0,2,Blackpool,1,2,Blackpool,M Jones,19,11,10,7,5,2,11,10,2,1,0,0,0,3,false,true,false
+2010-2011_MAN CITY_NEWCASTLE,2010-2011,7,2010-10-03 00:00:00.000,Man City,Newcastle,1,1,DRAW,2,1,Man City,M Atkinson,9,8,5,4,4,4,11,13,3,2,0,0,3,0,true,false,false
+2010-2011_ARSENAL_BIRMINGHAM,2010-2011,8,2010-10-16 00:00:00.000,Arsenal,Birmingham,1,1,DRAW,2,1,Arsenal,M Atkinson,18,6,13,4,7,3,16,9,2,2,1,0,3,0,true,false,false
+2010-2011_ASTON VILLA_CHELSEA,2010-2011,8,2010-10-16 00:00:00.000,Aston Villa,Chelsea,0,0,DRAW,0,0,DRAW,L Mason,11,13,5,6,9,5,11,11,4,3,0,0,1,1,false,false,true
+2010-2011_BOLTON_STOKE,2010-2011,8,2010-10-16 00:00:00.000,Bolton,Stoke,1,0,Bolton,2,1,Bolton,P Walton,11,8,6,3,5,6,10,8,2,2,1,0,3,0,true,false,false
+2010-2011_FULHAM_TOTTENHAM,2010-2011,8,2010-10-16 00:00:00.000,Fulham,Tottenham,1,1,DRAW,1,2,Tottenham,M Dean,11,14,5,6,4,11,9,10,1,1,0,0,0,3,false,true,false
+2010-2011_MAN UNITED_WEST BROM,2010-2011,8,2010-10-16 00:00:00.000,Man United,West Brom,2,0,Man United,2,2,DRAW,M Jones,16,7,9,2,3,2,10,7,1,2,0,0,1,1,false,false,true
+2010-2011_NEWCASTLE_WIGAN,2010-2011,8,2010-10-16 00:00:00.000,Newcastle,Wigan,0,2,Wigan,2,2,DRAW,M Halsey,9,8,4,4,6,3,13,14,2,1,0,0,1,1,false,false,true
+2010-2011_WOLVES_WEST HAM,2010-2011,8,2010-10-16 00:00:00.000,Wolves,West Ham,1,0,Wolves,1,1,DRAW,M Clattenburg,9,9,5,7,8,3,10,8,0,1,0,0,1,1,false,false,true
+2010-2011_BLACKPOOL_MAN CITY,2010-2011,8,2010-10-17 00:00:00.000,Blackpool,Man City,0,0,DRAW,2,3,Man City,P Dowd,16,13,5,8,3,9,9,9,0,2,0,0,0,3,false,true,false
+2010-2011_EVERTON_LIVERPOOL,2010-2011,8,2010-10-17 00:00:00.000,Everton,Liverpool,1,0,Everton,2,0,Everton,H Webb,9,15,6,9,8,7,10,9,2,2,0,0,3,0,true,false,false
+2010-2011_BLACKBURN_SUNDERLAND,2010-2011,8,2010-10-18 00:00:00.000,Blackburn,Sunderland,0,0,DRAW,0,0,DRAW,L Probert,9,16,3,7,5,3,12,11,2,1,1,0,1,1,false,false,true
+2010-2011_BIRMINGHAM_BLACKPOOL,2010-2011,9,2010-10-23 00:00:00.000,Birmingham,Blackpool,1,0,Birmingham,2,0,Birmingham,A Taylor,17,14,8,6,9,10,8,16,1,1,0,0,3,0,true,false,false
+2010-2011_CHELSEA_WOLVES,2010-2011,9,2010-10-23 00:00:00.000,Chelsea,Wolves,1,0,Chelsea,2,0,Chelsea,L Probert,17,12,10,9,8,8,8,8,1,2,0,0,3,0,true,false,false
+2010-2011_SUNDERLAND_ASTON VILLA,2010-2011,9,2010-10-23 00:00:00.000,Sunderland,Aston Villa,1,0,Sunderland,1,0,Sunderland,M Halsey,13,11,6,7,4,11,11,13,1,2,0,0,3,0,true,false,false
+2010-2011_TOTTENHAM_EVERTON,2010-2011,9,2010-10-23 00:00:00.000,Tottenham,Everton,1,1,DRAW,1,1,DRAW,M Jones,13,7,8,3,4,4,15,14,3,1,0,0,1,1,false,false,true
+2010-2011_WEST BROM_FULHAM,2010-2011,9,2010-10-23 00:00:00.000,West Brom,Fulham,2,1,West Brom,2,1,West Brom,K Friend,14,9,7,3,7,5,3,8,0,0,0,0,3,0,true,false,false
+2010-2011_WEST HAM_NEWCASTLE,2010-2011,9,2010-10-23 00:00:00.000,West Ham,Newcastle,1,1,DRAW,1,2,Newcastle,C Foy,5,13,1,8,2,6,12,6,0,0,0,0,0,3,false,true,false
+2010-2011_WIGAN_BOLTON,2010-2011,9,2010-10-23 00:00:00.000,Wigan,Bolton,0,0,DRAW,1,1,DRAW,H Webb,15,9,9,2,5,0,8,14,0,2,0,0,1,1,false,false,true
+2010-2011_LIVERPOOL_BLACKBURN,2010-2011,9,2010-10-24 00:00:00.000,Liverpool,Blackburn,0,0,DRAW,2,1,Liverpool,P Dowd,17,4,10,2,15,4,17,12,2,3,0,0,3,0,true,false,false
+2010-2011_MAN CITY_ARSENAL,2010-2011,9,2010-10-24 00:00:00.000,Man City,Arsenal,0,1,Arsenal,0,3,Arsenal,M Clattenburg,9,12,6,8,6,7,11,10,2,4,1,0,0,3,false,true,false
+2010-2011_STOKE_MAN UNITED,2010-2011,9,2010-10-24 00:00:00.000,Stoke,Man United,0,1,Man United,1,2,Man United,A Marriner,6,12,2,5,5,6,6,13,2,2,0,0,0,3,false,true,false
+2010-2011_ARSENAL_WEST HAM,2010-2011,10,2010-10-30 00:00:00.000,Arsenal,West Ham,0,0,DRAW,1,0,Arsenal,M Jones,20,6,13,3,7,4,14,18,2,2,0,0,3,0,true,false,false
+2010-2011_BLACKBURN_CHELSEA,2010-2011,10,2010-10-30 00:00:00.000,Blackburn,Chelsea,1,1,DRAW,1,2,Chelsea,P Walton,13,16,6,9,4,5,12,14,2,2,0,0,0,3,false,true,false
+2010-2011_EVERTON_STOKE,2010-2011,10,2010-10-30 00:00:00.000,Everton,Stoke,0,0,DRAW,1,0,Everton,L Probert,18,9,10,1,6,2,16,14,1,1,0,0,3,0,true,false,false
+2010-2011_FULHAM_WIGAN,2010-2011,10,2010-10-30 00:00:00.000,Fulham,Wigan,2,0,Fulham,2,0,Fulham,A Marriner,15,8,9,3,7,1,7,12,0,0,0,0,3,0,true,false,false
+2010-2011_MAN UNITED_TOTTENHAM,2010-2011,10,2010-10-30 00:00:00.000,Man United,Tottenham,1,0,Man United,2,0,Man United,M Clattenburg,18,11,10,5,1,4,12,10,0,3,0,0,3,0,true,false,false
+2010-2011_WOLVES_MAN CITY,2010-2011,10,2010-10-30 00:00:00.000,Wolves,Man City,1,1,DRAW,2,1,Wolves,M Dean,10,17,6,9,5,7,5,14,1,2,0,0,3,0,true,false,false
+2010-2011_ASTON VILLA_BIRMINGHAM,2010-2011,10,2010-10-31 00:00:00.000,Aston Villa,Birmingham,0,0,DRAW,0,0,DRAW,H Webb,7,10,3,6,1,4,13,11,2,3,0,0,1,1,false,false,true
+2010-2011_BOLTON_LIVERPOOL,2010-2011,10,2010-10-31 00:00:00.000,Bolton,Liverpool,0,0,DRAW,0,1,Liverpool,M Atkinson,14,10,10,4,1,4,15,13,2,2,0,0,0,3,false,true,false
+2010-2011_NEWCASTLE_SUNDERLAND,2010-2011,10,2010-10-31 00:00:00.000,Newcastle,Sunderland,3,0,Newcastle,5,1,Newcastle,P Dowd,16,11,12,5,8,6,8,18,3,6,0,1,3,0,true,false,false
+2010-2011_BLACKPOOL_WEST BROM,2010-2011,10,2010-11-01 00:00:00.000,Blackpool,West Brom,1,0,Blackpool,2,1,Blackpool,M Oliver,21,12,8,5,8,2,16,13,2,3,0,2,3,0,true,false,false
+2010-2011_BIRMINGHAM_WEST HAM,2010-2011,11,2010-11-06 00:00:00.000,Birmingham,West Ham,0,0,DRAW,2,2,DRAW,M Oliver,8,16,5,8,3,4,12,14,0,1,0,0,1,1,false,false,true
+2010-2011_BLACKBURN_WIGAN,2010-2011,11,2010-11-06 00:00:00.000,Blackburn,Wigan,0,0,DRAW,2,1,Blackburn,K Friend,10,16,3,10,3,6,16,15,0,2,0,0,3,0,true,false,false
+2010-2011_BLACKPOOL_EVERTON,2010-2011,11,2010-11-06 00:00:00.000,Blackpool,Everton,1,1,DRAW,2,2,DRAW,A Marriner,11,20,8,14,3,7,14,12,2,1,0,0,1,1,false,false,true
+2010-2011_BOLTON_TOTTENHAM,2010-2011,11,2010-11-06 00:00:00.000,Bolton,Tottenham,1,0,Bolton,4,2,Bolton,C Foy,18,11,8,6,7,6,13,9,1,0,0,0,3,0,true,false,false
+2010-2011_FULHAM_ASTON VILLA,2010-2011,11,2010-11-06 00:00:00.000,Fulham,Aston Villa,0,1,Aston Villa,1,1,DRAW,P Walton,14,15,10,8,3,3,12,4,1,0,0,0,1,1,false,false,true
+2010-2011_MAN UNITED_WOLVES,2010-2011,11,2010-11-06 00:00:00.000,Man United,Wolves,1,0,Man United,2,1,Man United,P Dowd,14,8,10,6,3,2,6,11,1,0,0,0,3,0,true,false,false
+2010-2011_SUNDERLAND_STOKE,2010-2011,11,2010-11-06 00:00:00.000,Sunderland,Stoke,1,0,Sunderland,2,0,Sunderland,M Atkinson,14,11,7,5,6,9,10,13,0,5,0,0,3,0,true,false,false
+2010-2011_ARSENAL_NEWCASTLE,2010-2011,11,2010-11-07 00:00:00.000,Arsenal,Newcastle,0,1,Newcastle,0,1,Newcastle,M Dean,11,7,8,2,12,2,16,12,3,1,1,0,0,3,false,true,false
+2010-2011_LIVERPOOL_CHELSEA,2010-2011,11,2010-11-07 00:00:00.000,Liverpool,Chelsea,2,0,Liverpool,2,0,Liverpool,H Webb,9,11,7,7,2,5,15,17,0,2,0,0,3,0,true,false,false
+2010-2011_WEST BROM_MAN CITY,2010-2011,11,2010-11-07 00:00:00.000,West Brom,Man City,0,2,Man City,0,2,Man City,L Probert,13,9,7,5,6,1,15,16,3,4,1,1,0,3,false,true,false
+2010-2011_STOKE_BIRMINGHAM,2010-2011,12,2010-11-09 00:00:00.000,Stoke,Birmingham,1,0,Stoke,3,2,Stoke,M Clattenburg,19,14,12,10,10,4,6,8,0,0,0,0,3,0,true,false,false
+2010-2011_TOTTENHAM_SUNDERLAND,2010-2011,12,2010-11-09 00:00:00.000,Tottenham,Sunderland,0,0,DRAW,1,1,DRAW,H Webb,20,8,12,4,17,3,6,15,2,1,0,0,1,1,false,false,true
+2010-2011_ASTON VILLA_BLACKPOOL,2010-2011,12,2010-11-10 00:00:00.000,Aston Villa,Blackpool,1,1,DRAW,3,2,Aston Villa,A Taylor,19,12,12,6,11,8,7,10,2,3,0,0,3,0,true,false,false
+2010-2011_CHELSEA_FULHAM,2010-2011,12,2010-11-10 00:00:00.000,Chelsea,Fulham,1,0,Chelsea,1,0,Chelsea,M Atkinson,19,5,10,3,4,4,14,15,2,0,1,0,3,0,true,false,false
+2010-2011_EVERTON_BOLTON,2010-2011,12,2010-11-10 00:00:00.000,Everton,Bolton,0,0,DRAW,1,1,DRAW,P Dowd,23,10,12,5,15,10,8,12,0,3,1,0,1,1,false,false,true
+2010-2011_MAN CITY_MAN UNITED,2010-2011,12,2010-11-10 00:00:00.000,Man City,Man United,0,0,DRAW,0,0,DRAW,C Foy,6,7,4,4,8,5,10,12,0,2,0,0,1,1,false,false,true
+2010-2011_NEWCASTLE_BLACKBURN,2010-2011,12,2010-11-10 00:00:00.000,Newcastle,Blackburn,0,1,Blackburn,1,2,Blackburn,M Jones,9,7,3,5,4,1,16,15,3,4,0,0,0,3,false,true,false
+2010-2011_WEST HAM_WEST BROM,2010-2011,12,2010-11-10 00:00:00.000,West Ham,West Brom,1,1,DRAW,2,2,DRAW,M Dean,8,14,5,6,6,7,13,5,3,0,0,0,1,1,false,false,true
+2010-2011_WIGAN_LIVERPOOL,2010-2011,12,2010-11-10 00:00:00.000,Wigan,Liverpool,0,1,Liverpool,1,1,DRAW,P Walton,10,8,8,3,5,4,7,10,0,2,0,0,1,1,false,false,true
+2010-2011_WOLVES_ARSENAL,2010-2011,12,2010-11-10 00:00:00.000,Wolves,Arsenal,0,1,Arsenal,0,2,Arsenal,M Halsey,14,12,7,8,5,2,7,14,1,2,0,0,0,3,false,true,false
+2010-2011_ASTON VILLA_MAN UNITED,2010-2011,13,2010-11-13 00:00:00.000,Aston Villa,Man United,0,0,DRAW,2,2,DRAW,M Dean,12,16,6,10,9,7,11,9,3,4,0,0,1,1,false,false,true
+2010-2011_MAN CITY_BIRMINGHAM,2010-2011,13,2010-11-13 00:00:00.000,Man City,Birmingham,0,0,DRAW,0,0,DRAW,M Jones,21,5,11,3,6,4,15,11,2,0,0,0,1,1,false,false,true
+2010-2011_NEWCASTLE_FULHAM,2010-2011,13,2010-11-13 00:00:00.000,Newcastle,Fulham,0,0,DRAW,0,0,DRAW,L Probert,13,10,7,8,5,5,11,19,2,2,0,0,1,1,false,false,true
+2010-2011_STOKE_LIVERPOOL,2010-2011,13,2010-11-13 00:00:00.000,Stoke,Liverpool,0,0,DRAW,2,0,Stoke,M Halsey,14,10,7,6,4,3,14,10,2,3,0,1,3,0,true,false,false
+2010-2011_TOTTENHAM_BLACKBURN,2010-2011,13,2010-11-13 00:00:00.000,Tottenham,Blackburn,2,0,Tottenham,4,2,Tottenham,A Marriner,20,12,12,8,12,6,11,11,2,2,0,0,3,0,true,false,false
+2010-2011_WEST HAM_BLACKPOOL,2010-2011,13,2010-11-13 00:00:00.000,West Ham,Blackpool,0,0,DRAW,0,0,DRAW,K Friend,17,16,4,5,8,7,7,7,0,1,0,0,1,1,false,false,true
+2010-2011_WIGAN_WEST BROM,2010-2011,13,2010-11-13 00:00:00.000,Wigan,West Brom,0,0,DRAW,1,0,Wigan,A Taylor,13,12,4,6,5,5,13,13,1,1,0,0,3,0,true,false,false
+2010-2011_WOLVES_BOLTON,2010-2011,13,2010-11-13 00:00:00.000,Wolves,Bolton,0,1,Bolton,2,3,Bolton,P Walton,10,13,6,7,12,3,10,10,1,0,0,0,0,3,false,true,false
+2010-2011_CHELSEA_SUNDERLAND,2010-2011,13,2010-11-14 00:00:00.000,Chelsea,Sunderland,0,1,Sunderland,0,3,Sunderland,C Foy,14,19,7,9,6,3,9,13,1,2,0,0,0,3,false,true,false
+2010-2011_EVERTON_ARSENAL,2010-2011,13,2010-11-14 00:00:00.000,Everton,Arsenal,0,1,Arsenal,1,2,Arsenal,H Webb,14,13,7,8,9,2,15,14,2,2,0,0,0,3,false,true,false
+2010-2011_ARSENAL_TOTTENHAM,2010-2011,14,2010-11-20 00:00:00.000,Arsenal,Tottenham,2,0,Arsenal,2,3,Tottenham,P Dowd,12,10,7,6,2,6,17,16,3,1,0,0,0,3,false,true,false
+2010-2011_BIRMINGHAM_CHELSEA,2010-2011,14,2010-11-20 00:00:00.000,Birmingham,Chelsea,1,0,Birmingham,1,0,Birmingham,M Halsey,1,24,1,9,4,14,9,2,2,0,0,0,3,0,true,false,false
+2010-2011_BLACKPOOL_WOLVES,2010-2011,14,2010-11-20 00:00:00.000,Blackpool,Wolves,2,0,Blackpool,2,1,Blackpool,M Clattenburg,13,19,9,10,4,11,7,9,0,2,0,0,3,0,true,false,false
+2010-2011_BOLTON_NEWCASTLE,2010-2011,14,2010-11-20 00:00:00.000,Bolton,Newcastle,2,0,Bolton,5,1,Bolton,H Webb,18,6,9,1,2,3,13,9,0,2,0,1,3,0,true,false,false
+2010-2011_LIVERPOOL_WEST HAM,2010-2011,14,2010-11-20 00:00:00.000,Liverpool,West Ham,3,0,Liverpool,3,0,Liverpool,L Probert,19,6,11,1,10,2,8,8,0,1,0,0,3,0,true,false,false
+2010-2011_MAN UNITED_WIGAN,2010-2011,14,2010-11-20 00:00:00.000,Man United,Wigan,1,0,Man United,2,0,Man United,M Atkinson,17,10,12,4,11,1,10,14,0,2,0,2,3,0,true,false,false
+2010-2011_WEST BROM_STOKE,2010-2011,14,2010-11-20 00:00:00.000,West Brom,Stoke,0,0,DRAW,0,3,Stoke,C Foy,15,6,8,4,8,3,10,9,0,0,0,0,0,3,false,true,false
+2010-2011_BLACKBURN_ASTON VILLA,2010-2011,14,2010-11-21 00:00:00.000,Blackburn,Aston Villa,1,0,Blackburn,2,0,Blackburn,M Oliver,14,16,5,11,5,8,15,10,0,1,0,0,3,0,true,false,false
+2010-2011_FULHAM_MAN CITY,2010-2011,14,2010-11-21 00:00:00.000,Fulham,Man City,0,3,Man City,1,4,Man City,L Mason,9,11,3,8,7,7,13,16,2,1,0,0,0,3,false,true,false
+2010-2011_SUNDERLAND_EVERTON,2010-2011,14,2010-11-22 00:00:00.000,Sunderland,Everton,1,1,DRAW,2,2,DRAW,P Walton,13,10,8,8,4,4,5,7,0,2,0,0,1,1,false,false,true
+2010-2011_ASTON VILLA_ARSENAL,2010-2011,15,2010-11-27 00:00:00.000,Aston Villa,Arsenal,0,2,Arsenal,2,4,Arsenal,M Clattenburg,6,17,4,10,3,8,10,7,1,1,0,0,0,3,false,true,false
+2010-2011_BOLTON_BLACKPOOL,2010-2011,15,2010-11-27 00:00:00.000,Bolton,Blackpool,0,1,Blackpool,2,2,DRAW,M Dean,24,16,14,10,4,4,8,14,2,2,0,0,1,1,false,false,true
+2010-2011_EVERTON_WEST BROM,2010-2011,15,2010-11-27 00:00:00.000,Everton,West Brom,1,2,West Brom,1,4,West Brom,L Mason,12,7,4,3,2,2,11,18,1,3,1,1,0,3,false,true,false
+2010-2011_FULHAM_BIRMINGHAM,2010-2011,15,2010-11-27 00:00:00.000,Fulham,Birmingham,0,1,Birmingham,1,1,DRAW,H Webb,11,7,7,3,7,4,10,9,1,0,0,0,1,1,false,false,true
+2010-2011_MAN UNITED_BLACKBURN,2010-2011,15,2010-11-27 00:00:00.000,Man United,Blackburn,3,0,Man United,7,1,Man United,L Probert,15,3,11,2,5,2,6,6,0,2,0,0,3,0,true,false,false
+2010-2011_STOKE_MAN CITY,2010-2011,15,2010-11-27 00:00:00.000,Stoke,Man City,0,0,DRAW,1,1,DRAW,P Walton,16,9,9,4,6,2,8,10,2,2,0,0,1,1,false,false,true
+2010-2011_WEST HAM_WIGAN,2010-2011,15,2010-11-27 00:00:00.000,West Ham,Wigan,1,0,West Ham,3,1,West Ham,M Halsey,15,10,9,10,7,2,8,8,0,0,0,0,3,0,true,false,false
+2010-2011_WOLVES_SUNDERLAND,2010-2011,15,2010-11-27 00:00:00.000,Wolves,Sunderland,0,0,DRAW,3,2,Wolves,M Jones,14,15,8,9,11,5,11,10,2,3,0,0,3,0,true,false,false
+2010-2011_NEWCASTLE_CHELSEA,2010-2011,15,2010-11-28 00:00:00.000,Newcastle,Chelsea,1,1,DRAW,1,1,DRAW,A Marriner,5,17,3,13,6,7,9,11,2,1,0,0,1,1,false,false,true
+2010-2011_TOTTENHAM_LIVERPOOL,2010-2011,15,2010-11-28 00:00:00.000,Tottenham,Liverpool,0,1,Liverpool,2,1,Tottenham,M Atkinson,20,12,13,8,5,8,6,16,0,5,0,0,3,0,true,false,false
+2010-2011_ARSENAL_FULHAM,2010-2011,16,2010-12-04 00:00:00.000,Arsenal,Fulham,1,1,DRAW,2,1,Arsenal,C Foy,15,11,9,7,3,7,7,5,0,0,0,0,3,0,true,false,false
+2010-2011_BIRMINGHAM_TOTTENHAM,2010-2011,16,2010-12-04 00:00:00.000,Birmingham,Tottenham,0,1,Tottenham,1,1,DRAW,K Friend,13,10,5,5,6,11,14,7,1,1,0,0,1,1,false,false,true
+2010-2011_BLACKBURN_WOLVES,2010-2011,16,2010-12-04 00:00:00.000,Blackburn,Wolves,2,0,Blackburn,3,0,Blackburn,H Webb,10,10,7,7,8,11,9,11,0,2,0,0,3,0,true,false,false
+2010-2011_CHELSEA_EVERTON,2010-2011,16,2010-12-04 00:00:00.000,Chelsea,Everton,1,0,Chelsea,1,1,DRAW,L Probert,12,16,5,7,7,2,7,11,1,4,0,0,1,1,false,false,true
+2010-2011_MAN CITY_BOLTON,2010-2011,16,2010-12-04 00:00:00.000,Man City,Bolton,1,0,Man City,1,0,Man City,A Marriner,19,7,10,2,8,8,12,18,3,2,1,0,3,0,true,false,false
+2010-2011_WIGAN_STOKE,2010-2011,16,2010-12-04 00:00:00.000,Wigan,Stoke,2,2,DRAW,2,2,DRAW,M Jones,15,11,8,7,5,4,11,10,1,4,0,0,1,1,false,false,true
+2010-2011_SUNDERLAND_WEST HAM,2010-2011,16,2010-12-05 00:00:00.000,Sunderland,West Ham,1,0,Sunderland,1,0,Sunderland,M Atkinson,17,8,12,2,9,3,6,8,1,3,0,0,3,0,true,false,false
+2010-2011_WEST BROM_NEWCASTLE,2010-2011,16,2010-12-05 00:00:00.000,West Brom,Newcastle,1,0,West Brom,3,1,West Brom,M Dean,20,11,12,7,7,3,11,9,0,5,0,0,3,0,true,false,false
+2010-2011_LIVERPOOL_ASTON VILLA,2010-2011,16,2010-12-06 00:00:00.000,Liverpool,Aston Villa,2,0,Liverpool,3,0,Liverpool,P Dowd,12,5,7,2,4,3,12,13,0,1,0,0,3,0,true,false,false
+2010-2011_ASTON VILLA_WEST BROM,2010-2011,17,2010-12-11 00:00:00.000,Aston Villa,West Brom,1,0,Aston Villa,2,1,Aston Villa,M Halsey,6,11,3,4,6,13,8,14,0,2,0,0,3,0,true,false,false
+2010-2011_EVERTON_WIGAN,2010-2011,17,2010-12-11 00:00:00.000,Everton,Wigan,0,0,DRAW,0,0,DRAW,M Oliver,16,5,8,4,9,4,13,18,2,4,0,0,1,1,false,false,true
+2010-2011_FULHAM_SUNDERLAND,2010-2011,17,2010-12-11 00:00:00.000,Fulham,Sunderland,0,0,DRAW,0,0,DRAW,N Swarbrick,14,11,13,2,4,3,14,10,0,1,0,0,1,1,false,false,true
+2010-2011_NEWCASTLE_LIVERPOOL,2010-2011,17,2010-12-11 00:00:00.000,Newcastle,Liverpool,1,0,Newcastle,3,1,Newcastle,L Mason,8,16,5,7,2,5,19,13,2,1,0,0,3,0,true,false,false
+2010-2011_STOKE_BLACKPOOL,2010-2011,17,2010-12-11 00:00:00.000,Stoke,Blackpool,0,0,DRAW,0,1,Blackpool,A Taylor,16,10,5,5,10,4,12,11,0,2,0,0,0,3,false,true,false
+2010-2011_WEST HAM_MAN CITY,2010-2011,17,2010-12-11 00:00:00.000,West Ham,Man City,0,1,Man City,1,3,Man City,P Dowd,13,12,3,7,2,6,10,13,1,3,0,0,0,3,false,true,false
+2010-2011_BOLTON_BLACKBURN,2010-2011,17,2010-12-12 00:00:00.000,Bolton,Blackburn,0,0,DRAW,2,1,Bolton,M Clattenburg,12,16,7,11,3,10,12,13,4,3,1,0,3,0,true,false,false
+2010-2011_TOTTENHAM_CHELSEA,2010-2011,17,2010-12-12 00:00:00.000,Tottenham,Chelsea,1,0,Tottenham,1,1,DRAW,M Dean,10,13,3,7,1,7,9,13,2,2,0,0,1,1,false,false,true
+2010-2011_WOLVES_BIRMINGHAM,2010-2011,17,2010-12-12 00:00:00.000,Wolves,Birmingham,1,0,Wolves,1,0,Wolves,M Atkinson,14,3,9,0,7,2,9,15,2,4,0,0,3,0,true,false,false
+2010-2011_MAN UNITED_ARSENAL,2010-2011,17,2010-12-13 00:00:00.000,Man United,Arsenal,1,0,Man United,1,0,Man United,H Webb,14,11,10,6,5,4,7,16,0,4,0,0,3,0,true,false,false
+2010-2011_BLACKBURN_WEST HAM,2010-2011,17,2010-12-18 00:00:00.000,Blackburn,West Ham,0,0,DRAW,1,1,DRAW,M Dean,13,11,5,3,9,4,12,10,2,3,0,0,1,1,false,false,true
+2010-2011_SUNDERLAND_BOLTON,2010-2011,17,2010-12-18 00:00:00.000,Sunderland,Bolton,1,0,Sunderland,1,0,Sunderland,C Foy,13,12,5,8,2,5,6,13,1,3,0,0,3,0,true,false,false
+2010-2011_MAN CITY_EVERTON,2010-2011,17,2010-12-20 00:00:00.000,Man City,Everton,0,2,Everton,1,2,Everton,P Walton,25,4,15,3,11,0,8,13,3,2,1,1,0,3,false,true,false
+2010-2011_ASTON VILLA_TOTTENHAM,2010-2011,18,2010-12-26 00:00:00.000,Aston Villa,Tottenham,0,1,Tottenham,1,2,Tottenham,M Atkinson,26,13,15,8,8,4,13,11,3,3,0,1,0,3,false,true,false
+2010-2011_BLACKBURN_STOKE,2010-2011,18,2010-12-26 00:00:00.000,Blackburn,Stoke,0,0,DRAW,0,2,Stoke,M Jones,12,11,8,9,5,3,12,20,1,4,0,0,0,3,false,true,false
+2010-2011_BOLTON_WEST BROM,2010-2011,18,2010-12-26 00:00:00.000,Bolton,West Brom,1,0,Bolton,2,0,Bolton,H Webb,12,15,8,9,5,7,8,8,1,1,0,0,3,0,true,false,false
+2010-2011_FULHAM_WEST HAM,2010-2011,18,2010-12-26 00:00:00.000,Fulham,West Ham,1,2,West Ham,1,3,West Ham,M Halsey,13,10,6,7,8,4,12,10,1,1,0,0,0,3,false,true,false
+2010-2011_MAN UNITED_SUNDERLAND,2010-2011,18,2010-12-26 00:00:00.000,Man United,Sunderland,1,0,Man United,2,0,Man United,P Dowd,14,6,10,2,5,3,9,10,0,2,0,0,3,0,true,false,false
+2010-2011_NEWCASTLE_MAN CITY,2010-2011,18,2010-12-26 00:00:00.000,Newcastle,Man City,0,2,Man City,1,3,Man City,C Foy,20,9,10,6,6,3,7,15,1,5,0,0,0,3,false,true,false
+2010-2011_WOLVES_WIGAN,2010-2011,18,2010-12-26 00:00:00.000,Wolves,Wigan,0,2,Wigan,1,2,Wigan,M Dean,8,13,4,8,7,3,7,14,1,3,0,0,0,3,false,true,false
+2010-2011_ARSENAL_CHELSEA,2010-2011,18,2010-12-27 00:00:00.000,Arsenal,Chelsea,1,0,Arsenal,3,1,Arsenal,M Clattenburg,10,10,8,4,4,6,12,16,2,3,0,0,3,0,true,false,false
+2010-2011_BIRMINGHAM_MAN UNITED,2010-2011,18,2010-12-28 00:00:00.000,Birmingham,Man United,0,0,DRAW,1,1,DRAW,L Mason,8,10,3,4,4,4,10,11,3,3,0,0,1,1,false,false,true
+2010-2011_MAN CITY_ASTON VILLA,2010-2011,18,2010-12-28 00:00:00.000,Man City,Aston Villa,3,0,Man City,4,0,Man City,M Oliver,11,9,8,4,8,6,14,12,1,2,0,0,3,0,true,false,false
+2010-2011_STOKE_FULHAM,2010-2011,18,2010-12-28 00:00:00.000,Stoke,Fulham,0,2,Fulham,0,2,Fulham,K Friend,14,4,8,3,9,2,8,12,1,2,0,0,0,3,false,true,false
+2010-2011_SUNDERLAND_BLACKPOOL,2010-2011,18,2010-12-28 00:00:00.000,Sunderland,Blackpool,0,0,DRAW,0,2,Blackpool,A Marriner,32,9,16,4,9,2,6,5,2,0,0,0,0,3,false,true,false
+2010-2011_TOTTENHAM_NEWCASTLE,2010-2011,18,2010-12-28 00:00:00.000,Tottenham,Newcastle,0,0,DRAW,2,0,Tottenham,A Taylor,13,12,8,8,9,7,9,16,2,4,1,0,3,0,true,false,false
+2010-2011_WEST BROM_BLACKBURN,2010-2011,18,2010-12-28 00:00:00.000,West Brom,Blackburn,1,1,DRAW,1,3,Blackburn,P Dowd,21,6,11,4,8,5,9,13,1,3,1,1,0,3,false,true,false
+2010-2011_WEST HAM_EVERTON,2010-2011,18,2010-12-28 00:00:00.000,West Ham,Everton,1,1,DRAW,1,1,DRAW,H Webb,11,13,2,5,4,7,12,15,1,0,0,0,1,1,false,false,true
+2010-2011_CHELSEA_BOLTON,2010-2011,18,2010-12-29 00:00:00.000,Chelsea,Bolton,0,0,DRAW,1,0,Chelsea,M Jones,12,6,7,2,6,3,12,24,1,1,0,0,3,0,true,false,false
+2010-2011_LIVERPOOL_WOLVES,2010-2011,18,2010-12-29 00:00:00.000,Liverpool,Wolves,0,0,DRAW,0,1,Wolves,P Walton,9,7,5,3,2,8,8,11,1,1,0,0,0,3,false,true,false
+2010-2011_WIGAN_ARSENAL,2010-2011,18,2010-12-29 00:00:00.000,Wigan,Arsenal,1,2,Arsenal,2,2,DRAW,L Probert,7,15,5,9,3,4,16,11,1,0,1,0,1,1,false,false,true
+2010-2011_BIRMINGHAM_ARSENAL,2010-2011,19,2011-01-01 00:00:00.000,Birmingham,Arsenal,0,1,Arsenal,0,3,Arsenal,P Walton,2,18,1,11,4,5,7,9,3,1,0,0,0,3,false,true,false
+2010-2011_LIVERPOOL_BOLTON,2010-2011,19,2011-01-01 00:00:00.000,Liverpool,Bolton,0,1,Bolton,2,1,Liverpool,K Friend,16,10,7,4,7,4,11,16,2,2,0,0,3,0,true,false,false
+2010-2011_MAN CITY_BLACKPOOL,2010-2011,19,2011-01-01 00:00:00.000,Man City,Blackpool,1,0,Man City,1,0,Man City,M Clattenburg,15,8,4,6,10,4,11,9,0,0,0,0,3,0,true,false,false
+2010-2011_STOKE_EVERTON,2010-2011,19,2011-01-01 00:00:00.000,Stoke,Everton,1,0,Stoke,2,0,Stoke,A Marriner,7,15,3,10,1,5,14,8,4,1,0,0,3,0,true,false,false
+2010-2011_SUNDERLAND_BLACKBURN,2010-2011,19,2011-01-01 00:00:00.000,Sunderland,Blackburn,2,0,Sunderland,3,0,Sunderland,M Dean,13,11,7,3,3,2,13,9,1,2,0,0,3,0,true,false,false
+2010-2011_TOTTENHAM_FULHAM,2010-2011,19,2011-01-01 00:00:00.000,Tottenham,Fulham,1,0,Tottenham,1,0,Tottenham,M Jones,13,12,9,4,5,1,11,9,2,1,0,0,3,0,true,false,false
+2010-2011_WEST BROM_MAN UNITED,2010-2011,19,2011-01-01 00:00:00.000,West Brom,Man United,1,1,DRAW,1,2,Man United,C Foy,17,5,8,3,4,5,8,13,1,3,0,0,0,3,false,true,false
+2010-2011_WEST HAM_WOLVES,2010-2011,19,2011-01-01 00:00:00.000,West Ham,Wolves,0,0,DRAW,2,0,West Ham,L Probert,11,15,6,10,5,10,7,14,0,1,0,0,3,0,true,false,false
+2010-2011_CHELSEA_ASTON VILLA,2010-2011,19,2011-01-02 00:00:00.000,Chelsea,Aston Villa,1,1,DRAW,3,3,DRAW,L Mason,15,16,10,10,9,6,17,11,2,7,0,0,1,1,false,false,true
+2010-2011_WIGAN_NEWCASTLE,2010-2011,19,2011-01-02 00:00:00.000,Wigan,Newcastle,0,1,Newcastle,0,1,Newcastle,H Webb,9,13,4,5,3,3,15,14,2,2,0,0,0,3,false,true,false
+2010-2011_BLACKPOOL_BIRMINGHAM,2010-2011,20,2011-01-04 00:00:00.000,Blackpool,Birmingham,0,1,Birmingham,1,2,Birmingham,J Moss,19,11,13,7,3,7,9,6,0,1,0,0,0,3,false,true,false
+2010-2011_FULHAM_WEST BROM,2010-2011,20,2011-01-04 00:00:00.000,Fulham,West Brom,1,0,Fulham,3,0,Fulham,M Atkinson,12,12,6,4,7,4,7,9,0,1,0,0,3,0,true,false,false
+2010-2011_MAN UNITED_STOKE,2010-2011,20,2011-01-04 00:00:00.000,Man United,Stoke,1,0,Man United,2,1,Man United,M Clattenburg,18,5,7,1,6,1,6,11,0,0,0,0,3,0,true,false,false
+2010-2011_ARSENAL_MAN CITY,2010-2011,20,2011-01-05 00:00:00.000,Arsenal,Man City,0,0,DRAW,0,0,DRAW,M Jones,13,5,8,0,7,2,6,12,0,2,1,1,1,1,false,false,true
+2010-2011_ASTON VILLA_SUNDERLAND,2010-2011,20,2011-01-05 00:00:00.000,Aston Villa,Sunderland,0,0,DRAW,0,1,Sunderland,P Walton,8,11,2,5,5,9,9,12,3,3,1,1,0,3,false,true,false
+2010-2011_BLACKBURN_LIVERPOOL,2010-2011,20,2011-01-05 00:00:00.000,Blackburn,Liverpool,2,0,Blackburn,3,1,Blackburn,A Marriner,10,13,4,9,0,7,14,13,1,1,0,0,3,0,true,false,false
+2010-2011_BOLTON_WIGAN,2010-2011,20,2011-01-05 00:00:00.000,Bolton,Wigan,0,0,DRAW,1,1,DRAW,P Dowd,14,10,7,7,8,4,9,8,0,4,0,0,1,1,false,false,true
+2010-2011_EVERTON_TOTTENHAM,2010-2011,20,2011-01-05 00:00:00.000,Everton,Tottenham,1,1,DRAW,2,1,Everton,L Probert,19,13,12,5,4,3,16,12,1,0,0,0,3,0,true,false,false
+2010-2011_NEWCASTLE_WEST HAM,2010-2011,20,2011-01-05 00:00:00.000,Newcastle,West Ham,3,0,Newcastle,5,0,Newcastle,M Dean,11,13,7,6,4,3,10,10,0,4,0,0,3,0,true,false,false
+2010-2011_WOLVES_CHELSEA,2010-2011,20,2011-01-05 00:00:00.000,Wolves,Chelsea,1,0,Wolves,1,0,Wolves,M Halsey,3,17,2,8,4,9,15,12,0,1,0,0,3,0,true,false,false
+2010-2011_BLACKPOOL_LIVERPOOL,2010-2011,20,2011-01-12 00:00:00.000,Blackpool,Liverpool,1,1,DRAW,2,1,Blackpool,M Oliver,13,10,9,6,3,3,6,13,1,3,0,0,3,0,true,false,false
+2010-2011_CHELSEA_BLACKBURN,2010-2011,21,2011-01-15 00:00:00.000,Chelsea,Blackburn,0,0,DRAW,2,0,Chelsea,M Atkinson,27,3,11,2,14,1,10,6,1,0,0,0,3,0,true,false,false
+2010-2011_MAN CITY_WOLVES,2010-2011,21,2011-01-15 00:00:00.000,Man City,Wolves,1,1,DRAW,4,3,Man City,L Mason,15,10,12,7,11,8,9,9,0,0,0,0,3,0,true,false,false
+2010-2011_STOKE_BOLTON,2010-2011,21,2011-01-15 00:00:00.000,Stoke,Bolton,1,0,Stoke,2,0,Stoke,M Oliver,12,13,5,6,5,5,8,13,0,2,0,0,3,0,true,false,false
+2010-2011_WEST BROM_BLACKPOOL,2010-2011,21,2011-01-15 00:00:00.000,West Brom,Blackpool,1,1,DRAW,3,2,West Brom,S Attwell,18,9,11,2,4,4,10,11,1,2,0,0,3,0,true,false,false
+2010-2011_WEST HAM_ARSENAL,2010-2011,21,2011-01-15 00:00:00.000,West Ham,Arsenal,0,2,Arsenal,0,3,Arsenal,A Marriner,7,19,6,13,4,10,8,7,1,0,0,0,0,3,false,true,false
+2010-2011_WIGAN_FULHAM,2010-2011,21,2011-01-15 00:00:00.000,Wigan,Fulham,0,0,DRAW,1,1,DRAW,A Taylor,8,14,5,5,3,11,21,7,4,2,0,0,1,1,false,false,true
+2010-2011_BIRMINGHAM_ASTON VILLA,2010-2011,21,2011-01-16 00:00:00.000,Birmingham,Aston Villa,0,0,DRAW,1,1,DRAW,M Clattenburg,14,13,4,3,5,7,14,14,1,2,0,0,1,1,false,false,true
+2010-2011_LIVERPOOL_EVERTON,2010-2011,21,2011-01-16 00:00:00.000,Liverpool,Everton,1,0,Liverpool,2,2,DRAW,P Dowd,19,10,14,5,10,6,16,17,3,0,0,0,1,1,false,false,true
+2010-2011_SUNDERLAND_NEWCASTLE,2010-2011,21,2011-01-16 00:00:00.000,Sunderland,Newcastle,0,0,DRAW,1,1,DRAW,H Webb,10,9,7,2,4,6,17,5,1,1,0,0,1,1,false,false,true
+2010-2011_TOTTENHAM_MAN UNITED,2010-2011,21,2011-01-16 00:00:00.000,Tottenham,Man United,0,0,DRAW,0,0,DRAW,M Dean,16,7,6,4,8,2,9,18,2,4,0,1,1,1,false,false,true
+2010-2011_ARSENAL_WIGAN,2010-2011,22,2011-01-22 00:00:00.000,Arsenal,Wigan,1,0,Arsenal,3,0,Arsenal,K Friend,23,3,15,1,8,1,6,14,0,1,0,1,3,0,true,false,false
+2010-2011_ASTON VILLA_MAN CITY,2010-2011,22,2011-01-22 00:00:00.000,Aston Villa,Man City,1,0,Aston Villa,1,0,Aston Villa,H Webb,10,24,8,14,2,13,11,11,1,1,0,0,3,0,true,false,false
+2010-2011_BLACKPOOL_SUNDERLAND,2010-2011,22,2011-01-22 00:00:00.000,Blackpool,Sunderland,0,2,Sunderland,1,2,Sunderland,L Mason,13,11,7,6,10,4,13,9,2,0,0,0,0,3,false,true,false
+2010-2011_EVERTON_WEST HAM,2010-2011,22,2011-01-22 00:00:00.000,Everton,West Ham,0,1,West Ham,2,2,DRAW,P Walton,11,13,6,5,12,2,8,12,1,2,0,1,1,1,false,false,true
+2010-2011_FULHAM_STOKE,2010-2011,22,2011-01-22 00:00:00.000,Fulham,Stoke,1,0,Fulham,2,0,Fulham,S Attwell,10,9,7,1,3,2,11,10,1,1,0,1,3,0,true,false,false
+2010-2011_MAN UNITED_BIRMINGHAM,2010-2011,22,2011-01-22 00:00:00.000,Man United,Birmingham,3,0,Man United,5,0,Man United,M Jones,23,6,9,1,10,3,10,5,0,0,0,0,3,0,true,false,false
+2010-2011_NEWCASTLE_TOTTENHAM,2010-2011,22,2011-01-22 00:00:00.000,Newcastle,Tottenham,0,0,DRAW,1,1,DRAW,M Halsey,13,14,6,9,1,4,13,7,0,0,0,0,1,1,false,false,true
+2010-2011_WOLVES_LIVERPOOL,2010-2011,22,2011-01-22 00:00:00.000,Wolves,Liverpool,0,1,Liverpool,0,3,Liverpool,M Atkinson,11,15,4,10,5,4,6,17,0,3,0,0,0,3,false,true,false
+2010-2011_BLACKBURN_WEST BROM,2010-2011,22,2011-01-23 00:00:00.000,Blackburn,West Brom,1,0,Blackburn,2,0,Blackburn,M Clattenburg,17,24,12,20,9,9,4,6,0,1,0,0,3,0,true,false,false
+2010-2011_BOLTON_CHELSEA,2010-2011,22,2011-01-24 00:00:00.000,Bolton,Chelsea,0,2,Chelsea,0,4,Chelsea,C Foy,11,14,8,11,4,3,7,4,0,0,0,0,0,3,false,true,false
+2010-2011_BLACKPOOL_MAN UNITED,2010-2011,22,2011-01-25 00:00:00.000,Blackpool,Man United,2,0,Blackpool,2,3,Man United,P Walton,6,17,4,13,6,7,10,10,1,2,0,0,0,3,false,true,false
+2010-2011_WIGAN_ASTON VILLA,2010-2011,22,2011-01-25 00:00:00.000,Wigan,Aston Villa,0,0,DRAW,1,2,Aston Villa,J Moss,19,11,8,10,7,4,9,13,2,3,0,0,0,3,false,true,false
+2010-2011_LIVERPOOL_FULHAM,2010-2011,22,2011-01-26 00:00:00.000,Liverpool,Fulham,0,0,DRAW,1,0,Liverpool,L Probert,11,12,7,8,6,2,11,10,0,0,0,0,3,0,true,false,false
+2010-2011_ARSENAL_EVERTON,2010-2011,23,2011-02-01 00:00:00.000,Arsenal,Everton,0,1,Everton,2,1,Arsenal,L Mason,19,4,10,4,5,7,12,14,3,5,0,0,3,0,true,false,false
+2010-2011_MAN UNITED_ASTON VILLA,2010-2011,23,2011-02-01 00:00:00.000,Man United,Aston Villa,2,0,Man United,3,1,Man United,C Foy,18,9,11,5,5,5,6,6,0,0,0,0,3,0,true,false,false
+2010-2011_SUNDERLAND_CHELSEA,2010-2011,23,2011-02-01 00:00:00.000,Sunderland,Chelsea,2,2,DRAW,2,4,Chelsea,M Halsey,4,21,3,14,0,6,10,10,1,2,0,0,0,3,false,true,false
+2010-2011_WEST BROM_WIGAN,2010-2011,23,2011-02-01 00:00:00.000,West Brom,Wigan,1,2,Wigan,2,2,DRAW,P Dowd,21,11,10,7,8,5,13,12,4,5,0,0,1,1,false,false,true
+2010-2011_BIRMINGHAM_MAN CITY,2010-2011,23,2011-02-02 00:00:00.000,Birmingham,Man City,1,2,Man City,2,2,DRAW,K Friend,14,12,7,9,6,4,9,12,0,2,0,0,1,1,false,false,true
+2010-2011_BLACKBURN_TOTTENHAM,2010-2011,23,2011-02-02 00:00:00.000,Blackburn,Tottenham,0,1,Tottenham,0,1,Tottenham,A Marriner,17,6,9,5,4,4,14,11,2,1,0,0,0,3,false,true,false
+2010-2011_BLACKPOOL_WEST HAM,2010-2011,23,2011-02-02 00:00:00.000,Blackpool,West Ham,1,3,West Ham,1,3,West Ham,S Attwell,13,12,8,10,10,7,9,12,0,1,0,0,0,3,false,true,false
+2010-2011_BOLTON_WOLVES,2010-2011,23,2011-02-02 00:00:00.000,Bolton,Wolves,0,0,DRAW,1,0,Bolton,P Walton,13,11,8,5,8,3,16,8,1,3,0,0,3,0,true,false,false
+2010-2011_FULHAM_NEWCASTLE,2010-2011,23,2011-02-02 00:00:00.000,Fulham,Newcastle,0,0,DRAW,1,0,Fulham,M Jones,11,4,9,3,4,7,14,19,0,3,0,0,3,0,true,false,false
+2010-2011_LIVERPOOL_STOKE,2010-2011,23,2011-02-02 00:00:00.000,Liverpool,Stoke,0,0,DRAW,2,0,Liverpool,A Taylor,13,6,9,1,7,0,6,8,1,4,0,0,3,0,true,false,false
+2010-2011_ASTON VILLA_FULHAM,2010-2011,24,2011-02-05 00:00:00.000,Aston Villa,Fulham,1,0,Aston Villa,2,2,DRAW,L Mason,10,13,5,9,3,6,15,11,3,2,0,0,1,1,false,false,true
+2010-2011_EVERTON_BLACKPOOL,2010-2011,24,2011-02-05 00:00:00.000,Everton,Blackpool,1,1,DRAW,5,3,Everton,K Friend,23,11,16,7,9,5,8,17,0,1,0,0,3,0,true,false,false
+2010-2011_MAN CITY_WEST BROM,2010-2011,24,2011-02-05 00:00:00.000,Man City,West Brom,3,0,Man City,3,0,Man City,M Atkinson,13,17,9,9,8,8,13,10,1,2,0,0,3,0,true,false,false
+2010-2011_NEWCASTLE_ARSENAL,2010-2011,24,2011-02-05 00:00:00.000,Newcastle,Arsenal,0,4,Arsenal,4,4,DRAW,P Dowd,16,13,8,10,12,6,13,15,2,3,0,1,1,1,false,false,true
+2010-2011_STOKE_SUNDERLAND,2010-2011,24,2011-02-05 00:00:00.000,Stoke,Sunderland,1,1,DRAW,3,2,Stoke,L Probert,18,11,9,7,12,4,7,15,1,3,0,0,3,0,true,false,false
+2010-2011_TOTTENHAM_BOLTON,2010-2011,24,2011-02-05 00:00:00.000,Tottenham,Bolton,1,0,Tottenham,2,1,Tottenham,M Clattenburg,13,8,7,3,6,7,13,11,1,3,0,0,3,0,true,false,false
+2010-2011_WIGAN_BLACKBURN,2010-2011,24,2011-02-05 00:00:00.000,Wigan,Blackburn,1,1,DRAW,4,3,Wigan,M Dean,11,9,7,5,4,9,11,12,1,2,0,0,3,0,true,false,false
+2010-2011_WOLVES_MAN UNITED,2010-2011,24,2011-02-05 00:00:00.000,Wolves,Man United,2,1,Wolves,2,1,Wolves,M Oliver,6,14,5,7,4,6,6,11,2,2,0,0,3,0,true,false,false
+2010-2011_CHELSEA_LIVERPOOL,2010-2011,24,2011-02-06 00:00:00.000,Chelsea,Liverpool,0,0,DRAW,0,1,Liverpool,A Marriner,14,7,4,4,4,3,9,9,1,1,0,0,0,3,false,true,false
+2010-2011_WEST HAM_BIRMINGHAM,2010-2011,24,2011-02-06 00:00:00.000,West Ham,Birmingham,0,0,DRAW,0,1,Birmingham,C Foy,16,9,9,3,5,5,18,13,3,1,0,0,0,3,false,true,false
+2010-2011_ARSENAL_WOLVES,2010-2011,25,2011-02-12 00:00:00.000,Arsenal,Wolves,1,0,Arsenal,2,0,Arsenal,C Foy,17,2,8,0,3,6,15,9,0,1,0,0,3,0,true,false,false
+2010-2011_BIRMINGHAM_STOKE,2010-2011,25,2011-02-12 00:00:00.000,Birmingham,Stoke,0,0,DRAW,1,0,Birmingham,M Halsey,10,15,4,5,3,5,15,14,1,0,0,0,3,0,true,false,false
+2010-2011_BLACKBURN_NEWCASTLE,2010-2011,25,2011-02-12 00:00:00.000,Blackburn,Newcastle,0,0,DRAW,0,0,DRAW,S Attwell,4,12,0,6,2,11,11,11,1,3,0,0,1,1,false,false,true
+2010-2011_BLACKPOOL_ASTON VILLA,2010-2011,25,2011-02-12 00:00:00.000,Blackpool,Aston Villa,1,1,DRAW,1,1,DRAW,H Webb,14,7,5,4,4,8,13,14,2,1,0,1,1,1,false,false,true
+2010-2011_LIVERPOOL_WIGAN,2010-2011,25,2011-02-12 00:00:00.000,Liverpool,Wigan,1,0,Liverpool,1,1,DRAW,K Friend,13,8,5,2,8,5,11,17,1,3,0,0,1,1,false,false,true
+2010-2011_MAN UNITED_MAN CITY,2010-2011,25,2011-02-12 00:00:00.000,Man United,Man City,1,0,Man United,2,1,Man United,A Marriner,11,13,6,8,4,7,15,13,2,2,0,0,3,0,true,false,false
+2010-2011_SUNDERLAND_TOTTENHAM,2010-2011,25,2011-02-12 00:00:00.000,Sunderland,Tottenham,1,1,DRAW,1,2,Tottenham,M Jones,16,11,10,5,2,3,14,12,2,4,0,0,0,3,false,true,false
+2010-2011_WEST BROM_WEST HAM,2010-2011,25,2011-02-12 00:00:00.000,West Brom,West Ham,3,0,West Brom,3,3,DRAW,L Mason,15,18,11,11,4,9,12,13,2,3,0,0,1,1,false,false,true
+2010-2011_BOLTON_EVERTON,2010-2011,25,2011-02-13 00:00:00.000,Bolton,Everton,1,0,Bolton,2,0,Bolton,L Probert,11,9,5,4,4,4,15,12,1,0,0,0,3,0,true,false,false
+2010-2011_FULHAM_CHELSEA,2010-2011,25,2011-02-14 00:00:00.000,Fulham,Chelsea,0,0,DRAW,0,0,DRAW,M Dean,12,23,8,9,4,6,10,13,2,1,0,0,1,1,false,false,true
+2010-2011_BIRMINGHAM_NEWCASTLE,2010-2011,25,2011-02-15 00:00:00.000,Birmingham,Newcastle,0,1,Newcastle,0,2,Newcastle,L Mason,11,10,5,7,4,6,13,14,1,3,0,0,0,3,false,true,false
+2010-2011_WEST BROM_WOLVES,2010-2011,25,2011-02-20 00:00:00.000,West Brom,Wolves,0,1,Wolves,1,1,DRAW,M Dean,19,6,11,2,12,1,6,6,0,0,0,0,1,1,false,false,true
+2010-2011_BLACKPOOL_TOTTENHAM,2010-2011,25,2011-02-22 00:00:00.000,Blackpool,Tottenham,2,0,Blackpool,3,1,Blackpool,C Foy,8,25,4,10,1,7,11,8,2,0,0,0,3,0,true,false,false
+2010-2011_ARSENAL_STOKE,2010-2011,25,2011-02-23 00:00:00.000,Arsenal,Stoke,1,0,Arsenal,1,0,Arsenal,P Walton,9,7,4,4,5,3,8,9,1,2,0,0,3,0,true,false,false
+2010-2011_ASTON VILLA_BLACKBURN,2010-2011,26,2011-02-26 00:00:00.000,Aston Villa,Blackburn,0,0,DRAW,4,1,Aston Villa,M Atkinson,17,5,10,2,10,2,4,12,0,3,0,1,3,0,true,false,false
+2010-2011_EVERTON_SUNDERLAND,2010-2011,26,2011-02-26 00:00:00.000,Everton,Sunderland,2,0,Everton,2,0,Everton,S Attwell,17,12,9,7,4,1,11,8,0,0,0,0,3,0,true,false,false
+2010-2011_NEWCASTLE_BOLTON,2010-2011,26,2011-02-26 00:00:00.000,Newcastle,Bolton,1,1,DRAW,1,1,DRAW,C Foy,13,17,6,10,3,6,7,11,0,2,1,0,1,1,false,false,true
+2010-2011_WIGAN_MAN UNITED,2010-2011,26,2011-02-26 00:00:00.000,Wigan,Man United,0,1,Man United,0,4,Man United,M Clattenburg,10,14,4,9,8,4,13,11,0,1,0,0,0,3,false,true,false
+2010-2011_WOLVES_BLACKPOOL,2010-2011,26,2011-02-26 00:00:00.000,Wolves,Blackpool,1,0,Wolves,4,0,Wolves,N Swarbrick,15,2,11,1,11,4,16,10,1,1,0,1,3,0,true,false,false
+2010-2011_MAN CITY_FULHAM,2010-2011,26,2011-02-27 00:00:00.000,Man City,Fulham,1,0,Man City,1,1,DRAW,P Walton,14,11,4,5,10,1,17,13,1,2,0,0,1,1,false,false,true
+2010-2011_WEST HAM_LIVERPOOL,2010-2011,26,2011-02-27 00:00:00.000,West Ham,Liverpool,2,0,West Ham,3,1,West Ham,M Halsey,17,12,11,8,6,8,10,8,0,1,0,0,3,0,true,false,false
+2010-2011_STOKE_WEST BROM,2010-2011,26,2011-02-28 00:00:00.000,Stoke,West Brom,0,0,DRAW,1,1,DRAW,M Oliver,6,16,3,11,4,0,17,14,2,2,0,0,1,1,false,false,true
+2010-2011_CHELSEA_MAN UNITED,2010-2011,26,2011-03-01 00:00:00.000,Chelsea,Man United,0,1,Man United,2,1,Chelsea,M Atkinson,17,12,11,7,10,2,11,14,3,2,0,1,3,0,true,false,false
+2010-2011_ARSENAL_SUNDERLAND,2010-2011,27,2011-03-05 00:00:00.000,Arsenal,Sunderland,0,0,DRAW,0,0,DRAW,A Taylor,14,6,7,3,5,6,13,10,3,3,0,0,1,1,false,false,true
+2010-2011_BIRMINGHAM_WEST BROM,2010-2011,27,2011-03-05 00:00:00.000,Birmingham,West Brom,0,0,DRAW,1,3,West Brom,M Jones,9,9,4,5,7,3,8,10,3,1,0,0,0,3,false,true,false
+2010-2011_BOLTON_ASTON VILLA,2010-2011,27,2011-03-05 00:00:00.000,Bolton,Aston Villa,1,1,DRAW,3,2,Bolton,K Friend,15,10,9,6,8,5,18,11,5,2,0,0,3,0,true,false,false
+2010-2011_FULHAM_BLACKBURN,2010-2011,27,2011-03-05 00:00:00.000,Fulham,Blackburn,1,1,DRAW,3,2,Fulham,M Clattenburg,15,12,11,9,9,7,12,17,2,3,0,0,3,0,true,false,false
+2010-2011_MAN CITY_WIGAN,2010-2011,27,2011-03-05 00:00:00.000,Man City,Wigan,1,0,Man City,1,0,Man City,S Attwell,7,12,3,5,4,6,17,8,3,1,0,0,3,0,true,false,false
+2010-2011_NEWCASTLE_EVERTON,2010-2011,27,2011-03-05 00:00:00.000,Newcastle,Everton,1,2,Everton,1,2,Everton,H Webb,10,13,8,8,5,4,12,14,2,4,0,0,0,3,false,true,false
+2010-2011_WEST HAM_STOKE,2010-2011,27,2011-03-05 00:00:00.000,West Ham,Stoke,2,0,West Ham,3,0,West Ham,A Marriner,15,7,10,5,7,3,9,10,0,3,0,0,3,0,true,false,false
+2010-2011_LIVERPOOL_MAN UNITED,2010-2011,27,2011-03-06 00:00:00.000,Liverpool,Man United,2,0,Liverpool,3,1,Liverpool,P Dowd,17,12,10,7,6,4,12,12,2,3,0,0,3,0,true,false,false
+2010-2011_WOLVES_TOTTENHAM,2010-2011,27,2011-03-06 00:00:00.000,Wolves,Tottenham,2,2,DRAW,3,3,DRAW,M Halsey,13,15,4,10,7,4,10,11,0,3,0,0,1,1,false,false,true
+2010-2011_BLACKPOOL_CHELSEA,2010-2011,27,2011-03-07 00:00:00.000,Blackpool,Chelsea,0,1,Chelsea,1,3,Chelsea,M Dean,14,18,5,11,3,13,5,8,0,0,0,0,0,3,false,true,false
+2010-2011_EVERTON_BIRMINGHAM,2010-2011,27,2011-03-09 00:00:00.000,Everton,Birmingham,1,1,DRAW,1,1,DRAW,P Walton,17,5,11,3,9,1,8,12,1,3,0,0,1,1,false,false,true
+2010-2011_ASTON VILLA_WOLVES,2010-2011,28,2011-03-19 00:00:00.000,Aston Villa,Wolves,0,1,Wolves,0,1,Wolves,P Dowd,11,8,5,5,8,3,15,19,1,3,0,0,0,3,false,true,false
+2010-2011_BLACKBURN_BLACKPOOL,2010-2011,28,2011-03-19 00:00:00.000,Blackburn,Blackpool,0,2,Blackpool,2,2,DRAW,H Webb,24,8,7,6,8,3,15,12,1,1,0,0,1,1,false,false,true
+2010-2011_EVERTON_FULHAM,2010-2011,28,2011-03-19 00:00:00.000,Everton,Fulham,1,0,Everton,2,1,Everton,M Oliver,16,12,12,6,7,5,15,19,2,0,0,0,3,0,true,false,false
+2010-2011_MAN UNITED_BOLTON,2010-2011,28,2011-03-19 00:00:00.000,Man United,Bolton,0,0,DRAW,1,0,Man United,A Marriner,14,11,8,6,12,5,8,11,0,0,1,0,3,0,true,false,false
+2010-2011_STOKE_NEWCASTLE,2010-2011,28,2011-03-19 00:00:00.000,Stoke,Newcastle,1,0,Stoke,4,0,Stoke,L Mason,8,14,6,9,3,7,16,9,1,1,0,0,3,0,true,false,false
+2010-2011_TOTTENHAM_WEST HAM,2010-2011,28,2011-03-19 00:00:00.000,Tottenham,West Ham,0,0,DRAW,0,0,DRAW,M Dean,26,11,14,5,6,2,6,13,0,4,0,0,1,1,false,false,true
+2010-2011_WEST BROM_ARSENAL,2010-2011,28,2011-03-19 00:00:00.000,West Brom,Arsenal,1,0,West Brom,2,2,DRAW,S Attwell,4,18,3,11,2,7,9,7,1,3,0,0,1,1,false,false,true
+2010-2011_WIGAN_BIRMINGHAM,2010-2011,28,2011-03-19 00:00:00.000,Wigan,Birmingham,1,1,DRAW,2,1,Wigan,L Probert,16,7,13,4,9,4,13,13,3,1,0,0,3,0,true,false,false
+2010-2011_CHELSEA_MAN CITY,2010-2011,28,2011-03-20 00:00:00.000,Chelsea,Man City,0,0,DRAW,2,0,Chelsea,C Foy,16,5,11,2,5,1,16,13,2,5,0,0,3,0,true,false,false
+2010-2011_SUNDERLAND_LIVERPOOL,2010-2011,28,2011-03-20 00:00:00.000,Sunderland,Liverpool,0,1,Liverpool,0,2,Liverpool,K Friend,3,10,1,4,3,6,11,7,3,3,1,0,0,3,false,true,false
+2010-2011_ARSENAL_BLACKBURN,2010-2011,29,2011-04-02 00:00:00.000,Arsenal,Blackburn,0,0,DRAW,0,0,DRAW,P Dowd,19,7,11,2,11,4,10,9,1,2,0,1,1,1,false,false,true
+2010-2011_BIRMINGHAM_BOLTON,2010-2011,29,2011-04-02 00:00:00.000,Birmingham,Bolton,1,0,Birmingham,2,1,Birmingham,M Oliver,9,19,6,12,8,9,11,16,0,2,0,0,3,0,true,false,false
+2010-2011_EVERTON_ASTON VILLA,2010-2011,29,2011-04-02 00:00:00.000,Everton,Aston Villa,1,0,Everton,2,2,DRAW,M Jones,14,7,7,5,5,7,13,16,3,2,0,0,1,1,false,false,true
+2010-2011_NEWCASTLE_WOLVES,2010-2011,29,2011-04-02 00:00:00.000,Newcastle,Wolves,2,0,Newcastle,4,1,Newcastle,M Dean,17,13,13,9,5,4,19,10,5,3,0,0,3,0,true,false,false
+2010-2011_STOKE_CHELSEA,2010-2011,29,2011-04-02 00:00:00.000,Stoke,Chelsea,1,1,DRAW,1,1,DRAW,P Walton,13,20,6,10,5,12,9,10,1,2,0,0,1,1,false,false,true
+2010-2011_WEST BROM_LIVERPOOL,2010-2011,29,2011-04-02 00:00:00.000,West Brom,Liverpool,0,0,DRAW,2,1,West Brom,M Atkinson,17,13,14,9,0,5,10,15,2,3,0,0,3,0,true,false,false
+2010-2011_WEST HAM_MAN UNITED,2010-2011,29,2011-04-02 00:00:00.000,West Ham,Man United,2,0,West Ham,2,4,Man United,L Mason,6,18,2,9,0,16,10,9,1,2,0,0,0,3,false,true,false
+2010-2011_WIGAN_TOTTENHAM,2010-2011,29,2011-04-02 00:00:00.000,Wigan,Tottenham,0,0,DRAW,0,0,DRAW,A Marriner,14,10,5,6,8,2,11,13,1,1,0,0,1,1,false,false,true
+2010-2011_FULHAM_BLACKPOOL,2010-2011,29,2011-04-03 00:00:00.000,Fulham,Blackpool,2,0,Fulham,3,0,Fulham,S Attwell,13,10,11,6,4,7,14,5,2,1,0,0,3,0,true,false,false
+2010-2011_MAN CITY_SUNDERLAND,2010-2011,29,2011-04-03 00:00:00.000,Man City,Sunderland,2,0,Man City,5,0,Man City,H Webb,14,8,12,4,6,5,9,20,2,3,0,0,3,0,true,false,false
+2010-2011_BLACKBURN_BIRMINGHAM,2010-2011,30,2011-04-09 00:00:00.000,Blackburn,Birmingham,1,1,DRAW,1,1,DRAW,C Foy,15,6,5,5,8,2,10,10,2,3,0,0,1,1,false,false,true
+2010-2011_BOLTON_WEST HAM,2010-2011,30,2011-04-09 00:00:00.000,Bolton,West Ham,2,0,Bolton,3,0,Bolton,L Probert,23,14,12,8,5,10,6,10,1,0,0,0,3,0,true,false,false
+2010-2011_CHELSEA_WIGAN,2010-2011,30,2011-04-09 00:00:00.000,Chelsea,Wigan,0,0,DRAW,1,0,Chelsea,H Webb,21,11,13,7,10,5,11,12,1,2,0,0,3,0,true,false,false
+2010-2011_MAN UNITED_FULHAM,2010-2011,30,2011-04-09 00:00:00.000,Man United,Fulham,2,0,Man United,2,0,Man United,M Jones,16,12,12,5,8,3,12,8,0,0,0,0,3,0,true,false,false
+2010-2011_SUNDERLAND_WEST BROM,2010-2011,30,2011-04-09 00:00:00.000,Sunderland,West Brom,2,1,Sunderland,2,3,West Brom,P Walton,7,12,4,8,5,2,10,11,3,1,0,0,0,3,false,true,false
+2010-2011_TOTTENHAM_STOKE,2010-2011,30,2011-04-09 00:00:00.000,Tottenham,Stoke,3,2,Tottenham,3,2,Tottenham,K Friend,9,10,8,5,10,5,11,16,1,3,0,0,3,0,true,false,false
+2010-2011_WOLVES_EVERTON,2010-2011,30,2011-04-09 00:00:00.000,Wolves,Everton,0,3,Everton,0,3,Everton,P Dowd,11,9,7,6,13,6,13,14,0,1,0,0,0,3,false,true,false
+2010-2011_ASTON VILLA_NEWCASTLE,2010-2011,30,2011-04-10 00:00:00.000,Aston Villa,Newcastle,1,0,Aston Villa,1,0,Aston Villa,S Attwell,13,6,7,4,9,2,8,10,2,2,0,0,3,0,true,false,false
+2010-2011_BLACKPOOL_ARSENAL,2010-2011,30,2011-04-10 00:00:00.000,Blackpool,Arsenal,0,2,Arsenal,1,3,Arsenal,L Mason,12,16,6,7,6,4,13,9,2,2,0,0,0,3,false,true,false
+2010-2011_LIVERPOOL_MAN CITY,2010-2011,30,2011-04-11 00:00:00.000,Liverpool,Man City,3,0,Liverpool,3,0,Liverpool,M Halsey,15,13,7,4,6,2,6,3,1,0,0,0,3,0,true,false,false
+2010-2011_BIRMINGHAM_SUNDERLAND,2010-2011,31,2011-04-16 00:00:00.000,Birmingham,Sunderland,1,0,Birmingham,2,0,Birmingham,P Dowd,10,15,4,7,4,9,7,10,0,0,0,0,3,0,true,false,false
+2010-2011_BLACKPOOL_WIGAN,2010-2011,31,2011-04-16 00:00:00.000,Blackpool,Wigan,0,2,Wigan,1,3,Wigan,P Walton,14,9,9,5,5,3,13,12,2,2,0,0,0,3,false,true,false
+2010-2011_EVERTON_BLACKBURN,2010-2011,31,2011-04-16 00:00:00.000,Everton,Blackburn,0,0,DRAW,2,0,Everton,K Friend,17,4,7,2,10,1,9,17,2,3,0,0,3,0,true,false,false
+2010-2011_WEST BROM_CHELSEA,2010-2011,31,2011-04-16 00:00:00.000,West Brom,Chelsea,1,3,Chelsea,1,3,Chelsea,L Probert,12,19,6,11,3,5,7,10,1,0,0,0,0,3,false,true,false
+2010-2011_WEST HAM_ASTON VILLA,2010-2011,31,2011-04-16 00:00:00.000,West Ham,Aston Villa,1,1,DRAW,1,2,Aston Villa,M Halsey,12,21,7,11,5,11,8,3,0,0,0,0,0,3,false,true,false
+2010-2011_ARSENAL_LIVERPOOL,2010-2011,31,2011-04-17 00:00:00.000,Arsenal,Liverpool,0,0,DRAW,1,1,DRAW,A Marriner,12,9,6,5,10,3,13,13,2,4,0,0,1,1,false,false,true
+2010-2011_NEWCASTLE_MAN UNITED,2010-2011,32,2011-04-19 00:00:00.000,Newcastle,Man United,0,0,DRAW,0,0,DRAW,L Probert,12,18,5,8,6,7,9,10,2,2,0,0,1,1,false,false,true
+2010-2011_CHELSEA_BIRMINGHAM,2010-2011,32,2011-04-20 00:00:00.000,Chelsea,Birmingham,2,0,Chelsea,3,1,Chelsea,M Jones,17,6,7,3,7,4,9,11,0,1,0,0,3,0,true,false,false
+2010-2011_TOTTENHAM_ARSENAL,2010-2011,32,2011-04-20 00:00:00.000,Tottenham,Arsenal,2,3,Arsenal,3,3,DRAW,M Atkinson,16,13,9,9,7,6,8,13,0,3,0,0,1,1,false,false,true
+2010-2011_ASTON VILLA_STOKE,2010-2011,33,2011-04-23 00:00:00.000,Aston Villa,Stoke,1,1,DRAW,1,1,DRAW,C Foy,7,4,2,3,7,8,9,9,0,3,0,0,1,1,false,false,true
+2010-2011_BLACKPOOL_NEWCASTLE,2010-2011,33,2011-04-23 00:00:00.000,Blackpool,Newcastle,1,1,DRAW,1,1,DRAW,M Atkinson,18,9,7,6,4,4,17,8,1,1,0,0,1,1,false,false,true
+2010-2011_CHELSEA_WEST HAM,2010-2011,33,2011-04-23 00:00:00.000,Chelsea,West Ham,1,0,Chelsea,3,0,Chelsea,P Dowd,16,12,11,7,5,7,7,13,1,2,0,0,3,0,true,false,false
+2010-2011_LIVERPOOL_BIRMINGHAM,2010-2011,33,2011-04-23 00:00:00.000,Liverpool,Birmingham,2,0,Liverpool,5,0,Liverpool,H Webb,17,10,13,6,5,2,7,12,1,0,0,0,3,0,true,false,false
+2010-2011_MAN UNITED_EVERTON,2010-2011,33,2011-04-23 00:00:00.000,Man United,Everton,0,0,DRAW,1,0,Man United,P Walton,21,5,12,3,13,1,10,9,1,2,0,0,3,0,true,false,false
+2010-2011_SUNDERLAND_WIGAN,2010-2011,33,2011-04-23 00:00:00.000,Sunderland,Wigan,0,0,DRAW,4,2,Sunderland,L Probert,11,11,7,7,7,3,11,9,1,2,0,0,3,0,true,false,false
+2010-2011_TOTTENHAM_WEST BROM,2010-2011,33,2011-04-23 00:00:00.000,Tottenham,West Brom,1,1,DRAW,2,2,DRAW,S Attwell,19,10,9,4,11,1,8,9,1,1,0,0,1,1,false,false,true
+2010-2011_WOLVES_FULHAM,2010-2011,33,2011-04-23 00:00:00.000,Wolves,Fulham,1,0,Wolves,1,1,DRAW,M Oliver,12,15,3,5,3,5,15,17,2,2,0,0,1,1,false,false,true
+2010-2011_BOLTON_ARSENAL,2010-2011,33,2011-04-24 00:00:00.000,Bolton,Arsenal,1,0,Bolton,2,1,Bolton,M Jones,11,17,10,7,3,9,13,14,3,3,0,0,3,0,true,false,false
+2010-2011_BLACKBURN_MAN CITY,2010-2011,33,2011-04-25 00:00:00.000,Blackburn,Man City,0,0,DRAW,0,1,Man City,A Marriner,12,10,6,5,4,6,15,15,2,3,0,0,0,3,false,true,false
+2010-2011_STOKE_WOLVES,2010-2011,33,2011-04-26 00:00:00.000,Stoke,Wolves,2,0,Stoke,3,0,Stoke,L Mason,17,5,8,1,7,11,12,10,3,2,0,0,3,0,true,false,false
+2010-2011_FULHAM_BOLTON,2010-2011,33,2011-04-27 00:00:00.000,Fulham,Bolton,1,0,Fulham,3,0,Fulham,A Taylor,18,14,7,6,10,7,12,8,1,1,0,0,3,0,true,false,false
+2010-2011_BLACKBURN_BOLTON,2010-2011,34,2011-04-30 00:00:00.000,Blackburn,Bolton,1,0,Blackburn,1,0,Blackburn,M Dean,17,11,8,3,3,10,7,9,2,1,0,0,3,0,true,false,false
+2010-2011_BLACKPOOL_STOKE,2010-2011,34,2011-04-30 00:00:00.000,Blackpool,Stoke,0,0,DRAW,0,0,DRAW,M Clattenburg,11,9,6,6,4,8,10,11,0,0,0,0,1,1,false,false,true
+2010-2011_CHELSEA_TOTTENHAM,2010-2011,34,2011-04-30 00:00:00.000,Chelsea,Tottenham,1,1,DRAW,2,1,Chelsea,A Marriner,16,12,10,7,6,5,11,11,3,1,0,0,3,0,true,false,false
+2010-2011_SUNDERLAND_FULHAM,2010-2011,34,2011-04-30 00:00:00.000,Sunderland,Fulham,0,1,Fulham,0,3,Fulham,M Atkinson,11,9,7,6,5,4,7,12,1,0,0,0,0,3,false,true,false
+2010-2011_WEST BROM_ASTON VILLA,2010-2011,34,2011-04-30 00:00:00.000,West Brom,Aston Villa,0,1,Aston Villa,2,1,West Brom,P Dowd,8,11,4,6,3,7,12,12,3,1,1,0,3,0,true,false,false
+2010-2011_WIGAN_EVERTON,2010-2011,34,2011-04-30 00:00:00.000,Wigan,Everton,1,0,Wigan,1,1,DRAW,L Mason,13,3,9,3,3,8,12,12,2,2,0,0,1,1,false,false,true
+2010-2011_ARSENAL_MAN UNITED,2010-2011,34,2011-05-01 00:00:00.000,Arsenal,Man United,0,0,DRAW,1,0,Arsenal,C Foy,9,11,2,7,3,6,15,7,2,3,0,0,3,0,true,false,false
+2010-2011_BIRMINGHAM_WOLVES,2010-2011,34,2011-05-01 00:00:00.000,Birmingham,Wolves,1,1,DRAW,1,1,DRAW,K Friend,8,7,1,2,0,2,10,16,3,3,1,0,1,1,false,false,true
+2010-2011_LIVERPOOL_NEWCASTLE,2010-2011,34,2011-05-01 00:00:00.000,Liverpool,Newcastle,1,0,Liverpool,3,0,Liverpool,P Walton,9,7,5,3,3,12,15,10,1,2,0,0,3,0,true,false,false
+2010-2011_MAN CITY_WEST HAM,2010-2011,34,2011-05-01 00:00:00.000,Man City,West Ham,2,1,Man City,2,1,Man City,H Webb,19,7,12,4,8,5,13,8,3,1,0,0,3,0,true,false,false
+2010-2011_ASTON VILLA_WIGAN,2010-2011,35,2011-05-07 00:00:00.000,Aston Villa,Wigan,1,1,DRAW,1,1,DRAW,M Jones,10,7,7,4,2,5,6,11,2,0,0,0,1,1,false,false,true
+2010-2011_BOLTON_SUNDERLAND,2010-2011,35,2011-05-07 00:00:00.000,Bolton,Sunderland,0,1,Sunderland,1,2,Sunderland,K Friend,17,10,9,6,5,5,14,10,1,0,0,0,0,3,false,true,false
+2010-2011_EVERTON_MAN CITY,2010-2011,35,2011-05-07 00:00:00.000,Everton,Man City,0,1,Man City,2,1,Everton,P Dowd,10,12,6,7,11,6,13,15,4,2,0,0,3,0,true,false,false
+2010-2011_NEWCASTLE_BIRMINGHAM,2010-2011,35,2011-05-07 00:00:00.000,Newcastle,Birmingham,2,1,Newcastle,2,1,Newcastle,C Foy,19,5,14,2,8,2,10,12,1,4,0,1,3,0,true,false,false
+2010-2011_TOTTENHAM_BLACKPOOL,2010-2011,35,2011-05-07 00:00:00.000,Tottenham,Blackpool,0,0,DRAW,1,1,DRAW,L Probert,20,13,11,7,7,6,5,13,3,2,0,0,1,1,false,false,true
+2010-2011_WEST HAM_BLACKBURN,2010-2011,35,2011-05-07 00:00:00.000,West Ham,Blackburn,0,1,Blackburn,1,1,DRAW,P Walton,24,8,15,4,7,3,7,14,3,0,0,0,1,1,false,false,true
+2010-2011_MAN UNITED_CHELSEA,2010-2011,35,2011-05-08 00:00:00.000,Man United,Chelsea,2,0,Man United,2,1,Man United,H Webb,13,19,8,11,7,2,12,14,2,4,0,0,3,0,true,false,false
+2010-2011_STOKE_ARSENAL,2010-2011,35,2011-05-08 00:00:00.000,Stoke,Arsenal,2,0,Stoke,3,1,Stoke,M Halsey,12,14,7,5,2,5,7,10,1,2,0,0,3,0,true,false,false
+2010-2011_WOLVES_WEST BROM,2010-2011,35,2011-05-08 00:00:00.000,Wolves,West Brom,2,0,Wolves,3,1,Wolves,M Dean,14,14,10,6,8,4,9,7,3,1,0,0,3,0,true,false,false
+2010-2011_FULHAM_LIVERPOOL,2010-2011,35,2011-05-09 00:00:00.000,Fulham,Liverpool,0,3,Liverpool,2,5,Liverpool,L Mason,10,16,7,11,6,5,18,11,5,2,0,0,0,3,false,true,false
+2010-2011_MAN CITY_TOTTENHAM,2010-2011,35,2011-05-10 00:00:00.000,Man City,Tottenham,1,0,Man City,1,0,Man City,M Dean,7,14,4,7,2,8,7,8,1,1,0,0,3,0,true,false,false
+2010-2011_BLACKBURN_MAN UNITED,2010-2011,36,2011-05-14 00:00:00.000,Blackburn,Man United,1,0,Blackburn,1,1,DRAW,P Dowd,6,9,2,4,2,6,11,11,3,0,0,0,1,1,false,false,true
+2010-2011_BLACKPOOL_BOLTON,2010-2011,36,2011-05-14 00:00:00.000,Blackpool,Bolton,3,2,Blackpool,4,3,Blackpool,A Marriner,12,17,8,9,5,6,16,12,2,4,0,0,3,0,true,false,false
+2010-2011_SUNDERLAND_WOLVES,2010-2011,36,2011-05-14 00:00:00.000,Sunderland,Wolves,1,1,DRAW,1,3,Wolves,M Jones,14,10,9,6,5,5,8,19,0,0,0,0,0,3,false,true,false
+2010-2011_WEST BROM_EVERTON,2010-2011,36,2011-05-14 00:00:00.000,West Brom,Everton,1,0,West Brom,1,0,West Brom,A Taylor,14,23,9,10,2,12,15,9,2,2,0,1,3,0,true,false,false
+2010-2011_ARSENAL_ASTON VILLA,2010-2011,36,2011-05-15 00:00:00.000,Arsenal,Aston Villa,0,2,Aston Villa,1,2,Aston Villa,M Oliver,24,8,15,5,13,2,9,10,1,4,0,0,0,3,false,true,false
+2010-2011_BIRMINGHAM_FULHAM,2010-2011,36,2011-05-15 00:00:00.000,Birmingham,Fulham,0,1,Fulham,0,2,Fulham,P Walton,7,18,2,9,5,5,7,15,0,5,0,0,0,3,false,true,false
+2010-2011_CHELSEA_NEWCASTLE,2010-2011,36,2011-05-15 00:00:00.000,Chelsea,Newcastle,1,1,DRAW,2,2,DRAW,L Mason,15,13,7,9,7,4,17,13,4,2,0,0,1,1,false,false,true
+2010-2011_LIVERPOOL_TOTTENHAM,2010-2011,36,2011-05-15 00:00:00.000,Liverpool,Tottenham,0,1,Tottenham,0,2,Tottenham,H Webb,10,8,2,4,11,5,13,7,2,1,0,0,0,3,false,true,false
+2010-2011_WIGAN_WEST HAM,2010-2011,36,2011-05-15 00:00:00.000,Wigan,West Ham,0,2,West Ham,3,2,Wigan,M Dean,19,13,10,10,10,6,7,10,1,1,0,0,3,0,true,false,false
+2010-2011_MAN CITY_STOKE,2010-2011,36,2011-05-17 00:00:00.000,Man City,Stoke,1,0,Man City,3,0,Man City,L Probert,16,4,9,2,4,3,6,9,0,3,0,0,3,0,true,false,false
+2010-2011_ASTON VILLA_LIVERPOOL,2010-2011,37,2011-05-22 00:00:00.000,Aston Villa,Liverpool,1,0,Aston Villa,1,0,Aston Villa,L Probert,10,9,8,4,4,5,12,12,2,2,0,0,3,0,true,false,false
+2010-2011_BOLTON_MAN CITY,2010-2011,37,2011-05-22 00:00:00.000,Bolton,Man City,0,1,Man City,0,2,Man City,C Foy,16,16,8,10,6,5,11,10,1,1,1,0,0,3,false,true,false
+2010-2011_EVERTON_CHELSEA,2010-2011,37,2011-05-22 00:00:00.000,Everton,Chelsea,0,0,DRAW,1,0,Everton,P Walton,11,19,3,9,6,5,12,14,3,2,1,0,3,0,true,false,false
+2010-2011_FULHAM_ARSENAL,2010-2011,37,2011-05-22 00:00:00.000,Fulham,Arsenal,1,1,DRAW,2,2,DRAW,M Atkinson,10,12,6,6,5,3,12,5,2,1,1,0,1,1,false,false,true
+2010-2011_MAN UNITED_BLACKPOOL,2010-2011,37,2011-05-22 00:00:00.000,Man United,Blackpool,1,1,DRAW,4,2,Man United,M Dean,18,14,11,7,8,8,8,5,2,1,0,0,3,0,true,false,false
+2010-2011_NEWCASTLE_WEST BROM,2010-2011,37,2011-05-22 00:00:00.000,Newcastle,West Brom,2,0,Newcastle,3,3,DRAW,M Halsey,15,13,10,7,7,6,5,8,0,0,0,0,1,1,false,false,true
+2010-2011_STOKE_WIGAN,2010-2011,37,2011-05-22 00:00:00.000,Stoke,Wigan,0,0,DRAW,0,1,Wigan,A Marriner,11,11,5,9,5,3,10,9,1,4,0,0,0,3,false,true,false
+2010-2011_TOTTENHAM_BIRMINGHAM,2010-2011,37,2011-05-22 00:00:00.000,Tottenham,Birmingham,0,0,DRAW,2,1,Tottenham,M Clattenburg,22,7,16,3,7,5,5,15,0,3,0,0,3,0,true,false,false
+2010-2011_WEST HAM_SUNDERLAND,2010-2011,37,2011-05-22 00:00:00.000,West Ham,Sunderland,0,1,Sunderland,0,3,Sunderland,A Taylor,17,17,12,12,4,6,7,8,0,2,0,0,0,3,false,true,false
+2010-2011_WOLVES_BLACKBURN,2010-2011,37,2011-05-22 00:00:00.000,Wolves,Blackburn,0,3,Blackburn,2,3,Blackburn,H Webb,12,13,5,10,8,3,12,9,3,1,0,0,0,3,false,true,false

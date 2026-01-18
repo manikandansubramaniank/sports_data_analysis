@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+2003-2004_ARSENAL_EVERTON,2003-2004,1,2003-08-16 00:00:00.000,Arsenal,Everton,1,0,Arsenal,2,1,Arsenal,M Halsey,11,13,5,7,6,9,8,15,1,3,1,1,3,0,true,false,false
+2003-2004_BIRMINGHAM_TOTTENHAM,2003-2004,1,2003-08-16 00:00:00.000,Birmingham,Tottenham,1,0,Birmingham,1,0,Birmingham,R Styles,10,15,5,7,1,4,20,27,3,5,0,0,3,0,true,false,false
+2003-2004_BLACKBURN_WOLVES,2003-2004,1,2003-08-16 00:00:00.000,Blackburn,Wolves,2,0,Blackburn,5,1,Blackburn,J Winter,25,8,13,5,6,2,8,14,1,1,0,0,3,0,true,false,false
+2003-2004_FULHAM_MIDDLESBROUGH,2003-2004,1,2003-08-16 00:00:00.000,Fulham,Middlesbrough,1,1,DRAW,3,2,Fulham,G Poll,17,8,9,5,7,6,18,16,1,1,0,0,3,0,true,false,false
+2003-2004_LEICESTER_SOUTHAMPTON,2003-2004,1,2003-08-16 00:00:00.000,Leicester,Southampton,2,0,Leicester,2,2,DRAW,M Riley,12,13,7,10,2,7,27,15,3,1,0,0,1,1,false,false,true
+2003-2004_MAN UNITED_BOLTON,2003-2004,1,2003-08-16 00:00:00.000,Man United,Bolton,1,0,Man United,4,0,Man United,P Durkin,13,15,6,5,8,4,12,8,0,4,0,0,3,0,true,false,false
+2003-2004_PORTSMOUTH_ASTON VILLA,2003-2004,1,2003-08-16 00:00:00.000,Portsmouth,Aston Villa,1,0,Portsmouth,2,1,Portsmouth,G Barber,4,9,3,5,7,9,18,22,2,1,0,1,3,0,true,false,false
+2003-2004_CHARLTON_MAN CITY,2003-2004,1,2003-08-17 00:00:00.000,Charlton,Man City,0,2,Man City,0,3,Man City,M Dean,10,14,5,8,4,7,12,16,2,1,1,0,0,3,false,true,false
+2003-2004_LEEDS_NEWCASTLE,2003-2004,1,2003-08-17 00:00:00.000,Leeds,Newcastle,1,1,DRAW,2,2,DRAW,R Martin,8,19,3,10,4,8,19,16,4,2,0,0,1,1,false,false,true
+2003-2004_LIVERPOOL_CHELSEA,2003-2004,1,2003-08-17 00:00:00.000,Liverpool,Chelsea,0,1,Chelsea,1,2,Chelsea,S Bennett,12,10,7,6,8,6,13,12,3,1,0,0,0,3,false,true,false
+2003-2004_BOLTON_BLACKBURN,2003-2004,2,2003-08-23 00:00:00.000,Bolton,Blackburn,2,0,Bolton,2,2,DRAW,A D'Urso,16,10,10,5,9,2,11,15,2,4,0,1,1,1,false,false,true
+2003-2004_CHELSEA_LEICESTER,2003-2004,2,2003-08-23 00:00:00.000,Chelsea,Leicester,2,1,Chelsea,2,1,Chelsea,R Styles,17,5,7,1,7,2,12,18,0,3,1,2,3,0,true,false,false
+2003-2004_EVERTON_FULHAM,2003-2004,2,2003-08-23 00:00:00.000,Everton,Fulham,3,0,Everton,3,1,Everton,N Barry,10,23,8,15,4,10,15,14,2,4,0,0,3,0,true,false,false
+2003-2004_MAN CITY_PORTSMOUTH,2003-2004,2,2003-08-23 00:00:00.000,Man City,Portsmouth,0,1,Portsmouth,1,1,DRAW,M Messias,21,4,11,2,11,7,8,22,2,3,0,0,1,1,false,false,true
+2003-2004_NEWCASTLE_MAN UNITED,2003-2004,2,2003-08-23 00:00:00.000,Newcastle,Man United,1,0,Newcastle,1,2,Man United,U Rennie,7,11,5,8,2,4,18,14,2,2,0,0,0,3,false,true,false
+2003-2004_SOUTHAMPTON_BIRMINGHAM,2003-2004,2,2003-08-23 00:00:00.000,Southampton,Birmingham,0,0,DRAW,0,0,DRAW,Graham Barber,14,12,7,5,2,7,15,19,3,1,0,0,1,1,false,false,true
+2003-2004_TOTTENHAM_LEEDS,2003-2004,2,2003-08-23 00:00:00.000,Tottenham,Leeds,1,1,DRAW,2,1,Tottenham,S Dunn,20,5,4,2,6,0,14,14,1,2,0,0,3,0,true,false,false
+2003-2004_WOLVES_CHARLTON,2003-2004,2,2003-08-23 00:00:00.000,Wolves,Charlton,0,4,Charlton,0,4,Charlton,P Dowd,10,8,4,6,5,2,11,7,2,1,0,1,0,3,false,true,false
+2003-2004_ASTON VILLA_LIVERPOOL,2003-2004,2,2003-08-24 00:00:00.000,Aston Villa,Liverpool,0,0,DRAW,0,0,DRAW,P Durkin,14,15,9,9,8,9,16,7,0,1,0,0,1,1,false,false,true
+2003-2004_MIDDLESBROUGH_ARSENAL,2003-2004,2,2003-08-24 00:00:00.000,Middlesbrough,Arsenal,0,3,Arsenal,0,4,Arsenal,D Gallagher,10,14,4,10,3,5,11,7,1,0,0,0,0,3,false,true,false
+2003-2004_BLACKBURN_MAN CITY,2003-2004,2,2003-08-25 00:00:00.000,Blackburn,Man City,1,1,DRAW,2,3,Man City,A Wiley,14,13,10,5,9,0,14,10,2,1,0,0,0,3,false,true,false
+2003-2004_CHARLTON_EVERTON,2003-2004,2,2003-08-26 00:00:00.000,Charlton,Everton,1,1,DRAW,2,2,DRAW,S Dunn,10,13,4,4,6,8,8,8,1,1,0,0,1,1,false,false,true
+2003-2004_LEEDS_SOUTHAMPTON,2003-2004,2,2003-08-26 00:00:00.000,Leeds,Southampton,0,0,DRAW,0,0,DRAW,P Durkin,15,14,6,8,6,10,10,11,2,3,0,0,1,1,false,false,true
+2003-2004_LEICESTER_MIDDLESBROUGH,2003-2004,2,2003-08-26 00:00:00.000,Leicester,Middlesbrough,0,0,DRAW,0,0,DRAW,G Barber,12,13,4,3,6,4,17,16,3,2,0,0,1,1,false,false,true
+2003-2004_PORTSMOUTH_BOLTON,2003-2004,2,2003-08-26 00:00:00.000,Portsmouth,Bolton,0,0,DRAW,4,0,Portsmouth,D Gallagher,13,13,8,4,0,4,12,14,2,4,0,0,3,0,true,false,false
+2003-2004_ARSENAL_ASTON VILLA,2003-2004,2,2003-08-27 00:00:00.000,Arsenal,Aston Villa,0,0,DRAW,2,0,Arsenal,M Dean,14,6,6,3,2,6,16,16,3,4,0,0,3,0,true,false,false
+2003-2004_LIVERPOOL_TOTTENHAM,2003-2004,2,2003-08-27 00:00:00.000,Liverpool,Tottenham,0,0,DRAW,0,0,DRAW,U Rennie,22,9,10,4,8,5,20,27,2,5,0,0,1,1,false,false,true
+2003-2004_MAN UNITED_WOLVES,2003-2004,2,2003-08-27 00:00:00.000,Man United,Wolves,0,0,DRAW,1,0,Man United,G Poll,14,12,5,2,10,2,6,12,2,2,0,0,3,0,true,false,false
+2003-2004_ASTON VILLA_LEICESTER,2003-2004,3,2003-08-30 00:00:00.000,Aston Villa,Leicester,3,0,Aston Villa,3,1,Aston Villa,S Bennett,10,5,8,4,11,1,18,17,1,2,0,1,3,0,true,false,false
+2003-2004_BOLTON_CHARLTON,2003-2004,3,2003-08-30 00:00:00.000,Bolton,Charlton,0,0,DRAW,0,0,DRAW,A Wiley,13,7,9,1,12,3,18,16,4,2,0,0,1,1,false,false,true
+2003-2004_CHELSEA_BLACKBURN,2003-2004,3,2003-08-30 00:00:00.000,Chelsea,Blackburn,1,1,DRAW,2,2,DRAW,M Dean,12,7,5,4,3,4,11,19,0,4,0,0,1,1,false,false,true
+2003-2004_EVERTON_LIVERPOOL,2003-2004,3,2003-08-30 00:00:00.000,Everton,Liverpool,0,1,Liverpool,0,3,Liverpool,M Riley,11,18,5,11,9,5,22,17,3,3,0,0,0,3,false,true,false
+2003-2004_MIDDLESBROUGH_LEEDS,2003-2004,3,2003-08-30 00:00:00.000,Middlesbrough,Leeds,0,1,Leeds,2,3,Leeds,N Barry,27,8,16,4,6,3,17,21,2,3,0,0,0,3,false,true,false
+2003-2004_NEWCASTLE_BIRMINGHAM,2003-2004,3,2003-08-30 00:00:00.000,Newcastle,Birmingham,0,0,DRAW,0,1,Birmingham,M Messias,19,7,10,3,9,6,15,15,2,1,0,0,0,3,false,true,false
+2003-2004_TOTTENHAM_FULHAM,2003-2004,3,2003-08-30 00:00:00.000,Tottenham,Fulham,0,1,Fulham,0,3,Fulham,J Winter,18,9,6,5,9,4,15,13,0,2,0,0,0,3,false,true,false
+2003-2004_WOLVES_PORTSMOUTH,2003-2004,3,2003-08-30 00:00:00.000,Wolves,Portsmouth,0,0,DRAW,0,0,DRAW,A D'Urso,11,9,2,2,4,6,15,16,3,5,0,0,1,1,false,false,true
+2003-2004_MAN CITY_ARSENAL,2003-2004,3,2003-08-31 00:00:00.000,Man City,Arsenal,1,0,Man City,1,2,Arsenal,G Poll,11,10,7,5,5,5,12,11,4,3,0,0,0,3,false,true,false
+2003-2004_SOUTHAMPTON_MAN UNITED,2003-2004,3,2003-08-31 00:00:00.000,Southampton,Man United,0,0,DRAW,1,0,Southampton,M Halsey,12,10,5,9,9,5,8,10,1,0,0,0,3,0,true,false,false
+2003-2004_ARSENAL_PORTSMOUTH,2003-2004,4,2003-09-13 00:00:00.000,Arsenal,Portsmouth,1,1,DRAW,1,1,DRAW,A Wiley,12,8,7,2,7,1,11,19,2,3,0,0,1,1,false,false,true
+2003-2004_BLACKBURN_LIVERPOOL,2003-2004,4,2003-09-13 00:00:00.000,Blackburn,Liverpool,1,1,DRAW,1,3,Liverpool,N Barry,8,21,5,14,5,10,13,11,2,2,1,0,0,3,false,true,false
+2003-2004_BOLTON_MIDDLESBROUGH,2003-2004,4,2003-09-13 00:00:00.000,Bolton,Middlesbrough,1,0,Bolton,2,0,Bolton,P Dowd,13,7,8,6,10,1,17,14,3,3,0,0,3,0,true,false,false
+2003-2004_CHARLTON_MAN UNITED,2003-2004,4,2003-09-13 00:00:00.000,Charlton,Man United,0,0,DRAW,0,2,Man United,M Riley,8,14,3,9,3,3,19,18,2,2,1,0,0,3,false,true,false
+2003-2004_CHELSEA_TOTTENHAM,2003-2004,4,2003-09-13 00:00:00.000,Chelsea,Tottenham,2,1,Chelsea,4,2,Chelsea,G Poll,12,9,6,3,10,3,16,20,1,4,0,0,3,0,true,false,false
+2003-2004_EVERTON_NEWCASTLE,2003-2004,4,2003-09-13 00:00:00.000,Everton,Newcastle,0,0,DRAW,2,2,DRAW,R Styles,9,4,7,2,6,3,20,21,5,5,1,1,1,1,false,false,true
+2003-2004_SOUTHAMPTON_WOLVES,2003-2004,4,2003-09-13 00:00:00.000,Southampton,Wolves,1,0,Southampton,2,0,Southampton,U Rennie,15,10,10,3,7,3,16,20,3,5,0,0,3,0,true,false,false
+2003-2004_BIRMINGHAM_FULHAM,2003-2004,4,2003-09-14 00:00:00.000,Birmingham,Fulham,1,1,DRAW,2,2,DRAW,S Dunn,15,8,9,6,8,1,16,21,1,4,1,1,1,1,false,false,true
+2003-2004_MAN CITY_ASTON VILLA,2003-2004,4,2003-09-14 00:00:00.000,Man City,Aston Villa,0,1,Aston Villa,4,1,Man City,M Halsey,17,8,9,4,4,3,11,11,0,1,0,0,3,0,true,false,false
+2003-2004_LEICESTER_LEEDS,2003-2004,4,2003-09-15 00:00:00.000,Leicester,Leeds,2,0,Leicester,4,0,Leicester,J Winter,19,14,11,2,9,5,10,10,0,2,0,0,3,0,true,false,false
+2003-2004_ASTON VILLA_CHARLTON,2003-2004,5,2003-09-20 00:00:00.000,Aston Villa,Charlton,1,0,Aston Villa,2,1,Aston Villa,C Foy,15,8,6,3,10,2,13,13,3,2,0,0,3,0,true,false,false
+2003-2004_FULHAM_MAN CITY,2003-2004,5,2003-09-20 00:00:00.000,Fulham,Man City,0,0,DRAW,2,2,DRAW,P Dowd,13,7,9,6,2,4,14,19,2,5,0,0,1,1,false,false,true
+2003-2004_LEEDS_BIRMINGHAM,2003-2004,5,2003-09-20 00:00:00.000,Leeds,Birmingham,0,0,DRAW,0,2,Birmingham,D Gallagher,12,7,6,3,6,1,15,14,4,2,1,0,0,3,false,true,false
+2003-2004_LIVERPOOL_LEICESTER,2003-2004,5,2003-09-20 00:00:00.000,Liverpool,Leicester,1,0,Liverpool,2,1,Liverpool,M Halsey,19,9,8,3,4,4,10,9,0,0,0,0,3,0,true,false,false
+2003-2004_NEWCASTLE_BOLTON,2003-2004,5,2003-09-20 00:00:00.000,Newcastle,Bolton,0,0,DRAW,0,0,DRAW,Graham Barber,14,8,7,6,7,5,15,12,1,1,0,0,1,1,false,false,true
+2003-2004_PORTSMOUTH_BLACKBURN,2003-2004,5,2003-09-20 00:00:00.000,Portsmouth,Blackburn,0,2,Blackburn,1,2,Blackburn,P Durkin,9,12,6,10,7,6,17,18,2,3,0,0,0,3,false,true,false
+2003-2004_TOTTENHAM_SOUTHAMPTON,2003-2004,5,2003-09-20 00:00:00.000,Tottenham,Southampton,0,2,Southampton,1,3,Southampton,A D'Urso,13,12,6,10,4,7,15,14,1,1,0,0,0,3,false,true,false
+2003-2004_WOLVES_CHELSEA,2003-2004,5,2003-09-20 00:00:00.000,Wolves,Chelsea,0,2,Chelsea,0,5,Chelsea,M Messias,8,14,4,8,1,3,15,15,2,3,0,0,0,3,false,true,false
+2003-2004_MAN UNITED_ARSENAL,2003-2004,5,2003-09-21 00:00:00.000,Man United,Arsenal,0,0,DRAW,0,0,DRAW,S Bennett,9,6,7,1,4,3,11,15,4,3,0,1,1,1,false,false,true
+2003-2004_MIDDLESBROUGH_EVERTON,2003-2004,5,2003-09-21 00:00:00.000,Middlesbrough,Everton,1,0,Middlesbrough,1,0,Middlesbrough,A Wiley,9,9,4,5,4,6,12,14,2,3,0,0,3,0,true,false,false
+2003-2004_ARSENAL_NEWCASTLE,2003-2004,6,2003-09-26 00:00:00.000,Arsenal,Newcastle,1,1,DRAW,3,2,Arsenal,M Riley,11,5,7,4,3,4,13,17,0,1,0,0,3,0,true,false,false
+2003-2004_BIRMINGHAM_PORTSMOUTH,2003-2004,6,2003-09-27 00:00:00.000,Birmingham,Portsmouth,1,0,Birmingham,2,0,Birmingham,S Bennett,7,10,5,5,4,4,10,16,1,3,0,0,3,0,true,false,false
+2003-2004_BOLTON_WOLVES,2003-2004,6,2003-09-27 00:00:00.000,Bolton,Wolves,0,1,Wolves,1,1,DRAW,M Dean,22,8,14,4,12,3,16,4,2,0,0,0,1,1,false,false,true
+2003-2004_CHELSEA_ASTON VILLA,2003-2004,6,2003-09-27 00:00:00.000,Chelsea,Aston Villa,1,0,Chelsea,1,0,Chelsea,J Winter,10,7,5,1,6,5,7,9,0,2,0,0,3,0,true,false,false
+2003-2004_LEICESTER_MAN UNITED,2003-2004,6,2003-09-27 00:00:00.000,Leicester,Man United,0,3,Man United,1,4,Man United,G Poll,10,11,4,9,7,3,7,11,0,0,0,0,0,3,false,true,false
+2003-2004_SOUTHAMPTON_MIDDLESBROUGH,2003-2004,6,2003-09-27 00:00:00.000,Southampton,Middlesbrough,0,1,Middlesbrough,0,1,Middlesbrough,B Knight,10,12,6,9,4,4,12,19,4,3,1,0,0,3,false,true,false
+2003-2004_BLACKBURN_FULHAM,2003-2004,6,2003-09-28 00:00:00.000,Blackburn,Fulham,0,1,Fulham,0,2,Fulham,M Messias,6,7,0,2,5,5,14,11,2,4,0,0,0,3,false,true,false
+2003-2004_CHARLTON_LIVERPOOL,2003-2004,6,2003-09-28 00:00:00.000,Charlton,Liverpool,2,1,Charlton,3,2,Charlton,R Styles,14,17,5,9,7,5,11,9,2,1,0,0,3,0,true,false,false
+2003-2004_EVERTON_LEEDS,2003-2004,6,2003-09-28 00:00:00.000,Everton,Leeds,3,0,Everton,4,0,Everton,P Durkin,20,6,9,2,11,4,11,15,0,2,0,0,3,0,true,false,false
+2003-2004_MAN CITY_TOTTENHAM,2003-2004,6,2003-09-28 00:00:00.000,Man City,Tottenham,0,0,DRAW,0,0,DRAW,N Barry,21,4,10,2,6,6,7,15,2,1,0,0,1,1,false,false,true
+2003-2004_FULHAM_LEICESTER,2003-2004,7,2003-10-04 00:00:00.000,Fulham,Leicester,1,0,Fulham,2,0,Fulham,C Foy,16,8,8,4,4,4,14,10,2,1,0,0,3,0,true,false,false
+2003-2004_LEEDS_BLACKBURN,2003-2004,7,2003-10-04 00:00:00.000,Leeds,Blackburn,2,0,Leeds,2,1,Leeds,U Rennie,15,17,5,9,2,5,18,20,3,1,0,0,3,0,true,false,false
+2003-2004_LIVERPOOL_ARSENAL,2003-2004,7,2003-10-04 00:00:00.000,Liverpool,Arsenal,1,1,DRAW,1,2,Arsenal,G Barber,13,12,7,8,11,3,12,20,2,2,0,0,0,3,false,true,false
+2003-2004_MAN UNITED_BIRMINGHAM,2003-2004,7,2003-10-04 00:00:00.000,Man United,Birmingham,1,0,Man United,3,0,Man United,M Dean,10,5,8,2,5,1,13,11,0,1,0,1,3,0,true,false,false
+2003-2004_NEWCASTLE_SOUTHAMPTON,2003-2004,7,2003-10-04 00:00:00.000,Newcastle,Southampton,1,0,Newcastle,1,0,Newcastle,P Dowd,14,7,9,4,8,4,14,10,3,2,0,0,3,0,true,false,false
+2003-2004_PORTSMOUTH_CHARLTON,2003-2004,7,2003-10-04 00:00:00.000,Portsmouth,Charlton,1,0,Portsmouth,1,2,Charlton,G Poll,16,11,8,6,6,9,20,14,3,2,0,0,0,3,false,true,false
+2003-2004_TOTTENHAM_EVERTON,2003-2004,7,2003-10-04 00:00:00.000,Tottenham,Everton,1,0,Tottenham,3,0,Tottenham,D Gallagher,13,12,7,4,2,6,15,14,2,2,0,0,3,0,true,false,false
+2003-2004_WOLVES_MAN CITY,2003-2004,7,2003-10-04 00:00:00.000,Wolves,Man City,0,0,DRAW,1,0,Wolves,J Winter,8,9,4,5,3,10,13,7,3,2,0,0,3,0,true,false,false
+2003-2004_ASTON VILLA_BOLTON,2003-2004,7,2003-10-05 00:00:00.000,Aston Villa,Bolton,0,0,DRAW,1,1,DRAW,R Styles,14,15,8,5,9,5,14,16,1,5,0,0,1,1,false,false,true
+2003-2004_MIDDLESBROUGH_CHELSEA,2003-2004,7,2003-10-05 00:00:00.000,Middlesbrough,Chelsea,0,1,Chelsea,1,2,Chelsea,M Halsey,15,10,6,6,2,8,14,18,1,2,0,0,0,3,false,true,false
+2003-2004_BIRMINGHAM_CHELSEA,2003-2004,7,2003-10-14 00:00:00.000,Birmingham,Chelsea,0,0,DRAW,0,0,DRAW,N Barry,6,13,2,8,2,18,10,14,2,4,0,0,1,1,false,false,true
+2003-2004_ARSENAL_CHELSEA,2003-2004,8,2003-10-18 00:00:00.000,Arsenal,Chelsea,1,1,DRAW,2,1,Arsenal,P Durkin,13,7,9,3,6,3,11,13,1,2,0,0,3,0,true,false,false
+2003-2004_FULHAM_WOLVES,2003-2004,8,2003-10-18 00:00:00.000,Fulham,Wolves,0,0,DRAW,0,0,DRAW,H Webb,9,14,4,6,4,11,12,11,2,2,0,0,1,1,false,false,true
+2003-2004_LEEDS_MAN UNITED,2003-2004,8,2003-10-18 00:00:00.000,Leeds,Man United,0,0,DRAW,0,1,Man United,G Poll,3,18,2,10,7,2,19,8,4,1,0,0,0,3,false,true,false
+2003-2004_MAN CITY_BOLTON,2003-2004,8,2003-10-18 00:00:00.000,Man City,Bolton,1,1,DRAW,6,2,Man City,S Bennett,16,12,13,8,7,4,11,8,1,1,1,0,3,0,true,false,false
+2003-2004_MIDDLESBROUGH_NEWCASTLE,2003-2004,8,2003-10-18 00:00:00.000,Middlesbrough,Newcastle,0,1,Newcastle,0,1,Newcastle,A Wiley,11,4,7,3,8,2,17,12,3,3,0,0,0,3,false,true,false
+2003-2004_PORTSMOUTH_LIVERPOOL,2003-2004,8,2003-10-18 00:00:00.000,Portsmouth,Liverpool,1,0,Portsmouth,1,0,Portsmouth,S Dunn,10,13,6,7,5,3,22,10,2,2,0,0,3,0,true,false,false
+2003-2004_BIRMINGHAM_ASTON VILLA,2003-2004,8,2003-10-19 00:00:00.000,Birmingham,Aston Villa,0,0,DRAW,0,0,DRAW,M Riley,4,2,3,1,3,4,16,20,2,1,0,0,1,1,false,false,true
+2003-2004_EVERTON_SOUTHAMPTON,2003-2004,8,2003-10-19 00:00:00.000,Everton,Southampton,0,0,DRAW,0,0,DRAW,M Messias,13,19,6,7,8,6,11,6,1,2,0,0,1,1,false,false,true
+2003-2004_LEICESTER_TOTTENHAM,2003-2004,8,2003-10-19 00:00:00.000,Leicester,Tottenham,1,0,Leicester,1,2,Tottenham,A D'Urso,22,7,15,4,5,1,12,19,3,3,0,0,0,3,false,true,false
+2003-2004_BLACKBURN_CHARLTON,2003-2004,8,2003-10-20 00:00:00.000,Blackburn,Charlton,0,1,Charlton,0,1,Charlton,G Barber,15,10,6,5,5,3,17,12,3,0,0,0,0,3,false,true,false
+2003-2004_FULHAM_NEWCASTLE,2003-2004,8,2003-10-21 00:00:00.000,Fulham,Newcastle,2,1,Fulham,2,3,Newcastle,B Knight,4,11,4,7,4,8,14,16,2,2,0,0,0,3,false,true,false
+2003-2004_ASTON VILLA_EVERTON,2003-2004,9,2003-10-25 00:00:00.000,Aston Villa,Everton,0,0,DRAW,0,0,DRAW,A D'Urso,16,8,6,2,9,3,11,12,0,1,0,0,1,1,false,false,true
+2003-2004_BOLTON_BIRMINGHAM,2003-2004,9,2003-10-25 00:00:00.000,Bolton,Birmingham,0,1,Birmingham,0,1,Birmingham,C Foy,16,7,7,3,7,3,14,16,1,2,0,0,0,3,false,true,false
+2003-2004_CHELSEA_MAN CITY,2003-2004,9,2003-10-25 00:00:00.000,Chelsea,Man City,1,0,Chelsea,1,0,Chelsea,P Dowd,7,9,4,6,1,5,8,8,0,0,0,0,3,0,true,false,false
+2003-2004_LIVERPOOL_LEEDS,2003-2004,9,2003-10-25 00:00:00.000,Liverpool,Leeds,1,1,DRAW,3,1,Liverpool,J Winter,20,7,9,5,9,3,11,13,0,2,0,0,3,0,true,false,false
+2003-2004_MAN UNITED_FULHAM,2003-2004,9,2003-10-25 00:00:00.000,Man United,Fulham,1,1,DRAW,1,3,Fulham,M Riley,17,12,9,7,10,2,10,14,4,2,0,0,0,3,false,true,false
+2003-2004_NEWCASTLE_PORTSMOUTH,2003-2004,9,2003-10-25 00:00:00.000,Newcastle,Portsmouth,2,0,Newcastle,3,0,Newcastle,P Durkin,10,9,8,4,6,6,12,14,0,1,0,0,3,0,true,false,false
+2003-2004_SOUTHAMPTON_BLACKBURN,2003-2004,9,2003-10-25 00:00:00.000,Southampton,Blackburn,0,0,DRAW,2,0,Southampton,S Bennett,22,6,15,3,5,3,17,14,0,1,0,1,3,0,true,false,false
+2003-2004_WOLVES_LEICESTER,2003-2004,9,2003-10-25 00:00:00.000,Wolves,Leicester,0,3,Leicester,4,3,Wolves,P Walton,12,7,8,5,2,6,6,13,0,2,0,0,3,0,true,false,false
+2003-2004_CHARLTON_ARSENAL,2003-2004,9,2003-10-26 00:00:00.000,Charlton,Arsenal,1,1,DRAW,1,1,DRAW,S Dunn,6,11,4,6,7,5,15,13,1,1,0,0,1,1,false,false,true
+2003-2004_TOTTENHAM_MIDDLESBROUGH,2003-2004,9,2003-10-26 00:00:00.000,Tottenham,Middlesbrough,0,0,DRAW,0,0,DRAW,M Dean,12,16,8,10,8,5,14,10,3,2,0,0,1,1,false,false,true
+2003-2004_EVERTON_CHELSEA,2003-2004,10,2003-11-01 00:00:00.000,Everton,Chelsea,0,0,DRAW,0,1,Chelsea,J Winter,12,17,4,7,3,1,5,11,0,0,0,0,0,3,false,true,false
+2003-2004_LEEDS_ARSENAL,2003-2004,10,2003-11-01 00:00:00.000,Leeds,Arsenal,0,3,Arsenal,1,4,Arsenal,M Dean,9,13,5,9,4,3,12,11,1,0,0,0,0,3,false,true,false
+2003-2004_MAN UNITED_PORTSMOUTH,2003-2004,10,2003-11-01 00:00:00.000,Man United,Portsmouth,1,0,Man United,3,0,Man United,N Barry,10,9,4,3,3,3,13,12,0,3,0,0,3,0,true,false,false
+2003-2004_MIDDLESBROUGH_WOLVES,2003-2004,10,2003-11-01 00:00:00.000,Middlesbrough,Wolves,0,0,DRAW,2,0,Middlesbrough,S Dunn,14,9,11,2,7,3,8,12,1,2,0,1,3,0,true,false,false
+2003-2004_NEWCASTLE_ASTON VILLA,2003-2004,10,2003-11-01 00:00:00.000,Newcastle,Aston Villa,1,1,DRAW,1,1,DRAW,M Messias,22,11,13,6,15,3,9,17,2,3,0,1,1,1,false,false,true
+2003-2004_SOUTHAMPTON_MAN CITY,2003-2004,10,2003-11-01 00:00:00.000,Southampton,Man City,0,1,Man City,0,2,Man City,A Wiley,8,13,5,9,4,6,10,16,1,1,0,0,0,3,false,true,false
+2003-2004_TOTTENHAM_BOLTON,2003-2004,10,2003-11-01 00:00:00.000,Tottenham,Bolton,0,0,DRAW,0,1,Bolton,U Rennie,10,25,6,15,7,5,18,6,3,0,0,0,0,3,false,true,false
+2003-2004_FULHAM_LIVERPOOL,2003-2004,10,2003-11-02 00:00:00.000,Fulham,Liverpool,1,1,DRAW,1,2,Liverpool,R Styles,10,10,6,6,4,8,13,10,1,1,1,0,0,3,false,true,false
+2003-2004_LEICESTER_BLACKBURN,2003-2004,10,2003-11-02 00:00:00.000,Leicester,Blackburn,0,0,DRAW,2,0,Leicester,D Gallagher,4,10,3,2,2,6,11,11,2,1,0,0,3,0,true,false,false
+2003-2004_BIRMINGHAM_CHARLTON,2003-2004,10,2003-11-03 00:00:00.000,Birmingham,Charlton,0,1,Charlton,1,2,Charlton,P Dowd,14,13,13,9,15,8,14,18,1,1,0,0,0,3,false,true,false
+2003-2004_ARSENAL_TOTTENHAM,2003-2004,11,2003-11-08 00:00:00.000,Arsenal,Tottenham,0,1,Tottenham,2,1,Arsenal,M Halsey,9,5,3,2,9,5,8,22,1,4,0,0,3,0,true,false,false
+2003-2004_ASTON VILLA_MIDDLESBROUGH,2003-2004,11,2003-11-08 00:00:00.000,Aston Villa,Middlesbrough,0,1,Middlesbrough,0,2,Middlesbrough,D Gallagher,12,8,4,3,5,2,19,16,1,2,0,0,0,3,false,true,false
+2003-2004_BOLTON_SOUTHAMPTON,2003-2004,11,2003-11-08 00:00:00.000,Bolton,Southampton,0,0,DRAW,0,0,DRAW,H Webb,18,8,11,5,8,6,10,14,2,1,0,1,1,1,false,false,true
+2003-2004_CHARLTON_FULHAM,2003-2004,11,2003-11-08 00:00:00.000,Charlton,Fulham,1,0,Charlton,3,1,Charlton,A D'Urso,12,11,7,7,1,5,10,12,1,2,0,0,3,0,true,false,false
+2003-2004_PORTSMOUTH_LEEDS,2003-2004,11,2003-11-08 00:00:00.000,Portsmouth,Leeds,2,1,Portsmouth,6,1,Portsmouth,C Foy,14,6,6,5,3,2,9,11,1,4,0,0,3,0,true,false,false
+2003-2004_WOLVES_BIRMINGHAM,2003-2004,11,2003-11-08 00:00:00.000,Wolves,Birmingham,0,0,DRAW,1,1,DRAW,G Barber,11,4,4,2,8,1,13,12,2,1,0,0,1,1,false,false,true
+2003-2004_CHELSEA_NEWCASTLE,2003-2004,11,2003-11-09 00:00:00.000,Chelsea,Newcastle,3,0,Chelsea,5,0,Chelsea,P Durkin,15,4,8,3,2,0,13,5,0,0,0,1,3,0,true,false,false
+2003-2004_LIVERPOOL_MAN UNITED,2003-2004,11,2003-11-09 00:00:00.000,Liverpool,Man United,0,0,DRAW,1,2,Man United,G Poll,10,6,4,4,2,6,16,9,1,2,0,0,0,3,false,true,false
+2003-2004_MAN CITY_LEICESTER,2003-2004,11,2003-11-09 00:00:00.000,Man City,Leicester,0,1,Leicester,0,3,Leicester,M Riley,14,6,4,3,12,3,7,12,2,2,0,0,0,3,false,true,false
+2003-2004_BLACKBURN_EVERTON,2003-2004,11,2003-11-10 00:00:00.000,Blackburn,Everton,2,0,Blackburn,2,1,Blackburn,P Dowd,18,8,12,2,12,3,16,9,3,2,0,0,3,0,true,false,false
+2003-2004_BIRMINGHAM_ARSENAL,2003-2004,12,2003-11-22 00:00:00.000,Birmingham,Arsenal,0,1,Arsenal,0,3,Arsenal,P Durkin,7,9,1,6,8,6,8,11,1,2,0,0,0,3,false,true,false
+2003-2004_EVERTON_WOLVES,2003-2004,12,2003-11-22 00:00:00.000,Everton,Wolves,2,0,Everton,2,0,Everton,M Riley,23,8,15,4,8,3,7,23,2,2,0,0,3,0,true,false,false
+2003-2004_LEEDS_BOLTON,2003-2004,12,2003-11-22 00:00:00.000,Leeds,Bolton,0,2,Bolton,0,2,Bolton,G Poll,13,10,10,5,8,2,15,11,1,0,0,0,0,3,false,true,false
+2003-2004_LEICESTER_CHARLTON,2003-2004,12,2003-11-22 00:00:00.000,Leicester,Charlton,1,0,Leicester,1,1,DRAW,G Barber,13,7,7,4,3,3,15,15,2,1,0,0,1,1,false,false,true
+2003-2004_MAN UNITED_BLACKBURN,2003-2004,12,2003-11-22 00:00:00.000,Man United,Blackburn,2,0,Man United,2,1,Man United,M Halsey,14,13,8,6,7,4,6,15,0,1,0,0,3,0,true,false,false
+2003-2004_MIDDLESBROUGH_LIVERPOOL,2003-2004,12,2003-11-22 00:00:00.000,Middlesbrough,Liverpool,0,0,DRAW,0,0,DRAW,P Dowd,8,8,3,1,3,4,16,15,2,2,0,0,1,1,false,false,true
+2003-2004_NEWCASTLE_MAN CITY,2003-2004,12,2003-11-22 00:00:00.000,Newcastle,Man City,0,0,DRAW,3,0,Newcastle,N Barry,17,5,10,1,4,2,13,16,1,2,0,0,3,0,true,false,false
+2003-2004_SOUTHAMPTON_CHELSEA,2003-2004,12,2003-11-22 00:00:00.000,Southampton,Chelsea,0,0,DRAW,0,1,Chelsea,D Gallagher,13,8,3,4,3,3,7,13,0,1,0,0,0,3,false,true,false
+2003-2004_TOTTENHAM_ASTON VILLA,2003-2004,12,2003-11-23 00:00:00.000,Tottenham,Aston Villa,0,0,DRAW,2,1,Tottenham,J Winter,10,13,5,6,3,3,14,15,0,1,0,0,3,0,true,false,false
+2003-2004_FULHAM_PORTSMOUTH,2003-2004,12,2003-11-24 00:00:00.000,Fulham,Portsmouth,2,0,Fulham,2,0,Fulham,A Wiley,8,12,4,6,2,11,9,16,0,3,0,1,3,0,true,false,false
+2003-2004_ASTON VILLA_SOUTHAMPTON,2003-2004,13,2003-11-29 00:00:00.000,Aston Villa,Southampton,1,0,Aston Villa,1,0,Aston Villa,M Messias,22,7,12,3,9,4,13,13,0,1,0,0,3,0,true,false,false
+2003-2004_BLACKBURN_TOTTENHAM,2003-2004,13,2003-11-29 00:00:00.000,Blackburn,Tottenham,0,0,DRAW,1,0,Blackburn,G Poll,18,9,12,3,9,6,10,13,0,1,0,0,3,0,true,false,false
+2003-2004_BOLTON_EVERTON,2003-2004,13,2003-11-29 00:00:00.000,Bolton,Everton,1,0,Bolton,2,0,Bolton,P Durkin,13,7,6,3,7,7,11,18,0,2,0,0,3,0,true,false,false
+2003-2004_CHARLTON_LEEDS,2003-2004,13,2003-11-29 00:00:00.000,Charlton,Leeds,0,1,Leeds,0,1,Leeds,M Halsey,13,12,6,6,3,4,11,17,2,1,0,0,0,3,false,true,false
+2003-2004_PORTSMOUTH_LEICESTER,2003-2004,13,2003-11-29 00:00:00.000,Portsmouth,Leicester,0,1,Leicester,0,2,Leicester,M Dean,12,7,7,3,11,4,12,14,5,1,0,0,0,3,false,true,false
+2003-2004_WOLVES_NEWCASTLE,2003-2004,13,2003-11-29 00:00:00.000,Wolves,Newcastle,1,1,DRAW,1,1,DRAW,S Bennett,10,7,4,4,5,3,14,14,2,1,0,0,1,1,false,false,true
+2003-2004_ARSENAL_FULHAM,2003-2004,13,2003-11-30 00:00:00.000,Arsenal,Fulham,0,0,DRAW,0,0,DRAW,G Barber,22,7,14,1,9,0,13,11,1,1,0,0,1,1,false,false,true
+2003-2004_CHELSEA_MAN UNITED,2003-2004,13,2003-11-30 00:00:00.000,Chelsea,Man United,1,0,Chelsea,1,0,Chelsea,A Wiley,12,5,4,3,2,4,11,12,4,1,0,0,3,0,true,false,false
+2003-2004_LIVERPOOL_BIRMINGHAM,2003-2004,13,2003-11-30 00:00:00.000,Liverpool,Birmingham,1,1,DRAW,3,1,Liverpool,N Barry,10,7,7,4,6,4,24,17,2,1,0,0,3,0,true,false,false
+2003-2004_MAN CITY_MIDDLESBROUGH,2003-2004,13,2003-11-30 00:00:00.000,Man City,Middlesbrough,0,1,Middlesbrough,0,1,Middlesbrough,M Riley,24,2,14,0,12,0,15,12,0,0,0,0,0,3,false,true,false
+2003-2004_BIRMINGHAM_BLACKBURN,2003-2004,14,2003-12-06 00:00:00.000,Birmingham,Blackburn,0,0,DRAW,0,4,Blackburn,G Barber,6,11,2,7,10,7,23,15,1,1,1,0,0,3,false,true,false
+2003-2004_FULHAM_BOLTON,2003-2004,14,2003-12-06 00:00:00.000,Fulham,Bolton,0,0,DRAW,2,1,Fulham,A D'Urso,10,10,3,5,3,2,15,11,0,2,0,0,3,0,true,false,false
+2003-2004_LEEDS_CHELSEA,2003-2004,14,2003-12-06 00:00:00.000,Leeds,Chelsea,1,0,Leeds,1,1,DRAW,M Dean,8,19,4,10,2,8,14,11,3,2,0,0,1,1,false,false,true
+2003-2004_LEICESTER_ARSENAL,2003-2004,14,2003-12-06 00:00:00.000,Leicester,Arsenal,0,0,DRAW,1,1,DRAW,R Styles,4,8,1,5,7,5,13,12,1,1,0,1,1,1,false,false,true
+2003-2004_MAN UNITED_ASTON VILLA,2003-2004,14,2003-12-06 00:00:00.000,Man United,Aston Villa,2,0,Man United,4,0,Man United,S Dunn,12,10,8,3,6,5,6,11,0,1,0,0,3,0,true,false,false
+2003-2004_MIDDLESBROUGH_PORTSMOUTH,2003-2004,14,2003-12-06 00:00:00.000,Middlesbrough,Portsmouth,0,0,DRAW,0,0,DRAW,S Bennett,5,6,3,2,6,5,17,20,2,3,0,1,1,1,false,false,true
+2003-2004_NEWCASTLE_LIVERPOOL,2003-2004,14,2003-12-06 00:00:00.000,Newcastle,Liverpool,0,1,Liverpool,1,1,DRAW,G Poll,13,7,6,3,8,1,13,13,1,4,0,0,1,1,false,false,true
+2003-2004_TOTTENHAM_WOLVES,2003-2004,14,2003-12-06 00:00:00.000,Tottenham,Wolves,1,1,DRAW,5,2,Tottenham,U Rennie,12,16,10,8,4,5,14,8,2,0,0,0,3,0,true,false,false
+2003-2004_EVERTON_MAN CITY,2003-2004,14,2003-12-07 00:00:00.000,Everton,Man City,0,0,DRAW,0,0,DRAW,J Winter,9,15,2,7,3,5,11,13,1,1,0,0,1,1,false,false,true
+2003-2004_SOUTHAMPTON_CHARLTON,2003-2004,14,2003-12-07 00:00:00.000,Southampton,Charlton,2,0,Southampton,3,2,Southampton,P Walton,18,20,14,14,8,9,12,12,0,0,0,0,3,0,true,false,false
+2003-2004_CHELSEA_BOLTON,2003-2004,15,2003-12-13 00:00:00.000,Chelsea,Bolton,1,1,DRAW,1,2,Bolton,M Messias,9,4,5,2,8,3,13,11,2,2,0,0,0,3,false,true,false
+2003-2004_LEICESTER_BIRMINGHAM,2003-2004,15,2003-12-13 00:00:00.000,Leicester,Birmingham,0,1,Birmingham,0,2,Birmingham,M Riley,8,9,5,4,6,7,19,16,2,2,2,0,0,3,false,true,false
+2003-2004_LIVERPOOL_SOUTHAMPTON,2003-2004,15,2003-12-13 00:00:00.000,Liverpool,Southampton,0,1,Southampton,1,2,Southampton,P Durkin,18,8,10,4,9,5,6,8,0,0,0,0,0,3,false,true,false
+2003-2004_MAN UNITED_MAN CITY,2003-2004,15,2003-12-13 00:00:00.000,Man United,Man City,2,0,Man United,3,1,Man United,M Halsey,10,12,7,9,2,5,8,10,0,2,0,0,3,0,true,false,false
+2003-2004_MIDDLESBROUGH_CHARLTON,2003-2004,15,2003-12-13 00:00:00.000,Middlesbrough,Charlton,0,0,DRAW,0,0,DRAW,H Webb,12,10,6,3,3,7,13,11,1,1,0,0,1,1,false,false,true
+2003-2004_NEWCASTLE_TOTTENHAM,2003-2004,15,2003-12-13 00:00:00.000,Newcastle,Tottenham,1,0,Newcastle,4,0,Newcastle,A Wiley,19,4,11,4,11,7,10,12,2,2,0,0,3,0,true,false,false
+2003-2004_PORTSMOUTH_EVERTON,2003-2004,15,2003-12-13 00:00:00.000,Portsmouth,Everton,1,2,Everton,1,2,Everton,U Rennie,12,9,10,4,7,10,13,13,1,1,0,0,0,3,false,true,false
+2003-2004_ARSENAL_BLACKBURN,2003-2004,15,2003-12-14 00:00:00.000,Arsenal,Blackburn,1,0,Arsenal,1,0,Arsenal,A D'Urso,11,5,7,1,5,6,14,14,2,4,0,0,3,0,true,false,false
+2003-2004_ASTON VILLA_WOLVES,2003-2004,15,2003-12-14 00:00:00.000,Aston Villa,Wolves,2,1,Aston Villa,3,2,Aston Villa,G Poll,11,8,8,5,4,6,12,14,3,4,0,0,3,0,true,false,false
+2003-2004_LEEDS_FULHAM,2003-2004,15,2003-12-14 00:00:00.000,Leeds,Fulham,1,0,Leeds,3,2,Leeds,N Barry,14,10,11,7,6,5,17,11,2,1,0,0,3,0,true,false,false
+2003-2004_BLACKBURN_ASTON VILLA,2003-2004,16,2003-12-20 00:00:00.000,Blackburn,Aston Villa,0,0,DRAW,0,2,Aston Villa,D Gallagher,12,15,5,7,9,1,7,11,1,0,0,0,0,3,false,true,false
+2003-2004_BOLTON_ARSENAL,2003-2004,16,2003-12-20 00:00:00.000,Bolton,Arsenal,0,0,DRAW,1,1,DRAW,G Poll,19,9,13,4,8,1,11,13,2,2,0,0,1,1,false,false,true
+2003-2004_CHARLTON_NEWCASTLE,2003-2004,16,2003-12-20 00:00:00.000,Charlton,Newcastle,0,0,DRAW,0,0,DRAW,S Bennett,18,11,10,5,7,9,11,9,0,0,0,0,1,1,false,false,true
+2003-2004_EVERTON_LEICESTER,2003-2004,16,2003-12-20 00:00:00.000,Everton,Leicester,1,1,DRAW,3,2,Everton,P Dowd,15,6,8,4,11,7,13,18,2,3,0,0,3,0,true,false,false
+2003-2004_FULHAM_CHELSEA,2003-2004,16,2003-12-20 00:00:00.000,Fulham,Chelsea,0,0,DRAW,0,1,Chelsea,M Riley,7,11,2,9,2,8,11,10,2,3,0,0,0,3,false,true,false
+2003-2004_SOUTHAMPTON_PORTSMOUTH,2003-2004,16,2003-12-21 00:00:00.000,Southampton,Portsmouth,1,0,Southampton,3,0,Southampton,J Winter,12,11,7,7,8,5,7,21,0,3,0,0,3,0,true,false,false
+2003-2004_TOTTENHAM_MAN UNITED,2003-2004,16,2003-12-21 00:00:00.000,Tottenham,Man United,0,2,Man United,1,2,Man United,R Styles,14,12,8,7,7,8,12,8,2,2,0,0,0,3,false,true,false
+2003-2004_MAN CITY_LEEDS,2003-2004,16,2003-12-22 00:00:00.000,Man City,Leeds,0,1,Leeds,1,1,DRAW,G Barber,19,6,11,4,8,5,7,8,0,3,0,0,1,1,false,false,true
+2003-2004_ARSENAL_WOLVES,2003-2004,17,2003-12-26 00:00:00.000,Arsenal,Wolves,2,0,Arsenal,3,0,Arsenal,P Dowd,15,5,10,1,14,3,15,17,2,5,0,0,3,0,true,false,false
+2003-2004_BIRMINGHAM_MAN CITY,2003-2004,17,2003-12-26 00:00:00.000,Birmingham,Man City,0,1,Man City,2,1,Birmingham,U Rennie,5,9,3,5,9,3,18,14,2,1,0,0,3,0,true,false,false
+2003-2004_BLACKBURN_MIDDLESBROUGH,2003-2004,17,2003-12-26 00:00:00.000,Blackburn,Middlesbrough,1,1,DRAW,2,2,DRAW,A Wiley,13,5,10,3,14,1,11,10,2,1,0,0,1,1,false,false,true
+2003-2004_CHARLTON_CHELSEA,2003-2004,17,2003-12-26 00:00:00.000,Charlton,Chelsea,2,1,Charlton,4,2,Charlton,G Poll,8,15,4,8,8,6,14,10,1,1,0,0,3,0,true,false,false
+2003-2004_FULHAM_SOUTHAMPTON,2003-2004,17,2003-12-26 00:00:00.000,Fulham,Southampton,1,0,Fulham,2,0,Fulham,D Gallagher,14,6,7,2,11,5,13,12,0,2,0,0,3,0,true,false,false
+2003-2004_LEEDS_ASTON VILLA,2003-2004,17,2003-12-26 00:00:00.000,Leeds,Aston Villa,0,0,DRAW,0,0,DRAW,S Bennett,6,13,3,4,7,5,15,13,0,2,0,0,1,1,false,false,true
+2003-2004_LEICESTER_NEWCASTLE,2003-2004,17,2003-12-26 00:00:00.000,Leicester,Newcastle,0,0,DRAW,1,1,DRAW,C Foy,6,12,5,6,6,7,11,10,0,0,0,0,1,1,false,false,true
+2003-2004_LIVERPOOL_BOLTON,2003-2004,17,2003-12-26 00:00:00.000,Liverpool,Bolton,1,0,Liverpool,3,1,Liverpool,J Winter,13,7,8,2,7,1,10,18,0,2,0,0,3,0,true,false,false
+2003-2004_MAN UNITED_EVERTON,2003-2004,17,2003-12-26 00:00:00.000,Man United,Everton,2,1,Man United,3,2,Man United,M Dean,19,10,11,6,7,2,8,10,0,2,0,0,3,0,true,false,false
+2003-2004_PORTSMOUTH_TOTTENHAM,2003-2004,17,2003-12-26 00:00:00.000,Portsmouth,Tottenham,0,0,DRAW,2,0,Portsmouth,S Dunn,10,5,8,3,3,6,10,10,1,1,0,0,3,0,true,false,false
+2003-2004_ASTON VILLA_FULHAM,2003-2004,18,2003-12-28 00:00:00.000,Aston Villa,Fulham,1,0,Aston Villa,3,0,Aston Villa,B Knight,12,9,8,3,8,3,17,7,0,0,0,0,3,0,true,false,false
+2003-2004_BOLTON_LEICESTER,2003-2004,18,2003-12-28 00:00:00.000,Bolton,Leicester,1,1,DRAW,2,2,DRAW,N Barry,15,7,8,6,3,7,16,17,1,2,0,0,1,1,false,false,true
+2003-2004_CHELSEA_PORTSMOUTH,2003-2004,18,2003-12-28 00:00:00.000,Chelsea,Portsmouth,0,0,DRAW,3,0,Chelsea,G Barber,15,7,8,3,7,1,8,14,0,0,0,0,3,0,true,false,false
+2003-2004_EVERTON_BIRMINGHAM,2003-2004,18,2003-12-28 00:00:00.000,Everton,Birmingham,0,0,DRAW,1,0,Everton,R Styles,16,5,6,2,5,2,7,13,0,0,0,0,3,0,true,false,false
+2003-2004_MAN CITY_LIVERPOOL,2003-2004,18,2003-12-28 00:00:00.000,Man City,Liverpool,1,0,Man City,2,2,DRAW,M Riley,16,11,8,9,7,7,6,14,1,2,0,0,1,1,false,false,true
+2003-2004_MIDDLESBROUGH_MAN UNITED,2003-2004,18,2003-12-28 00:00:00.000,Middlesbrough,Man United,0,1,Man United,0,1,Man United,M Messias,11,10,2,6,4,2,11,15,3,2,0,1,0,3,false,true,false
+2003-2004_NEWCASTLE_BLACKBURN,2003-2004,18,2003-12-28 00:00:00.000,Newcastle,Blackburn,0,0,DRAW,0,1,Blackburn,M Halsey,15,11,11,3,8,8,6,13,0,1,0,0,0,3,false,true,false
+2003-2004_TOTTENHAM_CHARLTON,2003-2004,18,2003-12-28 00:00:00.000,Tottenham,Charlton,0,0,DRAW,0,1,Charlton,P Durkin,18,10,9,8,11,11,8,13,1,0,0,0,0,3,false,true,false
+2003-2004_WOLVES_LEEDS,2003-2004,18,2003-12-28 00:00:00.000,Wolves,Leeds,1,1,DRAW,3,1,Wolves,A D'Urso,11,9,4,4,6,10,11,14,1,4,0,1,3,0,true,false,false
+2003-2004_SOUTHAMPTON_ARSENAL,2003-2004,18,2003-12-29 00:00:00.000,Southampton,Arsenal,0,1,Arsenal,0,1,Arsenal,S Dunn,6,17,3,9,2,3,14,10,1,0,0,0,0,3,false,true,false
+2003-2004_ASTON VILLA_PORTSMOUTH,2003-2004,19,2004-01-06 00:00:00.000,Aston Villa,Portsmouth,1,0,Aston Villa,2,1,Aston Villa,J Winter,18,11,13,4,9,6,17,14,0,0,0,0,3,0,true,false,false
+2003-2004_BOLTON_MAN UNITED,2003-2004,19,2004-01-07 00:00:00.000,Bolton,Man United,0,2,Man United,1,2,Man United,D Gallagher,15,11,5,7,10,6,4,8,2,0,0,0,0,3,false,true,false
+2003-2004_CHELSEA_LIVERPOOL,2003-2004,19,2004-01-07 00:00:00.000,Chelsea,Liverpool,0,1,Liverpool,0,1,Liverpool,S Dunn,9,4,2,1,8,3,15,9,0,2,0,1,0,3,false,true,false
+2003-2004_EVERTON_ARSENAL,2003-2004,19,2004-01-07 00:00:00.000,Everton,Arsenal,0,1,Arsenal,1,1,DRAW,A Wiley,8,9,4,5,5,4,13,16,0,3,0,0,1,1,false,false,true
+2003-2004_MAN CITY_CHARLTON,2003-2004,19,2004-01-07 00:00:00.000,Man City,Charlton,1,0,Man City,1,1,DRAW,P Walton,18,9,10,4,2,2,9,11,0,0,0,0,1,1,false,false,true
+2003-2004_MIDDLESBROUGH_FULHAM,2003-2004,19,2004-01-07 00:00:00.000,Middlesbrough,Fulham,1,0,Middlesbrough,2,1,Middlesbrough,P Durkin,10,9,5,4,9,1,14,17,1,2,0,0,3,0,true,false,false
+2003-2004_NEWCASTLE_LEEDS,2003-2004,19,2004-01-07 00:00:00.000,Newcastle,Leeds,1,0,Newcastle,1,0,Newcastle,P Dowd,13,9,6,5,5,3,14,17,0,1,0,0,3,0,true,false,false
+2003-2004_SOUTHAMPTON_LEICESTER,2003-2004,19,2004-01-07 00:00:00.000,Southampton,Leicester,0,0,DRAW,0,0,DRAW,H Webb,14,9,14,8,4,5,12,15,2,1,0,0,1,1,false,false,true
+2003-2004_TOTTENHAM_BIRMINGHAM,2003-2004,19,2004-01-07 00:00:00.000,Tottenham,Birmingham,3,0,Tottenham,4,1,Tottenham,B Knight,11,9,7,3,1,6,15,6,0,0,0,0,3,0,true,false,false
+2003-2004_WOLVES_BLACKBURN,2003-2004,19,2004-01-07 00:00:00.000,Wolves,Blackburn,0,1,Blackburn,2,2,DRAW,N Barry,10,9,5,5,2,7,13,20,1,1,0,0,1,1,false,false,true
+2003-2004_ARSENAL_MIDDLESBROUGH,2003-2004,20,2004-01-10 00:00:00.000,Arsenal,Middlesbrough,2,0,Arsenal,4,1,Arsenal,A D'Urso,20,5,13,4,7,3,12,21,1,1,0,0,3,0,true,false,false
+2003-2004_BIRMINGHAM_SOUTHAMPTON,2003-2004,20,2004-01-10 00:00:00.000,Birmingham,Southampton,1,1,DRAW,2,1,Birmingham,S Bennett,11,9,6,6,7,10,14,23,0,1,0,1,3,0,true,false,false
+2003-2004_BLACKBURN_BOLTON,2003-2004,20,2004-01-10 00:00:00.000,Blackburn,Bolton,3,2,Blackburn,3,4,Bolton,S Dunn,8,16,3,10,4,7,15,13,2,3,0,0,0,3,false,true,false
+2003-2004_CHARLTON_WOLVES,2003-2004,20,2004-01-10 00:00:00.000,Charlton,Wolves,1,0,Charlton,2,0,Charlton,R Styles,10,7,4,4,6,5,6,12,1,3,0,0,3,0,true,false,false
+2003-2004_FULHAM_EVERTON,2003-2004,20,2004-01-10 00:00:00.000,Fulham,Everton,1,0,Fulham,2,1,Fulham,G Poll,14,11,10,5,5,7,19,9,0,0,0,0,3,0,true,false,false
+2003-2004_LEEDS_TOTTENHAM,2003-2004,20,2004-01-10 00:00:00.000,Leeds,Tottenham,0,0,DRAW,0,1,Tottenham,M Halsey,7,15,1,8,4,5,17,13,0,1,0,0,0,3,false,true,false
+2003-2004_LIVERPOOL_ASTON VILLA,2003-2004,20,2004-01-10 00:00:00.000,Liverpool,Aston Villa,1,0,Liverpool,1,0,Liverpool,G Barber,12,8,4,2,3,6,14,15,3,2,0,0,3,0,true,false,false
+2003-2004_PORTSMOUTH_MAN CITY,2003-2004,20,2004-01-10 00:00:00.000,Portsmouth,Man City,1,2,Man City,4,2,Portsmouth,M Messias,11,15,8,6,2,7,7,8,0,2,0,0,3,0,true,false,false
+2003-2004_LEICESTER_CHELSEA,2003-2004,20,2004-01-11 00:00:00.000,Leicester,Chelsea,0,2,Chelsea,0,4,Chelsea,U Rennie,6,11,3,6,6,2,17,7,0,1,0,0,0,3,false,true,false
+2003-2004_MAN UNITED_NEWCASTLE,2003-2004,20,2004-01-11 00:00:00.000,Man United,Newcastle,0,0,DRAW,0,0,DRAW,P Durkin,12,7,7,3,2,3,13,11,2,0,0,0,1,1,false,false,true
+2003-2004_BOLTON_PORTSMOUTH,2003-2004,21,2004-01-17 00:00:00.000,Bolton,Portsmouth,0,0,DRAW,1,0,Bolton,P Dowd,13,8,6,3,2,2,9,13,1,1,0,1,3,0,true,false,false
+2003-2004_EVERTON_CHARLTON,2003-2004,21,2004-01-17 00:00:00.000,Everton,Charlton,0,1,Charlton,0,1,Charlton,M Riley,17,7,7,4,10,5,6,14,4,2,0,0,0,3,false,true,false
+2003-2004_MAN CITY_BLACKBURN,2003-2004,21,2004-01-17 00:00:00.000,Man City,Blackburn,0,0,DRAW,1,1,DRAW,M Dean,10,6,7,3,4,2,7,13,2,1,0,0,1,1,false,false,true
+2003-2004_MIDDLESBROUGH_LEICESTER,2003-2004,21,2004-01-17 00:00:00.000,Middlesbrough,Leicester,1,0,Middlesbrough,3,3,DRAW,B Knight,13,14,7,8,6,6,15,12,2,5,0,0,1,1,false,false,true
+2003-2004_SOUTHAMPTON_LEEDS,2003-2004,21,2004-01-17 00:00:00.000,Southampton,Leeds,2,0,Southampton,2,1,Southampton,A Wiley,18,11,6,6,1,6,16,8,1,1,0,0,3,0,true,false,false
+2003-2004_TOTTENHAM_LIVERPOOL,2003-2004,21,2004-01-17 00:00:00.000,Tottenham,Liverpool,1,0,Tottenham,2,1,Tottenham,U Rennie,7,10,3,4,5,6,18,9,1,1,0,0,3,0,true,false,false
+2003-2004_WOLVES_MAN UNITED,2003-2004,21,2004-01-17 00:00:00.000,Wolves,Man United,0,0,DRAW,1,0,Wolves,A D'Urso,11,15,6,6,4,12,13,5,2,0,0,0,3,0,true,false,false
+2003-2004_ASTON VILLA_ARSENAL,2003-2004,21,2004-01-18 00:00:00.000,Aston Villa,Arsenal,0,1,Arsenal,0,2,Arsenal,M Halsey,12,13,5,9,3,2,17,21,4,1,0,0,0,3,false,true,false
+2003-2004_CHELSEA_BIRMINGHAM,2003-2004,21,2004-01-18 00:00:00.000,Chelsea,Birmingham,0,0,DRAW,0,0,DRAW,J Winter,16,2,9,1,6,2,13,8,2,2,0,0,1,1,false,false,true
+2003-2004_NEWCASTLE_FULHAM,2003-2004,21,2004-01-19 00:00:00.000,Newcastle,Fulham,2,0,Newcastle,3,1,Newcastle,N Barry,10,13,9,6,7,4,10,8,0,1,0,0,3,0,true,false,false
+2003-2004_WOLVES_LIVERPOOL,2003-2004,21,2004-01-21 00:00:00.000,Wolves,Liverpool,0,1,Liverpool,1,1,DRAW,B Knight,9,14,6,10,7,5,14,16,2,1,0,0,1,1,false,false,true
+2003-2004_BIRMINGHAM_NEWCASTLE,2003-2004,22,2004-01-31 00:00:00.000,Birmingham,Newcastle,0,1,Newcastle,1,1,DRAW,R Styles,15,4,5,2,2,3,13,11,1,3,0,0,1,1,false,false,true
+2003-2004_CHARLTON_BOLTON,2003-2004,22,2004-01-31 00:00:00.000,Charlton,Bolton,1,1,DRAW,1,2,Bolton,A D'Urso,14,14,7,10,5,6,9,9,0,0,0,0,0,3,false,true,false
+2003-2004_FULHAM_TOTTENHAM,2003-2004,22,2004-01-31 00:00:00.000,Fulham,Tottenham,1,1,DRAW,2,1,Fulham,M Messias,16,4,10,4,10,13,6,12,1,1,0,0,3,0,true,false,false
+2003-2004_LEEDS_MIDDLESBROUGH,2003-2004,22,2004-01-31 00:00:00.000,Leeds,Middlesbrough,0,0,DRAW,0,3,Middlesbrough,G Poll,8,15,4,6,7,6,14,6,1,1,1,0,0,3,false,true,false
+2003-2004_LEICESTER_ASTON VILLA,2003-2004,22,2004-01-31 00:00:00.000,Leicester,Aston Villa,0,0,DRAW,0,5,Aston Villa,J Winter,13,14,9,10,5,9,12,7,0,1,0,0,0,3,false,true,false
+2003-2004_LIVERPOOL_EVERTON,2003-2004,22,2004-01-31 00:00:00.000,Liverpool,Everton,0,0,DRAW,0,0,DRAW,S Bennett,21,6,9,4,8,3,7,11,0,1,0,0,1,1,false,false,true
+2003-2004_MAN UNITED_SOUTHAMPTON,2003-2004,22,2004-01-31 00:00:00.000,Man United,Southampton,2,1,Man United,3,2,Man United,G Barber,12,17,7,11,1,10,9,11,0,2,0,0,3,0,true,false,false
+2003-2004_PORTSMOUTH_WOLVES,2003-2004,22,2004-01-31 00:00:00.000,Portsmouth,Wolves,0,0,DRAW,0,0,DRAW,H Webb,17,8,10,4,6,6,9,6,0,1,0,0,1,1,false,false,true
+2003-2004_ARSENAL_MAN CITY,2003-2004,22,2004-02-01 00:00:00.000,Arsenal,Man City,1,0,Arsenal,2,1,Arsenal,A Wiley,11,9,9,8,5,4,13,13,2,2,0,1,3,0,true,false,false
+2003-2004_BLACKBURN_CHELSEA,2003-2004,22,2004-02-01 00:00:00.000,Blackburn,Chelsea,1,2,Chelsea,2,3,Chelsea,D Gallagher,13,17,7,9,5,6,9,14,2,0,0,0,0,3,false,true,false
+2003-2004_ASTON VILLA_LEEDS,2003-2004,23,2004-02-07 00:00:00.000,Aston Villa,Leeds,1,0,Aston Villa,2,0,Aston Villa,U Rennie,15,7,7,4,3,10,15,16,2,2,0,0,3,0,true,false,false
+2003-2004_BOLTON_LIVERPOOL,2003-2004,23,2004-02-07 00:00:00.000,Bolton,Liverpool,1,0,Bolton,2,2,DRAW,A Wiley,12,11,6,6,3,5,15,15,3,2,0,0,1,1,false,false,true
+2003-2004_EVERTON_MAN UNITED,2003-2004,23,2004-02-07 00:00:00.000,Everton,Man United,0,3,Man United,3,4,Man United,N Barry,12,19,8,9,7,7,11,14,1,0,0,0,0,3,false,true,false
+2003-2004_MIDDLESBROUGH_BLACKBURN,2003-2004,23,2004-02-07 00:00:00.000,Middlesbrough,Blackburn,0,1,Blackburn,0,1,Blackburn,R Styles,15,6,7,2,8,3,6,12,0,1,0,0,0,3,false,true,false
+2003-2004_NEWCASTLE_LEICESTER,2003-2004,23,2004-02-07 00:00:00.000,Newcastle,Leicester,2,0,Newcastle,3,1,Newcastle,S Dunn,15,7,9,3,9,1,17,11,1,2,0,0,3,0,true,false,false
+2003-2004_SOUTHAMPTON_FULHAM,2003-2004,23,2004-02-07 00:00:00.000,Southampton,Fulham,0,0,DRAW,0,0,DRAW,A D'Urso,11,11,6,8,17,3,12,18,1,2,0,0,1,1,false,false,true
+2003-2004_TOTTENHAM_PORTSMOUTH,2003-2004,23,2004-02-07 00:00:00.000,Tottenham,Portsmouth,2,1,Tottenham,4,3,Tottenham,P Walton,15,16,13,9,6,5,16,13,1,0,0,0,3,0,true,false,false
+2003-2004_WOLVES_ARSENAL,2003-2004,23,2004-02-07 00:00:00.000,Wolves,Arsenal,1,1,DRAW,1,3,Arsenal,P Dowd,12,10,5,7,6,4,18,18,2,1,0,0,0,3,false,true,false
+2003-2004_CHELSEA_CHARLTON,2003-2004,23,2004-02-08 00:00:00.000,Chelsea,Charlton,1,0,Chelsea,1,0,Chelsea,S Bennett,16,5,6,0,4,3,9,17,2,0,0,0,3,0,true,false,false
+2003-2004_MAN CITY_BIRMINGHAM,2003-2004,23,2004-02-08 00:00:00.000,Man City,Birmingham,0,0,DRAW,0,0,DRAW,P Durkin,21,7,12,2,11,5,11,10,0,1,0,0,1,1,false,false,true
+2003-2004_ARSENAL_SOUTHAMPTON,2003-2004,24,2004-02-10 00:00:00.000,Arsenal,Southampton,1,0,Arsenal,2,0,Arsenal,N Barry,11,10,6,6,5,9,13,12,2,3,0,0,3,0,true,false,false
+2003-2004_LEEDS_WOLVES,2003-2004,24,2004-02-10 00:00:00.000,Leeds,Wolves,2,1,Leeds,4,1,Leeds,M Dean,20,11,8,5,4,3,15,14,1,2,0,0,3,0,true,false,false
+2003-2004_LEICESTER_BOLTON,2003-2004,24,2004-02-10 00:00:00.000,Leicester,Bolton,1,1,DRAW,1,1,DRAW,U Rennie,15,9,15,9,8,7,16,13,1,2,0,0,1,1,false,false,true
+2003-2004_BIRMINGHAM_EVERTON,2003-2004,24,2004-02-11 00:00:00.000,Birmingham,Everton,2,0,Birmingham,3,0,Birmingham,M Halsey,15,5,11,3,8,11,10,14,1,0,0,0,3,0,true,false,false
+2003-2004_BLACKBURN_NEWCASTLE,2003-2004,24,2004-02-11 00:00:00.000,Blackburn,Newcastle,0,0,DRAW,1,1,DRAW,M Messias,17,14,7,7,8,6,12,10,0,0,0,0,1,1,false,false,true
+2003-2004_CHARLTON_TOTTENHAM,2003-2004,24,2004-02-11 00:00:00.000,Charlton,Tottenham,0,2,Tottenham,2,4,Tottenham,G Barber,18,12,14,10,10,4,13,14,3,0,0,0,0,3,false,true,false
+2003-2004_FULHAM_ASTON VILLA,2003-2004,24,2004-02-11 00:00:00.000,Fulham,Aston Villa,1,2,Aston Villa,1,2,Aston Villa,B Knight,13,10,6,3,6,5,16,17,2,1,1,0,0,3,false,true,false
+2003-2004_LIVERPOOL_MAN CITY,2003-2004,24,2004-02-11 00:00:00.000,Liverpool,Man City,1,0,Liverpool,2,1,Liverpool,M Riley,12,6,7,3,6,3,7,8,0,0,0,0,3,0,true,false,false
+2003-2004_MAN UNITED_MIDDLESBROUGH,2003-2004,24,2004-02-11 00:00:00.000,Man United,Middlesbrough,1,2,Middlesbrough,2,3,Middlesbrough,P Durkin,23,12,13,8,10,5,13,17,1,1,0,0,0,3,false,true,false
+2003-2004_PORTSMOUTH_CHELSEA,2003-2004,24,2004-02-11 00:00:00.000,Portsmouth,Chelsea,0,1,Chelsea,0,2,Chelsea,G Poll,11,10,5,4,9,10,8,13,1,2,0,0,0,3,false,true,false
+2003-2004_BOLTON_MAN CITY,2003-2004,25,2004-02-21 00:00:00.000,Bolton,Man City,1,2,Man City,1,3,Man City,S Dunn,16,17,11,13,12,11,9,10,0,2,0,0,0,3,false,true,false
+2003-2004_CHARLTON_BLACKBURN,2003-2004,25,2004-02-21 00:00:00.000,Charlton,Blackburn,2,0,Charlton,3,2,Charlton,U Rennie,11,18,7,12,8,12,7,6,0,0,0,0,3,0,true,false,false
+2003-2004_CHELSEA_ARSENAL,2003-2004,25,2004-02-21 00:00:00.000,Chelsea,Arsenal,1,2,Arsenal,1,2,Arsenal,M Riley,10,9,4,7,11,5,16,18,4,2,1,0,0,3,false,true,false
+2003-2004_MAN UNITED_LEEDS,2003-2004,25,2004-02-21 00:00:00.000,Man United,Leeds,0,0,DRAW,1,1,DRAW,M Halsey,24,7,7,3,12,7,12,17,1,2,0,0,1,1,false,false,true
+2003-2004_NEWCASTLE_MIDDLESBROUGH,2003-2004,25,2004-02-21 00:00:00.000,Newcastle,Middlesbrough,0,1,Middlesbrough,2,1,Newcastle,G Poll,16,8,9,4,7,3,20,21,0,3,0,0,3,0,true,false,false
+2003-2004_SOUTHAMPTON_EVERTON,2003-2004,25,2004-02-21 00:00:00.000,Southampton,Everton,0,2,Everton,3,3,DRAW,P Dowd,9,12,5,6,6,5,14,19,1,0,0,0,1,1,false,false,true
+2003-2004_WOLVES_FULHAM,2003-2004,25,2004-02-21 00:00:00.000,Wolves,Fulham,1,0,Wolves,2,1,Wolves,H Webb,12,9,10,5,8,6,13,16,1,0,0,0,3,0,true,false,false
+2003-2004_ASTON VILLA_BIRMINGHAM,2003-2004,25,2004-02-22 00:00:00.000,Aston Villa,Birmingham,1,0,Aston Villa,2,2,DRAW,J Winter,11,13,8,9,7,5,15,14,0,1,0,0,1,1,false,false,true
+2003-2004_TOTTENHAM_LEICESTER,2003-2004,25,2004-02-22 00:00:00.000,Tottenham,Leicester,3,1,Tottenham,4,4,DRAW,N Barry,10,14,9,7,4,3,9,14,0,2,0,1,1,1,false,false,true
+2003-2004_ARSENAL_CHARLTON,2003-2004,26,2004-02-28 00:00:00.000,Arsenal,Charlton,2,0,Arsenal,2,1,Arsenal,G Barber,21,6,11,3,12,3,8,10,0,0,0,0,3,0,true,false,false
+2003-2004_BLACKBURN_SOUTHAMPTON,2003-2004,26,2004-02-28 00:00:00.000,Blackburn,Southampton,0,1,Southampton,1,1,DRAW,M Dean,16,10,7,6,6,9,10,8,1,1,0,0,1,1,false,false,true
+2003-2004_EVERTON_ASTON VILLA,2003-2004,26,2004-02-28 00:00:00.000,Everton,Aston Villa,0,0,DRAW,2,0,Everton,M Messias,15,12,7,8,5,11,13,18,4,2,0,0,3,0,true,false,false
+2003-2004_FULHAM_MAN UNITED,2003-2004,26,2004-02-28 00:00:00.000,Fulham,Man United,0,1,Man United,1,1,DRAW,A Wiley,7,13,3,7,4,3,13,19,1,3,0,0,1,1,false,false,true
+2003-2004_LEICESTER_WOLVES,2003-2004,26,2004-02-28 00:00:00.000,Leicester,Wolves,0,0,DRAW,0,0,DRAW,J Winter,10,6,6,3,6,3,7,9,0,1,0,0,1,1,false,false,true
+2003-2004_MAN CITY_CHELSEA,2003-2004,26,2004-02-28 00:00:00.000,Man City,Chelsea,0,0,DRAW,0,1,Chelsea,R Styles,14,9,4,4,7,1,8,11,0,1,0,0,0,3,false,true,false
+2003-2004_LEEDS_LIVERPOOL,2003-2004,26,2004-02-29 00:00:00.000,Leeds,Liverpool,2,2,DRAW,2,2,DRAW,P Durkin,12,22,6,13,6,8,13,11,0,1,0,0,1,1,false,false,true
+2003-2004_PORTSMOUTH_NEWCASTLE,2003-2004,26,2004-02-29 00:00:00.000,Portsmouth,Newcastle,0,1,Newcastle,1,1,DRAW,A D'Urso,18,5,8,2,8,6,9,9,2,2,0,0,1,1,false,false,true
+2003-2004_BIRMINGHAM_MIDDLESBROUGH,2003-2004,26,2004-03-03 00:00:00.000,Birmingham,Middlesbrough,1,0,Birmingham,3,1,Birmingham,R Styles,9,8,5,6,4,5,13,20,3,4,0,1,3,0,true,false,false
+2003-2004_BIRMINGHAM_BOLTON,2003-2004,26,2004-03-06 00:00:00.000,Birmingham,Bolton,1,0,Birmingham,2,0,Birmingham,A D'Urso,10,10,6,2,3,5,10,15,1,1,0,0,3,0,true,false,false
+2003-2004_MIDDLESBROUGH_TOTTENHAM,2003-2004,26,2004-03-09 00:00:00.000,Middlesbrough,Tottenham,0,0,DRAW,1,0,Middlesbrough,A D'Urso,10,10,6,2,3,5,10,15,1,1,0,0,3,0,true,false,false
+2003-2004_BIRMINGHAM_LEICESTER,2003-2004,27,2004-03-13 00:00:00.000,Birmingham,Leicester,0,0,DRAW,0,1,Leicester,M Messias,6,4,4,2,8,6,12,26,1,2,0,0,0,3,false,true,false
+2003-2004_BLACKBURN_ARSENAL,2003-2004,27,2004-03-13 00:00:00.000,Blackburn,Arsenal,0,0,DRAW,0,2,Arsenal,A Wiley,10,14,5,5,8,3,12,11,1,1,0,0,0,3,false,true,false
+2003-2004_BOLTON_CHELSEA,2003-2004,27,2004-03-13 00:00:00.000,Bolton,Chelsea,0,0,DRAW,0,2,Chelsea,G Poll,20,12,11,8,8,6,8,13,1,0,0,0,0,3,false,true,false
+2003-2004_CHARLTON_MIDDLESBROUGH,2003-2004,27,2004-03-13 00:00:00.000,Charlton,Middlesbrough,1,0,Charlton,1,0,Charlton,M Dean,14,15,7,9,4,7,13,9,0,0,0,0,3,0,true,false,false
+2003-2004_EVERTON_PORTSMOUTH,2003-2004,27,2004-03-13 00:00:00.000,Everton,Portsmouth,0,0,DRAW,1,0,Everton,N Barry,13,5,6,3,6,4,10,12,0,2,0,0,3,0,true,false,false
+2003-2004_FULHAM_LEEDS,2003-2004,27,2004-03-13 00:00:00.000,Fulham,Leeds,0,0,DRAW,2,0,Fulham,S Dunn,19,9,10,6,4,7,14,13,4,3,0,0,3,0,true,false,false
+2003-2004_MAN CITY_MAN UNITED,2003-2004,27,2004-03-14 00:00:00.000,Man City,Man United,2,1,Man City,4,1,Man City,S Bennett,17,17,11,9,7,4,18,14,1,2,0,0,3,0,true,false,false
+2003-2004_SOUTHAMPTON_LIVERPOOL,2003-2004,27,2004-03-14 00:00:00.000,Southampton,Liverpool,0,0,DRAW,2,0,Southampton,D Gallagher,7,18,3,12,1,7,20,8,3,1,0,0,3,0,true,false,false
+2003-2004_TOTTENHAM_NEWCASTLE,2003-2004,27,2004-03-14 00:00:00.000,Tottenham,Newcastle,0,0,DRAW,1,0,Tottenham,H Webb,11,6,4,4,3,12,13,13,0,0,0,0,3,0,true,false,false
+2003-2004_WOLVES_ASTON VILLA,2003-2004,27,2004-03-14 00:00:00.000,Wolves,Aston Villa,0,3,Aston Villa,0,4,Aston Villa,P Durkin,9,15,1,7,8,13,10,14,1,2,0,0,0,3,false,true,false
+2003-2004_LIVERPOOL_PORTSMOUTH,2003-2004,27,2004-03-17 00:00:00.000,Liverpool,Portsmouth,2,0,Liverpool,3,0,Liverpool,B Knight,20,4,13,4,10,8,9,20,0,1,0,0,3,0,true,false,false
+2003-2004_ARSENAL_BOLTON,2003-2004,28,2004-03-20 00:00:00.000,Arsenal,Bolton,2,1,Arsenal,2,1,Arsenal,G Barber,11,8,8,2,6,1,12,14,1,2,0,0,3,0,true,false,false
+2003-2004_ASTON VILLA_BLACKBURN,2003-2004,28,2004-03-20 00:00:00.000,Aston Villa,Blackburn,0,2,Blackburn,0,2,Blackburn,A D'Urso,10,16,7,7,4,6,11,14,0,2,0,0,0,3,false,true,false
+2003-2004_CHELSEA_FULHAM,2003-2004,28,2004-03-20 00:00:00.000,Chelsea,Fulham,2,1,Chelsea,2,1,Chelsea,N Barry,13,5,8,1,9,1,12,13,1,2,0,0,3,0,true,false,false
+2003-2004_LEICESTER_EVERTON,2003-2004,28,2004-03-20 00:00:00.000,Leicester,Everton,0,0,DRAW,1,1,DRAW,B Knight,10,7,4,3,9,2,12,21,1,5,0,1,1,1,false,false,true
+2003-2004_LIVERPOOL_WOLVES,2003-2004,28,2004-03-20 00:00:00.000,Liverpool,Wolves,0,0,DRAW,1,0,Liverpool,R Styles,12,8,4,6,14,4,5,12,0,1,0,0,3,0,true,false,false
+2003-2004_MAN UNITED_TOTTENHAM,2003-2004,28,2004-03-20 00:00:00.000,Man United,Tottenham,1,0,Man United,3,0,Man United,D Gallagher,11,8,6,3,4,2,14,10,1,1,0,0,3,0,true,false,false
+2003-2004_MIDDLESBROUGH_BIRMINGHAM,2003-2004,28,2004-03-20 00:00:00.000,Middlesbrough,Birmingham,4,2,Middlesbrough,5,3,Middlesbrough,U Rennie,13,18,9,12,4,4,11,13,2,0,0,0,3,0,true,false,false
+2003-2004_NEWCASTLE_CHARLTON,2003-2004,28,2004-03-20 00:00:00.000,Newcastle,Charlton,2,0,Newcastle,3,1,Newcastle,M Riley,15,6,10,2,6,6,11,12,0,2,0,0,3,0,true,false,false
+2003-2004_PORTSMOUTH_SOUTHAMPTON,2003-2004,28,2004-03-21 00:00:00.000,Portsmouth,Southampton,0,0,DRAW,1,0,Portsmouth,M Halsey,16,13,8,8,6,4,16,12,0,2,0,0,3,0,true,false,false
+2003-2004_LEEDS_MAN CITY,2003-2004,28,2004-03-22 00:00:00.000,Leeds,Man City,1,1,DRAW,2,1,Leeds,A Wiley,4,21,3,14,4,5,13,14,2,1,0,1,3,0,true,false,false
+2003-2004_BIRMINGHAM_LEEDS,2003-2004,29,2004-03-27 00:00:00.000,Birmingham,Leeds,1,1,DRAW,4,1,Birmingham,M Halsey,17,11,7,7,7,7,11,18,0,1,0,0,3,0,true,false,false
+2003-2004_BLACKBURN_PORTSMOUTH,2003-2004,29,2004-03-27 00:00:00.000,Blackburn,Portsmouth,1,1,DRAW,1,2,Portsmouth,P Durkin,14,8,9,4,5,3,11,10,0,0,0,0,0,3,false,true,false
+2003-2004_CHARLTON_ASTON VILLA,2003-2004,29,2004-03-27 00:00:00.000,Charlton,Aston Villa,1,1,DRAW,1,2,Aston Villa,B Knight,11,19,9,11,3,12,11,14,1,1,0,0,0,3,false,true,false
+2003-2004_CHELSEA_WOLVES,2003-2004,29,2004-03-27 00:00:00.000,Chelsea,Wolves,1,1,DRAW,5,2,Chelsea,G Barber,15,9,10,4,7,4,6,12,0,2,0,0,3,0,true,false,false
+2003-2004_EVERTON_MIDDLESBROUGH,2003-2004,29,2004-03-27 00:00:00.000,Everton,Middlesbrough,0,0,DRAW,1,1,DRAW,S Bennett,14,10,7,5,8,4,16,13,0,2,0,0,1,1,false,false,true
+2003-2004_MAN CITY_FULHAM,2003-2004,29,2004-03-27 00:00:00.000,Man City,Fulham,0,0,DRAW,0,0,DRAW,J Winter,12,5,4,2,3,1,12,10,1,0,0,0,1,1,false,false,true
+2003-2004_SOUTHAMPTON_TOTTENHAM,2003-2004,29,2004-03-27 00:00:00.000,Southampton,Tottenham,0,0,DRAW,1,0,Southampton,C Foy,18,15,11,9,10,6,8,16,0,2,0,0,3,0,true,false,false
+2003-2004_ARSENAL_MAN UNITED,2003-2004,29,2004-03-28 00:00:00.000,Arsenal,Man United,0,0,DRAW,1,1,DRAW,G Poll,17,13,10,8,8,7,15,18,1,1,0,0,1,1,false,false,true
+2003-2004_BOLTON_NEWCASTLE,2003-2004,29,2004-03-28 00:00:00.000,Bolton,Newcastle,1,0,Bolton,1,0,Bolton,M Dean,20,15,12,7,7,7,11,10,1,2,0,0,3,0,true,false,false
+2003-2004_LEICESTER_LIVERPOOL,2003-2004,29,2004-03-28 00:00:00.000,Leicester,Liverpool,0,0,DRAW,0,0,DRAW,P Dowd,13,19,9,12,7,10,15,20,4,3,0,0,1,1,false,false,true
+2003-2004_FULHAM_BIRMINGHAM,2003-2004,30,2004-04-03 00:00:00.000,Fulham,Birmingham,0,0,DRAW,0,0,DRAW,M Riley,6,6,5,1,4,2,24,22,4,2,0,0,1,1,false,false,true
+2003-2004_MIDDLESBROUGH_BOLTON,2003-2004,30,2004-04-03 00:00:00.000,Middlesbrough,Bolton,1,0,Middlesbrough,2,0,Middlesbrough,N Barry,10,13,6,8,7,8,13,15,2,2,0,0,3,0,true,false,false
+2003-2004_NEWCASTLE_EVERTON,2003-2004,30,2004-04-03 00:00:00.000,Newcastle,Everton,2,1,Newcastle,4,2,Newcastle,D Gallagher,12,13,8,6,5,9,11,7,0,0,0,0,3,0,true,false,false
+2003-2004_TOTTENHAM_CHELSEA,2003-2004,30,2004-04-03 00:00:00.000,Tottenham,Chelsea,0,1,Chelsea,0,1,Chelsea,S Bennett,12,10,7,7,5,4,10,10,2,0,0,0,0,3,false,true,false
+2003-2004_WOLVES_SOUTHAMPTON,2003-2004,30,2004-04-03 00:00:00.000,Wolves,Southampton,0,1,Southampton,1,4,Southampton,M Halsey,8,13,3,10,3,6,12,8,2,1,0,0,0,3,false,true,false
+2003-2004_ASTON VILLA_MAN CITY,2003-2004,30,2004-04-04 00:00:00.000,Aston Villa,Man City,1,0,Aston Villa,1,1,DRAW,U Rennie,6,7,3,4,5,4,13,13,1,2,0,0,1,1,false,false,true
+2003-2004_LIVERPOOL_BLACKBURN,2003-2004,30,2004-04-04 00:00:00.000,Liverpool,Blackburn,3,0,Liverpool,4,0,Liverpool,J Winter,24,9,11,2,6,4,8,10,0,1,0,0,3,0,true,false,false
+2003-2004_LEEDS_LEICESTER,2003-2004,30,2004-04-05 00:00:00.000,Leeds,Leicester,2,0,Leeds,3,2,Leeds,M Dean,15,14,10,9,7,11,19,14,2,1,1,0,3,0,true,false,false
+2003-2004_ARSENAL_LIVERPOOL,2003-2004,31,2004-04-09 00:00:00.000,Arsenal,Liverpool,1,2,Liverpool,4,2,Arsenal,A Wiley,12,12,7,5,2,8,16,9,3,1,0,0,3,0,true,false,false
+2003-2004_EVERTON_TOTTENHAM,2003-2004,31,2004-04-09 00:00:00.000,Everton,Tottenham,3,0,Everton,3,1,Everton,R Styles,13,12,10,7,8,4,9,14,0,3,0,1,3,0,true,false,false
+2003-2004_BIRMINGHAM_MAN UNITED,2003-2004,31,2004-04-10 00:00:00.000,Birmingham,Man United,1,0,Birmingham,1,2,Man United,D Gallagher,11,10,8,6,0,3,11,10,0,0,0,0,0,3,false,true,false
+2003-2004_BLACKBURN_LEEDS,2003-2004,31,2004-04-10 00:00:00.000,Blackburn,Leeds,0,1,Leeds,1,2,Leeds,S Dunn,9,8,7,3,6,4,14,13,2,2,0,0,0,3,false,true,false
+2003-2004_BOLTON_ASTON VILLA,2003-2004,31,2004-04-10 00:00:00.000,Bolton,Aston Villa,0,1,Aston Villa,2,2,DRAW,M Messias,16,7,7,3,6,4,10,12,1,3,0,0,1,1,false,false,true
+2003-2004_CHARLTON_PORTSMOUTH,2003-2004,31,2004-04-10 00:00:00.000,Charlton,Portsmouth,1,0,Charlton,1,1,DRAW,A D'Urso,9,10,3,8,6,2,14,8,1,1,0,0,1,1,false,false,true
+2003-2004_CHELSEA_MIDDLESBROUGH,2003-2004,31,2004-04-10 00:00:00.000,Chelsea,Middlesbrough,0,0,DRAW,0,0,DRAW,M Halsey,19,9,9,5,6,2,10,8,1,1,0,0,1,1,false,false,true
+2003-2004_LEICESTER_FULHAM,2003-2004,31,2004-04-10 00:00:00.000,Leicester,Fulham,0,0,DRAW,0,2,Fulham,P Walton,10,9,7,4,15,4,13,15,2,0,0,0,0,3,false,true,false
+2003-2004_MAN CITY_WOLVES,2003-2004,31,2004-04-10 00:00:00.000,Man City,Wolves,2,2,DRAW,3,3,DRAW,J Winter,14,15,8,9,5,6,9,12,0,1,0,0,1,1,false,false,true
+2003-2004_NEWCASTLE_ARSENAL,2003-2004,31,2004-04-11 00:00:00.000,Newcastle,Arsenal,0,0,DRAW,0,0,DRAW,P Durkin,9,11,5,5,5,4,14,12,0,1,0,0,1,1,false,false,true
+2003-2004_ASTON VILLA_CHELSEA,2003-2004,31,2004-04-12 00:00:00.000,Aston Villa,Chelsea,1,1,DRAW,3,2,Aston Villa,J Winter,5,6,3,2,7,2,8,14,0,1,0,0,3,0,true,false,false
+2003-2004_FULHAM_BLACKBURN,2003-2004,31,2004-04-12 00:00:00.000,Fulham,Blackburn,2,1,Fulham,3,4,Blackburn,M Dean,10,11,7,7,6,1,12,14,0,0,0,0,0,3,false,true,false
+2003-2004_LIVERPOOL_CHARLTON,2003-2004,31,2004-04-12 00:00:00.000,Liverpool,Charlton,0,0,DRAW,0,1,Charlton,P Dowd,25,6,16,3,7,4,12,17,1,0,0,0,0,3,false,true,false
+2003-2004_MIDDLESBROUGH_SOUTHAMPTON,2003-2004,31,2004-04-12 00:00:00.000,Middlesbrough,Southampton,2,0,Middlesbrough,3,1,Middlesbrough,D Gallagher,25,16,18,8,6,3,11,14,0,0,0,0,3,0,true,false,false
+2003-2004_PORTSMOUTH_BIRMINGHAM,2003-2004,31,2004-04-12 00:00:00.000,Portsmouth,Birmingham,1,0,Portsmouth,3,1,Portsmouth,B Knight,12,6,6,2,4,4,19,11,1,2,0,1,3,0,true,false,false
+2003-2004_TOTTENHAM_MAN CITY,2003-2004,31,2004-04-12 00:00:00.000,Tottenham,Man City,0,1,Man City,1,1,DRAW,C Foy,15,9,10,8,4,3,10,21,1,1,0,0,1,1,false,false,true
+2003-2004_WOLVES_BOLTON,2003-2004,31,2004-04-12 00:00:00.000,Wolves,Bolton,1,1,DRAW,1,2,Bolton,U Rennie,8,13,3,4,6,9,12,11,2,1,0,0,0,3,false,true,false
+2003-2004_LEEDS_EVERTON,2003-2004,31,2004-04-13 00:00:00.000,Leeds,Everton,0,1,Everton,1,1,DRAW,P Durkin,14,8,7,4,10,5,12,12,2,1,0,0,1,1,false,false,true
+2003-2004_MAN UNITED_LEICESTER,2003-2004,31,2004-04-13 00:00:00.000,Man United,Leicester,0,0,DRAW,1,0,Man United,M Halsey,16,12,12,5,7,4,11,11,0,3,0,0,3,0,true,false,false
+2003-2004_ARSENAL_LEEDS,2003-2004,32,2004-04-16 00:00:00.000,Arsenal,Leeds,3,0,Arsenal,5,0,Arsenal,D Gallagher,15,7,8,2,3,8,10,10,0,0,0,0,3,0,true,false,false
+2003-2004_BLACKBURN_LEICESTER,2003-2004,32,2004-04-17 00:00:00.000,Blackburn,Leicester,1,0,Blackburn,1,0,Blackburn,R Styles,12,8,4,4,2,4,16,14,2,1,0,0,3,0,true,false,false
+2003-2004_BOLTON_TOTTENHAM,2003-2004,32,2004-04-17 00:00:00.000,Bolton,Tottenham,1,0,Bolton,2,0,Bolton,J Winter,15,4,10,0,11,5,18,21,1,2,0,0,3,0,true,false,false
+2003-2004_CHARLTON_BIRMINGHAM,2003-2004,32,2004-04-17 00:00:00.000,Charlton,Birmingham,0,0,DRAW,1,1,DRAW,C Foy,12,7,5,4,9,3,14,9,1,0,0,0,1,1,false,false,true
+2003-2004_CHELSEA_EVERTON,2003-2004,32,2004-04-17 00:00:00.000,Chelsea,Everton,0,0,DRAW,0,0,DRAW,G Poll,16,5,6,4,8,4,11,10,0,0,0,0,1,1,false,false,true
+2003-2004_LIVERPOOL_FULHAM,2003-2004,32,2004-04-17 00:00:00.000,Liverpool,Fulham,0,0,DRAW,0,0,DRAW,S Bennett,18,11,10,7,14,7,16,10,0,3,0,0,1,1,false,false,true
+2003-2004_MAN CITY_SOUTHAMPTON,2003-2004,32,2004-04-17 00:00:00.000,Man City,Southampton,0,1,Southampton,1,3,Southampton,G Barber,15,9,7,5,6,3,11,9,1,1,0,0,0,3,false,true,false
+2003-2004_PORTSMOUTH_MAN UNITED,2003-2004,32,2004-04-17 00:00:00.000,Portsmouth,Man United,1,0,Portsmouth,1,0,Portsmouth,N Barry,9,19,4,12,3,13,14,8,2,1,0,0,3,0,true,false,false
+2003-2004_WOLVES_MIDDLESBROUGH,2003-2004,32,2004-04-17 00:00:00.000,Wolves,Middlesbrough,1,0,Wolves,2,0,Wolves,A D'Urso,12,16,8,10,6,8,10,10,1,2,0,0,3,0,true,false,false
+2003-2004_ASTON VILLA_NEWCASTLE,2003-2004,32,2004-04-18 00:00:00.000,Aston Villa,Newcastle,0,0,DRAW,0,0,DRAW,B Knight,10,5,1,4,7,3,17,13,1,4,0,1,1,1,false,false,true
+2003-2004_MAN UNITED_CHARLTON,2003-2004,32,2004-04-20 00:00:00.000,Man United,Charlton,1,0,Man United,2,0,Man United,S Dunn,10,5,6,0,8,3,10,8,0,1,0,0,3,0,true,false,false
+2003-2004_EVERTON_BLACKBURN,2003-2004,33,2004-04-24 00:00:00.000,Everton,Blackburn,0,0,DRAW,0,1,Blackburn,P Dowd,16,10,9,7,8,5,8,22,0,4,0,0,0,3,false,true,false
+2003-2004_FULHAM_CHARLTON,2003-2004,33,2004-04-24 00:00:00.000,Fulham,Charlton,1,0,Fulham,2,0,Fulham,M Messias,8,8,6,3,4,7,15,13,1,1,0,0,3,0,true,false,false
+2003-2004_LEICESTER_MAN CITY,2003-2004,33,2004-04-24 00:00:00.000,Leicester,Man City,0,1,Man City,1,1,DRAW,A D'Urso,12,11,5,5,4,2,13,14,1,1,0,0,1,1,false,false,true
+2003-2004_MAN UNITED_LIVERPOOL,2003-2004,33,2004-04-24 00:00:00.000,Man United,Liverpool,0,0,DRAW,0,1,Liverpool,M Riley,11,9,4,4,3,4,19,15,2,1,0,0,0,3,false,true,false
+2003-2004_MIDDLESBROUGH_ASTON VILLA,2003-2004,33,2004-04-24 00:00:00.000,Middlesbrough,Aston Villa,1,1,DRAW,1,2,Aston Villa,G Barber,31,12,21,9,12,8,12,15,0,1,0,1,0,3,false,true,false
+2003-2004_SOUTHAMPTON_BOLTON,2003-2004,33,2004-04-24 00:00:00.000,Southampton,Bolton,1,0,Southampton,1,2,Bolton,S Dunn,9,11,3,8,2,2,13,16,4,3,0,0,0,3,false,true,false
+2003-2004_BIRMINGHAM_WOLVES,2003-2004,33,2004-04-25 00:00:00.000,Birmingham,Wolves,2,1,Birmingham,2,2,DRAW,M Dean,14,11,9,7,9,2,11,13,1,0,0,0,1,1,false,false,true
+2003-2004_LEEDS_PORTSMOUTH,2003-2004,33,2004-04-25 00:00:00.000,Leeds,Portsmouth,0,1,Portsmouth,1,2,Portsmouth,U Rennie,14,7,6,5,9,2,9,21,2,2,0,0,0,3,false,true,false
+2003-2004_NEWCASTLE_CHELSEA,2003-2004,33,2004-04-25 00:00:00.000,Newcastle,Chelsea,1,1,DRAW,2,1,Newcastle,R Styles,21,17,12,6,7,5,12,12,1,2,0,0,3,0,true,false,false
+2003-2004_TOTTENHAM_ARSENAL,2003-2004,33,2004-04-25 00:00:00.000,Tottenham,Arsenal,0,2,Arsenal,2,2,DRAW,M Halsey,13,9,7,7,7,4,14,15,1,1,0,0,1,1,false,false,true
+2003-2004_ARSENAL_BIRMINGHAM,2003-2004,34,2004-05-01 00:00:00.000,Arsenal,Birmingham,0,0,DRAW,0,0,DRAW,G Poll,7,3,1,3,2,3,13,16,0,2,0,0,1,1,false,false,true
+2003-2004_BLACKBURN_MAN UNITED,2003-2004,34,2004-05-01 00:00:00.000,Blackburn,Man United,0,0,DRAW,1,0,Blackburn,M Dean,12,9,8,5,5,4,11,10,2,1,0,0,3,0,true,false,false
+2003-2004_CHARLTON_LEICESTER,2003-2004,34,2004-05-01 00:00:00.000,Charlton,Leicester,0,1,Leicester,2,2,DRAW,R Styles,8,10,7,5,5,4,15,7,1,0,0,1,1,1,false,false,true
+2003-2004_CHELSEA_SOUTHAMPTON,2003-2004,34,2004-05-01 00:00:00.000,Chelsea,Southampton,0,0,DRAW,4,0,Chelsea,P Durkin,12,5,7,3,12,3,6,5,0,0,0,0,3,0,true,false,false
+2003-2004_MAN CITY_NEWCASTLE,2003-2004,34,2004-05-01 00:00:00.000,Man City,Newcastle,0,0,DRAW,1,0,Man City,M Halsey,7,7,3,6,7,5,7,9,1,1,0,0,3,0,true,false,false
+2003-2004_PORTSMOUTH_FULHAM,2003-2004,34,2004-05-01 00:00:00.000,Portsmouth,Fulham,0,0,DRAW,1,1,DRAW,S Dunn,14,11,7,7,10,3,14,13,1,4,0,0,1,1,false,false,true
+2003-2004_WOLVES_EVERTON,2003-2004,34,2004-05-01 00:00:00.000,Wolves,Everton,0,1,Everton,2,1,Wolves,M Riley,20,10,11,6,12,7,7,12,0,1,0,0,3,0,true,false,false
+2003-2004_ASTON VILLA_TOTTENHAM,2003-2004,34,2004-05-02 00:00:00.000,Aston Villa,Tottenham,1,0,Aston Villa,1,0,Aston Villa,N Barry,11,10,6,5,5,5,15,20,2,1,0,0,3,0,true,false,false
+2003-2004_BOLTON_LEEDS,2003-2004,34,2004-05-02 00:00:00.000,Bolton,Leeds,0,1,Leeds,4,1,Bolton,S Bennett,21,6,14,4,9,3,14,20,3,2,0,1,3,0,true,false,false
+2003-2004_LIVERPOOL_MIDDLESBROUGH,2003-2004,34,2004-05-02 00:00:00.000,Liverpool,Middlesbrough,0,0,DRAW,2,0,Liverpool,A D'Urso,15,12,8,6,7,3,12,14,1,1,0,0,3,0,true,false,false
+2003-2004_PORTSMOUTH_ARSENAL,2003-2004,34,2004-05-04 00:00:00.000,Portsmouth,Arsenal,1,0,Portsmouth,1,1,DRAW,M Riley,11,20,6,9,5,12,13,10,0,2,0,0,1,1,false,false,true
+2003-2004_BIRMINGHAM_LIVERPOOL,2003-2004,35,2004-05-08 00:00:00.000,Birmingham,Liverpool,0,1,Liverpool,0,3,Liverpool,S Dunn,3,15,2,8,3,5,11,12,2,0,1,0,0,3,false,true,false
+2003-2004_EVERTON_BOLTON,2003-2004,35,2004-05-08 00:00:00.000,Everton,Bolton,0,1,Bolton,1,2,Bolton,P Durkin,16,10,9,3,7,3,14,9,2,0,0,0,0,3,false,true,false
+2003-2004_LEEDS_CHARLTON,2003-2004,35,2004-05-08 00:00:00.000,Leeds,Charlton,2,1,Leeds,3,3,DRAW,M Halsey,13,12,7,6,3,2,12,9,0,0,0,0,1,1,false,false,true
+2003-2004_LEICESTER_PORTSMOUTH,2003-2004,35,2004-05-08 00:00:00.000,Leicester,Portsmouth,2,0,Leicester,3,1,Leicester,G Poll,13,14,9,7,8,3,11,15,0,2,0,0,3,0,true,false,false
+2003-2004_MAN UNITED_CHELSEA,2003-2004,35,2004-05-08 00:00:00.000,Man United,Chelsea,0,1,Chelsea,1,1,DRAW,S Bennett,12,11,7,7,6,2,9,19,3,2,0,1,1,1,false,false,true
+2003-2004_MIDDLESBROUGH_MAN CITY,2003-2004,35,2004-05-08 00:00:00.000,Middlesbrough,Man City,2,1,Middlesbrough,2,1,Middlesbrough,M Riley,12,14,7,6,5,4,9,14,1,1,0,0,3,0,true,false,false
+2003-2004_SOUTHAMPTON_ASTON VILLA,2003-2004,35,2004-05-08 00:00:00.000,Southampton,Aston Villa,1,1,DRAW,1,1,DRAW,H Webb,18,14,10,7,4,4,10,13,1,0,0,0,1,1,false,false,true
+2003-2004_TOTTENHAM_BLACKBURN,2003-2004,35,2004-05-08 00:00:00.000,Tottenham,Blackburn,1,0,Tottenham,1,0,Tottenham,A D'Urso,16,14,13,2,7,7,9,17,0,2,0,0,3,0,true,false,false
+2003-2004_FULHAM_ARSENAL,2003-2004,35,2004-05-09 00:00:00.000,Fulham,Arsenal,0,1,Arsenal,0,1,Arsenal,M Dean,12,7,5,5,6,7,13,19,1,3,0,0,0,3,false,true,false
+2003-2004_NEWCASTLE_WOLVES,2003-2004,35,2004-05-09 00:00:00.000,Newcastle,Wolves,1,0,Newcastle,1,1,DRAW,M Messias,19,15,8,7,13,3,13,11,1,2,0,0,1,1,false,false,true
+2003-2004_SOUTHAMPTON_NEWCASTLE,2003-2004,35,2004-05-12 00:00:00.000,Southampton,Newcastle,2,2,DRAW,3,3,DRAW,G Poll,15,22,12,12,3,5,13,16,1,2,0,0,1,1,false,false,true
+2003-2004_ARSENAL_LEICESTER,2003-2004,36,2004-05-15 00:00:00.000,Arsenal,Leicester,0,1,Leicester,2,1,Arsenal,P Durkin,17,2,10,1,7,5,15,13,0,1,0,0,3,0,true,false,false
+2003-2004_ASTON VILLA_MAN UNITED,2003-2004,36,2004-05-15 00:00:00.000,Aston Villa,Man United,0,2,Man United,0,2,Man United,R Styles,16,12,8,8,9,4,21,15,4,3,0,2,0,3,false,true,false
+2003-2004_BLACKBURN_BIRMINGHAM,2003-2004,36,2004-05-15 00:00:00.000,Blackburn,Birmingham,1,0,Blackburn,1,1,DRAW,D Gallagher,10,9,5,5,6,8,11,12,0,0,0,0,1,1,false,false,true
+2003-2004_BOLTON_FULHAM,2003-2004,36,2004-05-15 00:00:00.000,Bolton,Fulham,0,1,Fulham,0,2,Fulham,G Barber,17,10,9,6,11,3,9,14,1,1,0,0,0,3,false,true,false
+2003-2004_CHARLTON_SOUTHAMPTON,2003-2004,36,2004-05-15 00:00:00.000,Charlton,Southampton,1,0,Charlton,2,1,Charlton,J Winter,10,12,5,4,7,10,13,10,0,1,0,0,3,0,true,false,false
+2003-2004_CHELSEA_LEEDS,2003-2004,36,2004-05-15 00:00:00.000,Chelsea,Leeds,1,0,Chelsea,1,0,Chelsea,M Dean,19,4,9,0,9,2,5,9,0,0,0,0,3,0,true,false,false
+2003-2004_LIVERPOOL_NEWCASTLE,2003-2004,36,2004-05-15 00:00:00.000,Liverpool,Newcastle,0,1,Newcastle,1,1,DRAW,M Riley,8,6,4,5,8,1,11,17,1,1,0,0,1,1,false,false,true
+2003-2004_MAN CITY_EVERTON,2003-2004,36,2004-05-15 00:00:00.000,Man City,Everton,3,0,Man City,5,1,Man City,S Dunn,13,2,11,0,7,3,5,8,1,1,0,0,3,0,true,false,false
+2003-2004_PORTSMOUTH_MIDDLESBROUGH,2003-2004,36,2004-05-15 00:00:00.000,Portsmouth,Middlesbrough,3,1,Portsmouth,5,1,Portsmouth,M Halsey,16,19,10,4,7,2,12,8,0,0,0,0,3,0,true,false,false
+2003-2004_WOLVES_TOTTENHAM,2003-2004,36,2004-05-15 00:00:00.000,Wolves,Tottenham,0,1,Tottenham,0,2,Tottenham,S Bennett,18,14,10,12,5,3,6,11,1,1,1,0,0,3,false,true,false

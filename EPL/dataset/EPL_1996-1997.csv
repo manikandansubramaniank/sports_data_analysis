@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+1996-1997_ARSENAL_WEST HAM,1996-1997,1,1996-08-17 00:00:00.000,Arsenal,West Ham,2,0,Arsenal,2,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_BLACKBURN_TOTTENHAM,1996-1997,1,1996-08-17 00:00:00.000,Blackburn,Tottenham,0,1,Tottenham,0,2,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_COVENTRY_NOTT'M FOREST,1996-1997,1,1996-08-17 00:00:00.000,Coventry,Nott'm Forest,0,2,Nott'm Forest,0,3,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_DERBY_LEEDS,1996-1997,1,1996-08-17 00:00:00.000,Derby,Leeds,0,1,Leeds,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_EVERTON_NEWCASTLE,1996-1997,1,1996-08-17 00:00:00.000,Everton,Newcastle,2,0,Everton,2,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_MIDDLESBROUGH_LIVERPOOL,1996-1997,1,1996-08-17 00:00:00.000,Middlesbrough,Liverpool,2,2,DRAW,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SHEFFIELD WEDS_ASTON VILLA,1996-1997,1,1996-08-17 00:00:00.000,Sheffield Weds,Aston Villa,0,0,DRAW,2,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SUNDERLAND_LEICESTER,1996-1997,1,1996-08-17 00:00:00.000,Sunderland,Leicester,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_WIMBLEDON_MAN UNITED,1996-1997,1,1996-08-17 00:00:00.000,Wimbledon,Man United,0,1,Man United,0,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_SOUTHAMPTON_CHELSEA,1996-1997,1,1996-08-18 00:00:00.000,Southampton,Chelsea,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LIVERPOOL_ARSENAL,1996-1997,1,1996-08-19 00:00:00.000,Liverpool,Arsenal,0,0,DRAW,2,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEEDS_SHEFFIELD WEDS,1996-1997,1,1996-08-20 00:00:00.000,Leeds,Sheffield Weds,0,1,Sheffield Weds,0,2,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_ASTON VILLA_BLACKBURN,1996-1997,1,1996-08-21 00:00:00.000,Aston Villa,Blackburn,0,0,DRAW,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_CHELSEA_MIDDLESBROUGH,1996-1997,1,1996-08-21 00:00:00.000,Chelsea,Middlesbrough,0,0,DRAW,1,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEICESTER_SOUTHAMPTON,1996-1997,1,1996-08-21 00:00:00.000,Leicester,Southampton,2,0,Leicester,2,1,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_MAN UNITED_EVERTON,1996-1997,1,1996-08-21 00:00:00.000,Man United,Everton,0,2,Everton,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_NEWCASTLE_WIMBLEDON,1996-1997,1,1996-08-21 00:00:00.000,Newcastle,Wimbledon,1,0,Newcastle,2,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NOTT'M FOREST_SUNDERLAND,1996-1997,1,1996-08-21 00:00:00.000,Nott'm Forest,Sunderland,1,4,Sunderland,1,4,Sunderland,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_TOTTENHAM_DERBY,1996-1997,1,1996-08-21 00:00:00.000,Tottenham,Derby,1,0,Tottenham,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_WEST HAM_COVENTRY,1996-1997,1,1996-08-21 00:00:00.000,West Ham,Coventry,0,1,Coventry,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ASTON VILLA_DERBY,1996-1997,2,1996-08-24 00:00:00.000,Aston Villa,Derby,1,0,Aston Villa,2,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_CHELSEA_COVENTRY,1996-1997,2,1996-08-24 00:00:00.000,Chelsea,Coventry,1,0,Chelsea,2,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEICESTER_ARSENAL,1996-1997,2,1996-08-24 00:00:00.000,Leicester,Arsenal,0,1,Arsenal,0,2,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_LIVERPOOL_SUNDERLAND,1996-1997,2,1996-08-24 00:00:00.000,Liverpool,Sunderland,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_NEWCASTLE_SHEFFIELD WEDS,1996-1997,2,1996-08-24 00:00:00.000,Newcastle,Sheffield Weds,1,1,DRAW,1,2,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_NOTT'M FOREST_MIDDLESBROUGH,1996-1997,2,1996-08-24 00:00:00.000,Nott'm Forest,Middlesbrough,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_TOTTENHAM_EVERTON,1996-1997,2,1996-08-24 00:00:00.000,Tottenham,Everton,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_WEST HAM_SOUTHAMPTON,1996-1997,2,1996-08-24 00:00:00.000,West Ham,Southampton,0,1,Southampton,2,1,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_MAN UNITED_BLACKBURN,1996-1997,2,1996-08-25 00:00:00.000,Man United,Blackburn,1,1,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LEEDS_WIMBLEDON,1996-1997,2,1996-08-26 00:00:00.000,Leeds,Wimbledon,0,0,DRAW,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SHEFFIELD WEDS_LEICESTER,1996-1997,2,1996-09-02 00:00:00.000,Sheffield Weds,Leicester,1,1,DRAW,2,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_ARSENAL_CHELSEA,1996-1997,3,1996-09-04 00:00:00.000,Arsenal,Chelsea,1,2,Chelsea,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_BLACKBURN_LEEDS,1996-1997,3,1996-09-04 00:00:00.000,Blackburn,Leeds,0,1,Leeds,0,1,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_COVENTRY_LIVERPOOL,1996-1997,3,1996-09-04 00:00:00.000,Coventry,Liverpool,0,0,DRAW,0,1,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_DERBY_MAN UNITED,1996-1997,3,1996-09-04 00:00:00.000,Derby,Man United,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_EVERTON_ASTON VILLA,1996-1997,3,1996-09-04 00:00:00.000,Everton,Aston Villa,0,0,DRAW,0,1,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MIDDLESBROUGH_WEST HAM,1996-1997,3,1996-09-04 00:00:00.000,Middlesbrough,West Ham,2,0,Middlesbrough,4,1,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SOUTHAMPTON_NOTT'M FOREST,1996-1997,3,1996-09-04 00:00:00.000,Southampton,Nott'm Forest,0,2,Nott'm Forest,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SUNDERLAND_NEWCASTLE,1996-1997,3,1996-09-04 00:00:00.000,Sunderland,Newcastle,1,0,Sunderland,1,2,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_WIMBLEDON_TOTTENHAM,1996-1997,3,1996-09-04 00:00:00.000,Wimbledon,Tottenham,1,0,Wimbledon,1,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_ASTON VILLA_ARSENAL,1996-1997,4,1996-09-07 00:00:00.000,Aston Villa,Arsenal,1,0,Aston Villa,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LEEDS_MAN UNITED,1996-1997,4,1996-09-07 00:00:00.000,Leeds,Man United,0,1,Man United,0,4,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_LIVERPOOL_SOUTHAMPTON,1996-1997,4,1996-09-07 00:00:00.000,Liverpool,Southampton,1,0,Liverpool,2,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_MIDDLESBROUGH_COVENTRY,1996-1997,4,1996-09-07 00:00:00.000,Middlesbrough,Coventry,2,0,Middlesbrough,4,0,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NOTT'M FOREST_LEICESTER,1996-1997,4,1996-09-07 00:00:00.000,Nott'm Forest,Leicester,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SHEFFIELD WEDS_CHELSEA,1996-1997,4,1996-09-07 00:00:00.000,Sheffield Weds,Chelsea,0,1,Chelsea,0,2,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_TOTTENHAM_NEWCASTLE,1996-1997,4,1996-09-07 00:00:00.000,Tottenham,Newcastle,1,1,DRAW,1,2,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_WIMBLEDON_EVERTON,1996-1997,4,1996-09-07 00:00:00.000,Wimbledon,Everton,1,0,Wimbledon,4,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SUNDERLAND_WEST HAM,1996-1997,4,1996-09-08 00:00:00.000,Sunderland,West Ham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_BLACKBURN_DERBY,1996-1997,4,1996-09-09 00:00:00.000,Blackburn,Derby,1,1,DRAW,1,2,Derby,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_COVENTRY_LEEDS,1996-1997,5,1996-09-14 00:00:00.000,Coventry,Leeds,0,1,Leeds,2,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_DERBY_SUNDERLAND,1996-1997,5,1996-09-14 00:00:00.000,Derby,Sunderland,0,0,DRAW,1,0,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_EVERTON_MIDDLESBROUGH,1996-1997,5,1996-09-14 00:00:00.000,Everton,Middlesbrough,1,0,Everton,1,2,Middlesbrough,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MAN UNITED_NOTT'M FOREST,1996-1997,5,1996-09-14 00:00:00.000,Man United,Nott'm Forest,2,1,Man United,4,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NEWCASTLE_BLACKBURN,1996-1997,5,1996-09-14 00:00:00.000,Newcastle,Blackburn,1,0,Newcastle,2,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SOUTHAMPTON_TOTTENHAM,1996-1997,5,1996-09-14 00:00:00.000,Southampton,Tottenham,0,0,DRAW,0,1,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_WEST HAM_WIMBLEDON,1996-1997,5,1996-09-14 00:00:00.000,West Ham,Wimbledon,0,0,DRAW,0,2,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_CHELSEA_ASTON VILLA,1996-1997,5,1996-09-15 00:00:00.000,Chelsea,Aston Villa,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LEICESTER_LIVERPOOL,1996-1997,5,1996-09-15 00:00:00.000,Leicester,Liverpool,0,0,DRAW,0,3,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_ARSENAL_SHEFFIELD WEDS,1996-1997,5,1996-09-16 00:00:00.000,Arsenal,Sheffield Weds,0,1,Sheffield Weds,4,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_ASTON VILLA_MAN UNITED,1996-1997,6,1996-09-21 00:00:00.000,Aston Villa,Man United,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_BLACKBURN_EVERTON,1996-1997,6,1996-09-21 00:00:00.000,Blackburn,Everton,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LEEDS_NEWCASTLE,1996-1997,6,1996-09-21 00:00:00.000,Leeds,Newcastle,0,0,DRAW,0,1,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_LIVERPOOL_CHELSEA,1996-1997,6,1996-09-21 00:00:00.000,Liverpool,Chelsea,3,0,Liverpool,5,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_MIDDLESBROUGH_ARSENAL,1996-1997,6,1996-09-21 00:00:00.000,Middlesbrough,Arsenal,0,2,Arsenal,0,2,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_NOTT'M FOREST_WEST HAM,1996-1997,6,1996-09-21 00:00:00.000,Nott'm Forest,West Ham,0,1,West Ham,0,2,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_SHEFFIELD WEDS_DERBY,1996-1997,6,1996-09-21 00:00:00.000,Sheffield Weds,Derby,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SUNDERLAND_COVENTRY,1996-1997,6,1996-09-21 00:00:00.000,Sunderland,Coventry,0,0,DRAW,1,0,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_TOTTENHAM_LEICESTER,1996-1997,6,1996-09-22 00:00:00.000,Tottenham,Leicester,0,1,Leicester,1,2,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_WIMBLEDON_SOUTHAMPTON,1996-1997,6,1996-09-23 00:00:00.000,Wimbledon,Southampton,2,0,Wimbledon,3,1,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_ARSENAL_SUNDERLAND,1996-1997,7,1996-09-28 00:00:00.000,Arsenal,Sunderland,0,0,DRAW,2,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_CHELSEA_NOTT'M FOREST,1996-1997,7,1996-09-28 00:00:00.000,Chelsea,Nott'm Forest,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_COVENTRY_BLACKBURN,1996-1997,7,1996-09-28 00:00:00.000,Coventry,Blackburn,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_DERBY_WIMBLEDON,1996-1997,7,1996-09-28 00:00:00.000,Derby,Wimbledon,0,0,DRAW,0,2,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_EVERTON_SHEFFIELD WEDS,1996-1997,7,1996-09-28 00:00:00.000,Everton,Sheffield Weds,1,0,Everton,2,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEICESTER_LEEDS,1996-1997,7,1996-09-28 00:00:00.000,Leicester,Leeds,0,0,DRAW,1,0,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SOUTHAMPTON_MIDDLESBROUGH,1996-1997,7,1996-09-28 00:00:00.000,Southampton,Middlesbrough,2,0,Southampton,4,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_MAN UNITED_TOTTENHAM,1996-1997,7,1996-09-29 00:00:00.000,Man United,Tottenham,1,0,Man United,2,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WEST HAM_LIVERPOOL,1996-1997,7,1996-09-29 00:00:00.000,West Ham,Liverpool,1,1,DRAW,1,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_NEWCASTLE_ASTON VILLA,1996-1997,7,1996-09-30 00:00:00.000,Newcastle,Aston Villa,3,1,Newcastle,4,3,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_BLACKBURN_ARSENAL,1996-1997,8,1996-10-12 00:00:00.000,Blackburn,Arsenal,0,1,Arsenal,0,2,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_DERBY_NEWCASTLE,1996-1997,8,1996-10-12 00:00:00.000,Derby,Newcastle,0,0,DRAW,0,1,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_EVERTON_WEST HAM,1996-1997,8,1996-10-12 00:00:00.000,Everton,West Ham,1,0,Everton,2,1,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEEDS_NOTT'M FOREST,1996-1997,8,1996-10-12 00:00:00.000,Leeds,Nott'm Forest,0,0,DRAW,2,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEICESTER_CHELSEA,1996-1997,8,1996-10-12 00:00:00.000,Leicester,Chelsea,1,0,Leicester,1,3,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MAN UNITED_LIVERPOOL,1996-1997,8,1996-10-12 00:00:00.000,Man United,Liverpool,1,0,Man United,1,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_TOTTENHAM_ASTON VILLA,1996-1997,8,1996-10-12 00:00:00.000,Tottenham,Aston Villa,0,0,DRAW,1,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WIMBLEDON_SHEFFIELD WEDS,1996-1997,8,1996-10-12 00:00:00.000,Wimbledon,Sheffield Weds,2,1,Wimbledon,4,2,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_COVENTRY_SOUTHAMPTON,1996-1997,8,1996-10-13 00:00:00.000,Coventry,Southampton,0,1,Southampton,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SUNDERLAND_MIDDLESBROUGH,1996-1997,8,1996-10-14 00:00:00.000,Sunderland,Middlesbrough,1,1,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ARSENAL_COVENTRY,1996-1997,9,1996-10-19 00:00:00.000,Arsenal,Coventry,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ASTON VILLA_LEEDS,1996-1997,9,1996-10-19 00:00:00.000,Aston Villa,Leeds,0,0,DRAW,2,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_CHELSEA_WIMBLEDON,1996-1997,9,1996-10-19 00:00:00.000,Chelsea,Wimbledon,1,2,Wimbledon,2,4,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MIDDLESBROUGH_TOTTENHAM,1996-1997,9,1996-10-19 00:00:00.000,Middlesbrough,Tottenham,0,2,Tottenham,0,3,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_NOTT'M FOREST_DERBY,1996-1997,9,1996-10-19 00:00:00.000,Nott'm Forest,Derby,1,0,Nott'm Forest,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SHEFFIELD WEDS_BLACKBURN,1996-1997,9,1996-10-19 00:00:00.000,Sheffield Weds,Blackburn,1,0,Sheffield Weds,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SOUTHAMPTON_SUNDERLAND,1996-1997,9,1996-10-19 00:00:00.000,Southampton,Sunderland,1,0,Southampton,3,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WEST HAM_LEICESTER,1996-1997,9,1996-10-19 00:00:00.000,West Ham,Leicester,0,0,DRAW,1,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NEWCASTLE_MAN UNITED,1996-1997,9,1996-10-20 00:00:00.000,Newcastle,Man United,2,0,Newcastle,5,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_ARSENAL_LEEDS,1996-1997,10,1996-10-26 00:00:00.000,Arsenal,Leeds,2,0,Arsenal,3,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_CHELSEA_TOTTENHAM,1996-1997,10,1996-10-26 00:00:00.000,Chelsea,Tottenham,1,1,DRAW,3,1,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_COVENTRY_SHEFFIELD WEDS,1996-1997,10,1996-10-26 00:00:00.000,Coventry,Sheffield Weds,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LEICESTER_NEWCASTLE,1996-1997,10,1996-10-26 00:00:00.000,Leicester,Newcastle,1,0,Leicester,2,0,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_MIDDLESBROUGH_WIMBLEDON,1996-1997,10,1996-10-26 00:00:00.000,Middlesbrough,Wimbledon,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SOUTHAMPTON_MAN UNITED,1996-1997,10,1996-10-26 00:00:00.000,Southampton,Man United,3,1,Southampton,6,3,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SUNDERLAND_ASTON VILLA,1996-1997,10,1996-10-26 00:00:00.000,Sunderland,Aston Villa,1,0,Sunderland,1,0,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WEST HAM_BLACKBURN,1996-1997,10,1996-10-26 00:00:00.000,West Ham,Blackburn,0,1,Blackburn,2,1,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LIVERPOOL_DERBY,1996-1997,10,1996-10-27 00:00:00.000,Liverpool,Derby,0,0,DRAW,2,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NOTT'M FOREST_EVERTON,1996-1997,10,1996-10-28 00:00:00.000,Nott'm Forest,Everton,0,1,Everton,0,1,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_ASTON VILLA_NOTT'M FOREST,1996-1997,11,1996-11-02 00:00:00.000,Aston Villa,Nott'm Forest,1,0,Aston Villa,2,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_DERBY_LEICESTER,1996-1997,11,1996-11-02 00:00:00.000,Derby,Leicester,0,0,DRAW,2,0,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEEDS_SUNDERLAND,1996-1997,11,1996-11-02 00:00:00.000,Leeds,Sunderland,1,0,Leeds,3,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_MAN UNITED_CHELSEA,1996-1997,11,1996-11-02 00:00:00.000,Man United,Chelsea,0,1,Chelsea,1,2,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_SHEFFIELD WEDS_SOUTHAMPTON,1996-1997,11,1996-11-02 00:00:00.000,Sheffield Weds,Southampton,1,0,Sheffield Weds,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_TOTTENHAM_WEST HAM,1996-1997,11,1996-11-02 00:00:00.000,Tottenham,West Ham,0,0,DRAW,1,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WIMBLEDON_ARSENAL,1996-1997,11,1996-11-02 00:00:00.000,Wimbledon,Arsenal,1,1,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_BLACKBURN_LIVERPOOL,1996-1997,11,1996-11-03 00:00:00.000,Blackburn,Liverpool,2,0,Blackburn,3,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NEWCASTLE_MIDDLESBROUGH,1996-1997,11,1996-11-03 00:00:00.000,Newcastle,Middlesbrough,1,0,Newcastle,3,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_EVERTON_COVENTRY,1996-1997,11,1996-11-04 00:00:00.000,Everton,Coventry,1,0,Everton,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ASTON VILLA_LEICESTER,1996-1997,12,1996-11-16 00:00:00.000,Aston Villa,Leicester,1,2,Leicester,1,3,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_BLACKBURN_CHELSEA,1996-1997,12,1996-11-16 00:00:00.000,Blackburn,Chelsea,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_EVERTON_SOUTHAMPTON,1996-1997,12,1996-11-16 00:00:00.000,Everton,Southampton,5,1,Everton,7,1,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEEDS_LIVERPOOL,1996-1997,12,1996-11-16 00:00:00.000,Leeds,Liverpool,0,1,Liverpool,0,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MAN UNITED_ARSENAL,1996-1997,12,1996-11-16 00:00:00.000,Man United,Arsenal,0,0,DRAW,1,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NEWCASTLE_WEST HAM,1996-1997,12,1996-11-16 00:00:00.000,Newcastle,West Ham,0,1,West Ham,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_TOTTENHAM_SUNDERLAND,1996-1997,12,1996-11-16 00:00:00.000,Tottenham,Sunderland,1,0,Tottenham,2,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WIMBLEDON_COVENTRY,1996-1997,12,1996-11-16 00:00:00.000,Wimbledon,Coventry,1,0,Wimbledon,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_DERBY_MIDDLESBROUGH,1996-1997,12,1996-11-17 00:00:00.000,Derby,Middlesbrough,1,0,Derby,2,1,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SHEFFIELD WEDS_NOTT'M FOREST,1996-1997,12,1996-11-18 00:00:00.000,Sheffield Weds,Nott'm Forest,0,0,DRAW,2,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LIVERPOOL_EVERTON,1996-1997,12,1996-11-20 00:00:00.000,Liverpool,Everton,1,0,Liverpool,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_CHELSEA_NEWCASTLE,1996-1997,13,1996-11-23 00:00:00.000,Chelsea,Newcastle,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_COVENTRY_ASTON VILLA,1996-1997,13,1996-11-23 00:00:00.000,Coventry,Aston Villa,0,1,Aston Villa,1,2,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_LEICESTER_EVERTON,1996-1997,13,1996-11-23 00:00:00.000,Leicester,Everton,0,1,Everton,1,2,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_LIVERPOOL_WIMBLEDON,1996-1997,13,1996-11-23 00:00:00.000,Liverpool,Wimbledon,1,0,Liverpool,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_MIDDLESBROUGH_MAN UNITED,1996-1997,13,1996-11-23 00:00:00.000,Middlesbrough,Man United,1,1,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SOUTHAMPTON_LEEDS,1996-1997,13,1996-11-23 00:00:00.000,Southampton,Leeds,0,0,DRAW,0,2,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_SUNDERLAND_SHEFFIELD WEDS,1996-1997,13,1996-11-23 00:00:00.000,Sunderland,Sheffield Weds,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_WEST HAM_DERBY,1996-1997,13,1996-11-23 00:00:00.000,West Ham,Derby,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ARSENAL_TOTTENHAM,1996-1997,13,1996-11-24 00:00:00.000,Arsenal,Tottenham,1,0,Arsenal,3,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NOTT'M FOREST_BLACKBURN,1996-1997,13,1996-11-25 00:00:00.000,Nott'm Forest,Blackburn,1,0,Nott'm Forest,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ASTON VILLA_MIDDLESBROUGH,1996-1997,14,1996-11-30 00:00:00.000,Aston Villa,Middlesbrough,1,0,Aston Villa,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_BLACKBURN_SOUTHAMPTON,1996-1997,14,1996-11-30 00:00:00.000,Blackburn,Southampton,1,0,Blackburn,2,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_DERBY_COVENTRY,1996-1997,14,1996-11-30 00:00:00.000,Derby,Coventry,1,1,DRAW,2,1,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_EVERTON_SUNDERLAND,1996-1997,14,1996-11-30 00:00:00.000,Everton,Sunderland,0,0,DRAW,1,3,Sunderland,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MAN UNITED_LEICESTER,1996-1997,14,1996-11-30 00:00:00.000,Man United,Leicester,0,0,DRAW,3,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NEWCASTLE_ARSENAL,1996-1997,14,1996-11-30 00:00:00.000,Newcastle,Arsenal,1,1,DRAW,1,2,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_SHEFFIELD WEDS_WEST HAM,1996-1997,14,1996-11-30 00:00:00.000,Sheffield Weds,West Ham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_WIMBLEDON_NOTT'M FOREST,1996-1997,14,1996-11-30 00:00:00.000,Wimbledon,Nott'm Forest,1,0,Wimbledon,1,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEEDS_CHELSEA,1996-1997,14,1996-12-01 00:00:00.000,Leeds,Chelsea,2,0,Leeds,2,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_TOTTENHAM_LIVERPOOL,1996-1997,14,1996-12-02 00:00:00.000,Tottenham,Liverpool,0,1,Liverpool,0,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MIDDLESBROUGH_LEICESTER,1996-1997,14,1996-12-03 00:00:00.000,Middlesbrough,Leicester,0,1,Leicester,0,2,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_ARSENAL_SOUTHAMPTON,1996-1997,14,1996-12-04 00:00:00.000,Arsenal,Southampton,1,0,Arsenal,3,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WEST HAM_ASTON VILLA,1996-1997,14,1996-12-04 00:00:00.000,West Ham,Aston Villa,0,1,Aston Villa,0,2,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_ARSENAL_DERBY,1996-1997,15,1996-12-07 00:00:00.000,Arsenal,Derby,1,0,Arsenal,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_CHELSEA_EVERTON,1996-1997,15,1996-12-07 00:00:00.000,Chelsea,Everton,1,2,Everton,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_COVENTRY_TOTTENHAM,1996-1997,15,1996-12-07 00:00:00.000,Coventry,Tottenham,0,1,Tottenham,1,2,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_LEICESTER_BLACKBURN,1996-1997,15,1996-12-07 00:00:00.000,Leicester,Blackburn,0,1,Blackburn,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LIVERPOOL_SHEFFIELD WEDS,1996-1997,15,1996-12-07 00:00:00.000,Liverpool,Sheffield Weds,0,1,Sheffield Weds,0,1,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MIDDLESBROUGH_LEEDS,1996-1997,15,1996-12-07 00:00:00.000,Middlesbrough,Leeds,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SOUTHAMPTON_ASTON VILLA,1996-1997,15,1996-12-07 00:00:00.000,Southampton,Aston Villa,0,1,Aston Villa,0,1,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_SUNDERLAND_WIMBLEDON,1996-1997,15,1996-12-07 00:00:00.000,Sunderland,Wimbledon,0,2,Wimbledon,1,3,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_WEST HAM_MAN UNITED,1996-1997,15,1996-12-08 00:00:00.000,West Ham,Man United,0,0,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_NOTT'M FOREST_NEWCASTLE,1996-1997,15,1996-12-09 00:00:00.000,Nott'm Forest,Newcastle,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LEEDS_TOTTENHAM,1996-1997,16,1996-12-14 00:00:00.000,Leeds,Tottenham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LIVERPOOL_MIDDLESBROUGH,1996-1997,16,1996-12-14 00:00:00.000,Liverpool,Middlesbrough,3,0,Liverpool,5,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WIMBLEDON_BLACKBURN,1996-1997,16,1996-12-14 00:00:00.000,Wimbledon,Blackburn,0,0,DRAW,1,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SUNDERLAND_CHELSEA,1996-1997,16,1996-12-15 00:00:00.000,Sunderland,Chelsea,1,0,Sunderland,3,0,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_DERBY_EVERTON,1996-1997,16,1996-12-16 00:00:00.000,Derby,Everton,0,0,DRAW,0,1,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_COVENTRY_NEWCASTLE,1996-1997,16,1996-12-17 00:00:00.000,Coventry,Newcastle,2,0,Coventry,2,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LIVERPOOL_NOTT'M FOREST,1996-1997,16,1996-12-17 00:00:00.000,Liverpool,Nott'm Forest,2,1,Liverpool,4,2,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SHEFFIELD WEDS_MAN UNITED,1996-1997,16,1996-12-18 00:00:00.000,Sheffield Weds,Man United,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_CHELSEA_WEST HAM,1996-1997,17,1996-12-21 00:00:00.000,Chelsea,West Ham,3,1,Chelsea,3,1,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_EVERTON_LEEDS,1996-1997,17,1996-12-21 00:00:00.000,Everton,Leeds,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LEICESTER_COVENTRY,1996-1997,17,1996-12-21 00:00:00.000,Leicester,Coventry,0,1,Coventry,0,2,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MAN UNITED_SUNDERLAND,1996-1997,17,1996-12-21 00:00:00.000,Man United,Sunderland,2,0,Man United,5,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NOTT'M FOREST_ARSENAL,1996-1997,17,1996-12-21 00:00:00.000,Nott'm Forest,Arsenal,0,0,DRAW,2,1,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SOUTHAMPTON_DERBY,1996-1997,17,1996-12-21 00:00:00.000,Southampton,Derby,2,1,Southampton,3,1,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_TOTTENHAM_SHEFFIELD WEDS,1996-1997,17,1996-12-21 00:00:00.000,Tottenham,Sheffield Weds,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ASTON VILLA_WIMBLEDON,1996-1997,17,1996-12-22 00:00:00.000,Aston Villa,Wimbledon,2,0,Aston Villa,5,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NEWCASTLE_LIVERPOOL,1996-1997,17,1996-12-23 00:00:00.000,Newcastle,Liverpool,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ASTON VILLA_CHELSEA,1996-1997,18,1996-12-26 00:00:00.000,Aston Villa,Chelsea,0,0,DRAW,0,2,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_BLACKBURN_NEWCASTLE,1996-1997,18,1996-12-26 00:00:00.000,Blackburn,Newcastle,0,0,DRAW,1,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEEDS_COVENTRY,1996-1997,18,1996-12-26 00:00:00.000,Leeds,Coventry,1,3,Coventry,1,3,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_LIVERPOOL_LEICESTER,1996-1997,18,1996-12-26 00:00:00.000,Liverpool,Leicester,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_MIDDLESBROUGH_EVERTON,1996-1997,18,1996-12-26 00:00:00.000,Middlesbrough,Everton,2,2,DRAW,4,2,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NOTT'M FOREST_MAN UNITED,1996-1997,18,1996-12-26 00:00:00.000,Nott'm Forest,Man United,0,2,Man United,0,4,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_SHEFFIELD WEDS_ARSENAL,1996-1997,18,1996-12-26 00:00:00.000,Sheffield Weds,Arsenal,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SUNDERLAND_DERBY,1996-1997,18,1996-12-26 00:00:00.000,Sunderland,Derby,0,0,DRAW,2,0,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_TOTTENHAM_SOUTHAMPTON,1996-1997,18,1996-12-26 00:00:00.000,Tottenham,Southampton,2,1,Tottenham,3,1,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_ARSENAL_ASTON VILLA,1996-1997,19,1996-12-28 00:00:00.000,Arsenal,Aston Villa,1,0,Arsenal,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_CHELSEA_SHEFFIELD WEDS,1996-1997,19,1996-12-28 00:00:00.000,Chelsea,Sheffield Weds,2,1,Chelsea,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_COVENTRY_MIDDLESBROUGH,1996-1997,19,1996-12-28 00:00:00.000,Coventry,Middlesbrough,1,0,Coventry,3,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_DERBY_BLACKBURN,1996-1997,19,1996-12-28 00:00:00.000,Derby,Blackburn,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_EVERTON_WIMBLEDON,1996-1997,19,1996-12-28 00:00:00.000,Everton,Wimbledon,1,0,Everton,1,3,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_LEICESTER_NOTT'M FOREST,1996-1997,19,1996-12-28 00:00:00.000,Leicester,Nott'm Forest,1,1,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_MAN UNITED_LEEDS,1996-1997,19,1996-12-28 00:00:00.000,Man United,Leeds,1,0,Man United,1,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NEWCASTLE_TOTTENHAM,1996-1997,19,1996-12-28 00:00:00.000,Newcastle,Tottenham,2,0,Newcastle,7,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WEST HAM_SUNDERLAND,1996-1997,19,1996-12-28 00:00:00.000,West Ham,Sunderland,1,0,West Ham,2,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SOUTHAMPTON_LIVERPOOL,1996-1997,19,1996-12-29 00:00:00.000,Southampton,Liverpool,0,0,DRAW,0,1,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_ARSENAL_MIDDLESBROUGH,1996-1997,20,1997-01-01 00:00:00.000,Arsenal,Middlesbrough,2,0,Arsenal,2,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_CHELSEA_LIVERPOOL,1996-1997,20,1997-01-01 00:00:00.000,Chelsea,Liverpool,1,0,Chelsea,1,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_COVENTRY_SUNDERLAND,1996-1997,20,1997-01-01 00:00:00.000,Coventry,Sunderland,2,2,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_EVERTON_BLACKBURN,1996-1997,20,1997-01-01 00:00:00.000,Everton,Blackburn,0,2,Blackburn,0,2,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MAN UNITED_ASTON VILLA,1996-1997,20,1997-01-01 00:00:00.000,Man United,Aston Villa,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_NEWCASTLE_LEEDS,1996-1997,20,1997-01-01 00:00:00.000,Newcastle,Leeds,1,0,Newcastle,3,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WEST HAM_NOTT'M FOREST,1996-1997,20,1997-01-01 00:00:00.000,West Ham,Nott'm Forest,0,1,Nott'm Forest,0,1,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_ASTON VILLA_NEWCASTLE,1996-1997,21,1997-01-11 00:00:00.000,Aston Villa,Newcastle,1,2,Newcastle,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_BLACKBURN_COVENTRY,1996-1997,21,1997-01-11 00:00:00.000,Blackburn,Coventry,3,0,Blackburn,4,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEEDS_LEICESTER,1996-1997,21,1997-01-11 00:00:00.000,Leeds,Leicester,2,0,Leeds,3,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LIVERPOOL_WEST HAM,1996-1997,21,1997-01-11 00:00:00.000,Liverpool,West Ham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_MIDDLESBROUGH_SOUTHAMPTON,1996-1997,21,1997-01-11 00:00:00.000,Middlesbrough,Southampton,0,0,DRAW,0,1,Southampton,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_NOTT'M FOREST_CHELSEA,1996-1997,21,1997-01-11 00:00:00.000,Nott'm Forest,Chelsea,1,0,Nott'm Forest,2,0,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SHEFFIELD WEDS_EVERTON,1996-1997,21,1997-01-11 00:00:00.000,Sheffield Weds,Everton,1,0,Sheffield Weds,2,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SUNDERLAND_ARSENAL,1996-1997,21,1997-01-11 00:00:00.000,Sunderland,Arsenal,0,0,DRAW,1,0,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WIMBLEDON_DERBY,1996-1997,21,1997-01-11 00:00:00.000,Wimbledon,Derby,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_TOTTENHAM_MAN UNITED,1996-1997,21,1997-01-12 00:00:00.000,Tottenham,Man United,1,1,DRAW,1,2,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_CHELSEA_DERBY,1996-1997,22,1997-01-18 00:00:00.000,Chelsea,Derby,2,1,Chelsea,3,1,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_COVENTRY_MAN UNITED,1996-1997,22,1997-01-18 00:00:00.000,Coventry,Man United,0,0,DRAW,0,2,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_LEICESTER_WIMBLEDON,1996-1997,22,1997-01-18 00:00:00.000,Leicester,Wimbledon,0,0,DRAW,1,0,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LIVERPOOL_ASTON VILLA,1996-1997,22,1997-01-18 00:00:00.000,Liverpool,Aston Villa,0,0,DRAW,3,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_MIDDLESBROUGH_SHEFFIELD WEDS,1996-1997,22,1997-01-18 00:00:00.000,Middlesbrough,Sheffield Weds,2,1,Middlesbrough,4,2,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SOUTHAMPTON_NEWCASTLE,1996-1997,22,1997-01-18 00:00:00.000,Southampton,Newcastle,0,1,Newcastle,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SUNDERLAND_BLACKBURN,1996-1997,22,1997-01-18 00:00:00.000,Sunderland,Blackburn,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ARSENAL_EVERTON,1996-1997,22,1997-01-19 00:00:00.000,Arsenal,Everton,0,0,DRAW,3,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NOTT'M FOREST_TOTTENHAM,1996-1997,22,1997-01-19 00:00:00.000,Nott'm Forest,Tottenham,0,1,Tottenham,2,1,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WEST HAM_LEEDS,1996-1997,22,1997-01-20 00:00:00.000,West Ham,Leeds,0,0,DRAW,0,2,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_ASTON VILLA_SHEFFIELD WEDS,1996-1997,23,1997-01-29 00:00:00.000,Aston Villa,Sheffield Weds,0,0,DRAW,0,1,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_LEEDS_DERBY,1996-1997,23,1997-01-29 00:00:00.000,Leeds,Derby,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LEICESTER_SUNDERLAND,1996-1997,23,1997-01-29 00:00:00.000,Leicester,Sunderland,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_MAN UNITED_WIMBLEDON,1996-1997,23,1997-01-29 00:00:00.000,Man United,Wimbledon,0,0,DRAW,2,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NEWCASTLE_EVERTON,1996-1997,23,1997-01-29 00:00:00.000,Newcastle,Everton,0,1,Everton,4,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NOTT'M FOREST_COVENTRY,1996-1997,23,1997-01-29 00:00:00.000,Nott'm Forest,Coventry,0,0,DRAW,0,1,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_TOTTENHAM_BLACKBURN,1996-1997,23,1997-01-29 00:00:00.000,Tottenham,Blackburn,1,0,Tottenham,2,1,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WEST HAM_ARSENAL,1996-1997,23,1997-01-29 00:00:00.000,West Ham,Arsenal,0,1,Arsenal,1,2,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_ASTON VILLA_SUNDERLAND,1996-1997,24,1997-02-01 00:00:00.000,Aston Villa,Sunderland,1,0,Aston Villa,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_BLACKBURN_WEST HAM,1996-1997,24,1997-02-01 00:00:00.000,Blackburn,West Ham,2,0,Blackburn,2,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_DERBY_LIVERPOOL,1996-1997,24,1997-02-01 00:00:00.000,Derby,Liverpool,0,0,DRAW,0,1,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_EVERTON_NOTT'M FOREST,1996-1997,24,1997-02-01 00:00:00.000,Everton,Nott'm Forest,0,0,DRAW,2,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEEDS_ARSENAL,1996-1997,24,1997-02-01 00:00:00.000,Leeds,Arsenal,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_MAN UNITED_SOUTHAMPTON,1996-1997,24,1997-02-01 00:00:00.000,Man United,Southampton,1,1,DRAW,2,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SHEFFIELD WEDS_COVENTRY,1996-1997,24,1997-02-01 00:00:00.000,Sheffield Weds,Coventry,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_TOTTENHAM_CHELSEA,1996-1997,24,1997-02-01 00:00:00.000,Tottenham,Chelsea,0,1,Chelsea,1,2,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_WIMBLEDON_MIDDLESBROUGH,1996-1997,24,1997-02-01 00:00:00.000,Wimbledon,Middlesbrough,1,0,Wimbledon,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_NEWCASTLE_LEICESTER,1996-1997,24,1997-02-02 00:00:00.000,Newcastle,Leicester,1,0,Newcastle,4,3,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_DERBY_WEST HAM,1996-1997,24,1997-02-15 00:00:00.000,Derby,West Ham,0,0,DRAW,1,0,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_TOTTENHAM_ARSENAL,1996-1997,24,1997-02-15 00:00:00.000,Tottenham,Arsenal,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ARSENAL_MAN UNITED,1996-1997,25,1997-02-19 00:00:00.000,Arsenal,Man United,0,2,Man United,1,2,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_ASTON VILLA_COVENTRY,1996-1997,25,1997-02-19 00:00:00.000,Aston Villa,Coventry,1,0,Aston Villa,2,1,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_DERBY_SHEFFIELD WEDS,1996-1997,25,1997-02-19 00:00:00.000,Derby,Sheffield Weds,1,1,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LIVERPOOL_LEEDS,1996-1997,25,1997-02-19 00:00:00.000,Liverpool,Leeds,3,0,Liverpool,4,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_CHELSEA_MAN UNITED,1996-1997,26,1997-02-22 00:00:00.000,Chelsea,Man United,1,0,Chelsea,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_COVENTRY_EVERTON,1996-1997,26,1997-02-22 00:00:00.000,Coventry,Everton,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LEICESTER_DERBY,1996-1997,26,1997-02-22 00:00:00.000,Leicester,Derby,3,1,Leicester,4,2,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LIVERPOOL_BLACKBURN,1996-1997,26,1997-02-22 00:00:00.000,Liverpool,Blackburn,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_MIDDLESBROUGH_NEWCASTLE,1996-1997,26,1997-02-22 00:00:00.000,Middlesbrough,Newcastle,0,1,Newcastle,0,1,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_NOTT'M FOREST_ASTON VILLA,1996-1997,26,1997-02-22 00:00:00.000,Nott'm Forest,Aston Villa,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SOUTHAMPTON_SHEFFIELD WEDS,1996-1997,26,1997-02-22 00:00:00.000,Southampton,Sheffield Weds,2,0,Southampton,2,3,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_SUNDERLAND_LEEDS,1996-1997,26,1997-02-22 00:00:00.000,Sunderland,Leeds,0,0,DRAW,0,1,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_ARSENAL_WIMBLEDON,1996-1997,26,1997-02-23 00:00:00.000,Arsenal,Wimbledon,0,1,Wimbledon,0,1,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_WEST HAM_TOTTENHAM,1996-1997,26,1997-02-24 00:00:00.000,West Ham,Tottenham,3,2,West Ham,4,3,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SOUTHAMPTON_WIMBLEDON,1996-1997,26,1997-02-26 00:00:00.000,Southampton,Wimbledon,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_BLACKBURN_SUNDERLAND,1996-1997,27,1997-03-01 00:00:00.000,Blackburn,Sunderland,0,0,DRAW,1,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_DERBY_CHELSEA,1996-1997,27,1997-03-01 00:00:00.000,Derby,Chelsea,0,1,Chelsea,3,2,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_EVERTON_ARSENAL,1996-1997,27,1997-03-01 00:00:00.000,Everton,Arsenal,0,2,Arsenal,0,2,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_LEEDS_WEST HAM,1996-1997,27,1997-03-01 00:00:00.000,Leeds,West Ham,0,0,DRAW,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_MAN UNITED_COVENTRY,1996-1997,27,1997-03-01 00:00:00.000,Man United,Coventry,2,0,Man United,3,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NEWCASTLE_SOUTHAMPTON,1996-1997,27,1997-03-01 00:00:00.000,Newcastle,Southampton,0,0,DRAW,0,1,Southampton,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_SHEFFIELD WEDS_MIDDLESBROUGH,1996-1997,27,1997-03-01 00:00:00.000,Sheffield Weds,Middlesbrough,2,0,Sheffield Weds,3,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_TOTTENHAM_NOTT'M FOREST,1996-1997,27,1997-03-01 00:00:00.000,Tottenham,Nott'm Forest,0,1,Nott'm Forest,0,1,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_WIMBLEDON_LEICESTER,1996-1997,27,1997-03-01 00:00:00.000,Wimbledon,Leicester,0,3,Leicester,1,3,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_ASTON VILLA_LIVERPOOL,1996-1997,27,1997-03-02 00:00:00.000,Aston Villa,Liverpool,0,0,DRAW,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_COVENTRY_WIMBLEDON,1996-1997,27,1997-03-03 00:00:00.000,Coventry,Wimbledon,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SUNDERLAND_TOTTENHAM,1996-1997,27,1997-03-04 00:00:00.000,Sunderland,Tottenham,0,3,Tottenham,0,4,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_CHELSEA_BLACKBURN,1996-1997,27,1997-03-05 00:00:00.000,Chelsea,Blackburn,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LEICESTER_ASTON VILLA,1996-1997,27,1997-03-05 00:00:00.000,Leicester,Aston Villa,0,0,DRAW,1,0,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_MIDDLESBROUGH_DERBY,1996-1997,27,1997-03-05 00:00:00.000,Middlesbrough,Derby,1,0,Middlesbrough,6,1,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NOTT'M FOREST_SHEFFIELD WEDS,1996-1997,27,1997-03-05 00:00:00.000,Nott'm Forest,Sheffield Weds,0,0,DRAW,0,3,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_SOUTHAMPTON_EVERTON,1996-1997,27,1997-03-05 00:00:00.000,Southampton,Everton,0,2,Everton,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ARSENAL_NOTT'M FOREST,1996-1997,28,1997-03-08 00:00:00.000,Arsenal,Nott'm Forest,0,0,DRAW,2,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_COVENTRY_LEICESTER,1996-1997,28,1997-03-08 00:00:00.000,Coventry,Leicester,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LEEDS_EVERTON,1996-1997,28,1997-03-08 00:00:00.000,Leeds,Everton,1,0,Leeds,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SUNDERLAND_MAN UNITED,1996-1997,28,1997-03-08 00:00:00.000,Sunderland,Man United,0,0,DRAW,2,1,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LIVERPOOL_NEWCASTLE,1996-1997,29,1997-03-10 00:00:00.000,Liverpool,Newcastle,3,0,Liverpool,4,3,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_BLACKBURN_NOTT'M FOREST,1996-1997,29,1997-03-11 00:00:00.000,Blackburn,Nott'm Forest,0,1,Nott'm Forest,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LEEDS_SOUTHAMPTON,1996-1997,29,1997-03-12 00:00:00.000,Leeds,Southampton,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SHEFFIELD WEDS_SUNDERLAND,1996-1997,29,1997-03-12 00:00:00.000,Sheffield Weds,Sunderland,1,1,DRAW,2,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WEST HAM_CHELSEA,1996-1997,29,1997-03-12 00:00:00.000,West Ham,Chelsea,0,1,Chelsea,3,2,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_ASTON VILLA_WEST HAM,1996-1997,30,1997-03-15 00:00:00.000,Aston Villa,West Ham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_BLACKBURN_WIMBLEDON,1996-1997,30,1997-03-15 00:00:00.000,Blackburn,Wimbledon,2,1,Blackburn,3,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_EVERTON_DERBY,1996-1997,30,1997-03-15 00:00:00.000,Everton,Derby,0,0,DRAW,1,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEICESTER_MIDDLESBROUGH,1996-1997,30,1997-03-15 00:00:00.000,Leicester,Middlesbrough,0,3,Middlesbrough,1,3,Middlesbrough,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MAN UNITED_SHEFFIELD WEDS,1996-1997,30,1997-03-15 00:00:00.000,Man United,Sheffield Weds,1,0,Man United,2,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NEWCASTLE_COVENTRY,1996-1997,30,1997-03-15 00:00:00.000,Newcastle,Coventry,2,0,Newcastle,4,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NOTT'M FOREST_LIVERPOOL,1996-1997,30,1997-03-15 00:00:00.000,Nott'm Forest,Liverpool,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SOUTHAMPTON_ARSENAL,1996-1997,30,1997-03-15 00:00:00.000,Southampton,Arsenal,0,1,Arsenal,0,2,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_TOTTENHAM_LEEDS,1996-1997,30,1997-03-15 00:00:00.000,Tottenham,Leeds,1,0,Tottenham,1,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_CHELSEA_SUNDERLAND,1996-1997,30,1997-03-16 00:00:00.000,Chelsea,Sunderland,2,0,Chelsea,6,2,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WIMBLEDON_WEST HAM,1996-1997,31,1997-03-18 00:00:00.000,Wimbledon,West Ham,1,0,Wimbledon,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_CHELSEA_SOUTHAMPTON,1996-1997,31,1997-03-19 00:00:00.000,Chelsea,Southampton,1,0,Chelsea,1,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEICESTER_TOTTENHAM,1996-1997,31,1997-03-19 00:00:00.000,Leicester,Tottenham,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_MIDDLESBROUGH_BLACKBURN,1996-1997,31,1997-03-19 00:00:00.000,Middlesbrough,Blackburn,1,0,Middlesbrough,2,1,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_BLACKBURN_ASTON VILLA,1996-1997,32,1997-03-22 00:00:00.000,Blackburn,Aston Villa,0,0,DRAW,0,2,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_COVENTRY_WEST HAM,1996-1997,32,1997-03-22 00:00:00.000,Coventry,West Ham,1,2,West Ham,1,3,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_DERBY_TOTTENHAM,1996-1997,32,1997-03-22 00:00:00.000,Derby,Tottenham,2,1,Derby,4,2,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_EVERTON_MAN UNITED,1996-1997,32,1997-03-22 00:00:00.000,Everton,Man United,0,1,Man United,0,2,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MIDDLESBROUGH_CHELSEA,1996-1997,32,1997-03-22 00:00:00.000,Middlesbrough,Chelsea,0,0,DRAW,1,0,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SHEFFIELD WEDS_LEEDS,1996-1997,32,1997-03-22 00:00:00.000,Sheffield Weds,Leeds,1,2,Leeds,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SOUTHAMPTON_LEICESTER,1996-1997,32,1997-03-22 00:00:00.000,Southampton,Leicester,1,0,Southampton,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SUNDERLAND_NOTT'M FOREST,1996-1997,32,1997-03-22 00:00:00.000,Sunderland,Nott'm Forest,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_WIMBLEDON_NEWCASTLE,1996-1997,32,1997-03-23 00:00:00.000,Wimbledon,Newcastle,1,0,Wimbledon,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ARSENAL_LIVERPOOL,1996-1997,32,1997-03-24 00:00:00.000,Arsenal,Liverpool,0,0,DRAW,1,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MIDDLESBROUGH_NOTT'M FOREST,1996-1997,32,1997-03-24 00:00:00.000,Middlesbrough,Nott'm Forest,0,1,Nott'm Forest,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ASTON VILLA_EVERTON,1996-1997,33,1997-04-05 00:00:00.000,Aston Villa,Everton,1,1,DRAW,3,1,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_CHELSEA_ARSENAL,1996-1997,33,1997-04-05 00:00:00.000,Chelsea,Arsenal,0,1,Arsenal,0,3,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MAN UNITED_DERBY,1996-1997,33,1997-04-05 00:00:00.000,Man United,Derby,0,2,Derby,2,3,Derby,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_NEWCASTLE_SUNDERLAND,1996-1997,33,1997-04-05 00:00:00.000,Newcastle,Sunderland,0,1,Sunderland,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_NOTT'M FOREST_SOUTHAMPTON,1996-1997,33,1997-04-05 00:00:00.000,Nott'm Forest,Southampton,0,1,Southampton,1,3,Southampton,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_TOTTENHAM_WIMBLEDON,1996-1997,33,1997-04-05 00:00:00.000,Tottenham,Wimbledon,0,0,DRAW,1,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LIVERPOOL_COVENTRY,1996-1997,33,1997-04-06 00:00:00.000,Liverpool,Coventry,0,0,DRAW,1,2,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_LEEDS_BLACKBURN,1996-1997,33,1997-04-07 00:00:00.000,Leeds,Blackburn,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_COVENTRY_CHELSEA,1996-1997,34,1997-04-09 00:00:00.000,Coventry,Chelsea,0,1,Chelsea,3,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_DERBY_SOUTHAMPTON,1996-1997,34,1997-04-09 00:00:00.000,Derby,Southampton,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_EVERTON_LEICESTER,1996-1997,34,1997-04-09 00:00:00.000,Everton,Leicester,1,0,Everton,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SHEFFIELD WEDS_TOTTENHAM,1996-1997,34,1997-04-09 00:00:00.000,Sheffield Weds,Tottenham,1,1,DRAW,2,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WEST HAM_MIDDLESBROUGH,1996-1997,34,1997-04-09 00:00:00.000,West Ham,Middlesbrough,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_WIMBLEDON_ASTON VILLA,1996-1997,34,1997-04-09 00:00:00.000,Wimbledon,Aston Villa,0,1,Aston Villa,0,2,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_ARSENAL_LEICESTER,1996-1997,35,1997-04-12 00:00:00.000,Arsenal,Leicester,1,0,Arsenal,2,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_BLACKBURN_MAN UNITED,1996-1997,35,1997-04-12 00:00:00.000,Blackburn,Man United,1,2,Man United,2,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_DERBY_ASTON VILLA,1996-1997,35,1997-04-12 00:00:00.000,Derby,Aston Villa,2,0,Derby,2,1,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_EVERTON_TOTTENHAM,1996-1997,35,1997-04-12 00:00:00.000,Everton,Tottenham,1,0,Everton,1,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SOUTHAMPTON_WEST HAM,1996-1997,35,1997-04-12 00:00:00.000,Southampton,West Ham,2,0,Southampton,2,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SHEFFIELD WEDS_NEWCASTLE,1996-1997,35,1997-04-13 00:00:00.000,Sheffield Weds,Newcastle,0,1,Newcastle,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SUNDERLAND_LIVERPOOL,1996-1997,35,1997-04-13 00:00:00.000,Sunderland,Liverpool,0,1,Liverpool,1,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_EVERTON_LIVERPOOL,1996-1997,36,1997-04-16 00:00:00.000,Everton,Liverpool,0,1,Liverpool,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_NEWCASTLE_CHELSEA,1996-1997,36,1997-04-16 00:00:00.000,Newcastle,Chelsea,3,0,Newcastle,3,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WIMBLEDON_LEEDS,1996-1997,36,1997-04-16 00:00:00.000,Wimbledon,Leeds,1,0,Wimbledon,2,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_ARSENAL_BLACKBURN,1996-1997,37,1997-04-19 00:00:00.000,Arsenal,Blackburn,1,0,Arsenal,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ASTON VILLA_TOTTENHAM,1996-1997,37,1997-04-19 00:00:00.000,Aston Villa,Tottenham,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_CHELSEA_LEICESTER,1996-1997,37,1997-04-19 00:00:00.000,Chelsea,Leicester,1,0,Chelsea,2,1,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LIVERPOOL_MAN UNITED,1996-1997,37,1997-04-19 00:00:00.000,Liverpool,Man United,1,2,Man United,1,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_MIDDLESBROUGH_SUNDERLAND,1996-1997,37,1997-04-19 00:00:00.000,Middlesbrough,Sunderland,0,1,Sunderland,0,1,Sunderland,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_NEWCASTLE_DERBY,1996-1997,37,1997-04-19 00:00:00.000,Newcastle,Derby,1,1,DRAW,3,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NOTT'M FOREST_LEEDS,1996-1997,37,1997-04-19 00:00:00.000,Nott'm Forest,Leeds,1,0,Nott'm Forest,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SHEFFIELD WEDS_WIMBLEDON,1996-1997,37,1997-04-19 00:00:00.000,Sheffield Weds,Wimbledon,1,0,Sheffield Weds,3,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SOUTHAMPTON_COVENTRY,1996-1997,37,1997-04-19 00:00:00.000,Southampton,Coventry,1,0,Southampton,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_WEST HAM_EVERTON,1996-1997,37,1997-04-19 00:00:00.000,West Ham,Everton,2,0,West Ham,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_COVENTRY_ARSENAL,1996-1997,38,1997-04-21 00:00:00.000,Coventry,Arsenal,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_BLACKBURN_SHEFFIELD WEDS,1996-1997,38,1997-04-22 00:00:00.000,Blackburn,Sheffield Weds,3,0,Blackburn,4,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEEDS_ASTON VILLA,1996-1997,38,1997-04-22 00:00:00.000,Leeds,Aston Villa,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SUNDERLAND_SOUTHAMPTON,1996-1997,38,1997-04-22 00:00:00.000,Sunderland,Southampton,0,1,Southampton,0,1,Southampton,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_WIMBLEDON_CHELSEA,1996-1997,38,1997-04-22 00:00:00.000,Wimbledon,Chelsea,0,1,Chelsea,0,1,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_DERBY_NOTT'M FOREST,1996-1997,38,1997-04-23 00:00:00.000,Derby,Nott'm Forest,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LEICESTER_WEST HAM,1996-1997,38,1997-04-23 00:00:00.000,Leicester,West Ham,0,0,DRAW,0,1,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_TOTTENHAM_MIDDLESBROUGH,1996-1997,38,1997-04-24 00:00:00.000,Tottenham,Middlesbrough,0,0,DRAW,1,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_ARSENAL_NEWCASTLE,1996-1997,39,1997-05-03 00:00:00.000,Arsenal,Newcastle,0,1,Newcastle,0,1,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_CHELSEA_LEEDS,1996-1997,39,1997-05-03 00:00:00.000,Chelsea,Leeds,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_COVENTRY_DERBY,1996-1997,39,1997-05-03 00:00:00.000,Coventry,Derby,0,0,DRAW,1,2,Derby,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_LEICESTER_MAN UNITED,1996-1997,39,1997-05-03 00:00:00.000,Leicester,Man United,2,1,Leicester,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_LIVERPOOL_TOTTENHAM,1996-1997,39,1997-05-03 00:00:00.000,Liverpool,Tottenham,2,1,Liverpool,2,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_MIDDLESBROUGH_ASTON VILLA,1996-1997,39,1997-05-03 00:00:00.000,Middlesbrough,Aston Villa,2,0,Middlesbrough,3,2,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NOTT'M FOREST_WIMBLEDON,1996-1997,39,1997-05-03 00:00:00.000,Nott'm Forest,Wimbledon,0,1,Wimbledon,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_SOUTHAMPTON_BLACKBURN,1996-1997,39,1997-05-03 00:00:00.000,Southampton,Blackburn,1,0,Southampton,2,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SUNDERLAND_EVERTON,1996-1997,39,1997-05-03 00:00:00.000,Sunderland,Everton,1,0,Sunderland,3,0,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_WEST HAM_SHEFFIELD WEDS,1996-1997,39,1997-05-03 00:00:00.000,West Ham,Sheffield Weds,3,0,West Ham,5,1,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_MAN UNITED_MIDDLESBROUGH,1996-1997,40,1997-05-05 00:00:00.000,Man United,Middlesbrough,2,3,Middlesbrough,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_WEST HAM_NEWCASTLE,1996-1997,40,1997-05-06 00:00:00.000,West Ham,Newcastle,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_WIMBLEDON_LIVERPOOL,1996-1997,40,1997-05-06 00:00:00.000,Wimbledon,Liverpool,1,0,Wimbledon,2,1,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_LEICESTER_SHEFFIELD WEDS,1996-1997,40,1997-05-07 00:00:00.000,Leicester,Sheffield Weds,0,0,DRAW,1,0,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_BLACKBURN_MIDDLESBROUGH,1996-1997,40,1997-05-08 00:00:00.000,Blackburn,Middlesbrough,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_MAN UNITED_NEWCASTLE,1996-1997,40,1997-05-08 00:00:00.000,Man United,Newcastle,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_ASTON VILLA_SOUTHAMPTON,1996-1997,41,1997-05-11 00:00:00.000,Aston Villa,Southampton,1,0,Aston Villa,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_BLACKBURN_LEICESTER,1996-1997,41,1997-05-11 00:00:00.000,Blackburn,Leicester,1,1,DRAW,2,4,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_DERBY_ARSENAL,1996-1997,41,1997-05-11 00:00:00.000,Derby,Arsenal,1,0,Derby,1,3,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_EVERTON_CHELSEA,1996-1997,41,1997-05-11 00:00:00.000,Everton,Chelsea,0,2,Chelsea,1,2,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_LEEDS_MIDDLESBROUGH,1996-1997,41,1997-05-11 00:00:00.000,Leeds,Middlesbrough,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_MAN UNITED_WEST HAM,1996-1997,41,1997-05-11 00:00:00.000,Man United,West Ham,1,0,Man United,2,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_NEWCASTLE_NOTT'M FOREST,1996-1997,41,1997-05-11 00:00:00.000,Newcastle,Nott'm Forest,4,0,Newcastle,5,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1996-1997_SHEFFIELD WEDS_LIVERPOOL,1996-1997,41,1997-05-11 00:00:00.000,Sheffield Weds,Liverpool,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1996-1997_TOTTENHAM_COVENTRY,1996-1997,41,1997-05-11 00:00:00.000,Tottenham,Coventry,1,2,Coventry,1,2,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1996-1997_WIMBLEDON_SUNDERLAND,1996-1997,41,1997-05-11 00:00:00.000,Wimbledon,Sunderland,0,0,DRAW,1,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false

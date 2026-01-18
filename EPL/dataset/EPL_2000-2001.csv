@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+2000-2001_CHARLTON_MAN CITY,2000-2001,1,2000-08-19 00:00:00.000,Charlton,Man City,2,0,Charlton,4,0,Charlton,Rob Harris,17,8,14,4,6,6,13,12,1,2,0,0,3,0,true,false,false
+2000-2001_CHELSEA_WEST HAM,2000-2001,1,2000-08-19 00:00:00.000,Chelsea,West Ham,1,0,Chelsea,4,2,Chelsea,Graham Barber,17,12,10,5,7,7,19,14,1,2,0,0,3,0,true,false,false
+2000-2001_COVENTRY_MIDDLESBROUGH,2000-2001,1,2000-08-19 00:00:00.000,Coventry,Middlesbrough,1,1,DRAW,1,3,Middlesbrough,Barry Knight,6,16,3,9,8,4,15,21,5,3,1,0,0,3,false,true,false
+2000-2001_DERBY_SOUTHAMPTON,2000-2001,1,2000-08-19 00:00:00.000,Derby,Southampton,1,2,Southampton,2,2,DRAW,Andy D'Urso,6,13,4,6,5,8,11,13,1,1,0,0,1,1,false,false,true
+2000-2001_LEEDS_EVERTON,2000-2001,1,2000-08-19 00:00:00.000,Leeds,Everton,2,0,Leeds,2,0,Leeds,Dermot Gallagher,17,12,8,6,6,4,21,20,1,3,0,0,3,0,true,false,false
+2000-2001_LEICESTER_ASTON VILLA,2000-2001,1,2000-08-19 00:00:00.000,Leicester,Aston Villa,0,0,DRAW,0,0,DRAW,Mike Riley,5,5,4,3,5,4,12,12,2,3,0,0,1,1,false,false,true
+2000-2001_LIVERPOOL_BRADFORD,2000-2001,1,2000-08-19 00:00:00.000,Liverpool,Bradford,0,0,DRAW,1,0,Liverpool,Paul Durkin,16,3,10,2,6,1,8,8,1,1,0,0,3,0,true,false,false
+2000-2001_SUNDERLAND_ARSENAL,2000-2001,1,2000-08-19 00:00:00.000,Sunderland,Arsenal,0,0,DRAW,1,0,Sunderland,Steve Dunn,8,14,2,7,2,9,10,21,3,1,0,1,3,0,true,false,false
+2000-2001_TOTTENHAM_IPSWICH,2000-2001,1,2000-08-19 00:00:00.000,Tottenham,Ipswich,2,1,Tottenham,3,1,Tottenham,Alan Wiley,20,15,6,5,3,4,14,13,0,0,0,0,3,0,true,false,false
+2000-2001_MAN UNITED_NEWCASTLE,2000-2001,1,2000-08-20 00:00:00.000,Man United,Newcastle,1,0,Man United,2,0,Man United,Steve Lodge,19,9,9,6,7,1,7,13,0,1,0,0,3,0,true,false,false
+2000-2001_ARSENAL_LIVERPOOL,2000-2001,1,2000-08-21 00:00:00.000,Arsenal,Liverpool,1,0,Arsenal,2,0,Arsenal,Graham Poll,17,7,12,4,10,11,25,20,2,4,1,2,3,0,true,false,false
+2000-2001_BRADFORD_CHELSEA,2000-2001,1,2000-08-22 00:00:00.000,Bradford,Chelsea,1,0,Bradford,2,0,Bradford,Mark Halsey,12,14,3,6,6,4,14,16,0,1,0,0,3,0,true,false,false
+2000-2001_IPSWICH_MAN UNITED,2000-2001,1,2000-08-22 00:00:00.000,Ipswich,Man United,1,1,DRAW,1,1,DRAW,Jeff Winter,13,15,8,6,4,6,10,7,1,4,0,0,1,1,false,false,true
+2000-2001_MIDDLESBROUGH_TOTTENHAM,2000-2001,1,2000-08-22 00:00:00.000,Middlesbrough,Tottenham,0,1,Tottenham,1,1,DRAW,Peter Jones,12,11,6,4,5,5,9,18,2,1,0,0,1,1,false,false,true
+2000-2001_EVERTON_CHARLTON,2000-2001,1,2000-08-23 00:00:00.000,Everton,Charlton,0,0,DRAW,3,0,Everton,Andy Hall,13,8,8,4,3,5,17,15,2,1,0,1,3,0,true,false,false
+2000-2001_MAN CITY_SUNDERLAND,2000-2001,1,2000-08-23 00:00:00.000,Man City,Sunderland,2,0,Man City,4,2,Man City,David Ellaray,15,9,10,4,7,3,24,14,3,3,0,0,3,0,true,false,false
+2000-2001_NEWCASTLE_DERBY,2000-2001,1,2000-08-23 00:00:00.000,Newcastle,Derby,1,1,DRAW,3,2,Newcastle,Dermot Gallagher,9,10,4,5,9,6,23,11,0,3,1,0,3,0,true,false,false
+2000-2001_SOUTHAMPTON_COVENTRY,2000-2001,1,2000-08-23 00:00:00.000,Southampton,Coventry,0,1,Coventry,1,2,Coventry,F Taylor,12,7,4,5,6,5,18,20,5,3,0,0,0,3,false,true,false
+2000-2001_WEST HAM_LEICESTER,2000-2001,1,2000-08-23 00:00:00.000,West Ham,Leicester,0,0,DRAW,0,1,Leicester,Rob Styles,17,4,12,2,11,5,16,14,3,3,1,0,0,3,false,true,false
+2000-2001_ARSENAL_CHARLTON,2000-2001,2,2000-08-26 00:00:00.000,Arsenal,Charlton,1,2,Charlton,5,3,Arsenal,Steve Lodge,18,7,9,4,8,3,12,15,0,1,0,0,3,0,true,false,false
+2000-2001_BRADFORD_LEICESTER,2000-2001,2,2000-08-26 00:00:00.000,Bradford,Leicester,0,0,DRAW,0,0,DRAW,Steve Bennett,8,13,4,8,6,8,11,12,1,2,0,0,1,1,false,false,true
+2000-2001_EVERTON_DERBY,2000-2001,2,2000-08-26 00:00:00.000,Everton,Derby,2,0,Everton,2,2,DRAW,Mike Riley,12,7,9,4,11,2,11,9,2,3,0,0,1,1,false,false,true
+2000-2001_IPSWICH_SUNDERLAND,2000-2001,2,2000-08-26 00:00:00.000,Ipswich,Sunderland,0,0,DRAW,1,0,Ipswich,Graham Poll,14,9,5,3,7,6,10,12,1,1,0,0,3,0,true,false,false
+2000-2001_MAN CITY_COVENTRY,2000-2001,2,2000-08-26 00:00:00.000,Man City,Coventry,0,2,Coventry,1,2,Coventry,Andy D'Urso,14,9,5,8,5,5,7,12,2,3,0,0,0,3,false,true,false
+2000-2001_MIDDLESBROUGH_LEEDS,2000-2001,2,2000-08-26 00:00:00.000,Middlesbrough,Leeds,0,2,Leeds,1,2,Leeds,Graham Barber,15,16,8,11,4,8,12,20,2,0,0,0,0,3,false,true,false
+2000-2001_NEWCASTLE_TOTTENHAM,2000-2001,2,2000-08-26 00:00:00.000,Newcastle,Tottenham,1,0,Newcastle,2,0,Newcastle,David Ellaray,15,10,6,2,4,2,13,10,0,0,0,0,3,0,true,false,false
+2000-2001_SOUTHAMPTON_LIVERPOOL,2000-2001,2,2000-08-26 00:00:00.000,Southampton,Liverpool,0,1,Liverpool,3,3,DRAW,Jeff Winter,14,9,7,4,7,1,7,6,0,0,0,0,1,1,false,false,true
+2000-2001_WEST HAM_MAN UNITED,2000-2001,2,2000-08-26 00:00:00.000,West Ham,Man United,0,1,Man United,2,2,DRAW,Dermot Gallagher,17,8,8,5,7,5,12,9,1,0,0,0,1,1,false,false,true
+2000-2001_ASTON VILLA_CHELSEA,2000-2001,2,2000-08-27 00:00:00.000,Aston Villa,Chelsea,1,1,DRAW,1,1,DRAW,Paul Durkin,12,11,9,7,7,10,13,12,0,1,0,0,1,1,false,false,true
+2000-2001_LEEDS_MAN CITY,2000-2001,3,2000-09-05 00:00:00.000,Leeds,Man City,0,2,Man City,1,2,Man City,Graham Poll,6,8,1,3,9,4,18,24,2,2,0,0,0,3,false,true,false
+2000-2001_MAN UNITED_BRADFORD,2000-2001,3,2000-09-05 00:00:00.000,Man United,Bradford,2,0,Man United,6,0,Man United,Ian Harris,21,6,12,4,5,1,12,10,0,1,0,0,3,0,true,false,false
+2000-2001_SUNDERLAND_WEST HAM,2000-2001,3,2000-09-05 00:00:00.000,Sunderland,West Ham,1,1,DRAW,1,1,DRAW,Peter Jones,17,16,7,9,4,11,19,14,2,3,0,0,1,1,false,false,true
+2000-2001_TOTTENHAM_EVERTON,2000-2001,3,2000-09-05 00:00:00.000,Tottenham,Everton,1,2,Everton,3,2,Tottenham,Barry Knight,11,11,7,6,7,5,11,10,1,2,0,0,3,0,true,false,false
+2000-2001_CHARLTON_SOUTHAMPTON,2000-2001,3,2000-09-06 00:00:00.000,Charlton,Southampton,0,0,DRAW,1,1,DRAW,Mark Halsey,8,11,6,3,10,14,14,16,3,3,1,0,1,1,false,false,true
+2000-2001_CHELSEA_ARSENAL,2000-2001,3,2000-09-06 00:00:00.000,Chelsea,Arsenal,1,0,Chelsea,2,2,DRAW,Mike Riley,12,13,5,5,7,6,16,22,3,1,0,0,1,1,false,false,true
+2000-2001_COVENTRY_NEWCASTLE,2000-2001,3,2000-09-06 00:00:00.000,Coventry,Newcastle,0,1,Newcastle,0,2,Newcastle,Alan Wiley,13,13,3,6,6,8,11,18,1,1,0,0,0,3,false,true,false
+2000-2001_DERBY_MIDDLESBROUGH,2000-2001,3,2000-09-06 00:00:00.000,Derby,Middlesbrough,0,1,Middlesbrough,3,3,DRAW,Rob Styles,9,5,5,4,11,5,8,10,3,2,0,0,1,1,false,false,true
+2000-2001_LEICESTER_IPSWICH,2000-2001,3,2000-09-06 00:00:00.000,Leicester,Ipswich,0,0,DRAW,2,1,Leicester,Paul Taylor,12,7,6,3,6,2,12,13,1,1,0,0,3,0,true,false,false
+2000-2001_LIVERPOOL_ASTON VILLA,2000-2001,3,2000-09-06 00:00:00.000,Liverpool,Aston Villa,3,0,Liverpool,3,1,Liverpool,Neale Barry,11,9,7,4,8,7,13,7,0,2,0,0,3,0,true,false,false
+2000-2001_BRADFORD_ARSENAL,2000-2001,4,2000-09-09 00:00:00.000,Bradford,Arsenal,1,0,Bradford,1,1,DRAW,Alan Wiley,9,18,5,11,4,10,17,13,0,2,0,0,1,1,false,false,true
+2000-2001_COVENTRY_LEEDS,2000-2001,4,2000-09-09 00:00:00.000,Coventry,Leeds,0,0,DRAW,0,0,DRAW,Paul Durkin,9,11,1,5,6,6,15,14,2,2,0,0,1,1,false,false,true
+2000-2001_IPSWICH_ASTON VILLA,2000-2001,4,2000-09-09 00:00:00.000,Ipswich,Aston Villa,0,1,Aston Villa,1,2,Aston Villa,Andy D'Urso,15,5,5,2,5,3,9,13,1,3,0,0,0,3,false,true,false
+2000-2001_LEICESTER_SOUTHAMPTON,2000-2001,4,2000-09-09 00:00:00.000,Leicester,Southampton,0,0,DRAW,1,0,Leicester,Mike Dean,17,9,6,5,10,6,6,9,0,0,0,0,3,0,true,false,false
+2000-2001_LIVERPOOL_MAN CITY,2000-2001,4,2000-09-09 00:00:00.000,Liverpool,Man City,1,0,Liverpool,3,2,Liverpool,Graham Barber,14,9,8,7,9,4,17,17,3,4,0,0,3,0,true,false,false
+2000-2001_MAN UNITED_SUNDERLAND,2000-2001,4,2000-09-09 00:00:00.000,Man United,Sunderland,1,0,Man United,3,0,Man United,Neale Barry,15,5,7,1,4,4,18,14,1,3,0,0,3,0,true,false,false
+2000-2001_MIDDLESBROUGH_EVERTON,2000-2001,4,2000-09-09 00:00:00.000,Middlesbrough,Everton,1,0,Middlesbrough,1,2,Everton,Steve Bennett,9,12,5,9,7,7,16,5,3,0,0,0,0,3,false,true,false
+2000-2001_NEWCASTLE_CHELSEA,2000-2001,4,2000-09-09 00:00:00.000,Newcastle,Chelsea,0,0,DRAW,0,0,DRAW,Graham Poll,10,10,4,3,5,6,17,21,0,3,0,0,1,1,false,false,true
+2000-2001_DERBY_CHARLTON,2000-2001,4,2000-09-10 00:00:00.000,Derby,Charlton,2,0,Derby,2,2,DRAW,Peter Jones,12,10,6,6,4,11,17,12,3,1,0,0,1,1,false,false,true
+2000-2001_TOTTENHAM_WEST HAM,2000-2001,4,2000-09-11 00:00:00.000,Tottenham,West Ham,0,0,DRAW,1,0,Tottenham,Steve Dunn,15,11,7,5,11,3,14,13,1,2,0,0,3,0,true,false,false
+2000-2001_ARSENAL_COVENTRY,2000-2001,5,2000-09-16 00:00:00.000,Arsenal,Coventry,1,0,Arsenal,2,1,Arsenal,Mike Dean,18,6,13,2,8,4,5,13,1,2,0,0,3,0,true,false,false
+2000-2001_ASTON VILLA_BRADFORD,2000-2001,5,2000-09-16 00:00:00.000,Aston Villa,Bradford,1,0,Aston Villa,2,0,Aston Villa,Rob Styles,12,8,7,4,5,6,8,12,0,2,0,0,3,0,true,false,false
+2000-2001_CHARLTON_TOTTENHAM,2000-2001,5,2000-09-16 00:00:00.000,Charlton,Tottenham,1,0,Charlton,1,0,Charlton,Jeff Winter,9,10,5,5,7,5,8,10,0,0,0,0,3,0,true,false,false
+2000-2001_EVERTON_MAN UNITED,2000-2001,5,2000-09-16 00:00:00.000,Everton,Man United,0,3,Man United,1,3,Man United,Dermot Gallagher,6,17,4,9,6,5,10,11,4,1,0,0,0,3,false,true,false
+2000-2001_LEEDS_IPSWICH,2000-2001,5,2000-09-16 00:00:00.000,Leeds,Ipswich,1,1,DRAW,1,2,Ipswich,Mark Halsey,11,12,6,7,6,3,12,19,1,3,0,0,0,3,false,true,false
+2000-2001_SOUTHAMPTON_NEWCASTLE,2000-2001,5,2000-09-16 00:00:00.000,Southampton,Newcastle,0,0,DRAW,2,0,Southampton,Barry Knight,13,10,9,7,4,8,14,14,0,0,0,0,3,0,true,false,false
+2000-2001_SUNDERLAND_DERBY,2000-2001,5,2000-09-16 00:00:00.000,Sunderland,Derby,1,0,Sunderland,2,1,Sunderland,Paul Taylor,15,10,8,5,4,5,16,28,2,3,0,0,3,0,true,false,false
+2000-2001_CHELSEA_LEICESTER,2000-2001,5,2000-09-17 00:00:00.000,Chelsea,Leicester,0,1,Leicester,0,2,Leicester,Graham Barber,16,7,10,5,15,3,16,17,3,1,0,0,0,3,false,true,false
+2000-2001_MAN CITY_MIDDLESBROUGH,2000-2001,5,2000-09-17 00:00:00.000,Man City,Middlesbrough,0,0,DRAW,1,1,DRAW,Steve Lodge,11,4,4,2,9,3,15,11,2,5,0,0,1,1,false,false,true
+2000-2001_WEST HAM_LIVERPOOL,2000-2001,5,2000-09-17 00:00:00.000,West Ham,Liverpool,0,1,Liverpool,1,1,DRAW,David Ellaray,15,7,4,2,9,0,5,13,0,2,0,0,1,1,false,false,true
+2000-2001_BRADFORD_SOUTHAMPTON,2000-2001,6,2000-09-23 00:00:00.000,Bradford,Southampton,0,1,Southampton,0,1,Southampton,Steve Dunn,14,6,6,4,7,5,14,18,3,1,0,0,0,3,false,true,false
+2000-2001_COVENTRY_WEST HAM,2000-2001,6,2000-09-23 00:00:00.000,Coventry,West Ham,0,2,West Ham,0,3,West Ham,Neale Barry,9,12,2,10,5,6,12,11,0,1,0,0,0,3,false,true,false
+2000-2001_DERBY_LEEDS,2000-2001,6,2000-09-23 00:00:00.000,Derby,Leeds,0,1,Leeds,1,1,DRAW,Barry Knight,13,16,7,6,7,4,17,15,2,2,1,0,1,1,false,false,true
+2000-2001_IPSWICH_ARSENAL,2000-2001,6,2000-09-23 00:00:00.000,Ipswich,Arsenal,0,0,DRAW,1,1,DRAW,Paul Durkin,17,10,6,4,4,7,8,13,1,2,0,0,1,1,false,false,true
+2000-2001_LIVERPOOL_SUNDERLAND,2000-2001,6,2000-09-23 00:00:00.000,Liverpool,Sunderland,1,1,DRAW,1,1,DRAW,Mike Riley,11,8,6,3,12,3,14,18,2,2,0,0,1,1,false,false,true
+2000-2001_MAN UNITED_CHELSEA,2000-2001,6,2000-09-23 00:00:00.000,Man United,Chelsea,3,2,Man United,3,3,DRAW,Peter Jones,11,13,5,5,8,4,15,19,3,2,0,0,1,1,false,false,true
+2000-2001_MIDDLESBROUGH_ASTON VILLA,2000-2001,6,2000-09-23 00:00:00.000,Middlesbrough,Aston Villa,0,0,DRAW,1,1,DRAW,Mark Halsey,12,15,5,7,5,5,7,14,3,0,0,0,1,1,false,false,true
+2000-2001_NEWCASTLE_CHARLTON,2000-2001,6,2000-09-23 00:00:00.000,Newcastle,Charlton,0,1,Charlton,0,1,Charlton,Andy D'Urso,12,4,5,2,4,7,14,10,1,2,0,0,0,3,false,true,false
+2000-2001_TOTTENHAM_MAN CITY,2000-2001,6,2000-09-23 00:00:00.000,Tottenham,Man City,0,0,DRAW,0,0,DRAW,Steve Bennett,18,7,5,2,5,4,10,14,0,2,0,0,1,1,false,false,true
+2000-2001_LEICESTER_EVERTON,2000-2001,6,2000-09-24 00:00:00.000,Leicester,Everton,1,0,Leicester,1,1,DRAW,Alan Wiley,10,9,4,3,9,3,14,13,3,1,0,0,1,1,false,false,true
+2000-2001_ASTON VILLA_DERBY,2000-2001,7,2000-09-30 00:00:00.000,Aston Villa,Derby,2,0,Aston Villa,4,1,Aston Villa,David Ellaray,12,11,7,6,6,6,0,1,1,1,0,0,3,0,true,false,false
+2000-2001_CHARLTON_COVENTRY,2000-2001,7,2000-09-30 00:00:00.000,Charlton,Coventry,0,1,Coventry,2,2,DRAW,Rob Styles,12,10,8,6,6,6,8,16,1,2,0,0,1,1,false,false,true
+2000-2001_EVERTON_IPSWICH,2000-2001,7,2000-09-30 00:00:00.000,Everton,Ipswich,0,1,Ipswich,0,3,Ipswich,Jeff Winter,7,9,3,7,4,1,6,5,1,0,0,0,0,3,false,true,false
+2000-2001_LEEDS_TOTTENHAM,2000-2001,7,2000-09-30 00:00:00.000,Leeds,Tottenham,0,1,Tottenham,4,3,Leeds,Neale Barry,14,10,7,5,6,4,11,20,0,2,0,0,3,0,true,false,false
+2000-2001_MAN CITY_NEWCASTLE,2000-2001,7,2000-09-30 00:00:00.000,Man City,Newcastle,0,0,DRAW,0,1,Newcastle,Paul Taylor,9,15,7,9,10,8,16,12,0,1,0,0,0,3,false,true,false
+2000-2001_SOUTHAMPTON_MIDDLESBROUGH,2000-2001,7,2000-09-30 00:00:00.000,Southampton,Middlesbrough,0,2,Middlesbrough,1,3,Middlesbrough,Graham Poll,16,7,8,5,6,6,6,22,2,2,0,0,0,3,false,true,false
+2000-2001_WEST HAM_BRADFORD,2000-2001,7,2000-09-30 00:00:00.000,West Ham,Bradford,1,0,West Ham,1,1,DRAW,Mike Dean,14,9,6,6,7,2,14,10,3,2,0,0,1,1,false,false,true
+2000-2001_ARSENAL_MAN UNITED,2000-2001,7,2000-10-01 00:00:00.000,Arsenal,Man United,1,0,Arsenal,1,0,Arsenal,Graham Barber,7,13,5,4,3,11,18,17,2,3,0,0,3,0,true,false,false
+2000-2001_CHELSEA_LIVERPOOL,2000-2001,7,2000-10-01 00:00:00.000,Chelsea,Liverpool,2,0,Chelsea,3,0,Chelsea,Dermot Gallagher,11,10,5,2,3,1,14,14,1,1,0,0,3,0,true,false,false
+2000-2001_SUNDERLAND_LEICESTER,2000-2001,8,2000-10-01 00:00:00.000,Sunderland,Leicester,0,0,DRAW,0,0,DRAW,Steve Lodge,11,8,5,2,6,2,12,8,3,1,0,0,1,1,false,false,true
+2000-2001_ARSENAL_ASTON VILLA,2000-2001,8,2000-10-14 00:00:00.000,Arsenal,Aston Villa,0,0,DRAW,1,0,Arsenal,Rob Harris,16,8,10,3,7,4,12,20,1,4,0,1,3,0,true,false,false
+2000-2001_COVENTRY_TOTTENHAM,2000-2001,8,2000-10-14 00:00:00.000,Coventry,Tottenham,2,0,Coventry,2,1,Coventry,Peter Jones,0,4,5,5,3,5,12,16,0,4,1,0,3,0,true,false,false
+2000-2001_EVERTON_SOUTHAMPTON,2000-2001,8,2000-10-14 00:00:00.000,Everton,Southampton,0,0,DRAW,1,1,DRAW,David Ellaray,7,7,3,4,9,8,16,13,1,3,0,0,1,1,false,false,true
+2000-2001_IPSWICH_WEST HAM,2000-2001,8,2000-10-14 00:00:00.000,Ipswich,West Ham,1,0,Ipswich,1,1,DRAW,Neale Barry,11,7,8,2,8,5,10,11,0,4,0,0,1,1,false,false,true
+2000-2001_LEEDS_CHARLTON,2000-2001,8,2000-10-14 00:00:00.000,Leeds,Charlton,1,0,Leeds,3,1,Leeds,Mike Dean,22,10,10,8,8,5,7,9,0,1,0,0,3,0,true,false,false
+2000-2001_LEICESTER_MAN UNITED,2000-2001,8,2000-10-14 00:00:00.000,Leicester,Man United,0,1,Man United,0,3,Man United,Paul Durkin,10,16,4,5,6,7,8,11,0,0,0,0,0,3,false,true,false
+2000-2001_MAN CITY_BRADFORD,2000-2001,8,2000-10-14 00:00:00.000,Man City,Bradford,2,0,Man City,2,0,Man City,Barry Knight,13,10,10,2,5,6,10,16,0,2,0,0,3,0,true,false,false
+2000-2001_SUNDERLAND_CHELSEA,2000-2001,8,2000-10-14 00:00:00.000,Sunderland,Chelsea,0,0,DRAW,1,0,Sunderland,Jeff Winter,16,11,11,2,5,0,12,18,0,1,1,1,3,0,true,false,false
+2000-2001_DERBY_LIVERPOOL,2000-2001,8,2000-10-15 00:00:00.000,Derby,Liverpool,0,1,Liverpool,0,4,Liverpool,Steve Bennett,6,16,0,11,4,3,18,13,1,1,0,0,0,3,false,true,false
+2000-2001_MIDDLESBROUGH_NEWCASTLE,2000-2001,8,2000-10-16 00:00:00.000,Middlesbrough,Newcastle,0,1,Newcastle,1,3,Newcastle,Steve Dunn,8,15,2,8,6,6,8,13,2,1,0,0,0,3,false,true,false
+2000-2001_BRADFORD_IPSWICH,2000-2001,9,2000-10-21 00:00:00.000,Bradford,Ipswich,0,1,Ipswich,0,2,Ipswich,Paul Taylor,7,12,3,3,9,1,15,14,1,0,0,0,0,3,false,true,false
+2000-2001_CHARLTON_MIDDLESBROUGH,2000-2001,9,2000-10-21 00:00:00.000,Charlton,Middlesbrough,0,0,DRAW,1,0,Charlton,Mike Riley,5,8,2,6,5,6,11,19,2,2,0,0,3,0,true,false,false
+2000-2001_CHELSEA_COVENTRY,2000-2001,9,2000-10-21 00:00:00.000,Chelsea,Coventry,2,0,Chelsea,6,1,Chelsea,Steve Lodge,33,3,19,3,10,0,6,8,0,1,0,1,3,0,true,false,false
+2000-2001_LIVERPOOL_LEICESTER,2000-2001,9,2000-10-21 00:00:00.000,Liverpool,Leicester,0,0,DRAW,1,0,Liverpool,Andy D'Urso,24,8,11,3,10,9,8,10,1,2,0,0,3,0,true,false,false
+2000-2001_MAN UNITED_LEEDS,2000-2001,9,2000-10-21 00:00:00.000,Man United,Leeds,1,0,Man United,3,0,Man United,Jeff Winter,26,5,14,0,12,4,9,18,0,2,0,0,3,0,true,false,false
+2000-2001_NEWCASTLE_EVERTON,2000-2001,9,2000-10-21 00:00:00.000,Newcastle,Everton,0,0,DRAW,0,1,Everton,Mark Halsey,11,9,4,4,5,4,9,12,1,3,0,0,0,3,false,true,false
+2000-2001_TOTTENHAM_DERBY,2000-2001,9,2000-10-21 00:00:00.000,Tottenham,Derby,2,1,Tottenham,3,1,Tottenham,Mike Dean,18,8,8,7,7,4,9,16,1,2,0,0,3,0,true,false,false
+2000-2001_WEST HAM_ARSENAL,2000-2001,9,2000-10-21 00:00:00.000,West Ham,Arsenal,0,2,Arsenal,1,2,Arsenal,Dermot Gallagher,11,13,3,5,5,4,15,11,1,0,0,0,0,3,false,true,false
+2000-2001_ASTON VILLA_SUNDERLAND,2000-2001,9,2000-10-22 00:00:00.000,Aston Villa,Sunderland,0,0,DRAW,0,0,DRAW,Rob Styles,17,7,4,3,7,3,11,17,1,3,0,0,1,1,false,false,true
+2000-2001_SOUTHAMPTON_MAN CITY,2000-2001,9,2000-10-23 00:00:00.000,Southampton,Man City,0,1,Man City,0,2,Man City,Alan Wiley,19,11,6,4,9,3,10,15,1,2,0,0,0,3,false,true,false
+2000-2001_ARSENAL_MAN CITY,2000-2001,10,2000-10-28 00:00:00.000,Arsenal,Man City,1,0,Arsenal,5,0,Arsenal,Rob Styles,22,6,14,2,10,4,6,13,0,3,0,1,3,0,true,false,false
+2000-2001_ASTON VILLA_CHARLTON,2000-2001,10,2000-10-28 00:00:00.000,Aston Villa,Charlton,2,0,Aston Villa,2,1,Aston Villa,Dermot Gallagher,12,7,7,4,9,6,13,11,3,2,0,0,3,0,true,false,false
+2000-2001_CHELSEA_TOTTENHAM,2000-2001,10,2000-10-28 00:00:00.000,Chelsea,Tottenham,2,0,Chelsea,3,0,Chelsea,Steve Dunn,9,6,7,3,2,3,12,14,3,3,0,0,3,0,true,false,false
+2000-2001_IPSWICH_MIDDLESBROUGH,2000-2001,10,2000-10-28 00:00:00.000,Ipswich,Middlesbrough,2,0,Ipswich,2,1,Ipswich,Neale Barry,19,7,11,3,6,1,8,17,0,2,0,0,3,0,true,false,false
+2000-2001_LEICESTER_DERBY,2000-2001,10,2000-10-28 00:00:00.000,Leicester,Derby,1,1,DRAW,2,1,Leicester,Graham Poll,9,7,5,2,7,3,9,18,0,3,0,0,3,0,true,false,false
+2000-2001_MAN UNITED_SOUTHAMPTON,2000-2001,10,2000-10-28 00:00:00.000,Man United,Southampton,2,0,Man United,5,0,Man United,Andy D'Urso,16,12,8,5,7,7,5,9,0,0,0,0,3,0,true,false,false
+2000-2001_SUNDERLAND_COVENTRY,2000-2001,10,2000-10-28 00:00:00.000,Sunderland,Coventry,0,0,DRAW,1,0,Sunderland,Alan Wiley,11,10,7,4,1,3,17,10,2,2,0,0,3,0,true,false,false
+2000-2001_WEST HAM_NEWCASTLE,2000-2001,10,2000-10-28 00:00:00.000,West Ham,Newcastle,0,0,DRAW,1,0,West Ham,Mike Riley,11,12,4,5,3,8,15,10,3,2,0,0,3,0,true,false,false
+2000-2001_BRADFORD_LEEDS,2000-2001,10,2000-10-29 00:00:00.000,Bradford,Leeds,1,0,Bradford,1,1,DRAW,Steve Lodge,11,12,6,9,5,9,15,15,3,4,0,0,1,1,false,false,true
+2000-2001_LIVERPOOL_EVERTON,2000-2001,10,2000-10-29 00:00:00.000,Liverpool,Everton,1,1,DRAW,3,1,Liverpool,Paul Durkin,10,9,8,7,9,6,10,10,0,1,0,1,3,0,true,false,false
+2000-2001_CHARLTON_BRADFORD,2000-2001,11,2000-11-04 00:00:00.000,Charlton,Bradford,2,0,Charlton,2,0,Charlton,Neale Barry,11,12,7,8,3,6,10,20,0,1,0,1,3,0,true,false,false
+2000-2001_COVENTRY_MAN UNITED,2000-2001,11,2000-11-04 00:00:00.000,Coventry,Man United,0,2,Man United,1,2,Man United,Graham Poll,4,11,2,6,3,9,17,8,1,1,0,0,0,3,false,true,false
+2000-2001_LEEDS_LIVERPOOL,2000-2001,11,2000-11-04 00:00:00.000,Leeds,Liverpool,1,2,Liverpool,4,3,Leeds,David Ellaray,10,14,7,8,7,7,18,18,1,4,0,0,3,0,true,false,false
+2000-2001_MAN CITY_LEICESTER,2000-2001,11,2000-11-04 00:00:00.000,Man City,Leicester,0,0,DRAW,0,1,Leicester,Mark Halsey,14,3,3,2,9,4,12,14,1,2,0,0,0,3,false,true,false
+2000-2001_MIDDLESBROUGH_ARSENAL,2000-2001,11,2000-11-04 00:00:00.000,Middlesbrough,Arsenal,0,1,Arsenal,0,1,Arsenal,Andy D'Urso,4,11,3,8,5,8,10,11,1,1,1,0,0,3,false,true,false
+2000-2001_NEWCASTLE_IPSWICH,2000-2001,11,2000-11-04 00:00:00.000,Newcastle,Ipswich,1,1,DRAW,2,1,Newcastle,Alan Wiley,11,8,6,5,7,4,13,7,1,0,0,0,3,0,true,false,false
+2000-2001_SOUTHAMPTON_CHELSEA,2000-2001,11,2000-11-04 00:00:00.000,Southampton,Chelsea,2,0,Southampton,3,2,Southampton,Jeff Winter,10,9,4,4,7,7,16,11,4,2,0,0,3,0,true,false,false
+2000-2001_TOTTENHAM_SUNDERLAND,2000-2001,11,2000-11-04 00:00:00.000,Tottenham,Sunderland,1,0,Tottenham,2,1,Tottenham,Dermot Gallagher,11,12,6,3,8,7,18,9,1,0,1,0,3,0,true,false,false
+2000-2001_EVERTON_ASTON VILLA,2000-2001,11,2000-11-05 00:00:00.000,Everton,Aston Villa,0,0,DRAW,0,1,Aston Villa,Steve Lodge,14,4,6,1,6,2,17,23,3,2,0,0,0,3,false,true,false
+2000-2001_DERBY_WEST HAM,2000-2001,11,2000-11-06 00:00:00.000,Derby,West Ham,0,0,DRAW,0,0,DRAW,Paul Durkin,14,6,2,6,6,1,14,18,1,1,0,0,1,1,false,false,true
+2000-2001_ARSENAL_DERBY,2000-2001,12,2000-11-11 00:00:00.000,Arsenal,Derby,0,0,DRAW,0,0,DRAW,Steve Lodge,15,9,9,2,10,0,12,13,0,2,0,0,1,1,false,false,true
+2000-2001_ASTON VILLA_TOTTENHAM,2000-2001,12,2000-11-11 00:00:00.000,Aston Villa,Tottenham,1,0,Aston Villa,2,0,Aston Villa,Barry Knight,11,3,6,2,10,1,15,13,0,3,0,0,3,0,true,false,false
+2000-2001_BRADFORD_EVERTON,2000-2001,12,2000-11-11 00:00:00.000,Bradford,Everton,0,0,DRAW,0,1,Everton,Rob Harris,11,9,6,4,3,3,8,18,1,2,0,0,0,3,false,true,false
+2000-2001_IPSWICH_CHARLTON,2000-2001,12,2000-11-11 00:00:00.000,Ipswich,Charlton,0,0,DRAW,2,0,Ipswich,Steve Bennett,30,7,13,4,13,3,8,12,0,2,0,0,3,0,true,false,false
+2000-2001_LEICESTER_NEWCASTLE,2000-2001,12,2000-11-11 00:00:00.000,Leicester,Newcastle,0,0,DRAW,1,1,DRAW,Rob Styles,8,7,4,1,0,3,7,8,1,1,0,0,1,1,false,false,true
+2000-2001_MAN UNITED_MIDDLESBROUGH,2000-2001,12,2000-11-11 00:00:00.000,Man United,Middlesbrough,0,1,Middlesbrough,2,1,Man United,Paul Durkin,18,5,11,1,10,0,5,10,0,0,0,0,3,0,true,false,false
+2000-2001_SUNDERLAND_SOUTHAMPTON,2000-2001,12,2000-11-11 00:00:00.000,Sunderland,Southampton,1,1,DRAW,2,2,DRAW,Mike Dean,11,10,5,5,7,4,13,21,1,1,0,0,1,1,false,false,true
+2000-2001_WEST HAM_MAN CITY,2000-2001,12,2000-11-11 00:00:00.000,West Ham,Man City,0,1,Man City,4,1,West Ham,Jeff Winter,22,10,11,5,7,5,7,7,1,1,0,0,3,0,true,false,false
+2000-2001_CHELSEA_LEEDS,2000-2001,12,2000-11-12 00:00:00.000,Chelsea,Leeds,0,0,DRAW,1,1,DRAW,Graham Poll,12,11,7,3,3,2,19,24,4,4,0,0,1,1,false,false,true
+2000-2001_LIVERPOOL_COVENTRY,2000-2001,12,2000-11-12 00:00:00.000,Liverpool,Coventry,1,0,Liverpool,4,1,Liverpool,Mike Riley,19,10,13,5,7,1,10,12,1,0,0,0,3,0,true,false,false
+2000-2001_CHARLTON_CHELSEA,2000-2001,13,2000-11-18 00:00:00.000,Charlton,Chelsea,1,0,Charlton,2,0,Charlton,Paul Durkin,10,13,6,3,4,5,18,22,2,3,0,0,3,0,true,false,false
+2000-2001_DERBY_BRADFORD,2000-2001,13,2000-11-18 00:00:00.000,Derby,Bradford,0,0,DRAW,2,0,Derby,Andy D'Urso,7,7,3,4,2,4,10,18,3,1,0,0,3,0,true,false,false
+2000-2001_EVERTON_ARSENAL,2000-2001,13,2000-11-18 00:00:00.000,Everton,Arsenal,0,0,DRAW,2,0,Everton,Mike Riley,4,4,2,2,3,5,20,12,3,1,0,0,3,0,true,false,false
+2000-2001_LEEDS_WEST HAM,2000-2001,13,2000-11-18 00:00:00.000,Leeds,West Ham,0,1,West Ham,0,1,West Ham,Paul Taylor,15,4,6,3,2,2,14,19,1,1,0,0,0,3,false,true,false
+2000-2001_MAN CITY_MAN UNITED,2000-2001,13,2000-11-18 00:00:00.000,Man City,Man United,0,1,Man United,0,1,Man United,Steve Dunn,10,8,4,4,10,11,13,8,3,1,0,0,0,3,false,true,false
+2000-2001_MIDDLESBROUGH_LEICESTER,2000-2001,13,2000-11-18 00:00:00.000,Middlesbrough,Leicester,0,2,Leicester,0,3,Leicester,Alan Wiley,11,9,4,7,6,2,8,12,3,1,0,0,0,3,false,true,false
+2000-2001_NEWCASTLE_SUNDERLAND,2000-2001,13,2000-11-18 00:00:00.000,Newcastle,Sunderland,1,0,Newcastle,1,2,Sunderland,Graham Poll,19,9,9,6,1,4,17,26,1,3,0,0,0,3,false,true,false
+2000-2001_SOUTHAMPTON_ASTON VILLA,2000-2001,13,2000-11-18 00:00:00.000,Southampton,Aston Villa,2,0,Southampton,2,0,Southampton,Peter Jones,7,9,3,3,3,3,10,10,0,0,0,0,3,0,true,false,false
+2000-2001_TOTTENHAM_LIVERPOOL,2000-2001,13,2000-11-19 00:00:00.000,Tottenham,Liverpool,2,1,Tottenham,2,1,Tottenham,Mark Halsey,6,9,4,4,6,5,11,13,1,2,0,0,3,0,true,false,false
+2000-2001_COVENTRY_IPSWICH,2000-2001,13,2000-11-20 00:00:00.000,Coventry,Ipswich,0,0,DRAW,0,1,Ipswich,David Ellaray,12,10,5,4,5,5,10,12,1,1,0,0,0,3,false,true,false
+2000-2001_CHARLTON_SUNDERLAND,2000-2001,14,2000-11-25 00:00:00.000,Charlton,Sunderland,0,0,DRAW,0,1,Sunderland,Steve Dunn,10,8,2,3,7,8,16,16,0,1,0,0,0,3,false,true,false
+2000-2001_COVENTRY_ASTON VILLA,2000-2001,14,2000-11-25 00:00:00.000,Coventry,Aston Villa,0,1,Aston Villa,1,1,DRAW,Jeff Winter,10,7,2,4,6,1,9,19,1,2,0,0,1,1,false,false,true
+2000-2001_DERBY_MAN UNITED,2000-2001,14,2000-11-25 00:00:00.000,Derby,Man United,0,0,DRAW,0,3,Man United,David Ellaray,1,12,0,7,3,9,12,12,2,1,0,0,0,3,false,true,false
+2000-2001_EVERTON_CHELSEA,2000-2001,14,2000-11-25 00:00:00.000,Everton,Chelsea,0,1,Chelsea,2,1,Everton,Rob Styles,11,10,5,6,1,4,11,18,0,3,0,1,3,0,true,false,false
+2000-2001_MAN CITY_IPSWICH,2000-2001,14,2000-11-25 00:00:00.000,Man City,Ipswich,0,2,Ipswich,2,3,Ipswich,Mike Dean,9,11,4,4,6,5,8,5,0,2,0,0,0,3,false,true,false
+2000-2001_MIDDLESBROUGH_BRADFORD,2000-2001,14,2000-11-25 00:00:00.000,Middlesbrough,Bradford,0,2,Bradford,2,2,DRAW,Paul Taylor,14,9,9,5,6,4,17,18,0,2,1,0,1,1,false,false,true
+2000-2001_SOUTHAMPTON_WEST HAM,2000-2001,14,2000-11-25 00:00:00.000,Southampton,West Ham,1,2,West Ham,2,3,West Ham,Steve Bennett,10,14,5,8,6,10,12,10,1,2,0,0,0,3,false,true,false
+2000-2001_TOTTENHAM_LEICESTER,2000-2001,14,2000-11-25 00:00:00.000,Tottenham,Leicester,2,0,Tottenham,3,0,Tottenham,Rob Harris,15,11,7,5,5,8,21,15,1,3,0,1,3,0,true,false,false
+2000-2001_LEEDS_ARSENAL,2000-2001,14,2000-11-26 00:00:00.000,Leeds,Arsenal,0,0,DRAW,1,0,Leeds,Dermot Gallagher,12,9,6,3,8,4,19,22,1,7,0,0,3,0,true,false,false
+2000-2001_NEWCASTLE_LIVERPOOL,2000-2001,14,2000-11-26 00:00:00.000,Newcastle,Liverpool,1,0,Newcastle,2,1,Newcastle,Barry Knight,9,13,6,9,5,11,17,15,3,2,0,0,3,0,true,false,false
+2000-2001_ARSENAL_SOUTHAMPTON,2000-2001,15,2000-12-02 00:00:00.000,Arsenal,Southampton,0,0,DRAW,1,0,Arsenal,Steve Dunn,24,7,12,5,16,8,14,15,0,2,0,0,3,0,true,false,false
+2000-2001_ASTON VILLA_NEWCASTLE,2000-2001,15,2000-12-02 00:00:00.000,Aston Villa,Newcastle,1,0,Aston Villa,1,1,DRAW,David Ellaray,8,9,4,5,8,2,11,12,2,1,0,0,1,1,false,false,true
+2000-2001_BRADFORD_COVENTRY,2000-2001,15,2000-12-02 00:00:00.000,Bradford,Coventry,0,0,DRAW,2,1,Bradford,Mike Dean,10,13,6,7,9,8,11,12,3,2,0,0,3,0,true,false,false
+2000-2001_IPSWICH_DERBY,2000-2001,15,2000-12-02 00:00:00.000,Ipswich,Derby,0,1,Derby,0,1,Derby,Mark Halsey,11,3,5,3,6,1,13,13,1,1,0,0,0,3,false,true,false
+2000-2001_LEICESTER_LEEDS,2000-2001,15,2000-12-02 00:00:00.000,Leicester,Leeds,3,0,Leicester,3,1,Leicester,Steve Bennett,8,12,5,4,0,6,10,7,1,2,0,1,3,0,true,false,false
+2000-2001_LIVERPOOL_CHARLTON,2000-2001,15,2000-12-02 00:00:00.000,Liverpool,Charlton,1,0,Liverpool,3,0,Liverpool,Rob Styles,13,7,3,2,6,5,10,9,1,1,0,0,3,0,true,false,false
+2000-2001_MAN UNITED_TOTTENHAM,2000-2001,15,2000-12-02 00:00:00.000,Man United,Tottenham,1,0,Man United,2,0,Man United,Graham Poll,16,5,8,3,7,5,7,8,2,1,0,0,3,0,true,false,false
+2000-2001_WEST HAM_MIDDLESBROUGH,2000-2001,15,2000-12-02 00:00:00.000,West Ham,Middlesbrough,1,0,West Ham,1,0,West Ham,Roy Burton,14,5,6,3,7,5,17,19,1,4,0,1,3,0,true,false,false
+2000-2001_CHELSEA_MAN CITY,2000-2001,15,2000-12-03 00:00:00.000,Chelsea,Man City,2,0,Chelsea,2,1,Chelsea,Dermot Gallagher,9,11,7,5,7,10,9,12,2,0,0,0,3,0,true,false,false
+2000-2001_SUNDERLAND_EVERTON,2000-2001,15,2000-12-04 00:00:00.000,Sunderland,Everton,1,0,Sunderland,2,0,Sunderland,Peter Jones,24,7,11,2,8,4,16,23,0,3,0,0,3,0,true,false,false
+2000-2001_ARSENAL_NEWCASTLE,2000-2001,16,2000-12-09 00:00:00.000,Arsenal,Newcastle,2,0,Arsenal,5,0,Arsenal,Mike Dean,15,3,10,1,5,2,10,11,0,3,0,0,3,0,true,false,false
+2000-2001_BRADFORD_TOTTENHAM,2000-2001,16,2000-12-09 00:00:00.000,Bradford,Tottenham,1,2,Tottenham,3,3,DRAW,Neale Barry,13,6,6,4,7,2,6,16,2,0,0,0,1,1,false,false,true
+2000-2001_CHARLTON_MAN UNITED,2000-2001,16,2000-12-09 00:00:00.000,Charlton,Man United,1,2,Man United,3,3,DRAW,Steve Lodge,15,15,8,8,9,6,6,10,0,1,0,0,1,1,false,false,true
+2000-2001_CHELSEA_DERBY,2000-2001,16,2000-12-09 00:00:00.000,Chelsea,Derby,3,0,Chelsea,4,1,Chelsea,Paul Taylor,19,5,10,3,3,6,8,14,0,0,0,0,3,0,true,false,false
+2000-2001_MAN CITY_EVERTON,2000-2001,16,2000-12-09 00:00:00.000,Man City,Everton,3,0,Man City,5,0,Man City,Steve Bennett,13,14,9,4,5,13,12,12,0,1,0,0,3,0,true,false,false
+2000-2001_SOUTHAMPTON_LEEDS,2000-2001,16,2000-12-09 00:00:00.000,Southampton,Leeds,1,0,Southampton,1,0,Southampton,Paul Durkin,12,13,3,5,2,10,13,15,3,4,1,0,3,0,true,false,false
+2000-2001_SUNDERLAND_MIDDLESBROUGH,2000-2001,16,2000-12-09 00:00:00.000,Sunderland,Middlesbrough,0,0,DRAW,1,0,Sunderland,Graham Poll,8,8,5,5,5,3,22,21,1,3,0,0,3,0,true,false,false
+2000-2001_WEST HAM_ASTON VILLA,2000-2001,16,2000-12-09 00:00:00.000,West Ham,Aston Villa,1,1,DRAW,1,1,DRAW,Mike Riley,13,15,5,4,4,4,14,15,1,3,0,0,1,1,false,false,true
+2000-2001_COVENTRY_LEICESTER,2000-2001,16,2000-12-10 00:00:00.000,Coventry,Leicester,1,0,Coventry,1,0,Coventry,Steve Dunn,12,6,5,1,8,10,11,15,0,1,0,0,3,0,true,false,false
+2000-2001_LIVERPOOL_IPSWICH,2000-2001,16,2000-12-10 00:00:00.000,Liverpool,Ipswich,0,1,Ipswich,0,1,Ipswich,Alan Wiley,14,11,5,6,8,5,12,14,1,3,0,0,0,3,false,true,false
+2000-2001_ASTON VILLA_MAN CITY,2000-2001,17,2000-12-16 00:00:00.000,Aston Villa,Man City,0,0,DRAW,2,2,DRAW,Andy D'Urso,10,9,5,4,5,4,8,16,2,1,1,0,1,1,false,false,true
+2000-2001_DERBY_COVENTRY,2000-2001,17,2000-12-16 00:00:00.000,Derby,Coventry,1,0,Derby,1,0,Derby,Matt Messias,4,14,3,5,3,5,17,10,1,3,0,0,3,0,true,false,false
+2000-2001_EVERTON_WEST HAM,2000-2001,17,2000-12-16 00:00:00.000,Everton,West Ham,0,0,DRAW,1,1,DRAW,Clive Wilkes,15,9,5,4,9,7,10,7,1,2,0,0,1,1,false,false,true
+2000-2001_IPSWICH_SOUTHAMPTON,2000-2001,17,2000-12-16 00:00:00.000,Ipswich,Southampton,0,1,Southampton,3,1,Ipswich,Barry Knight,15,13,7,4,6,1,11,12,1,2,0,0,3,0,true,false,false
+2000-2001_LEEDS_SUNDERLAND,2000-2001,17,2000-12-16 00:00:00.000,Leeds,Sunderland,1,0,Leeds,2,0,Leeds,Rob Styles,17,17,8,6,8,5,16,20,3,4,0,0,3,0,true,false,false
+2000-2001_LEICESTER_CHARLTON,2000-2001,17,2000-12-16 00:00:00.000,Leicester,Charlton,1,1,DRAW,3,1,Leicester,Alan Wiley,9,12,5,8,5,5,11,16,1,2,0,0,3,0,true,false,false
+2000-2001_MIDDLESBROUGH_CHELSEA,2000-2001,17,2000-12-16 00:00:00.000,Middlesbrough,Chelsea,0,0,DRAW,1,0,Middlesbrough,Peter Jones,7,9,4,3,3,5,14,16,0,2,0,0,3,0,true,false,false
+2000-2001_NEWCASTLE_BRADFORD,2000-2001,17,2000-12-16 00:00:00.000,Newcastle,Bradford,1,0,Newcastle,2,1,Newcastle,Steve Dunn,17,7,6,3,4,3,16,17,0,2,0,0,3,0,true,false,false
+2000-2001_MAN UNITED_LIVERPOOL,2000-2001,17,2000-12-17 00:00:00.000,Man United,Liverpool,0,1,Liverpool,0,1,Liverpool,Mike Riley,6,9,4,4,9,2,10,11,1,0,1,0,0,3,false,true,false
+2000-2001_TOTTENHAM_ARSENAL,2000-2001,17,2000-12-18 00:00:00.000,Tottenham,Arsenal,1,0,Tottenham,1,1,DRAW,Jeff Winter,8,17,4,10,3,7,20,14,2,1,0,0,1,1,false,false,true
+2000-2001_COVENTRY_SOUTHAMPTON,2000-2001,18,2000-12-22 00:00:00.000,Coventry,Southampton,1,0,Coventry,1,1,DRAW,Alan Wiley,12,10,5,2,8,6,12,13,1,1,0,0,1,1,false,false,true
+2000-2001_CHARLTON_EVERTON,2000-2001,18,2000-12-23 00:00:00.000,Charlton,Everton,1,0,Charlton,1,0,Charlton,Graham Barber,10,10,7,4,13,6,15,21,1,4,0,0,3,0,true,false,false
+2000-2001_CHELSEA_BRADFORD,2000-2001,18,2000-12-23 00:00:00.000,Chelsea,Bradford,1,0,Chelsea,3,0,Chelsea,Barry Knight,17,7,8,1,5,4,8,12,0,1,0,0,3,0,true,false,false
+2000-2001_DERBY_NEWCASTLE,2000-2001,18,2000-12-23 00:00:00.000,Derby,Newcastle,1,0,Derby,2,0,Derby,Rob Harris,8,8,5,4,2,3,17,16,1,2,0,0,3,0,true,false,false
+2000-2001_LEEDS_ASTON VILLA,2000-2001,18,2000-12-23 00:00:00.000,Leeds,Aston Villa,0,1,Aston Villa,1,2,Aston Villa,Mark Halsey,15,8,5,5,10,2,18,18,1,4,0,0,0,3,false,true,false
+2000-2001_LEICESTER_WEST HAM,2000-2001,18,2000-12-23 00:00:00.000,Leicester,West Ham,1,1,DRAW,2,1,Leicester,Graham Poll,11,11,6,4,6,5,7,5,1,0,0,0,3,0,true,false,false
+2000-2001_LIVERPOOL_ARSENAL,2000-2001,18,2000-12-23 00:00:00.000,Liverpool,Arsenal,1,0,Liverpool,4,0,Liverpool,Paul Durkin,12,12,6,6,6,3,18,14,2,0,0,0,3,0,true,false,false
+2000-2001_MAN UNITED_IPSWICH,2000-2001,18,2000-12-23 00:00:00.000,Man United,Ipswich,2,0,Man United,2,0,Man United,Steve Bennett,20,5,4,3,11,3,7,8,0,1,0,0,3,0,true,false,false
+2000-2001_SUNDERLAND_MAN CITY,2000-2001,18,2000-12-23 00:00:00.000,Sunderland,Man City,1,0,Sunderland,1,0,Sunderland,David Ellaray,9,9,5,3,8,6,14,18,2,2,0,0,3,0,true,false,false
+2000-2001_TOTTENHAM_MIDDLESBROUGH,2000-2001,18,2000-12-23 00:00:00.000,Tottenham,Middlesbrough,0,0,DRAW,0,0,DRAW,Rob Styles,16,5,8,0,8,4,22,13,2,3,0,0,1,1,false,false,true
+2000-2001_ARSENAL_LEICESTER,2000-2001,19,2000-12-26 00:00:00.000,Arsenal,Leicester,1,0,Arsenal,6,1,Arsenal,Dermot Gallagher,27,2,15,2,14,0,14,11,0,0,0,0,3,0,true,false,false
+2000-2001_ASTON VILLA_MAN UNITED,2000-2001,19,2000-12-26 00:00:00.000,Aston Villa,Man United,0,0,DRAW,0,1,Man United,Graham Poll,6,14,3,3,2,4,15,16,1,2,0,0,0,3,false,true,false
+2000-2001_BRADFORD_SUNDERLAND,2000-2001,19,2000-12-26 00:00:00.000,Bradford,Sunderland,0,1,Sunderland,1,4,Sunderland,Paul Durkin,11,16,3,11,9,8,17,17,2,0,0,0,0,3,false,true,false
+2000-2001_EVERTON_COVENTRY,2000-2001,19,2000-12-26 00:00:00.000,Everton,Coventry,0,0,DRAW,1,2,Coventry,Neale Barry,17,10,9,5,5,2,14,16,2,1,0,0,0,3,false,true,false
+2000-2001_IPSWICH_CHELSEA,2000-2001,19,2000-12-26 00:00:00.000,Ipswich,Chelsea,1,2,Chelsea,2,2,DRAW,Jeff Winter,19,7,13,4,8,2,5,9,0,4,0,0,1,1,false,false,true
+2000-2001_MAN CITY_DERBY,2000-2001,19,2000-12-26 00:00:00.000,Man City,Derby,0,0,DRAW,0,0,DRAW,Mike Riley,15,14,7,3,7,7,15,14,2,2,0,0,1,1,false,false,true
+2000-2001_MIDDLESBROUGH_LIVERPOOL,2000-2001,19,2000-12-26 00:00:00.000,Middlesbrough,Liverpool,1,0,Middlesbrough,1,0,Middlesbrough,Steve Lodge,7,11,2,5,2,6,7,9,2,2,0,0,3,0,true,false,false
+2000-2001_NEWCASTLE_LEEDS,2000-2001,19,2000-12-26 00:00:00.000,Newcastle,Leeds,2,1,Newcastle,2,1,Newcastle,Andy D'Urso,13,8,4,5,7,2,23,17,4,2,0,0,3,0,true,false,false
+2000-2001_WEST HAM_CHARLTON,2000-2001,19,2000-12-26 00:00:00.000,West Ham,Charlton,3,0,West Ham,5,0,West Ham,Steve Dunn,17,12,10,8,5,8,19,11,1,0,0,0,3,0,true,false,false
+2000-2001_SOUTHAMPTON_TOTTENHAM,2000-2001,19,2000-12-27 00:00:00.000,Southampton,Tottenham,2,0,Southampton,2,0,Southampton,David Ellaray,17,7,6,2,4,4,17,13,1,3,0,0,3,0,true,false,false
+2000-2001_ARSENAL_SUNDERLAND,2000-2001,20,2000-12-30 00:00:00.000,Arsenal,Sunderland,2,0,Arsenal,2,2,DRAW,Graham Barber,17,14,9,7,11,1,14,18,0,3,0,0,1,1,false,false,true
+2000-2001_IPSWICH_TOTTENHAM,2000-2001,20,2000-12-30 00:00:00.000,Ipswich,Tottenham,1,0,Ipswich,3,0,Ipswich,Matt Messias,18,6,9,3,10,5,13,17,0,0,0,0,3,0,true,false,false
+2000-2001_MAN CITY_CHARLTON,2000-2001,20,2000-12-30 00:00:00.000,Man City,Charlton,0,2,Charlton,1,4,Charlton,Clive Wilkes,8,13,1,8,7,4,11,14,1,2,0,0,0,3,false,true,false
+2000-2001_MIDDLESBROUGH_COVENTRY,2000-2001,20,2000-12-30 00:00:00.000,Middlesbrough,Coventry,0,1,Coventry,1,1,DRAW,Dermot Gallagher,14,9,6,3,4,3,9,16,1,3,0,0,1,1,false,false,true
+2000-2001_NEWCASTLE_MAN UNITED,2000-2001,20,2000-12-30 00:00:00.000,Newcastle,Man United,0,1,Man United,1,1,DRAW,Mike Riley,14,8,4,6,6,3,13,10,2,3,0,0,1,1,false,false,true
+2000-2001_SOUTHAMPTON_DERBY,2000-2001,20,2000-12-30 00:00:00.000,Southampton,Derby,0,0,DRAW,1,0,Southampton,Andy D'Urso,10,9,5,5,7,6,17,10,0,2,0,0,3,0,true,false,false
+2000-2001_CHARLTON_ARSENAL,2000-2001,21,2001-01-01 00:00:00.000,Charlton,Arsenal,1,0,Charlton,1,0,Charlton,Graham Poll,9,10,4,5,6,12,15,12,1,1,0,0,3,0,true,false,false
+2000-2001_CHELSEA_ASTON VILLA,2000-2001,21,2001-01-01 00:00:00.000,Chelsea,Aston Villa,1,0,Chelsea,1,0,Chelsea,Paul Durkin,13,7,5,3,2,5,15,19,0,1,0,0,3,0,true,false,false
+2000-2001_COVENTRY_MAN CITY,2000-2001,21,2001-01-01 00:00:00.000,Coventry,Man City,0,0,DRAW,1,1,DRAW,Barry Knight,19,10,9,5,12,8,16,15,1,2,0,0,1,1,false,false,true
+2000-2001_DERBY_EVERTON,2000-2001,21,2001-01-01 00:00:00.000,Derby,Everton,1,0,Derby,1,0,Derby,Alan Wiley,7,9,3,6,5,11,9,18,2,3,0,0,3,0,true,false,false
+2000-2001_LEEDS_MIDDLESBROUGH,2000-2001,21,2001-01-01 00:00:00.000,Leeds,Middlesbrough,0,1,Middlesbrough,1,1,DRAW,David Ellaray,16,5,5,3,5,1,14,15,2,3,0,0,1,1,false,false,true
+2000-2001_LEICESTER_BRADFORD,2000-2001,21,2001-01-01 00:00:00.000,Leicester,Bradford,1,2,Bradford,1,2,Bradford,Steve Lodge,9,8,3,4,5,3,11,14,0,3,0,0,0,3,false,true,false
+2000-2001_LIVERPOOL_SOUTHAMPTON,2000-2001,21,2001-01-01 00:00:00.000,Liverpool,Southampton,1,1,DRAW,2,1,Liverpool,Dermot Gallagher,16,7,8,3,15,2,8,5,0,1,0,0,3,0,true,false,false
+2000-2001_MAN UNITED_WEST HAM,2000-2001,21,2001-01-01 00:00:00.000,Man United,West Ham,2,0,Man United,3,1,Man United,Peter Jones,25,9,12,5,8,2,17,13,1,2,0,0,3,0,true,false,false
+2000-2001_SUNDERLAND_IPSWICH,2000-2001,21,2001-01-01 00:00:00.000,Sunderland,Ipswich,1,1,DRAW,4,1,Sunderland,Neale Barry,16,9,9,3,4,3,15,10,1,5,0,0,3,0,true,false,false
+2000-2001_TOTTENHAM_NEWCASTLE,2000-2001,21,2001-01-02 00:00:00.000,Tottenham,Newcastle,3,1,Tottenham,4,2,Tottenham,Steve Bennett,16,9,10,4,9,6,11,10,0,2,1,2,3,0,true,false,false
+2000-2001_ARSENAL_CHELSEA,2000-2001,22,2001-01-13 00:00:00.000,Arsenal,Chelsea,1,0,Arsenal,1,1,DRAW,David Ellaray,15,12,8,8,10,3,13,15,1,4,0,0,1,1,false,false,true
+2000-2001_ASTON VILLA_LIVERPOOL,2000-2001,22,2001-01-13 00:00:00.000,Aston Villa,Liverpool,0,2,Liverpool,0,3,Liverpool,Graham Barber,5,12,1,6,1,4,7,10,2,0,0,0,0,3,false,true,false
+2000-2001_BRADFORD_MAN UNITED,2000-2001,22,2001-01-13 00:00:00.000,Bradford,Man United,0,0,DRAW,0,3,Man United,Alan Wiley,9,20,3,11,1,9,11,11,1,0,0,0,0,3,false,true,false
+2000-2001_EVERTON_TOTTENHAM,2000-2001,22,2001-01-13 00:00:00.000,Everton,Tottenham,0,0,DRAW,0,0,DRAW,Andy D'Urso,17,4,8,1,9,0,11,15,1,0,0,0,1,1,false,false,true
+2000-2001_MAN CITY_LEEDS,2000-2001,22,2001-01-13 00:00:00.000,Man City,Leeds,0,1,Leeds,0,4,Leeds,Mike Dean,5,10,3,6,4,5,23,17,5,3,0,0,0,3,false,true,false
+2000-2001_MIDDLESBROUGH_DERBY,2000-2001,22,2001-01-13 00:00:00.000,Middlesbrough,Derby,1,0,Middlesbrough,4,0,Middlesbrough,Rob Styles,13,6,8,3,4,5,8,14,0,4,0,0,3,0,true,false,false
+2000-2001_NEWCASTLE_COVENTRY,2000-2001,22,2001-01-13 00:00:00.000,Newcastle,Coventry,1,0,Newcastle,3,1,Newcastle,Jeff Winter,11,12,6,5,2,7,6,9,0,3,0,0,3,0,true,false,false
+2000-2001_SOUTHAMPTON_CHARLTON,2000-2001,22,2001-01-13 00:00:00.000,Southampton,Charlton,0,0,DRAW,0,0,DRAW,Steve Lodge,17,10,6,4,9,3,8,12,0,0,0,0,1,1,false,false,true
+2000-2001_WEST HAM_SUNDERLAND,2000-2001,22,2001-01-13 00:00:00.000,West Ham,Sunderland,0,1,Sunderland,0,2,Sunderland,Matt Messias,13,7,6,5,9,6,20,21,4,2,0,0,0,3,false,true,false
+2000-2001_IPSWICH_LEICESTER,2000-2001,22,2001-01-14 00:00:00.000,Ipswich,Leicester,0,0,DRAW,2,0,Ipswich,Mike Riley,22,6,9,3,8,1,14,10,1,1,0,0,3,0,true,false,false
+2000-2001_CHELSEA_IPSWICH,2000-2001,23,2001-01-20 00:00:00.000,Chelsea,Ipswich,1,1,DRAW,4,1,Chelsea,Andy D'Urso,23,5,10,2,11,1,11,12,3,0,0,1,3,0,true,false,false
+2000-2001_COVENTRY_EVERTON,2000-2001,23,2001-01-20 00:00:00.000,Coventry,Everton,0,3,Everton,1,3,Everton,Paul Durkin,9,8,5,4,15,3,9,22,0,1,0,0,0,3,false,true,false
+2000-2001_DERBY_MAN CITY,2000-2001,23,2001-01-20 00:00:00.000,Derby,Man City,0,0,DRAW,1,1,DRAW,Jeff Winter,9,10,3,4,5,4,17,22,2,2,0,0,1,1,false,false,true
+2000-2001_LEEDS_NEWCASTLE,2000-2001,23,2001-01-20 00:00:00.000,Leeds,Newcastle,1,2,Newcastle,1,3,Newcastle,Alan Wiley,12,11,5,7,16,1,12,18,2,1,0,0,0,3,false,true,false
+2000-2001_LEICESTER_ARSENAL,2000-2001,23,2001-01-20 00:00:00.000,Leicester,Arsenal,0,0,DRAW,0,0,DRAW,Barry Knight,3,13,0,4,1,9,6,8,2,2,1,0,1,1,false,false,true
+2000-2001_LIVERPOOL_MIDDLESBROUGH,2000-2001,23,2001-01-20 00:00:00.000,Liverpool,Middlesbrough,0,0,DRAW,0,0,DRAW,Steve Dunn,22,4,7,2,7,3,9,10,1,1,0,0,1,1,false,false,true
+2000-2001_MAN UNITED_ASTON VILLA,2000-2001,23,2001-01-20 00:00:00.000,Man United,Aston Villa,0,0,DRAW,2,0,Man United,Mike Riley,12,5,7,3,7,3,10,19,1,2,0,0,3,0,true,false,false
+2000-2001_TOTTENHAM_SOUTHAMPTON,2000-2001,23,2001-01-20 00:00:00.000,Tottenham,Southampton,0,0,DRAW,0,0,DRAW,Clive Wilkes,9,9,4,6,6,0,10,15,0,1,0,0,1,1,false,false,true
+2000-2001_SUNDERLAND_BRADFORD,2000-2001,23,2001-01-21 00:00:00.000,Sunderland,Bradford,0,0,DRAW,0,0,DRAW,Mark Halsey,14,7,6,3,8,7,10,13,0,1,0,0,1,1,false,false,true
+2000-2001_CHARLTON_WEST HAM,2000-2001,23,2001-01-22 00:00:00.000,Charlton,West Ham,1,0,Charlton,1,1,DRAW,Dermot Gallagher,9,18,3,3,0,5,11,8,0,1,0,0,1,1,false,false,true
+2000-2001_ASTON VILLA_LEEDS,2000-2001,23,2001-01-24 00:00:00.000,Aston Villa,Leeds,1,1,DRAW,1,2,Leeds,Steve Bennett,12,7,4,3,5,3,11,10,2,0,0,0,0,3,false,true,false
+2000-2001_ARSENAL_BRADFORD,2000-2001,24,2001-01-30 00:00:00.000,Arsenal,Bradford,2,0,Arsenal,2,0,Arsenal,Clive Wilkes,20,6,8,2,6,3,12,14,1,2,0,0,3,0,true,false,false
+2000-2001_CHARLTON_DERBY,2000-2001,24,2001-01-30 00:00:00.000,Charlton,Derby,1,1,DRAW,2,1,Charlton,Mike Dean,13,6,9,3,9,3,13,14,2,1,0,0,3,0,true,false,false
+2000-2001_CHELSEA_NEWCASTLE,2000-2001,24,2001-01-31 00:00:00.000,Chelsea,Newcastle,1,1,DRAW,3,1,Chelsea,Mark Halsey,14,4,4,2,7,2,12,19,1,3,0,0,3,0,true,false,false
+2000-2001_EVERTON_MIDDLESBROUGH,2000-2001,24,2001-01-31 00:00:00.000,Everton,Middlesbrough,0,1,Middlesbrough,2,2,DRAW,Graham Barber,17,6,8,3,9,1,17,12,1,5,0,0,1,1,false,false,true
+2000-2001_LEEDS_COVENTRY,2000-2001,24,2001-01-31 00:00:00.000,Leeds,Coventry,0,0,DRAW,1,0,Leeds,Rob Harris,11,3,6,1,9,2,18,19,4,5,0,0,3,0,true,false,false
+2000-2001_MAN CITY_LIVERPOOL,2000-2001,24,2001-01-31 00:00:00.000,Man City,Liverpool,0,1,Liverpool,1,1,DRAW,Peter Jones,4,16,2,3,5,11,17,13,1,1,0,0,1,1,false,false,true
+2000-2001_SOUTHAMPTON_LEICESTER,2000-2001,24,2001-01-31 00:00:00.000,Southampton,Leicester,0,0,DRAW,1,0,Southampton,Steve Bennett,10,6,5,3,3,3,14,12,0,3,0,0,3,0,true,false,false
+2000-2001_SUNDERLAND_MAN UNITED,2000-2001,24,2001-01-31 00:00:00.000,Sunderland,Man United,0,0,DRAW,0,1,Man United,Graham Poll,9,13,2,7,3,2,15,13,2,0,2,1,0,3,false,true,false
+2000-2001_WEST HAM_TOTTENHAM,2000-2001,24,2001-01-31 00:00:00.000,West Ham,Tottenham,0,0,DRAW,0,0,DRAW,Neale Barry,17,14,6,6,9,4,9,16,1,1,0,0,1,1,false,false,true
+2000-2001_BRADFORD_ASTON VILLA,2000-2001,25,2001-02-03 00:00:00.000,Bradford,Aston Villa,0,0,DRAW,0,3,Aston Villa,Dermot Gallagher,9,13,2,6,3,4,14,14,2,0,0,0,0,3,false,true,false
+2000-2001_COVENTRY_ARSENAL,2000-2001,25,2001-02-03 00:00:00.000,Coventry,Arsenal,0,0,DRAW,0,1,Arsenal,Mike Dean,12,8,4,6,3,7,13,14,3,4,0,0,0,3,false,true,false
+2000-2001_DERBY_SUNDERLAND,2000-2001,25,2001-02-03 00:00:00.000,Derby,Sunderland,1,0,Derby,1,0,Derby,Barry Knight,9,17,3,5,3,4,16,18,7,3,0,0,3,0,true,false,false
+2000-2001_IPSWICH_LEEDS,2000-2001,25,2001-02-03 00:00:00.000,Ipswich,Leeds,0,2,Leeds,1,2,Leeds,Peter Jones,11,10,6,3,3,4,10,15,1,2,1,0,0,3,false,true,false
+2000-2001_LEICESTER_CHELSEA,2000-2001,25,2001-02-03 00:00:00.000,Leicester,Chelsea,1,0,Leicester,2,1,Leicester,Steve Dunn,10,8,5,4,2,7,7,13,0,1,0,0,3,0,true,false,false
+2000-2001_LIVERPOOL_WEST HAM,2000-2001,25,2001-02-03 00:00:00.000,Liverpool,West Ham,2,0,Liverpool,3,0,Liverpool,Steve Bennett,14,8,10,3,5,3,9,6,0,1,0,1,3,0,true,false,false
+2000-2001_MAN UNITED_EVERTON,2000-2001,25,2001-02-03 00:00:00.000,Man United,Everton,0,0,DRAW,1,0,Man United,Jeff Winter,8,5,1,1,2,5,8,11,0,2,0,0,3,0,true,false,false
+2000-2001_MIDDLESBROUGH_MAN CITY,2000-2001,25,2001-02-03 00:00:00.000,Middlesbrough,Man City,0,1,Man City,1,1,DRAW,Alan Wiley,14,6,6,3,4,2,12,14,0,2,1,0,1,1,false,false,true
+2000-2001_TOTTENHAM_CHARLTON,2000-2001,25,2001-02-03 00:00:00.000,Tottenham,Charlton,0,0,DRAW,0,0,DRAW,David Ellaray,9,7,3,2,2,3,17,14,2,0,0,0,1,1,false,false,true
+2000-2001_EVERTON_LEEDS,2000-2001,25,2001-02-07 00:00:00.000,Everton,Leeds,1,0,Everton,2,2,DRAW,Neale Barry,7,9,4,5,4,7,18,18,2,1,0,0,1,1,false,false,true
+2000-2001_ARSENAL_IPSWICH,2000-2001,26,2001-02-10 00:00:00.000,Arsenal,Ipswich,0,0,DRAW,1,0,Arsenal,Rob Harris,17,5,10,3,11,3,16,15,2,1,0,0,3,0,true,false,false
+2000-2001_ASTON VILLA_MIDDLESBROUGH,2000-2001,26,2001-02-10 00:00:00.000,Aston Villa,Middlesbrough,1,0,Aston Villa,1,1,DRAW,Clive Wilkes,15,6,4,3,7,4,11,11,1,1,0,0,1,1,false,false,true
+2000-2001_CHELSEA_MAN UNITED,2000-2001,26,2001-02-10 00:00:00.000,Chelsea,Man United,1,0,Chelsea,1,1,DRAW,David Ellaray,8,16,4,6,3,8,16,12,0,2,0,0,1,1,false,false,true
+2000-2001_EVERTON_LEICESTER,2000-2001,26,2001-02-10 00:00:00.000,Everton,Leicester,2,0,Everton,2,1,Everton,Rob Styles,9,9,6,2,7,2,12,7,3,2,0,0,3,0,true,false,false
+2000-2001_LEEDS_DERBY,2000-2001,26,2001-02-10 00:00:00.000,Leeds,Derby,0,0,DRAW,0,0,DRAW,Jeff Winter,12,3,6,2,17,4,11,17,2,5,0,0,1,1,false,false,true
+2000-2001_MAN CITY_TOTTENHAM,2000-2001,26,2001-02-10 00:00:00.000,Man City,Tottenham,0,0,DRAW,0,1,Tottenham,Steve Dunn,11,11,4,4,7,3,17,10,1,0,0,0,0,3,false,true,false
+2000-2001_SOUTHAMPTON_BRADFORD,2000-2001,26,2001-02-10 00:00:00.000,Southampton,Bradford,0,0,DRAW,2,0,Southampton,Graham Poll,12,4,6,1,8,0,9,16,0,1,0,0,3,0,true,false,false
+2000-2001_SUNDERLAND_LIVERPOOL,2000-2001,26,2001-02-10 00:00:00.000,Sunderland,Liverpool,0,0,DRAW,1,1,DRAW,Graham Barber,9,8,6,4,9,6,15,25,5,3,0,0,1,1,false,false,true
+2000-2001_CHARLTON_NEWCASTLE,2000-2001,26,2001-02-11 00:00:00.000,Charlton,Newcastle,2,0,Charlton,2,0,Charlton,Paul Durkin,11,5,4,3,4,11,10,12,2,1,0,0,3,0,true,false,false
+2000-2001_WEST HAM_COVENTRY,2000-2001,26,2001-02-12 00:00:00.000,West Ham,Coventry,0,0,DRAW,1,1,DRAW,Dermot Gallagher,21,13,9,4,5,4,13,16,2,5,0,0,1,1,false,false,true
+2000-2001_BRADFORD_WEST HAM,2000-2001,27,2001-02-24 00:00:00.000,Bradford,West Ham,0,1,West Ham,1,2,West Ham,Steve Lodge,15,11,5,5,7,1,9,10,1,2,0,0,0,3,false,true,false
+2000-2001_COVENTRY_CHARLTON,2000-2001,27,2001-02-24 00:00:00.000,Coventry,Charlton,1,1,DRAW,2,2,DRAW,Mark Halsey,17,15,7,7,3,7,15,11,0,0,0,0,1,1,false,false,true
+2000-2001_DERBY_ASTON VILLA,2000-2001,27,2001-02-24 00:00:00.000,Derby,Aston Villa,1,0,Derby,1,0,Derby,Alan Wiley,9,19,5,7,1,9,9,10,1,1,0,0,3,0,true,false,false
+2000-2001_IPSWICH_EVERTON,2000-2001,27,2001-02-24 00:00:00.000,Ipswich,Everton,0,0,DRAW,2,0,Ipswich,Graham Poll,12,8,6,2,3,2,11,14,1,2,0,1,3,0,true,false,false
+2000-2001_LEICESTER_SUNDERLAND,2000-2001,27,2001-02-24 00:00:00.000,Leicester,Sunderland,1,0,Leicester,2,0,Leicester,Andy D'Urso,11,9,7,3,6,5,13,16,0,4,0,1,3,0,true,false,false
+2000-2001_MIDDLESBROUGH_SOUTHAMPTON,2000-2001,27,2001-02-24 00:00:00.000,Middlesbrough,Southampton,0,0,DRAW,0,1,Southampton,Neale Barry,11,10,6,5,3,6,9,9,1,0,0,0,0,3,false,true,false
+2000-2001_NEWCASTLE_MAN CITY,2000-2001,27,2001-02-24 00:00:00.000,Newcastle,Man City,0,0,DRAW,0,1,Man City,Rob Harris,10,11,3,3,5,5,18,11,1,0,0,0,0,3,false,true,false
+2000-2001_TOTTENHAM_LEEDS,2000-2001,27,2001-02-24 00:00:00.000,Tottenham,Leeds,1,1,DRAW,1,2,Leeds,Jeff Winter,13,15,4,9,5,12,16,14,2,1,0,0,0,3,false,true,false
+2000-2001_MAN UNITED_ARSENAL,2000-2001,27,2001-02-25 00:00:00.000,Man United,Arsenal,5,1,Man United,6,1,Man United,Paul Durkin,16,6,9,2,3,3,10,6,0,0,0,0,3,0,true,false,false
+2000-2001_ARSENAL_WEST HAM,2000-2001,28,2001-03-03 00:00:00.000,Arsenal,West Ham,3,0,Arsenal,3,0,Arsenal,Mike Riley,16,4,6,2,5,6,19,12,2,3,0,0,3,0,true,false,false
+2000-2001_COVENTRY_CHELSEA,2000-2001,28,2001-03-03 00:00:00.000,Coventry,Chelsea,0,0,DRAW,0,0,DRAW,Steve Bennett,17,24,10,11,5,8,13,15,2,2,0,0,1,1,false,false,true
+2000-2001_DERBY_TOTTENHAM,2000-2001,28,2001-03-03 00:00:00.000,Derby,Tottenham,2,0,Derby,2,1,Derby,Rob Harris,8,13,4,7,6,7,20,12,2,3,0,0,3,0,true,false,false
+2000-2001_EVERTON_NEWCASTLE,2000-2001,28,2001-03-03 00:00:00.000,Everton,Newcastle,0,0,DRAW,1,1,DRAW,David Ellaray,16,4,6,2,4,1,13,12,1,2,0,0,1,1,false,false,true
+2000-2001_LEEDS_MAN UNITED,2000-2001,28,2001-03-03 00:00:00.000,Leeds,Man United,0,0,DRAW,1,1,DRAW,Graham Barber,18,5,10,5,14,3,25,21,3,5,0,0,1,1,false,false,true
+2000-2001_LEICESTER_LIVERPOOL,2000-2001,28,2001-03-03 00:00:00.000,Leicester,Liverpool,0,0,DRAW,2,0,Leicester,Dermot Gallagher,9,8,7,3,4,7,9,7,1,1,0,0,3,0,true,false,false
+2000-2001_MAN CITY_SOUTHAMPTON,2000-2001,28,2001-03-03 00:00:00.000,Man City,Southampton,0,0,DRAW,0,1,Southampton,Jeff Winter,15,6,7,1,5,6,15,15,1,1,0,0,0,3,false,true,false
+2000-2001_MIDDLESBROUGH_CHARLTON,2000-2001,28,2001-03-03 00:00:00.000,Middlesbrough,Charlton,0,0,DRAW,0,0,DRAW,Mike Dean,8,11,2,8,4,5,13,12,1,1,0,0,1,1,false,false,true
+2000-2001_IPSWICH_BRADFORD,2000-2001,28,2001-03-04 00:00:00.000,Ipswich,Bradford,0,1,Bradford,3,1,Ipswich,Andy D'Urso,21,7,8,5,7,2,13,14,0,4,0,0,3,0,true,false,false
+2000-2001_SUNDERLAND_ASTON VILLA,2000-2001,28,2001-03-05 00:00:00.000,Sunderland,Aston Villa,0,0,DRAW,1,1,DRAW,Steve Lodge,18,6,12,2,5,3,17,18,1,2,0,0,1,1,false,false,true
+2000-2001_WEST HAM_CHELSEA,2000-2001,28,2001-03-07 00:00:00.000,West Ham,Chelsea,0,2,Chelsea,0,2,Chelsea,Alan Wiley,7,17,2,6,1,0,12,9,2,2,0,0,0,3,false,true,false
+2000-2001_ASTON VILLA_IPSWICH,2000-2001,28,2001-03-10 00:00:00.000,Aston Villa,Ipswich,0,1,Ipswich,2,1,Aston Villa,Rob Styles,9,8,5,3,6,2,15,11,1,1,0,0,3,0,true,false,false
+2000-2001_BRADFORD_MAN CITY,2000-2001,29,2001-03-17 00:00:00.000,Bradford,Man City,0,1,Man City,2,2,DRAW,Steve Dunn,16,10,7,3,3,3,13,12,2,1,0,0,1,1,false,false,true
+2000-2001_CHARLTON_LEEDS,2000-2001,29,2001-03-17 00:00:00.000,Charlton,Leeds,1,1,DRAW,1,2,Leeds,Clive Wilkes,7,7,3,5,2,5,19,13,3,5,0,0,0,3,false,true,false
+2000-2001_CHELSEA_SUNDERLAND,2000-2001,29,2001-03-17 00:00:00.000,Chelsea,Sunderland,2,1,Chelsea,2,4,Sunderland,Paul Durkin,14,11,6,7,4,5,15,26,0,0,0,0,0,3,false,true,false
+2000-2001_MAN UNITED_LEICESTER,2000-2001,29,2001-03-17 00:00:00.000,Man United,Leicester,0,0,DRAW,2,0,Man United,Alan Wiley,19,5,8,2,14,2,11,13,1,1,0,0,3,0,true,false,false
+2000-2001_NEWCASTLE_MIDDLESBROUGH,2000-2001,29,2001-03-17 00:00:00.000,Newcastle,Middlesbrough,0,2,Middlesbrough,1,2,Middlesbrough,Graham Barber,16,7,5,4,5,1,14,19,0,3,0,1,0,3,false,true,false
+2000-2001_SOUTHAMPTON_EVERTON,2000-2001,29,2001-03-17 00:00:00.000,Southampton,Everton,0,0,DRAW,1,0,Southampton,Mark Halsey,17,5,5,1,6,6,13,18,1,1,0,0,3,0,true,false,false
+2000-2001_TOTTENHAM_COVENTRY,2000-2001,29,2001-03-17 00:00:00.000,Tottenham,Coventry,2,0,Tottenham,3,0,Tottenham,Graham Poll,12,11,4,5,5,8,13,10,0,1,0,0,3,0,true,false,false
+2000-2001_WEST HAM_IPSWICH,2000-2001,29,2001-03-17 00:00:00.000,West Ham,Ipswich,0,0,DRAW,0,1,Ipswich,Mike Dean,5,13,2,5,4,5,14,8,0,0,0,0,0,3,false,true,false
+2000-2001_ASTON VILLA_ARSENAL,2000-2001,29,2001-03-18 00:00:00.000,Aston Villa,Arsenal,0,0,DRAW,0,0,DRAW,Barry Knight,4,14,2,5,3,3,16,13,2,2,0,1,1,1,false,false,true
+2000-2001_LIVERPOOL_DERBY,2000-2001,29,2001-03-18 00:00:00.000,Liverpool,Derby,0,1,Derby,1,1,DRAW,Neale Barry,18,7,8,4,9,3,11,9,2,2,0,0,1,1,false,false,true
+2000-2001_ARSENAL_TOTTENHAM,2000-2001,30,2001-03-31 00:00:00.000,Arsenal,Tottenham,0,0,DRAW,2,0,Arsenal,Paul Durkin,25,4,19,3,12,2,5,6,0,1,0,0,3,0,true,false,false
+2000-2001_BRADFORD_NEWCASTLE,2000-2001,30,2001-03-31 00:00:00.000,Bradford,Newcastle,2,1,Bradford,2,2,DRAW,Paul Taylor,22,14,8,7,10,8,17,23,0,1,0,0,1,1,false,false,true
+2000-2001_CHELSEA_MIDDLESBROUGH,2000-2001,30,2001-03-31 00:00:00.000,Chelsea,Middlesbrough,1,0,Chelsea,2,1,Chelsea,Peter Jones,17,7,5,3,4,3,19,10,2,1,0,0,3,0,true,false,false
+2000-2001_COVENTRY_DERBY,2000-2001,30,2001-03-31 00:00:00.000,Coventry,Derby,1,0,Coventry,2,0,Coventry,David Ellaray,12,14,7,8,9,4,12,16,0,1,1,0,3,0,true,false,false
+2000-2001_LIVERPOOL_MAN UNITED,2000-2001,30,2001-03-31 00:00:00.000,Liverpool,Man United,2,0,Liverpool,2,0,Liverpool,Graham Poll,15,9,6,3,6,4,8,8,1,1,1,0,3,0,true,false,false
+2000-2001_MAN CITY_ASTON VILLA,2000-2001,30,2001-03-31 00:00:00.000,Man City,Aston Villa,1,2,Aston Villa,1,3,Aston Villa,Rob Styles,12,8,6,7,9,2,18,13,6,4,1,0,0,3,false,true,false
+2000-2001_SUNDERLAND_LEEDS,2000-2001,30,2001-03-31 00:00:00.000,Sunderland,Leeds,0,1,Leeds,0,2,Leeds,Steve Dunn,14,7,8,4,8,4,17,10,2,2,0,1,0,3,false,true,false
+2000-2001_WEST HAM_EVERTON,2000-2001,30,2001-03-31 00:00:00.000,West Ham,Everton,0,1,Everton,0,2,Everton,Andy D'Urso,17,10,6,7,8,2,16,16,3,2,1,0,0,3,false,true,false
+2000-2001_CHARLTON_LEICESTER,2000-2001,30,2001-04-01 00:00:00.000,Charlton,Leicester,1,0,Charlton,2,0,Charlton,Jeff Winter,16,5,9,1,6,2,12,9,2,2,0,0,3,0,true,false,false
+2000-2001_SOUTHAMPTON_IPSWICH,2000-2001,30,2001-04-02 00:00:00.000,Southampton,Ipswich,0,1,Ipswich,0,3,Ipswich,Alan Wiley,11,11,3,5,6,7,17,15,2,1,0,0,0,3,false,true,false
+2000-2001_ASTON VILLA_LEICESTER,2000-2001,30,2001-04-04 00:00:00.000,Aston Villa,Leicester,1,1,DRAW,2,1,Aston Villa,Mike Dean,9,6,5,2,10,3,11,12,2,2,0,0,3,0,true,false,false
+2000-2001_ASTON VILLA_WEST HAM,2000-2001,31,2001-04-07 00:00:00.000,Aston Villa,West Ham,0,0,DRAW,2,2,DRAW,Rob Harris,6,7,4,5,5,3,5,3,1,3,0,0,1,1,false,false,true
+2000-2001_DERBY_CHELSEA,2000-2001,31,2001-04-07 00:00:00.000,Derby,Chelsea,0,0,DRAW,0,4,Chelsea,Steve Lodge,3,10,2,7,1,9,13,7,1,1,0,0,0,3,false,true,false
+2000-2001_LEEDS_SOUTHAMPTON,2000-2001,31,2001-04-07 00:00:00.000,Leeds,Southampton,1,0,Leeds,2,0,Leeds,Jeff Winter,15,6,7,2,10,1,10,11,0,0,0,0,3,0,true,false,false
+2000-2001_LEICESTER_COVENTRY,2000-2001,31,2001-04-07 00:00:00.000,Leicester,Coventry,1,2,Coventry,1,3,Coventry,Graham Barber,9,15,4,5,4,9,9,19,3,2,0,0,0,3,false,true,false
+2000-2001_EVERTON_MAN CITY,2000-2001,31,2001-04-08 00:00:00.000,Everton,Man City,2,1,Everton,3,1,Everton,David Ellaray,11,13,7,5,8,8,17,18,0,3,1,1,3,0,true,false,false
+2000-2001_MIDDLESBROUGH_SUNDERLAND,2000-2001,31,2001-04-09 00:00:00.000,Middlesbrough,Sunderland,0,0,DRAW,0,0,DRAW,Andy D'Urso,12,12,6,4,3,2,22,22,5,3,1,0,1,1,false,false,true
+2000-2001_IPSWICH_LIVERPOOL,2000-2001,31,2001-04-10 00:00:00.000,Ipswich,Liverpool,0,0,DRAW,1,1,DRAW,Steve Dunn,8,7,5,2,6,1,10,15,0,0,0,0,1,1,false,false,true
+2000-2001_MAN UNITED_CHARLTON,2000-2001,31,2001-04-10 00:00:00.000,Man United,Charlton,1,0,Man United,2,1,Man United,Mark Halsey,23,3,8,2,12,4,8,9,1,1,0,0,3,0,true,false,false
+2000-2001_TOTTENHAM_BRADFORD,2000-2001,31,2001-04-10 00:00:00.000,Tottenham,Bradford,1,1,DRAW,2,1,Tottenham,Steve Bennett,17,10,13,5,5,7,13,9,1,1,0,0,3,0,true,false,false
+2000-2001_MAN CITY_ARSENAL,2000-2001,31,2001-04-11 00:00:00.000,Man City,Arsenal,0,4,Arsenal,0,4,Arsenal,Neale Barry,7,15,2,8,7,3,10,8,2,0,0,0,0,3,false,true,false
+2000-2001_BRADFORD_CHARLTON,2000-2001,32,2001-04-13 00:00:00.000,Bradford,Charlton,0,0,DRAW,2,0,Bradford,Peter Jones,4,3,8,8,3,7,13,21,1,3,0,0,3,0,true,false,false
+2000-2001_LIVERPOOL_LEEDS,2000-2001,32,2001-04-13 00:00:00.000,Liverpool,Leeds,0,2,Leeds,1,2,Leeds,Alan Wiley,11,9,5,3,8,2,19,16,3,1,1,0,0,3,false,true,false
+2000-2001_ARSENAL_MIDDLESBROUGH,2000-2001,32,2001-04-14 00:00:00.000,Arsenal,Middlesbrough,0,2,Middlesbrough,0,3,Middlesbrough,Paul Durkin,17,6,8,2,9,0,13,11,1,1,0,0,0,3,false,true,false
+2000-2001_ASTON VILLA_EVERTON,2000-2001,32,2001-04-14 00:00:00.000,Aston Villa,Everton,1,1,DRAW,2,1,Aston Villa,Paul Taylor,8,5,5,3,5,3,13,14,0,3,0,0,3,0,true,false,false
+2000-2001_CHELSEA_SOUTHAMPTON,2000-2001,32,2001-04-14 00:00:00.000,Chelsea,Southampton,1,0,Chelsea,1,0,Chelsea,Clive Wilkes,14,9,8,5,7,6,11,19,3,3,0,0,3,0,true,false,false
+2000-2001_IPSWICH_NEWCASTLE,2000-2001,32,2001-04-14 00:00:00.000,Ipswich,Newcastle,0,0,DRAW,1,0,Ipswich,Mike Dean,14,6,5,2,9,3,6,13,0,1,0,1,3,0,true,false,false
+2000-2001_LEICESTER_MAN CITY,2000-2001,32,2001-04-14 00:00:00.000,Leicester,Man City,1,1,DRAW,1,2,Man City,Barry Knight,15,8,9,3,5,1,13,26,2,3,0,0,0,3,false,true,false
+2000-2001_MAN UNITED_COVENTRY,2000-2001,32,2001-04-14 00:00:00.000,Man United,Coventry,2,2,DRAW,4,2,Man United,Mike Riley,28,9,13,4,9,2,9,18,1,4,0,0,3,0,true,false,false
+2000-2001_SUNDERLAND_TOTTENHAM,2000-2001,32,2001-04-14 00:00:00.000,Sunderland,Tottenham,2,0,Sunderland,2,3,Tottenham,David Ellaray,13,8,4,6,3,3,12,15,1,2,0,0,0,3,false,true,false
+2000-2001_WEST HAM_DERBY,2000-2001,32,2001-04-14 00:00:00.000,West Ham,Derby,3,0,West Ham,3,1,West Ham,Rob Styles,18,6,10,3,3,5,10,18,0,2,0,0,3,0,true,false,false
+2000-2001_COVENTRY_SUNDERLAND,2000-2001,33,2001-04-16 00:00:00.000,Coventry,Sunderland,1,0,Coventry,1,0,Coventry,Dermot Gallagher,14,6,9,3,6,3,15,21,3,0,0,0,3,0,true,false,false
+2000-2001_DERBY_LEICESTER,2000-2001,33,2001-04-16 00:00:00.000,Derby,Leicester,1,0,Derby,2,0,Derby,Mark Halsey,10,7,6,4,5,6,17,16,0,0,0,0,3,0,true,false,false
+2000-2001_EVERTON_LIVERPOOL,2000-2001,33,2001-04-16 00:00:00.000,Everton,Liverpool,1,1,DRAW,2,3,Liverpool,Jeff Winter,10,10,7,6,2,5,19,15,4,2,1,0,0,3,false,true,false
+2000-2001_MIDDLESBROUGH_IPSWICH,2000-2001,33,2001-04-16 00:00:00.000,Middlesbrough,Ipswich,1,0,Middlesbrough,1,2,Ipswich,Steve Bennett,4,12,1,5,5,4,8,8,0,0,0,0,0,3,false,true,false
+2000-2001_NEWCASTLE_WEST HAM,2000-2001,33,2001-04-16 00:00:00.000,Newcastle,West Ham,1,0,Newcastle,2,1,Newcastle,Paul Durkin,20,13,14,6,7,5,19,9,0,0,0,0,3,0,true,false,false
+2000-2001_CHARLTON_ASTON VILLA,2000-2001,33,2001-04-17 00:00:00.000,Charlton,Aston Villa,2,0,Charlton,3,3,DRAW,Graham Poll,12,11,5,8,5,7,10,15,3,4,1,0,1,1,false,false,true
+2000-2001_TOTTENHAM_CHELSEA,2000-2001,33,2001-04-17 00:00:00.000,Tottenham,Chelsea,0,1,Chelsea,0,3,Chelsea,Graham Barber,5,16,1,10,2,5,14,11,2,2,1,0,0,3,false,true,false
+2000-2001_ARSENAL_EVERTON,2000-2001,34,2001-04-21 00:00:00.000,Arsenal,Everton,1,1,DRAW,4,1,Arsenal,Dermot Gallagher,10,4,8,2,10,0,7,13,0,2,0,1,3,0,true,false,false
+2000-2001_ASTON VILLA_SOUTHAMPTON,2000-2001,34,2001-04-21 00:00:00.000,Aston Villa,Southampton,0,0,DRAW,0,0,DRAW,Jeff Winter,9,3,2,3,4,5,10,15,1,2,0,0,1,1,false,false,true
+2000-2001_BRADFORD_DERBY,2000-2001,34,2001-04-21 00:00:00.000,Bradford,Derby,1,0,Bradford,2,0,Bradford,Neale Barry,15,12,9,3,3,8,14,13,0,2,0,1,3,0,true,false,false
+2000-2001_CHELSEA_CHARLTON,2000-2001,34,2001-04-21 00:00:00.000,Chelsea,Charlton,0,1,Charlton,0,1,Charlton,Mike Dean,9,4,1,2,10,3,12,14,3,0,0,0,0,3,false,true,false
+2000-2001_IPSWICH_COVENTRY,2000-2001,34,2001-04-21 00:00:00.000,Ipswich,Coventry,1,0,Ipswich,2,0,Ipswich,Graham Barber,13,6,5,2,2,3,22,23,1,4,0,0,3,0,true,false,false
+2000-2001_LEICESTER_MIDDLESBROUGH,2000-2001,34,2001-04-21 00:00:00.000,Leicester,Middlesbrough,0,1,Middlesbrough,0,3,Middlesbrough,Paul Taylor,15,15,4,7,12,5,13,11,3,1,0,0,0,3,false,true,false
+2000-2001_MAN UNITED_MAN CITY,2000-2001,34,2001-04-21 00:00:00.000,Man United,Man City,0,0,DRAW,1,1,DRAW,David Ellaray,13,6,6,4,3,2,14,20,0,0,1,0,1,1,false,false,true
+2000-2001_SUNDERLAND_NEWCASTLE,2000-2001,34,2001-04-21 00:00:00.000,Sunderland,Newcastle,0,0,DRAW,1,1,DRAW,Mike Riley,16,9,10,5,4,8,17,22,5,4,0,0,1,1,false,false,true
+2000-2001_WEST HAM_LEEDS,2000-2001,34,2001-04-21 00:00:00.000,West Ham,Leeds,0,1,Leeds,0,2,Leeds,Graham Poll,15,12,10,7,6,6,17,13,5,2,0,1,0,3,false,true,false
+2000-2001_LIVERPOOL_TOTTENHAM,2000-2001,34,2001-04-22 00:00:00.000,Liverpool,Tottenham,1,1,DRAW,3,1,Liverpool,Barry Knight,14,7,8,5,6,4,10,13,1,1,0,0,3,0,true,false,false
+2000-2001_COVENTRY_LIVERPOOL,2000-2001,35,2001-04-28 00:00:00.000,Coventry,Liverpool,0,0,DRAW,0,2,Liverpool,Steve Bennett,11,13,4,6,7,7,15,11,3,1,0,0,0,3,false,true,false
+2000-2001_DERBY_ARSENAL,2000-2001,35,2001-04-28 00:00:00.000,Derby,Arsenal,1,1,DRAW,1,2,Arsenal,Graham Barber,6,14,2,9,4,6,14,13,3,4,0,0,0,3,false,true,false
+2000-2001_EVERTON_BRADFORD,2000-2001,35,2001-04-28 00:00:00.000,Everton,Bradford,0,1,Bradford,2,1,Everton,Paul Durkin,18,7,9,4,5,2,15,15,1,2,0,0,3,0,true,false,false
+2000-2001_LEEDS_CHELSEA,2000-2001,35,2001-04-28 00:00:00.000,Leeds,Chelsea,0,0,DRAW,2,0,Leeds,Steve Dunn,16,7,9,5,7,2,22,17,2,5,0,0,3,0,true,false,false
+2000-2001_MAN CITY_WEST HAM,2000-2001,35,2001-04-28 00:00:00.000,Man City,West Ham,1,0,Man City,1,0,Man City,Peter Jones,16,12,9,7,10,10,19,12,3,5,0,0,3,0,true,false,false
+2000-2001_MIDDLESBROUGH_MAN UNITED,2000-2001,35,2001-04-28 00:00:00.000,Middlesbrough,Man United,0,1,Man United,0,2,Man United,Steve Lodge,18,9,3,5,4,6,13,21,2,3,0,0,0,3,false,true,false
+2000-2001_NEWCASTLE_LEICESTER,2000-2001,35,2001-04-28 00:00:00.000,Newcastle,Leicester,0,0,DRAW,1,0,Newcastle,Graham Poll,20,4,6,3,12,0,15,14,1,1,0,0,3,0,true,false,false
+2000-2001_SOUTHAMPTON_SUNDERLAND,2000-2001,35,2001-04-28 00:00:00.000,Southampton,Sunderland,0,0,DRAW,0,1,Sunderland,Alan Wiley,11,6,5,3,11,2,15,14,2,1,0,0,0,3,false,true,false
+2000-2001_TOTTENHAM_ASTON VILLA,2000-2001,35,2001-04-28 00:00:00.000,Tottenham,Aston Villa,0,0,DRAW,0,0,DRAW,Clive Wilkes,7,7,3,4,5,6,13,13,1,0,0,0,1,1,false,false,true
+2000-2001_CHARLTON_IPSWICH,2000-2001,36,2001-04-30 00:00:00.000,Charlton,Ipswich,1,1,DRAW,2,1,Charlton,Rob Styles,10,17,7,6,2,13,17,11,0,1,0,0,3,0,true,false,false
+2000-2001_BRADFORD_LIVERPOOL,2000-2001,36,2001-05-01 00:00:00.000,Bradford,Liverpool,0,0,DRAW,0,2,Liverpool,Jeff Winter,15,11,4,10,7,0,11,13,0,2,0,0,0,3,false,true,false
+2000-2001_NEWCASTLE_SOUTHAMPTON,2000-2001,36,2001-05-01 00:00:00.000,Newcastle,Southampton,1,0,Newcastle,1,1,DRAW,Steve Lodge,7,11,5,3,4,2,15,17,2,1,0,0,1,1,false,false,true
+2000-2001_ARSENAL_LEEDS,2000-2001,37,2001-05-05 00:00:00.000,Arsenal,Leeds,1,0,Arsenal,2,1,Arsenal,Peter Jones,7,4,4,3,11,2,21,18,4,3,0,0,3,0,true,false,false
+2000-2001_ASTON VILLA_COVENTRY,2000-2001,37,2001-05-05 00:00:00.000,Aston Villa,Coventry,0,2,Coventry,3,2,Aston Villa,Mike Riley,6,6,4,3,6,2,12,23,2,5,0,0,3,0,true,false,false
+2000-2001_BRADFORD_MIDDLESBROUGH,2000-2001,37,2001-05-05 00:00:00.000,Bradford,Middlesbrough,1,0,Bradford,1,1,DRAW,Graham Barber,10,14,7,9,6,6,25,21,4,2,0,0,1,1,false,false,true
+2000-2001_CHELSEA_EVERTON,2000-2001,37,2001-05-05 00:00:00.000,Chelsea,Everton,2,1,Chelsea,2,1,Chelsea,Rob Harris,13,9,5,3,8,6,19,22,1,1,0,0,3,0,true,false,false
+2000-2001_LEICESTER_TOTTENHAM,2000-2001,37,2001-05-05 00:00:00.000,Leicester,Tottenham,1,0,Leicester,4,2,Leicester,Mike Dean,19,9,9,4,6,2,11,14,3,2,0,0,3,0,true,false,false
+2000-2001_LIVERPOOL_NEWCASTLE,2000-2001,37,2001-05-05 00:00:00.000,Liverpool,Newcastle,1,0,Liverpool,3,0,Liverpool,Mark Halsey,12,6,5,3,2,3,11,10,0,2,0,0,3,0,true,false,false
+2000-2001_MAN UNITED_DERBY,2000-2001,37,2001-05-05 00:00:00.000,Man United,Derby,0,1,Derby,0,1,Derby,Neale Barry,11,10,6,5,13,1,13,11,1,0,0,0,0,3,false,true,false
+2000-2001_SUNDERLAND_CHARLTON,2000-2001,37,2001-05-05 00:00:00.000,Sunderland,Charlton,2,1,Sunderland,3,2,Sunderland,Steve Dunn,17,17,11,7,8,5,17,7,1,0,0,0,3,0,true,false,false
+2000-2001_WEST HAM_SOUTHAMPTON,2000-2001,37,2001-05-05 00:00:00.000,West Ham,Southampton,0,0,DRAW,3,0,West Ham,Clive Wilkes,16,12,12,3,5,1,18,18,2,2,0,0,3,0,true,false,false
+2000-2001_IPSWICH_MAN CITY,2000-2001,37,2001-05-07 00:00:00.000,Ipswich,Man City,0,0,DRAW,2,1,Ipswich,Steve Lodge,15,11,7,7,9,2,8,19,0,0,0,0,3,0,true,false,false
+2000-2001_LIVERPOOL_CHELSEA,2000-2001,37,2001-05-08 00:00:00.000,Liverpool,Chelsea,1,1,DRAW,2,2,DRAW,Dermot Gallagher,16,14,8,7,6,6,14,21,1,4,0,0,1,1,false,false,true
+2000-2001_LEEDS_BRADFORD,2000-2001,37,2001-05-13 00:00:00.000,Leeds,Bradford,5,1,Leeds,6,1,Leeds,Andy D'Urso,18,13,9,7,9,7,20,13,1,0,0,0,3,0,true,false,false
+2000-2001_SOUTHAMPTON_MAN UNITED,2000-2001,37,2001-05-13 00:00:00.000,Southampton,Man United,2,0,Southampton,2,1,Southampton,Jeff Winter,14,9,3,6,4,4,13,18,1,1,0,0,3,0,true,false,false
+2000-2001_NEWCASTLE_ARSENAL,2000-2001,37,2001-05-15 00:00:00.000,Newcastle,Arsenal,0,0,DRAW,0,0,DRAW,Alan Wiley,12,8,2,1,4,8,14,10,1,0,0,0,1,1,false,false,true
+2000-2001_CHARLTON_LIVERPOOL,2000-2001,38,2001-05-19 00:00:00.000,Charlton,Liverpool,0,0,DRAW,0,4,Liverpool,Graham Barber,12,16,10,14,10,10,7,13,1,1,0,0,0,3,false,true,false
+2000-2001_COVENTRY_BRADFORD,2000-2001,38,2001-05-19 00:00:00.000,Coventry,Bradford,0,0,DRAW,0,0,DRAW,Alan Wiley,15,10,7,3,9,3,15,13,1,1,0,0,1,1,false,false,true
+2000-2001_DERBY_IPSWICH,2000-2001,38,2001-05-19 00:00:00.000,Derby,Ipswich,1,0,Derby,1,1,DRAW,Graham Poll,7,13,2,6,3,11,14,15,1,1,0,0,1,1,false,false,true
+2000-2001_EVERTON_SUNDERLAND,2000-2001,38,2001-05-19 00:00:00.000,Everton,Sunderland,1,1,DRAW,2,2,DRAW,Steve Bennett,18,11,8,4,5,6,12,13,5,3,0,1,1,1,false,false,true
+2000-2001_LEEDS_LEICESTER,2000-2001,38,2001-05-19 00:00:00.000,Leeds,Leicester,1,1,DRAW,3,1,Leeds,David Ellaray,24,8,11,5,12,5,14,17,3,4,0,0,3,0,true,false,false
+2000-2001_MAN CITY_CHELSEA,2000-2001,38,2001-05-19 00:00:00.000,Man City,Chelsea,1,1,DRAW,1,2,Chelsea,Mike Riley,3,9,1,3,8,7,22,18,4,2,0,0,0,3,false,true,false
+2000-2001_MIDDLESBROUGH_WEST HAM,2000-2001,38,2001-05-19 00:00:00.000,Middlesbrough,West Ham,2,1,Middlesbrough,2,1,Middlesbrough,Paul Durkin,19,11,7,5,5,6,13,15,0,0,0,0,3,0,true,false,false
+2000-2001_NEWCASTLE_ASTON VILLA,2000-2001,38,2001-05-19 00:00:00.000,Newcastle,Aston Villa,2,0,Newcastle,3,0,Newcastle,Barry Knight,9,5,5,1,5,1,10,14,0,5,1,1,3,0,true,false,false
+2000-2001_SOUTHAMPTON_ARSENAL,2000-2001,38,2001-05-19 00:00:00.000,Southampton,Arsenal,0,1,Arsenal,3,2,Southampton,Paul Taylor,11,8,7,5,7,5,17,10,1,2,0,0,3,0,true,false,false
+2000-2001_TOTTENHAM_MAN UNITED,2000-2001,38,2001-05-19 00:00:00.000,Tottenham,Man United,1,1,DRAW,3,1,Tottenham,Andy D'Urso,9,15,3,6,3,6,13,15,0,2,0,0,3,0,true,false,false

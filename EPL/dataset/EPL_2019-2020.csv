@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+2019-2020_LIVERPOOL_NORWICH,2019-2020,1,2019-08-09 20:00:00.000,Liverpool,Norwich,4,0,Liverpool,4,1,Liverpool,M Oliver,15,12,7,5,11,2,9,9,0,2,0,0,3,0,true,false,false
+2019-2020_WEST HAM_MAN CITY,2019-2020,1,2019-08-10 12:30:00.000,West Ham,Man City,0,1,Man City,0,5,Man City,M Dean,5,14,3,9,1,1,6,13,2,2,0,0,0,3,false,true,false
+2019-2020_BOURNEMOUTH_SHEFFIELD UNITED,2019-2020,1,2019-08-10 15:00:00.000,Bournemouth,Sheffield United,0,0,DRAW,1,1,DRAW,K Friend,13,8,3,3,3,4,10,19,2,1,0,0,1,1,false,false,true
+2019-2020_BURNLEY_SOUTHAMPTON,2019-2020,1,2019-08-10 15:00:00.000,Burnley,Southampton,0,0,DRAW,3,0,Burnley,G Scott,10,11,4,3,2,7,6,12,0,0,0,0,3,0,true,false,false
+2019-2020_CRYSTAL PALACE_EVERTON,2019-2020,1,2019-08-10 15:00:00.000,Crystal Palace,Everton,0,0,DRAW,0,0,DRAW,J Moss,6,10,2,3,6,2,16,14,2,1,0,1,1,1,false,false,true
+2019-2020_WATFORD_BRIGHTON,2019-2020,1,2019-08-10 15:00:00.000,Watford,Brighton,0,1,Brighton,0,3,Brighton,C Pawson,11,5,3,3,5,2,15,11,0,1,0,0,0,3,false,true,false
+2019-2020_TOTTENHAM_ASTON VILLA,2019-2020,1,2019-08-10 17:30:00.000,Tottenham,Aston Villa,0,1,Aston Villa,3,1,Tottenham,C Kavanagh,31,7,7,4,14,0,13,9,1,0,0,0,3,0,true,false,false
+2019-2020_LEICESTER_WOLVES,2019-2020,1,2019-08-11 14:00:00.000,Leicester,Wolves,0,0,DRAW,0,0,DRAW,A Marriner,15,8,1,2,12,3,3,13,0,2,0,0,1,1,false,false,true
+2019-2020_NEWCASTLE_ARSENAL,2019-2020,1,2019-08-11 14:00:00.000,Newcastle,Arsenal,0,0,DRAW,0,1,Arsenal,M Atkinson,9,8,2,2,5,3,12,7,1,3,0,0,0,3,false,true,false
+2019-2020_MAN UNITED_CHELSEA,2019-2020,1,2019-08-11 16:30:00.000,Man United,Chelsea,1,0,Man United,4,0,Man United,A Taylor,11,18,5,7,3,5,15,13,3,4,0,0,3,0,true,false,false
+2019-2020_ARSENAL_BURNLEY,2019-2020,2,2019-08-17 12:30:00.000,Arsenal,Burnley,1,1,DRAW,2,1,Arsenal,M Dean,16,18,9,5,10,7,13,11,2,1,0,0,3,0,true,false,false
+2019-2020_ASTON VILLA_BOURNEMOUTH,2019-2020,2,2019-08-17 15:00:00.000,Aston Villa,Bournemouth,0,2,Bournemouth,1,2,Bournemouth,M Atkinson,22,12,7,4,10,5,10,13,0,2,0,0,0,3,false,true,false
+2019-2020_BRIGHTON_WEST HAM,2019-2020,2,2019-08-17 15:00:00.000,Brighton,West Ham,0,0,DRAW,1,1,DRAW,A Taylor,16,8,4,3,8,6,11,10,0,2,0,0,1,1,false,false,true
+2019-2020_EVERTON_WATFORD,2019-2020,2,2019-08-17 15:00:00.000,Everton,Watford,1,0,Everton,1,0,Everton,L Mason,12,8,2,2,4,7,11,11,2,3,0,0,3,0,true,false,false
+2019-2020_NORWICH_NEWCASTLE,2019-2020,2,2019-08-17 15:00:00.000,Norwich,Newcastle,1,0,Norwich,3,1,Norwich,S Attwell,15,10,8,3,7,5,9,11,1,3,0,0,3,0,true,false,false
+2019-2020_SOUTHAMPTON_LIVERPOOL,2019-2020,2,2019-08-17 15:00:00.000,Southampton,Liverpool,0,1,Liverpool,1,2,Liverpool,A Marriner,14,15,3,6,5,9,10,6,2,1,0,0,0,3,false,true,false
+2019-2020_MAN CITY_TOTTENHAM,2019-2020,2,2019-08-17 17:30:00.000,Man City,Tottenham,2,1,Man City,2,2,DRAW,M Oliver,30,3,10,2,13,2,14,4,1,0,0,0,1,1,false,false,true
+2019-2020_SHEFFIELD UNITED_CRYSTAL PALACE,2019-2020,2,2019-08-18 14:00:00.000,Sheffield United,Crystal Palace,0,0,DRAW,1,0,Sheffield United,D Coote,15,6,3,4,8,4,16,11,3,1,0,0,3,0,true,false,false
+2019-2020_CHELSEA_LEICESTER,2019-2020,2,2019-08-18 16:30:00.000,Chelsea,Leicester,1,0,Chelsea,1,1,DRAW,O Langford,14,12,5,3,4,5,9,14,1,0,0,0,1,1,false,false,true
+2019-2020_WOLVES_MAN UNITED,2019-2020,2,2019-08-19 20:00:00.000,Wolves,Man United,0,1,Man United,1,1,DRAW,J Moss,6,9,2,2,4,6,17,8,2,2,0,0,1,1,false,false,true
+2019-2020_ASTON VILLA_EVERTON,2019-2020,3,2019-08-23 20:00:00.000,Aston Villa,Everton,1,0,Aston Villa,2,0,Aston Villa,M Oliver,7,12,3,1,0,6,10,18,2,3,0,0,3,0,true,false,false
+2019-2020_NORWICH_CHELSEA,2019-2020,3,2019-08-24 12:30:00.000,Norwich,Chelsea,2,2,DRAW,2,3,Chelsea,M Atkinson,6,23,5,8,1,8,9,9,1,1,0,0,0,3,false,true,false
+2019-2020_BRIGHTON_SOUTHAMPTON,2019-2020,3,2019-08-24 15:00:00.000,Brighton,Southampton,0,0,DRAW,0,2,Southampton,K Friend,12,12,3,4,8,5,9,10,1,3,1,0,0,3,false,true,false
+2019-2020_MAN UNITED_CRYSTAL PALACE,2019-2020,3,2019-08-24 15:00:00.000,Man United,Crystal Palace,0,1,Crystal Palace,1,2,Crystal Palace,P Tierney,22,5,3,3,8,1,8,18,2,4,0,0,0,3,false,true,false
+2019-2020_SHEFFIELD UNITED_LEICESTER,2019-2020,3,2019-08-24 15:00:00.000,Sheffield United,Leicester,0,1,Leicester,1,2,Leicester,A Madley,8,10,3,2,7,4,11,6,1,0,0,0,0,3,false,true,false
+2019-2020_WATFORD_WEST HAM,2019-2020,3,2019-08-24 15:00:00.000,Watford,West Ham,1,1,DRAW,1,3,West Ham,C Kavanagh,23,16,3,10,8,7,12,11,1,1,0,0,0,3,false,true,false
+2019-2020_LIVERPOOL_ARSENAL,2019-2020,3,2019-08-24 17:30:00.000,Liverpool,Arsenal,1,0,Liverpool,3,1,Liverpool,A Taylor,25,9,5,3,6,4,8,5,1,1,0,0,3,0,true,false,false
+2019-2020_BOURNEMOUTH_MAN CITY,2019-2020,3,2019-08-25 14:00:00.000,Bournemouth,Man City,1,2,Man City,1,3,Man City,A Marriner,10,19,7,5,4,5,7,13,1,3,0,0,0,3,false,true,false
+2019-2020_TOTTENHAM_NEWCASTLE,2019-2020,3,2019-08-25 16:30:00.000,Tottenham,Newcastle,0,1,Newcastle,0,1,Newcastle,M Dean,17,8,2,3,6,6,10,5,2,2,0,0,0,3,false,true,false
+2019-2020_WOLVES_BURNLEY,2019-2020,3,2019-08-25 16:30:00.000,Wolves,Burnley,0,1,Burnley,1,1,DRAW,C Pawson,17,13,2,4,4,3,9,11,0,2,0,0,1,1,false,false,true
+2019-2020_SOUTHAMPTON_MAN UNITED,2019-2020,4,2019-08-31 12:30:00.000,Southampton,Man United,0,1,Man United,1,1,DRAW,M Dean,10,21,2,8,2,3,17,7,1,2,1,0,1,1,false,false,true
+2019-2020_CHELSEA_SHEFFIELD UNITED,2019-2020,4,2019-08-31 15:00:00.000,Chelsea,Sheffield United,2,0,Chelsea,2,2,DRAW,S Attwell,13,8,5,2,3,4,6,11,0,1,0,0,1,1,false,false,true
+2019-2020_CRYSTAL PALACE_ASTON VILLA,2019-2020,4,2019-08-31 15:00:00.000,Crystal Palace,Aston Villa,0,0,DRAW,1,0,Crystal Palace,K Friend,22,10,5,2,13,2,15,16,2,4,0,1,3,0,true,false,false
+2019-2020_LEICESTER_BOURNEMOUTH,2019-2020,4,2019-08-31 15:00:00.000,Leicester,Bournemouth,2,1,Leicester,3,1,Leicester,P Bankes,13,8,5,2,4,5,9,11,1,3,0,0,3,0,true,false,false
+2019-2020_MAN CITY_BRIGHTON,2019-2020,4,2019-08-31 15:00:00.000,Man City,Brighton,2,0,Man City,4,0,Man City,J Moss,15,6,6,2,8,1,10,6,1,1,0,0,3,0,true,false,false
+2019-2020_NEWCASTLE_WATFORD,2019-2020,4,2019-08-31 15:00:00.000,Newcastle,Watford,1,1,DRAW,1,1,DRAW,G Scott,13,13,5,3,6,5,5,11,2,3,0,0,1,1,false,false,true
+2019-2020_WEST HAM_NORWICH,2019-2020,4,2019-08-31 15:00:00.000,West Ham,Norwich,1,0,West Ham,2,0,West Ham,P Tierney,18,8,8,3,8,2,16,10,2,1,0,0,3,0,true,false,false
+2019-2020_BURNLEY_LIVERPOOL,2019-2020,4,2019-08-31 17:30:00.000,Burnley,Liverpool,0,2,Liverpool,0,3,Liverpool,C Kavanagh,7,15,2,7,6,4,10,16,0,0,0,0,0,3,false,true,false
+2019-2020_EVERTON_WOLVES,2019-2020,4,2019-09-01 14:00:00.000,Everton,Wolves,2,1,Everton,3,2,Everton,A Taylor,15,8,6,5,7,7,12,12,1,4,0,1,3,0,true,false,false
+2019-2020_ARSENAL_TOTTENHAM,2019-2020,4,2019-09-01 16:30:00.000,Arsenal,Tottenham,1,2,Tottenham,2,2,DRAW,M Atkinson,26,13,8,9,11,6,13,19,3,5,0,0,1,1,false,false,true
+2019-2020_LIVERPOOL_NEWCASTLE,2019-2020,5,2019-09-14 12:30:00.000,Liverpool,Newcastle,2,1,Liverpool,3,1,Liverpool,A Marriner,21,8,9,1,10,1,5,4,0,0,0,0,3,0,true,false,false
+2019-2020_BRIGHTON_BURNLEY,2019-2020,5,2019-09-14 15:00:00.000,Brighton,Burnley,0,0,DRAW,1,1,DRAW,M Oliver,14,7,5,1,3,6,13,7,0,2,0,0,1,1,false,false,true
+2019-2020_MAN UNITED_LEICESTER,2019-2020,5,2019-09-14 15:00:00.000,Man United,Leicester,1,0,Man United,1,0,Man United,M Atkinson,10,9,5,3,3,9,14,14,1,2,0,0,3,0,true,false,false
+2019-2020_SHEFFIELD UNITED_SOUTHAMPTON,2019-2020,5,2019-09-14 15:00:00.000,Sheffield United,Southampton,0,0,DRAW,0,1,Southampton,L Mason,17,11,4,7,12,6,10,7,1,1,1,0,0,3,false,true,false
+2019-2020_TOTTENHAM_CRYSTAL PALACE,2019-2020,5,2019-09-14 15:00:00.000,Tottenham,Crystal Palace,4,0,Tottenham,4,0,Tottenham,C Pawson,13,11,5,6,4,3,19,11,4,2,0,0,3,0,true,false,false
+2019-2020_WOLVES_CHELSEA,2019-2020,5,2019-09-14 15:00:00.000,Wolves,Chelsea,0,3,Chelsea,2,5,Chelsea,G Scott,11,15,4,6,7,5,8,11,1,2,0,0,0,3,false,true,false
+2019-2020_NORWICH_MAN CITY,2019-2020,5,2019-09-14 17:30:00.000,Norwich,Man City,2,1,Norwich,3,2,Norwich,K Friend,7,25,3,8,3,16,8,7,3,1,0,0,3,0,true,false,false
+2019-2020_BOURNEMOUTH_EVERTON,2019-2020,5,2019-09-15 14:00:00.000,Bournemouth,Everton,1,1,DRAW,3,1,Bournemouth,P Tierney,13,14,6,5,7,7,5,14,0,4,0,0,3,0,true,false,false
+2019-2020_WATFORD_ARSENAL,2019-2020,5,2019-09-15 16:30:00.000,Watford,Arsenal,0,2,Arsenal,2,2,DRAW,A Taylor,31,10,7,4,7,1,14,4,3,3,0,0,1,1,false,false,true
+2019-2020_ASTON VILLA_WEST HAM,2019-2020,5,2019-09-16 20:00:00.000,Aston Villa,West Ham,0,0,DRAW,0,0,DRAW,M Dean,10,13,5,1,2,4,13,12,2,1,0,1,1,1,false,false,true
+2019-2020_SOUTHAMPTON_BOURNEMOUTH,2019-2020,6,2019-09-20 20:00:00.000,Southampton,Bournemouth,0,2,Bournemouth,1,3,Bournemouth,C Kavanagh,25,6,6,3,4,5,8,9,1,3,0,0,0,3,false,true,false
+2019-2020_LEICESTER_TOTTENHAM,2019-2020,6,2019-09-21 12:30:00.000,Leicester,Tottenham,0,1,Tottenham,2,1,Leicester,P Tierney,16,11,7,4,8,2,16,13,1,2,0,0,3,0,true,false,false
+2019-2020_BURNLEY_NORWICH,2019-2020,6,2019-09-21 15:00:00.000,Burnley,Norwich,2,0,Burnley,2,0,Burnley,D Coote,13,11,6,2,7,3,11,10,0,1,0,0,3,0,true,false,false
+2019-2020_EVERTON_SHEFFIELD UNITED,2019-2020,6,2019-09-21 15:00:00.000,Everton,Sheffield United,0,1,Sheffield United,0,2,Sheffield United,S Hooper,16,2,3,1,12,3,9,9,1,3,0,0,0,3,false,true,false
+2019-2020_MAN CITY_WATFORD,2019-2020,6,2019-09-21 15:00:00.000,Man City,Watford,5,0,Man City,8,0,Man City,M Dean,28,5,11,4,5,4,5,9,2,2,0,0,3,0,true,false,false
+2019-2020_NEWCASTLE_BRIGHTON,2019-2020,6,2019-09-21 17:30:00.000,Newcastle,Brighton,0,0,DRAW,0,0,DRAW,M Atkinson,11,16,4,3,5,3,12,8,2,1,0,0,1,1,false,false,true
+2019-2020_CRYSTAL PALACE_WOLVES,2019-2020,6,2019-09-22 14:00:00.000,Crystal Palace,Wolves,0,0,DRAW,1,1,DRAW,S Attwell,13,14,4,4,6,7,7,10,2,1,0,1,1,1,false,false,true
+2019-2020_WEST HAM_MAN UNITED,2019-2020,6,2019-09-22 14:00:00.000,West Ham,Man United,1,0,West Ham,2,0,West Ham,A Taylor,8,9,6,3,3,7,8,9,2,2,0,0,3,0,true,false,false
+2019-2020_ARSENAL_ASTON VILLA,2019-2020,6,2019-09-22 16:30:00.000,Arsenal,Aston Villa,0,1,Aston Villa,3,2,Arsenal,J Moss,21,14,6,9,9,4,13,15,5,1,1,0,3,0,true,false,false
+2019-2020_CHELSEA_LIVERPOOL,2019-2020,6,2019-09-22 16:30:00.000,Chelsea,Liverpool,0,2,Liverpool,1,2,Liverpool,M Oliver,13,6,2,3,6,4,8,13,3,3,0,0,0,3,false,true,false
+2019-2020_SHEFFIELD UNITED_LIVERPOOL,2019-2020,7,2019-09-28 12:30:00.000,Sheffield United,Liverpool,0,0,DRAW,0,1,Liverpool,A Taylor,12,16,2,4,6,5,8,4,1,1,0,0,0,3,false,true,false
+2019-2020_ASTON VILLA_BURNLEY,2019-2020,7,2019-09-28 15:00:00.000,Aston Villa,Burnley,1,0,Aston Villa,2,2,DRAW,L Mason,16,10,3,3,7,3,10,16,1,4,0,0,1,1,false,false,true
+2019-2020_BOURNEMOUTH_WEST HAM,2019-2020,7,2019-09-28 15:00:00.000,Bournemouth,West Ham,1,1,DRAW,2,2,DRAW,S Attwell,13,17,5,6,6,6,7,8,3,1,0,0,1,1,false,false,true
+2019-2020_CHELSEA_BRIGHTON,2019-2020,7,2019-09-28 15:00:00.000,Chelsea,Brighton,0,0,DRAW,2,0,Chelsea,C Kavanagh,24,8,10,1,5,2,5,13,2,3,0,0,3,0,true,false,false
+2019-2020_CRYSTAL PALACE_NORWICH,2019-2020,7,2019-09-28 15:00:00.000,Crystal Palace,Norwich,1,0,Crystal Palace,2,0,Crystal Palace,J Moss,15,10,3,3,5,5,14,10,3,1,0,0,3,0,true,false,false
+2019-2020_TOTTENHAM_SOUTHAMPTON,2019-2020,7,2019-09-28 15:00:00.000,Tottenham,Southampton,2,1,Tottenham,2,1,Tottenham,G Scott,9,14,4,6,6,6,5,16,0,2,1,0,3,0,true,false,false
+2019-2020_WOLVES_WATFORD,2019-2020,7,2019-09-28 15:00:00.000,Wolves,Watford,1,0,Wolves,2,0,Wolves,P Tierney,6,14,2,5,1,6,5,6,0,1,0,0,3,0,true,false,false
+2019-2020_EVERTON_MAN CITY,2019-2020,7,2019-09-28 17:30:00.000,Everton,Man City,1,1,DRAW,1,3,Man City,M Oliver,12,20,8,9,5,2,4,8,2,2,0,0,0,3,false,true,false
+2019-2020_LEICESTER_NEWCASTLE,2019-2020,7,2019-09-29 16:30:00.000,Leicester,Newcastle,1,0,Leicester,5,0,Leicester,C Pawson,13,3,5,0,9,0,12,9,1,1,0,1,3,0,true,false,false
+2019-2020_MAN UNITED_ARSENAL,2019-2020,7,2019-09-30 20:00:00.000,Man United,Arsenal,1,0,Man United,1,1,DRAW,K Friend,16,10,4,5,8,7,18,13,4,2,0,0,1,1,false,false,true
+2019-2020_BRIGHTON_TOTTENHAM,2019-2020,8,2019-10-05 12:30:00.000,Brighton,Tottenham,2,0,Brighton,3,0,Brighton,J Moss,17,8,6,3,4,4,11,7,2,1,0,0,3,0,true,false,false
+2019-2020_BURNLEY_EVERTON,2019-2020,8,2019-10-05 15:00:00.000,Burnley,Everton,0,0,DRAW,1,0,Burnley,G Scott,9,11,3,2,7,9,5,12,2,1,0,1,3,0,true,false,false
+2019-2020_LIVERPOOL_LEICESTER,2019-2020,8,2019-10-05 15:00:00.000,Liverpool,Leicester,1,0,Liverpool,2,1,Liverpool,C Kavanagh,18,2,8,1,4,6,9,17,1,4,0,0,3,0,true,false,false
+2019-2020_NORWICH_ASTON VILLA,2019-2020,8,2019-10-05 15:00:00.000,Norwich,Aston Villa,0,2,Aston Villa,1,5,Aston Villa,A Madley,21,22,5,12,10,6,14,17,1,3,0,0,0,3,false,true,false
+2019-2020_WATFORD_SHEFFIELD UNITED,2019-2020,8,2019-10-05 15:00:00.000,Watford,Sheffield United,0,0,DRAW,0,0,DRAW,A Marriner,8,9,2,3,7,7,7,6,0,2,0,0,1,1,false,false,true
+2019-2020_WEST HAM_CRYSTAL PALACE,2019-2020,8,2019-10-05 17:30:00.000,West Ham,Crystal Palace,0,0,DRAW,1,2,Crystal Palace,M Oliver,9,7,4,4,2,2,11,7,3,2,0,0,0,3,false,true,false
+2019-2020_ARSENAL_BOURNEMOUTH,2019-2020,8,2019-10-06 14:00:00.000,Arsenal,Bournemouth,1,0,Arsenal,1,0,Arsenal,M Atkinson,12,10,2,2,14,5,12,6,1,2,0,0,3,0,true,false,false
+2019-2020_MAN CITY_WOLVES,2019-2020,8,2019-10-06 14:00:00.000,Man City,Wolves,0,0,DRAW,0,2,Wolves,C Pawson,18,7,2,2,9,1,11,14,5,2,0,0,0,3,false,true,false
+2019-2020_SOUTHAMPTON_CHELSEA,2019-2020,8,2019-10-06 14:00:00.000,Southampton,Chelsea,1,3,Chelsea,1,4,Chelsea,P Tierney,10,13,3,7,3,4,8,15,0,1,0,0,0,3,false,true,false
+2019-2020_NEWCASTLE_MAN UNITED,2019-2020,8,2019-10-06 16:30:00.000,Newcastle,Man United,0,0,DRAW,1,0,Newcastle,M Dean,12,12,2,3,4,6,12,10,3,3,0,0,3,0,true,false,false
+2019-2020_EVERTON_WEST HAM,2019-2020,9,2019-10-19 12:30:00.000,Everton,West Ham,1,0,Everton,2,0,Everton,P Tierney,19,8,10,4,11,2,15,15,2,2,0,0,3,0,true,false,false
+2019-2020_ASTON VILLA_BRIGHTON,2019-2020,9,2019-10-19 15:00:00.000,Aston Villa,Brighton,1,1,DRAW,2,1,Aston Villa,D Coote,24,20,8,5,7,5,9,17,1,2,0,1,3,0,true,false,false
+2019-2020_BOURNEMOUTH_NORWICH,2019-2020,9,2019-10-19 15:00:00.000,Bournemouth,Norwich,0,0,DRAW,0,0,DRAW,L Mason,11,10,2,1,6,7,8,11,1,3,0,0,1,1,false,false,true
+2019-2020_CHELSEA_NEWCASTLE,2019-2020,9,2019-10-19 15:00:00.000,Chelsea,Newcastle,0,0,DRAW,1,0,Chelsea,A Marriner,16,5,8,0,11,0,9,12,2,1,0,0,3,0,true,false,false
+2019-2020_LEICESTER_BURNLEY,2019-2020,9,2019-10-19 15:00:00.000,Leicester,Burnley,1,1,DRAW,2,1,Leicester,J Moss,19,13,3,4,9,4,4,10,0,3,0,0,3,0,true,false,false
+2019-2020_TOTTENHAM_WATFORD,2019-2020,9,2019-10-19 15:00:00.000,Tottenham,Watford,0,1,Watford,1,1,DRAW,C Kavanagh,12,7,2,2,11,2,5,9,4,3,0,0,1,1,false,false,true
+2019-2020_WOLVES_SOUTHAMPTON,2019-2020,9,2019-10-19 15:00:00.000,Wolves,Southampton,0,0,DRAW,1,1,DRAW,P Bankes,4,14,1,5,1,3,10,17,3,2,0,0,1,1,false,false,true
+2019-2020_CRYSTAL PALACE_MAN CITY,2019-2020,9,2019-10-19 17:30:00.000,Crystal Palace,Man City,0,2,Man City,0,2,Man City,A Taylor,7,21,2,10,1,8,8,10,1,1,0,0,0,3,false,true,false
+2019-2020_MAN UNITED_LIVERPOOL,2019-2020,9,2019-10-20 16:30:00.000,Man United,Liverpool,1,0,Man United,1,1,DRAW,M Atkinson,7,10,2,4,3,1,6,14,0,1,0,0,1,1,false,false,true
+2019-2020_SHEFFIELD UNITED_ARSENAL,2019-2020,9,2019-10-21 20:00:00.000,Sheffield United,Arsenal,1,0,Sheffield United,1,0,Sheffield United,M Dean,8,9,2,3,7,12,10,12,4,4,0,0,3,0,true,false,false
+2019-2020_SOUTHAMPTON_LEICESTER,2019-2020,10,2019-10-25 20:00:00.000,Southampton,Leicester,0,5,Leicester,0,9,Leicester,A Marriner,6,25,3,15,2,7,3,12,0,0,1,0,0,3,false,true,false
+2019-2020_MAN CITY_ASTON VILLA,2019-2020,10,2019-10-26 12:30:00.000,Man City,Aston Villa,0,0,DRAW,3,0,Man City,G Scott,25,11,9,5,13,7,10,5,1,1,1,0,3,0,true,false,false
+2019-2020_BRIGHTON_EVERTON,2019-2020,10,2019-10-26 15:00:00.000,Brighton,Everton,1,1,DRAW,3,2,Brighton,A Madley,8,10,4,6,0,5,12,12,2,1,0,0,3,0,true,false,false
+2019-2020_WATFORD_BOURNEMOUTH,2019-2020,10,2019-10-26 15:00:00.000,Watford,Bournemouth,0,0,DRAW,0,0,DRAW,M Dean,7,15,3,5,5,10,14,8,5,3,0,0,1,1,false,false,true
+2019-2020_WEST HAM_SHEFFIELD UNITED,2019-2020,10,2019-10-26 15:00:00.000,West Ham,Sheffield United,1,0,West Ham,1,1,DRAW,D Coote,12,10,4,4,10,4,7,10,2,2,0,0,1,1,false,false,true
+2019-2020_BURNLEY_CHELSEA,2019-2020,10,2019-10-26 17:30:00.000,Burnley,Chelsea,0,2,Chelsea,2,4,Chelsea,M Oliver,13,16,5,7,5,6,7,8,3,2,0,0,0,3,false,true,false
+2019-2020_NEWCASTLE_WOLVES,2019-2020,10,2019-10-27 14:00:00.000,Newcastle,Wolves,1,0,Newcastle,1,1,DRAW,K Friend,13,13,2,5,3,6,8,15,2,2,1,0,1,1,false,false,true
+2019-2020_ARSENAL_CRYSTAL PALACE,2019-2020,10,2019-10-27 16:30:00.000,Arsenal,Crystal Palace,2,1,Arsenal,2,2,DRAW,M Atkinson,15,10,6,4,12,5,18,9,2,0,0,0,1,1,false,false,true
+2019-2020_LIVERPOOL_TOTTENHAM,2019-2020,10,2019-10-27 16:30:00.000,Liverpool,Tottenham,0,1,Tottenham,2,1,Liverpool,A Taylor,21,11,13,4,8,3,9,11,3,3,0,0,3,0,true,false,false
+2019-2020_NORWICH_MAN UNITED,2019-2020,10,2019-10-27 16:30:00.000,Norwich,Man United,0,2,Man United,1,3,Man United,S Attwell,10,21,3,11,1,10,13,10,2,2,0,0,0,3,false,true,false
+2019-2020_BOURNEMOUTH_MAN UNITED,2019-2020,11,2019-11-02 12:30:00.000,Bournemouth,Man United,1,0,Bournemouth,1,0,Bournemouth,C Kavanagh,12,15,6,4,4,10,14,12,4,3,0,0,3,0,true,false,false
+2019-2020_ARSENAL_WOLVES,2019-2020,11,2019-11-02 15:00:00.000,Arsenal,Wolves,1,0,Arsenal,1,1,DRAW,M Oliver,10,25,4,8,8,9,6,15,0,2,0,0,1,1,false,false,true
+2019-2020_ASTON VILLA_LIVERPOOL,2019-2020,11,2019-11-02 15:00:00.000,Aston Villa,Liverpool,1,0,Aston Villa,1,2,Liverpool,J Moss,5,25,2,6,2,10,12,9,1,2,0,0,0,3,false,true,false
+2019-2020_BRIGHTON_NORWICH,2019-2020,11,2019-11-02 15:00:00.000,Brighton,Norwich,0,0,DRAW,2,0,Brighton,K Friend,21,7,5,0,8,3,11,8,0,1,0,0,3,0,true,false,false
+2019-2020_MAN CITY_SOUTHAMPTON,2019-2020,11,2019-11-02 15:00:00.000,Man City,Southampton,0,1,Southampton,2,1,Man City,L Mason,26,3,4,3,17,0,11,10,3,1,0,0,3,0,true,false,false
+2019-2020_SHEFFIELD UNITED_BURNLEY,2019-2020,11,2019-11-02 15:00:00.000,Sheffield United,Burnley,3,0,Sheffield United,3,0,Sheffield United,S Hooper,13,6,6,0,7,6,8,12,1,2,0,0,3,0,true,false,false
+2019-2020_WEST HAM_NEWCASTLE,2019-2020,11,2019-11-02 15:00:00.000,West Ham,Newcastle,0,2,Newcastle,2,3,Newcastle,S Attwell,16,12,6,9,7,3,10,7,2,1,0,0,0,3,false,true,false
+2019-2020_WATFORD_CHELSEA,2019-2020,11,2019-11-02 17:30:00.000,Watford,Chelsea,0,1,Chelsea,1,2,Chelsea,A Taylor,12,16,3,10,1,6,8,5,4,2,0,0,0,3,false,true,false
+2019-2020_CRYSTAL PALACE_LEICESTER,2019-2020,11,2019-11-03 14:00:00.000,Crystal Palace,Leicester,0,0,DRAW,0,2,Leicester,P Tierney,12,14,3,5,5,6,15,16,2,2,0,0,0,3,false,true,false
+2019-2020_EVERTON_TOTTENHAM,2019-2020,11,2019-11-03 16:30:00.000,Everton,Tottenham,0,0,DRAW,1,1,DRAW,M Atkinson,7,4,3,2,5,2,9,8,1,2,0,1,1,1,false,false,true
+2019-2020_NORWICH_WATFORD,2019-2020,12,2019-11-08 20:00:00.000,Norwich,Watford,0,1,Watford,0,2,Watford,A Marriner,17,12,5,2,10,4,7,13,1,2,0,1,0,3,false,true,false
+2019-2020_CHELSEA_CRYSTAL PALACE,2019-2020,12,2019-11-09 12:30:00.000,Chelsea,Crystal Palace,0,0,DRAW,2,0,Chelsea,M Dean,23,3,5,1,7,0,9,17,3,2,0,0,3,0,true,false,false
+2019-2020_BURNLEY_WEST HAM,2019-2020,12,2019-11-09 15:00:00.000,Burnley,West Ham,2,0,Burnley,3,0,Burnley,K Friend,14,7,12,4,11,4,17,10,2,1,0,0,3,0,true,false,false
+2019-2020_NEWCASTLE_BOURNEMOUTH,2019-2020,12,2019-11-09 15:00:00.000,Newcastle,Bournemouth,1,1,DRAW,2,1,Newcastle,M Atkinson,20,16,9,3,5,4,10,5,2,0,0,0,3,0,true,false,false
+2019-2020_SOUTHAMPTON_EVERTON,2019-2020,12,2019-11-09 15:00:00.000,Southampton,Everton,0,1,Everton,1,2,Everton,P Tierney,4,24,3,5,5,9,12,12,1,1,0,0,0,3,false,true,false
+2019-2020_TOTTENHAM_SHEFFIELD UNITED,2019-2020,12,2019-11-09 15:00:00.000,Tottenham,Sheffield United,0,0,DRAW,1,1,DRAW,G Scott,17,14,5,4,4,4,6,9,2,2,0,0,1,1,false,false,true
+2019-2020_LEICESTER_ARSENAL,2019-2020,12,2019-11-09 17:30:00.000,Leicester,Arsenal,0,0,DRAW,2,0,Leicester,C Kavanagh,19,8,7,1,5,4,10,10,1,1,0,0,3,0,true,false,false
+2019-2020_MAN UNITED_BRIGHTON,2019-2020,12,2019-11-10 14:00:00.000,Man United,Brighton,2,0,Man United,3,1,Man United,J Moss,21,6,11,2,5,2,10,14,2,5,0,0,3,0,true,false,false
+2019-2020_WOLVES_ASTON VILLA,2019-2020,12,2019-11-10 14:00:00.000,Wolves,Aston Villa,1,0,Wolves,2,1,Wolves,A Taylor,17,13,5,4,6,3,17,8,4,3,0,0,3,0,true,false,false
+2019-2020_LIVERPOOL_MAN CITY,2019-2020,12,2019-11-10 16:30:00.000,Liverpool,Man City,2,0,Liverpool,3,1,Liverpool,M Oliver,12,18,5,3,4,13,10,5,0,2,0,0,3,0,true,false,false
+2019-2020_WEST HAM_TOTTENHAM,2019-2020,13,2019-11-23 12:30:00.000,West Ham,Tottenham,0,2,Tottenham,2,3,Tottenham,M Oliver,11,15,4,6,3,7,12,14,3,2,0,0,0,3,false,true,false
+2019-2020_ARSENAL_SOUTHAMPTON,2019-2020,13,2019-11-23 15:00:00.000,Arsenal,Southampton,1,1,DRAW,2,2,DRAW,S Attwell,12,21,5,6,6,8,13,19,6,2,0,0,1,1,false,false,true
+2019-2020_BOURNEMOUTH_WOLVES,2019-2020,13,2019-11-23 15:00:00.000,Bournemouth,Wolves,0,2,Wolves,1,2,Wolves,S Hooper,9,17,2,7,5,9,10,12,2,1,1,0,0,3,false,true,false
+2019-2020_BRIGHTON_LEICESTER,2019-2020,13,2019-11-23 15:00:00.000,Brighton,Leicester,0,0,DRAW,0,2,Leicester,M Dean,7,19,0,9,6,7,9,1,2,0,0,0,0,3,false,true,false
+2019-2020_CRYSTAL PALACE_LIVERPOOL,2019-2020,13,2019-11-23 15:00:00.000,Crystal Palace,Liverpool,0,0,DRAW,1,2,Liverpool,K Friend,16,12,6,4,9,8,8,7,0,1,0,0,0,3,false,true,false
+2019-2020_EVERTON_NORWICH,2019-2020,13,2019-11-23 15:00:00.000,Everton,Norwich,0,0,DRAW,0,2,Norwich,A Taylor,18,13,7,5,7,7,12,11,3,5,0,0,0,3,false,true,false
+2019-2020_WATFORD_BURNLEY,2019-2020,13,2019-11-23 15:00:00.000,Watford,Burnley,0,0,DRAW,0,3,Burnley,P Tierney,15,11,4,5,7,5,14,13,0,3,0,0,0,3,false,true,false
+2019-2020_MAN CITY_CHELSEA,2019-2020,13,2019-11-23 17:30:00.000,Man City,Chelsea,2,1,Man City,2,1,Man City,M Atkinson,15,11,4,2,8,2,5,9,1,1,0,0,3,0,true,false,false
+2019-2020_SHEFFIELD UNITED_MAN UNITED,2019-2020,13,2019-11-24 16:30:00.000,Sheffield United,Man United,1,0,Sheffield United,3,3,DRAW,A Marriner,12,11,8,5,6,3,13,10,1,2,0,0,1,1,false,false,true
+2019-2020_ASTON VILLA_NEWCASTLE,2019-2020,13,2019-11-25 20:00:00.000,Aston Villa,Newcastle,2,0,Aston Villa,2,0,Aston Villa,L Mason,17,11,8,5,11,6,10,9,1,1,0,0,3,0,true,false,false
+2019-2020_NEWCASTLE_MAN CITY,2019-2020,14,2019-11-30 12:30:00.000,Newcastle,Man City,1,1,DRAW,2,2,DRAW,C Kavanagh,6,24,3,9,1,10,4,6,1,2,0,0,1,1,false,false,true
+2019-2020_BURNLEY_CRYSTAL PALACE,2019-2020,14,2019-11-30 15:00:00.000,Burnley,Crystal Palace,0,1,Crystal Palace,0,2,Crystal Palace,P Bankes,15,7,4,2,5,6,13,10,2,0,0,0,0,3,false,true,false
+2019-2020_CHELSEA_WEST HAM,2019-2020,14,2019-11-30 15:00:00.000,Chelsea,West Ham,0,0,DRAW,0,1,West Ham,J Moss,19,5,6,4,9,3,0,16,0,3,0,0,0,3,false,true,false
+2019-2020_LIVERPOOL_BRIGHTON,2019-2020,14,2019-11-30 15:00:00.000,Liverpool,Brighton,2,0,Liverpool,2,1,Liverpool,M Atkinson,15,12,7,5,4,5,3,10,0,0,1,0,3,0,true,false,false
+2019-2020_TOTTENHAM_BOURNEMOUTH,2019-2020,14,2019-11-30 15:00:00.000,Tottenham,Bournemouth,1,0,Tottenham,3,2,Tottenham,L Mason,15,20,5,6,4,8,10,12,0,2,0,0,3,0,true,false,false
+2019-2020_SOUTHAMPTON_WATFORD,2019-2020,14,2019-11-30 17:30:00.000,Southampton,Watford,0,1,Watford,2,1,Southampton,M Oliver,11,6,6,3,6,7,6,10,1,0,0,0,3,0,true,false,false
+2019-2020_NORWICH_ARSENAL,2019-2020,14,2019-12-01 14:00:00.000,Norwich,Arsenal,2,1,Norwich,2,2,DRAW,P Tierney,15,16,8,7,7,12,8,10,2,1,0,0,1,1,false,false,true
+2019-2020_WOLVES_SHEFFIELD UNITED,2019-2020,14,2019-12-01 14:00:00.000,Wolves,Sheffield United,0,1,Sheffield United,1,1,DRAW,D Coote,13,9,3,4,7,2,12,18,1,4,0,0,1,1,false,false,true
+2019-2020_LEICESTER_EVERTON,2019-2020,14,2019-12-01 16:30:00.000,Leicester,Everton,0,1,Everton,2,1,Leicester,G Scott,16,11,6,3,4,4,7,9,0,1,0,0,3,0,true,false,false
+2019-2020_MAN UNITED_ASTON VILLA,2019-2020,14,2019-12-01 16:30:00.000,Man United,Aston Villa,1,1,DRAW,2,2,DRAW,C Pawson,16,9,6,3,9,9,16,8,4,1,0,0,1,1,false,false,true
+2019-2020_CRYSTAL PALACE_BOURNEMOUTH,2019-2020,15,2019-12-03 19:30:00.000,Crystal Palace,Bournemouth,0,0,DRAW,1,0,Crystal Palace,A Taylor,7,6,2,3,6,9,6,15,3,3,1,0,3,0,true,false,false
+2019-2020_BURNLEY_MAN CITY,2019-2020,15,2019-12-03 20:15:00.000,Burnley,Man City,0,1,Man City,1,4,Man City,J Moss,4,17,2,8,3,6,9,6,1,1,0,0,0,3,false,true,false
+2019-2020_CHELSEA_ASTON VILLA,2019-2020,15,2019-12-04 19:30:00.000,Chelsea,Aston Villa,1,1,DRAW,2,1,Chelsea,C Kavanagh,25,9,9,3,9,5,18,10,2,1,0,0,3,0,true,false,false
+2019-2020_LEICESTER_WATFORD,2019-2020,15,2019-12-04 19:30:00.000,Leicester,Watford,0,0,DRAW,2,0,Leicester,C Pawson,12,4,6,1,7,2,13,16,3,2,0,0,3,0,true,false,false
+2019-2020_MAN UNITED_TOTTENHAM,2019-2020,15,2019-12-04 19:30:00.000,Man United,Tottenham,1,1,DRAW,2,1,Man United,P Tierney,12,8,7,5,4,3,9,9,0,1,0,0,3,0,true,false,false
+2019-2020_SOUTHAMPTON_NORWICH,2019-2020,15,2019-12-04 19:30:00.000,Southampton,Norwich,2,0,Southampton,2,1,Southampton,K Friend,14,10,5,3,6,1,12,7,1,1,0,0,3,0,true,false,false
+2019-2020_WOLVES_WEST HAM,2019-2020,15,2019-12-04 19:30:00.000,Wolves,West Ham,1,0,Wolves,2,0,Wolves,A Marriner,13,6,7,3,5,4,8,9,1,2,0,0,3,0,true,false,false
+2019-2020_LIVERPOOL_EVERTON,2019-2020,15,2019-12-04 20:15:00.000,Liverpool,Everton,4,2,Liverpool,5,2,Liverpool,M Dean,11,12,5,4,5,6,13,17,1,2,0,0,3,0,true,false,false
+2019-2020_SHEFFIELD UNITED_NEWCASTLE,2019-2020,15,2019-12-05 19:30:00.000,Sheffield United,Newcastle,0,1,Newcastle,0,2,Newcastle,S Attwell,13,6,6,4,8,1,10,6,2,0,0,0,0,3,false,true,false
+2019-2020_ARSENAL_BRIGHTON,2019-2020,15,2019-12-05 20:15:00.000,Arsenal,Brighton,0,1,Brighton,1,2,Brighton,G Scott,12,20,5,9,9,9,10,11,3,1,0,0,0,3,false,true,false
+2019-2020_EVERTON_CHELSEA,2019-2020,16,2019-12-07 12:30:00.000,Everton,Chelsea,1,0,Everton,3,1,Everton,C Pawson,13,15,7,4,1,5,14,9,3,0,0,0,3,0,true,false,false
+2019-2020_BOURNEMOUTH_LIVERPOOL,2019-2020,16,2019-12-07 15:00:00.000,Bournemouth,Liverpool,0,2,Liverpool,0,3,Liverpool,C Kavanagh,3,21,0,9,1,3,5,6,0,1,0,0,0,3,false,true,false
+2019-2020_TOTTENHAM_BURNLEY,2019-2020,16,2019-12-07 15:00:00.000,Tottenham,Burnley,3,0,Tottenham,5,0,Tottenham,K Friend,13,7,7,1,1,1,12,8,1,1,0,0,3,0,true,false,false
+2019-2020_WATFORD_CRYSTAL PALACE,2019-2020,16,2019-12-07 15:00:00.000,Watford,Crystal Palace,0,0,DRAW,0,0,DRAW,M Atkinson,13,3,3,0,6,2,15,16,4,2,0,0,1,1,false,false,true
+2019-2020_MAN CITY_MAN UNITED,2019-2020,16,2019-12-07 17:30:00.000,Man City,Man United,0,2,Man United,1,2,Man United,A Taylor,22,11,5,7,16,3,10,10,3,2,0,0,0,3,false,true,false
+2019-2020_ASTON VILLA_LEICESTER,2019-2020,16,2019-12-08 14:00:00.000,Aston Villa,Leicester,1,2,Leicester,1,4,Leicester,M Oliver,15,23,2,8,8,5,21,15,6,2,0,0,0,3,false,true,false
+2019-2020_NEWCASTLE_SOUTHAMPTON,2019-2020,16,2019-12-08 14:00:00.000,Newcastle,Southampton,0,0,DRAW,2,1,Newcastle,D Coote,12,19,6,4,3,12,11,17,1,3,0,0,3,0,true,false,false
+2019-2020_NORWICH_SHEFFIELD UNITED,2019-2020,16,2019-12-08 14:00:00.000,Norwich,Sheffield United,1,0,Norwich,1,2,Sheffield United,S Hooper,14,9,4,3,9,1,6,12,0,4,0,0,0,3,false,true,false
+2019-2020_BRIGHTON_WOLVES,2019-2020,16,2019-12-08 16:30:00.000,Brighton,Wolves,2,2,DRAW,2,2,DRAW,J Moss,13,13,4,5,3,4,10,7,3,0,0,0,1,1,false,false,true
+2019-2020_WEST HAM_ARSENAL,2019-2020,16,2019-12-09 20:00:00.000,West Ham,Arsenal,1,0,West Ham,1,3,Arsenal,M Dean,11,10,4,3,4,3,12,6,2,0,0,0,0,3,false,true,false
+2019-2020_LIVERPOOL_WATFORD,2019-2020,17,2019-12-14 12:30:00.000,Liverpool,Watford,1,0,Liverpool,2,0,Liverpool,A Marriner,16,8,6,2,6,3,8,6,2,1,0,0,3,0,true,false,false
+2019-2020_BURNLEY_NEWCASTLE,2019-2020,17,2019-12-14 15:00:00.000,Burnley,Newcastle,0,0,DRAW,1,0,Burnley,T Robinson,7,9,4,0,4,3,15,12,0,2,0,0,3,0,true,false,false
+2019-2020_CHELSEA_BOURNEMOUTH,2019-2020,17,2019-12-14 15:00:00.000,Chelsea,Bournemouth,0,0,DRAW,0,1,Bournemouth,G Scott,18,11,5,2,9,4,9,14,1,2,0,0,0,3,false,true,false
+2019-2020_LEICESTER_NORWICH,2019-2020,17,2019-12-14 15:00:00.000,Leicester,Norwich,1,1,DRAW,1,1,DRAW,A Madley,18,10,5,3,12,4,11,15,0,4,0,0,1,1,false,false,true
+2019-2020_SHEFFIELD UNITED_ASTON VILLA,2019-2020,17,2019-12-14 15:00:00.000,Sheffield United,Aston Villa,0,0,DRAW,2,0,Sheffield United,P Bankes,7,8,3,0,3,2,10,9,2,2,0,0,3,0,true,false,false
+2019-2020_SOUTHAMPTON_WEST HAM,2019-2020,17,2019-12-14 17:30:00.000,Southampton,West Ham,0,1,West Ham,0,1,West Ham,M Atkinson,11,11,2,4,5,8,9,14,1,3,0,0,0,3,false,true,false
+2019-2020_MAN UNITED_EVERTON,2019-2020,17,2019-12-15 14:00:00.000,Man United,Everton,0,1,Everton,1,1,DRAW,M Oliver,24,8,8,3,6,5,10,12,1,2,0,0,1,1,false,false,true
+2019-2020_WOLVES_TOTTENHAM,2019-2020,17,2019-12-15 14:00:00.000,Wolves,Tottenham,0,1,Tottenham,1,2,Tottenham,S Attwell,18,9,5,5,11,2,14,10,4,4,0,0,0,3,false,true,false
+2019-2020_ARSENAL_MAN CITY,2019-2020,17,2019-12-15 16:30:00.000,Arsenal,Man City,0,3,Man City,0,3,Man City,P Tierney,6,14,1,7,3,3,9,24,1,4,0,0,0,3,false,true,false
+2019-2020_CRYSTAL PALACE_BRIGHTON,2019-2020,17,2019-12-16 19:45:00.000,Crystal Palace,Brighton,0,0,DRAW,1,1,DRAW,C Pawson,11,15,4,10,3,7,7,12,1,1,0,0,1,1,false,false,true
+2019-2020_EVERTON_ARSENAL,2019-2020,18,2019-12-21 12:30:00.000,Everton,Arsenal,0,0,DRAW,0,0,DRAW,K Friend,9,6,0,2,5,4,10,11,2,3,0,0,1,1,false,false,true
+2019-2020_ASTON VILLA_SOUTHAMPTON,2019-2020,18,2019-12-21 15:00:00.000,Aston Villa,Southampton,0,2,Southampton,1,3,Southampton,C Pawson,19,17,6,8,7,5,16,15,2,1,0,0,0,3,false,true,false
+2019-2020_BOURNEMOUTH_BURNLEY,2019-2020,18,2019-12-21 15:00:00.000,Bournemouth,Burnley,0,0,DRAW,0,1,Burnley,M Atkinson,3,2,0,1,4,5,13,21,2,4,0,0,0,3,false,true,false
+2019-2020_BRIGHTON_SHEFFIELD UNITED,2019-2020,18,2019-12-21 15:00:00.000,Brighton,Sheffield United,0,1,Sheffield United,0,1,Sheffield United,R Jones,9,7,2,2,4,3,6,11,1,3,0,0,0,3,false,true,false
+2019-2020_NEWCASTLE_CRYSTAL PALACE,2019-2020,18,2019-12-21 15:00:00.000,Newcastle,Crystal Palace,0,0,DRAW,1,0,Newcastle,S Hooper,8,16,3,4,4,5,12,11,2,0,0,0,3,0,true,false,false
+2019-2020_NORWICH_WOLVES,2019-2020,18,2019-12-21 15:00:00.000,Norwich,Wolves,1,0,Norwich,1,2,Wolves,P Bankes,13,14,7,4,3,11,7,14,2,4,0,0,0,3,false,true,false
+2019-2020_MAN CITY_LEICESTER,2019-2020,18,2019-12-21 17:30:00.000,Man City,Leicester,2,1,Man City,3,1,Man City,M Dean,23,5,12,2,6,1,14,9,2,2,0,0,3,0,true,false,false
+2019-2020_WATFORD_MAN UNITED,2019-2020,18,2019-12-22 14:00:00.000,Watford,Man United,0,0,DRAW,2,0,Watford,L Mason,11,17,3,8,3,5,16,11,3,1,0,0,3,0,true,false,false
+2019-2020_TOTTENHAM_CHELSEA,2019-2020,18,2019-12-22 16:30:00.000,Tottenham,Chelsea,0,2,Chelsea,0,2,Chelsea,A Taylor,5,13,1,3,3,5,9,11,4,3,1,0,0,3,false,true,false
+2019-2020_TOTTENHAM_BRIGHTON,2019-2020,19,2019-12-26 12:30:00.000,Tottenham,Brighton,0,1,Brighton,2,1,Tottenham,G Scott,11,11,5,5,9,2,10,9,4,2,0,0,3,0,true,false,false
+2019-2020_ASTON VILLA_NORWICH,2019-2020,19,2019-12-26 15:00:00.000,Aston Villa,Norwich,0,0,DRAW,1,0,Aston Villa,C Kavanagh,11,16,2,6,5,8,15,12,2,3,0,0,3,0,true,false,false
+2019-2020_BOURNEMOUTH_ARSENAL,2019-2020,19,2019-12-26 15:00:00.000,Bournemouth,Arsenal,1,0,Bournemouth,1,1,DRAW,S Attwell,12,17,4,2,8,3,5,13,4,4,0,0,1,1,false,false,true
+2019-2020_CHELSEA_SOUTHAMPTON,2019-2020,19,2019-12-26 15:00:00.000,Chelsea,Southampton,0,1,Southampton,0,2,Southampton,J Moss,10,5,3,3,8,1,10,9,3,2,0,0,0,3,false,true,false
+2019-2020_CRYSTAL PALACE_WEST HAM,2019-2020,19,2019-12-26 15:00:00.000,Crystal Palace,West Ham,0,0,DRAW,2,1,Crystal Palace,A Marriner,13,10,4,2,7,6,5,10,0,2,0,0,3,0,true,false,false
+2019-2020_EVERTON_BURNLEY,2019-2020,19,2019-12-26 15:00:00.000,Everton,Burnley,0,0,DRAW,1,0,Everton,A Taylor,21,6,5,0,10,2,15,14,0,0,0,0,3,0,true,false,false
+2019-2020_SHEFFIELD UNITED_WATFORD,2019-2020,19,2019-12-26 15:00:00.000,Sheffield United,Watford,1,1,DRAW,1,1,DRAW,D Coote,16,5,4,2,9,1,11,8,1,3,0,0,1,1,false,false,true
+2019-2020_MAN UNITED_NEWCASTLE,2019-2020,19,2019-12-26 17:30:00.000,Man United,Newcastle,3,1,Man United,4,1,Man United,K Friend,22,7,10,2,5,0,10,7,2,2,0,0,3,0,true,false,false
+2019-2020_LEICESTER_LIVERPOOL,2019-2020,19,2019-12-26 20:00:00.000,Leicester,Liverpool,0,1,Liverpool,0,4,Liverpool,M Oliver,3,15,0,6,2,8,5,7,1,1,0,0,0,3,false,true,false
+2019-2020_WOLVES_MAN CITY,2019-2020,19,2019-12-27 19:45:00.000,Wolves,Man City,0,1,Man City,3,2,Wolves,M Atkinson,20,7,8,3,3,1,7,13,0,1,0,1,3,0,true,false,false
+2019-2020_BRIGHTON_BOURNEMOUTH,2019-2020,20,2019-12-28 12:30:00.000,Brighton,Bournemouth,1,0,Brighton,2,0,Brighton,P Tierney,16,10,6,2,9,2,8,11,0,2,0,0,3,0,true,false,false
+2019-2020_NEWCASTLE_EVERTON,2019-2020,20,2019-12-28 15:00:00.000,Newcastle,Everton,0,1,Everton,1,2,Everton,L Mason,20,22,5,9,5,8,13,13,2,2,0,0,0,3,false,true,false
+2019-2020_SOUTHAMPTON_CRYSTAL PALACE,2019-2020,20,2019-12-28 15:00:00.000,Southampton,Crystal Palace,0,0,DRAW,1,1,DRAW,A Madley,14,5,5,2,12,4,13,7,1,2,0,0,1,1,false,false,true
+2019-2020_WATFORD_ASTON VILLA,2019-2020,20,2019-12-28 15:00:00.000,Watford,Aston Villa,1,0,Watford,3,0,Watford,S Hooper,20,11,6,2,6,3,16,9,3,1,1,0,3,0,true,false,false
+2019-2020_NORWICH_TOTTENHAM,2019-2020,20,2019-12-28 17:30:00.000,Norwich,Tottenham,1,0,Norwich,2,2,DRAW,K Friend,5,15,2,7,4,6,12,10,3,3,0,0,1,1,false,false,true
+2019-2020_WEST HAM_LEICESTER,2019-2020,20,2019-12-28 17:30:00.000,West Ham,Leicester,1,1,DRAW,1,2,Leicester,D Coote,14,13,4,8,5,5,16,4,4,1,0,0,0,3,false,true,false
+2019-2020_BURNLEY_MAN UNITED,2019-2020,20,2019-12-28 19:45:00.000,Burnley,Man United,0,1,Man United,0,2,Man United,M Dean,8,14,1,5,5,4,17,10,4,3,0,0,0,3,false,true,false
+2019-2020_ARSENAL_CHELSEA,2019-2020,20,2019-12-29 14:00:00.000,Arsenal,Chelsea,1,0,Arsenal,1,2,Chelsea,C Pawson,7,13,2,4,2,3,13,19,5,4,0,0,0,3,false,true,false
+2019-2020_LIVERPOOL_WOLVES,2019-2020,20,2019-12-29 16:30:00.000,Liverpool,Wolves,1,0,Liverpool,1,0,Liverpool,A Taylor,10,10,3,2,5,6,7,3,1,0,0,0,3,0,true,false,false
+2019-2020_MAN CITY_SHEFFIELD UNITED,2019-2020,20,2019-12-29 18:00:00.000,Man City,Sheffield United,0,0,DRAW,2,0,Man City,C Kavanagh,16,8,4,0,8,5,5,6,1,1,0,0,3,0,true,false,false
+2019-2020_BRIGHTON_CHELSEA,2019-2020,21,2020-01-01 12:30:00.000,Brighton,Chelsea,0,1,Chelsea,1,1,DRAW,S Attwell,16,16,5,5,5,3,8,15,2,3,0,0,1,1,false,false,true
+2019-2020_BURNLEY_ASTON VILLA,2019-2020,21,2020-01-01 12:30:00.000,Burnley,Aston Villa,0,2,Aston Villa,1,2,Aston Villa,M Oliver,20,11,1,6,8,4,12,10,1,1,0,0,0,3,false,true,false
+2019-2020_NEWCASTLE_LEICESTER,2019-2020,21,2020-01-01 15:00:00.000,Newcastle,Leicester,0,2,Leicester,0,3,Leicester,M Atkinson,5,17,2,10,4,5,8,12,1,1,0,0,0,3,false,true,false
+2019-2020_SOUTHAMPTON_TOTTENHAM,2019-2020,21,2020-01-01 15:00:00.000,Southampton,Tottenham,1,0,Southampton,1,0,Southampton,M Dean,12,11,3,5,6,9,21,8,3,4,0,0,3,0,true,false,false
+2019-2020_WATFORD_WOLVES,2019-2020,21,2020-01-01 15:00:00.000,Watford,Wolves,1,0,Watford,2,1,Watford,A Madley,9,16,3,4,4,7,12,6,3,1,1,0,3,0,true,false,false
+2019-2020_MAN CITY_EVERTON,2019-2020,21,2020-01-01 17:30:00.000,Man City,Everton,0,0,DRAW,2,1,Man City,A Marriner,16,7,7,2,3,6,11,11,0,4,0,0,3,0,true,false,false
+2019-2020_NORWICH_CRYSTAL PALACE,2019-2020,21,2020-01-01 17:30:00.000,Norwich,Crystal Palace,1,0,Norwich,1,1,DRAW,J Moss,15,12,4,3,2,5,12,9,5,0,0,0,1,1,false,false,true
+2019-2020_WEST HAM_BOURNEMOUTH,2019-2020,21,2020-01-01 17:30:00.000,West Ham,Bournemouth,3,0,West Ham,4,0,West Ham,G Scott,14,3,7,2,9,2,3,12,1,2,0,0,3,0,true,false,false
+2019-2020_ARSENAL_MAN UNITED,2019-2020,21,2020-01-01 20:00:00.000,Arsenal,Man United,2,0,Arsenal,2,0,Arsenal,C Kavanagh,10,10,4,4,1,4,11,15,2,0,0,0,3,0,true,false,false
+2019-2020_LIVERPOOL_SHEFFIELD UNITED,2019-2020,21,2020-01-02 20:00:00.000,Liverpool,Sheffield United,1,0,Liverpool,2,0,Liverpool,P Tierney,19,3,7,2,8,4,5,8,0,0,0,0,3,0,true,false,false
+2019-2020_SHEFFIELD UNITED_WEST HAM,2019-2020,22,2020-01-10 20:00:00.000,Sheffield United,West Ham,0,0,DRAW,1,0,Sheffield United,M Oliver,13,7,3,2,7,3,11,6,1,0,0,0,3,0,true,false,false
+2019-2020_CRYSTAL PALACE_ARSENAL,2019-2020,22,2020-01-11 12:30:00.000,Crystal Palace,Arsenal,0,1,Arsenal,1,1,DRAW,P Tierney,6,7,3,4,1,4,14,22,2,3,0,1,1,1,false,false,true
+2019-2020_CHELSEA_BURNLEY,2019-2020,22,2020-01-11 15:00:00.000,Chelsea,Burnley,2,0,Chelsea,3,0,Chelsea,K Friend,18,7,8,2,10,3,7,4,0,3,0,0,3,0,true,false,false
+2019-2020_EVERTON_BRIGHTON,2019-2020,22,2020-01-11 15:00:00.000,Everton,Brighton,1,0,Everton,1,0,Everton,D Coote,14,9,6,2,4,3,7,7,2,1,0,0,3,0,true,false,false
+2019-2020_LEICESTER_SOUTHAMPTON,2019-2020,22,2020-01-11 15:00:00.000,Leicester,Southampton,1,1,DRAW,1,2,Southampton,L Mason,5,16,5,10,2,4,9,17,0,3,0,0,0,3,false,true,false
+2019-2020_MAN UNITED_NORWICH,2019-2020,22,2020-01-11 15:00:00.000,Man United,Norwich,1,0,Man United,4,0,Man United,A Taylor,13,8,6,3,4,2,18,7,0,0,0,0,3,0,true,false,false
+2019-2020_WOLVES_NEWCASTLE,2019-2020,22,2020-01-11 15:00:00.000,Wolves,Newcastle,1,1,DRAW,1,1,DRAW,P Bankes,9,5,4,1,5,2,13,12,0,3,0,0,1,1,false,false,true
+2019-2020_TOTTENHAM_LIVERPOOL,2019-2020,22,2020-01-11 17:30:00.000,Tottenham,Liverpool,0,1,Liverpool,0,1,Liverpool,M Atkinson,14,13,4,7,4,3,4,8,0,2,0,0,0,3,false,true,false
+2019-2020_BOURNEMOUTH_WATFORD,2019-2020,22,2020-01-12 14:00:00.000,Bournemouth,Watford,0,1,Watford,0,3,Watford,M Dean,10,18,1,6,5,5,3,13,1,1,0,0,0,3,false,true,false
+2019-2020_ASTON VILLA_MAN CITY,2019-2020,22,2020-01-12 16:30:00.000,Aston Villa,Man City,0,4,Man City,1,6,Man City,J Moss,7,22,1,12,2,4,5,12,2,1,0,0,0,3,false,true,false
+2019-2020_WATFORD_TOTTENHAM,2019-2020,23,2020-01-18 12:30:00.000,Watford,Tottenham,0,0,DRAW,0,0,DRAW,M Oliver,15,17,2,5,3,3,13,13,2,3,0,0,1,1,false,false,true
+2019-2020_ARSENAL_SHEFFIELD UNITED,2019-2020,23,2020-01-18 15:00:00.000,Arsenal,Sheffield United,1,0,Arsenal,1,1,DRAW,M Dean,11,12,4,4,4,5,9,13,1,2,0,0,1,1,false,false,true
+2019-2020_BRIGHTON_ASTON VILLA,2019-2020,23,2020-01-18 15:00:00.000,Brighton,Aston Villa,1,0,Brighton,1,1,DRAW,A Madley,10,8,2,3,3,4,11,13,3,3,0,0,1,1,false,false,true
+2019-2020_MAN CITY_CRYSTAL PALACE,2019-2020,23,2020-01-18 15:00:00.000,Man City,Crystal Palace,0,1,Crystal Palace,2,2,DRAW,S Scott,25,5,6,3,14,2,9,7,1,2,0,0,1,1,false,false,true
+2019-2020_NORWICH_BOURNEMOUTH,2019-2020,23,2020-01-18 15:00:00.000,Norwich,Bournemouth,1,0,Norwich,1,0,Norwich,P Tierney,16,6,5,3,4,5,10,10,2,2,1,1,3,0,true,false,false
+2019-2020_SOUTHAMPTON_WOLVES,2019-2020,23,2020-01-18 15:00:00.000,Southampton,Wolves,2,0,Southampton,2,3,Wolves,D England,11,8,5,4,1,3,13,12,2,1,0,0,0,3,false,true,false
+2019-2020_WEST HAM_EVERTON,2019-2020,23,2020-01-18 15:00:00.000,West Ham,Everton,1,1,DRAW,1,1,DRAW,A Marriner,12,11,6,3,7,6,11,13,1,0,0,0,1,1,false,false,true
+2019-2020_NEWCASTLE_CHELSEA,2019-2020,23,2020-01-18 17:30:00.000,Newcastle,Chelsea,0,0,DRAW,1,0,Newcastle,C Kavanagh,7,19,2,4,1,10,9,14,1,1,0,0,3,0,true,false,false
+2019-2020_BURNLEY_LEICESTER,2019-2020,23,2020-01-19 14:00:00.000,Burnley,Leicester,0,1,Leicester,2,1,Burnley,A Taylor,8,18,5,8,4,5,14,8,1,0,0,0,3,0,true,false,false
+2019-2020_LIVERPOOL_MAN UNITED,2019-2020,23,2020-01-19 16:30:00.000,Liverpool,Man United,1,0,Liverpool,2,0,Liverpool,C Pawson,16,9,5,4,11,5,7,10,1,3,0,0,3,0,true,false,false
+2019-2020_ASTON VILLA_WATFORD,2019-2020,24,2020-01-21 19:30:00.000,Aston Villa,Watford,0,1,Watford,2,1,Aston Villa,M Atkinson,16,8,5,2,6,3,11,18,2,2,0,0,3,0,true,false,false
+2019-2020_BOURNEMOUTH_BRIGHTON,2019-2020,24,2020-01-21 19:30:00.000,Bournemouth,Brighton,2,0,Bournemouth,3,1,Bournemouth,K Friend,11,21,3,8,5,8,9,12,1,1,0,0,3,0,true,false,false
+2019-2020_CRYSTAL PALACE_SOUTHAMPTON,2019-2020,24,2020-01-21 19:30:00.000,Crystal Palace,Southampton,0,1,Southampton,0,2,Southampton,A Marriner,6,15,0,6,0,8,12,13,1,2,0,0,0,3,false,true,false
+2019-2020_EVERTON_NEWCASTLE,2019-2020,24,2020-01-21 19:30:00.000,Everton,Newcastle,1,0,Everton,2,2,DRAW,S Hooper,17,8,8,2,6,4,13,10,1,1,0,0,1,1,false,false,true
+2019-2020_SHEFFIELD UNITED_MAN CITY,2019-2020,24,2020-01-21 19:30:00.000,Sheffield United,Man City,0,0,DRAW,0,1,Man City,L Mason,4,18,1,5,5,13,13,13,4,3,0,0,0,3,false,true,false
+2019-2020_CHELSEA_ARSENAL,2019-2020,24,2020-01-21 20:15:00.000,Chelsea,Arsenal,1,0,Chelsea,2,2,DRAW,S Attwell,19,2,8,2,17,5,11,6,2,1,0,1,1,1,false,false,true
+2019-2020_LEICESTER_WEST HAM,2019-2020,24,2020-01-22 19:30:00.000,Leicester,West Ham,2,0,Leicester,4,1,Leicester,D Coote,19,6,8,2,7,8,10,19,1,1,0,0,3,0,true,false,false
+2019-2020_TOTTENHAM_NORWICH,2019-2020,24,2020-01-22 19:30:00.000,Tottenham,Norwich,1,0,Tottenham,2,1,Tottenham,C Kavanagh,14,12,3,2,7,3,12,7,0,1,0,0,3,0,true,false,false
+2019-2020_MAN UNITED_BURNLEY,2019-2020,24,2020-01-22 20:15:00.000,Man United,Burnley,0,1,Burnley,0,2,Burnley,J Moss,24,5,7,2,5,2,11,7,0,2,0,0,0,3,false,true,false
+2019-2020_WOLVES_LIVERPOOL,2019-2020,24,2020-01-23 20:00:00.000,Wolves,Liverpool,0,1,Liverpool,1,2,Liverpool,M Oliver,10,13,3,6,2,4,6,11,0,1,0,0,0,3,false,true,false
+2019-2020_WEST HAM_LIVERPOOL,2019-2020,24,2020-01-29 19:45:00.000,West Ham,Liverpool,0,1,Liverpool,0,2,Liverpool,J Moss,7,13,4,5,3,7,6,6,2,0,0,0,0,3,false,true,false
+2019-2020_LEICESTER_CHELSEA,2019-2020,25,2020-02-01 12:30:00.000,Leicester,Chelsea,0,0,DRAW,2,2,DRAW,L Mason,14,7,4,3,4,6,16,14,2,2,0,0,1,1,false,false,true
+2019-2020_BOURNEMOUTH_ASTON VILLA,2019-2020,25,2020-02-01 15:00:00.000,Bournemouth,Aston Villa,2,0,Bournemouth,2,1,Bournemouth,A Taylor,16,18,6,5,1,8,10,15,1,3,1,0,3,0,true,false,false
+2019-2020_CRYSTAL PALACE_SHEFFIELD UNITED,2019-2020,25,2020-02-01 15:00:00.000,Crystal Palace,Sheffield United,0,0,DRAW,0,1,Sheffield United,A Madley,13,10,3,3,9,5,9,15,3,2,0,0,0,3,false,true,false
+2019-2020_LIVERPOOL_SOUTHAMPTON,2019-2020,25,2020-02-01 15:00:00.000,Liverpool,Southampton,0,0,DRAW,4,0,Liverpool,K Friend,16,17,9,4,6,11,9,15,0,2,0,0,3,0,true,false,false
+2019-2020_NEWCASTLE_NORWICH,2019-2020,25,2020-02-01 15:00:00.000,Newcastle,Norwich,0,0,DRAW,0,0,DRAW,M Atkinson,15,19,5,4,8,12,10,15,2,1,0,0,1,1,false,false,true
+2019-2020_WATFORD_EVERTON,2019-2020,25,2020-02-01 15:00:00.000,Watford,Everton,2,2,DRAW,2,3,Everton,C Pawson,11,12,2,5,4,4,17,14,2,2,0,1,0,3,false,true,false
+2019-2020_WEST HAM_BRIGHTON,2019-2020,25,2020-02-01 15:00:00.000,West Ham,Brighton,2,0,West Ham,3,3,DRAW,M Oliver,12,19,6,6,4,6,8,9,1,1,0,0,1,1,false,false,true
+2019-2020_MAN UNITED_WOLVES,2019-2020,25,2020-02-01 17:30:00.000,Man United,Wolves,0,0,DRAW,0,0,DRAW,P Tierney,15,14,5,3,4,6,14,15,3,2,0,0,1,1,false,false,true
+2019-2020_BURNLEY_ARSENAL,2019-2020,25,2020-02-02 14:00:00.000,Burnley,Arsenal,0,0,DRAW,0,0,DRAW,C Kavanagh,15,13,2,2,5,7,8,11,1,3,0,0,1,1,false,false,true
+2019-2020_TOTTENHAM_MAN CITY,2019-2020,25,2020-02-02 16:30:00.000,Tottenham,Man City,0,0,DRAW,2,0,Tottenham,M Dean,3,18,3,5,2,6,8,14,2,3,0,1,3,0,true,false,false
+2019-2020_EVERTON_CRYSTAL PALACE,2019-2020,26,2020-02-08 12:30:00.000,Everton,Crystal Palace,1,0,Everton,3,1,Everton,D Coote,14,10,8,2,4,6,11,12,0,1,0,0,3,0,true,false,false
+2019-2020_BRIGHTON_WATFORD,2019-2020,26,2020-02-08 17:30:00.000,Brighton,Watford,0,1,Watford,1,1,DRAW,K Friend,10,5,2,2,3,2,9,12,2,2,0,0,1,1,false,false,true
+2019-2020_SHEFFIELD UNITED_BOURNEMOUTH,2019-2020,26,2020-02-09 14:00:00.000,Sheffield United,Bournemouth,1,1,DRAW,2,1,Sheffield United,J Moss,16,10,6,2,8,4,10,8,2,2,0,0,3,0,true,false,false
+2019-2020_WOLVES_LEICESTER,2019-2020,26,2020-02-14 20:00:00.000,Wolves,Leicester,0,0,DRAW,0,0,DRAW,M Dean,15,9,3,3,7,0,13,10,2,2,0,1,1,1,false,false,true
+2019-2020_SOUTHAMPTON_BURNLEY,2019-2020,26,2020-02-15 12:30:00.000,Southampton,Burnley,1,1,DRAW,1,2,Burnley,S Hooper,10,9,2,6,4,3,8,11,2,2,0,0,0,3,false,true,false
+2019-2020_NORWICH_LIVERPOOL,2019-2020,26,2020-02-15 17:30:00.000,Norwich,Liverpool,0,0,DRAW,0,1,Liverpool,S Attwell,5,17,1,6,2,7,5,11,1,2,0,0,0,3,false,true,false
+2019-2020_ASTON VILLA_TOTTENHAM,2019-2020,26,2020-02-16 14:00:00.000,Aston Villa,Tottenham,1,2,Tottenham,2,3,Tottenham,M Atkinson,18,23,4,10,12,7,12,10,2,0,0,0,0,3,false,true,false
+2019-2020_ARSENAL_NEWCASTLE,2019-2020,26,2020-02-16 16:30:00.000,Arsenal,Newcastle,0,0,DRAW,4,0,Arsenal,L Mason,15,10,7,2,5,6,15,9,2,0,0,0,3,0,true,false,false
+2019-2020_CHELSEA_MAN UNITED,2019-2020,26,2020-02-17 20:00:00.000,Chelsea,Man United,0,1,Man United,0,2,Man United,A Taylor,17,9,1,3,9,8,11,11,4,3,0,0,0,3,false,true,false
+2019-2020_MAN CITY_WEST HAM,2019-2020,26,2020-02-19 19:30:00.000,Man City,West Ham,1,0,Man City,2,0,Man City,K Friend,20,3,7,0,6,1,5,7,0,1,0,0,3,0,true,false,false
+2019-2020_CHELSEA_TOTTENHAM,2019-2020,27,2020-02-22 12:30:00.000,Chelsea,Tottenham,1,0,Chelsea,2,1,Chelsea,M Oliver,17,5,7,3,3,5,14,14,1,2,0,0,3,0,true,false,false
+2019-2020_BURNLEY_BOURNEMOUTH,2019-2020,27,2020-02-22 15:00:00.000,Burnley,Bournemouth,0,0,DRAW,3,0,Burnley,M Dean,16,12,10,4,7,3,9,9,4,3,0,0,3,0,true,false,false
+2019-2020_CRYSTAL PALACE_NEWCASTLE,2019-2020,27,2020-02-22 15:00:00.000,Crystal Palace,Newcastle,1,0,Crystal Palace,1,0,Crystal Palace,P Bankes,18,8,9,2,7,5,15,11,2,6,0,1,3,0,true,false,false
+2019-2020_SHEFFIELD UNITED_BRIGHTON,2019-2020,27,2020-02-22 15:00:00.000,Sheffield United,Brighton,1,1,DRAW,1,1,DRAW,G Scott,14,8,3,2,12,2,3,6,0,2,0,0,1,1,false,false,true
+2019-2020_SOUTHAMPTON_ASTON VILLA,2019-2020,27,2020-02-22 15:00:00.000,Southampton,Aston Villa,1,0,Southampton,2,0,Southampton,C Pawson,28,4,9,1,9,6,13,17,1,4,0,0,3,0,true,false,false
+2019-2020_LEICESTER_MAN CITY,2019-2020,27,2020-02-22 17:30:00.000,Leicester,Man City,0,0,DRAW,0,1,Man City,P Tierney,10,18,3,7,3,7,14,10,0,0,0,0,0,3,false,true,false
+2019-2020_MAN UNITED_WATFORD,2019-2020,27,2020-02-23 14:00:00.000,Man United,Watford,1,0,Man United,3,0,Man United,M Atkinson,21,7,9,2,3,5,6,15,0,1,0,0,3,0,true,false,false
+2019-2020_WOLVES_NORWICH,2019-2020,27,2020-02-23 14:00:00.000,Wolves,Norwich,2,0,Wolves,3,0,Wolves,C Kavanagh,19,6,6,4,4,1,11,6,2,3,0,0,3,0,true,false,false
+2019-2020_ARSENAL_EVERTON,2019-2020,27,2020-02-23 16:30:00.000,Arsenal,Everton,2,2,DRAW,3,2,Arsenal,S Attwell,9,17,4,5,6,3,12,12,0,4,0,0,3,0,true,false,false
+2019-2020_LIVERPOOL_WEST HAM,2019-2020,27,2020-02-24 20:00:00.000,Liverpool,West Ham,1,1,DRAW,3,2,Liverpool,J Moss,25,7,7,4,16,8,4,10,0,3,0,0,3,0,true,false,false
+2019-2020_NORWICH_LEICESTER,2019-2020,28,2020-02-28 20:00:00.000,Norwich,Leicester,0,0,DRAW,1,0,Norwich,C Pawson,11,19,6,4,6,7,13,16,1,2,0,0,3,0,true,false,false
+2019-2020_BRIGHTON_CRYSTAL PALACE,2019-2020,28,2020-02-29 12:30:00.000,Brighton,Crystal Palace,0,0,DRAW,0,1,Crystal Palace,M Atkinson,24,12,8,3,8,7,8,9,1,1,0,0,0,3,false,true,false
+2019-2020_BOURNEMOUTH_CHELSEA,2019-2020,28,2020-02-29 15:00:00.000,Bournemouth,Chelsea,0,1,Chelsea,2,2,DRAW,A Marriner,9,23,5,6,4,14,8,5,2,2,0,0,1,1,false,false,true
+2019-2020_NEWCASTLE_BURNLEY,2019-2020,28,2020-02-29 15:00:00.000,Newcastle,Burnley,0,0,DRAW,0,0,DRAW,A Madley,21,8,4,1,11,7,11,9,4,3,0,0,1,1,false,false,true
+2019-2020_WEST HAM_SOUTHAMPTON,2019-2020,28,2020-02-29 15:00:00.000,West Ham,Southampton,2,1,West Ham,3,1,West Ham,A Taylor,14,10,7,2,4,9,8,11,1,1,0,0,3,0,true,false,false
+2019-2020_WATFORD_LIVERPOOL,2019-2020,28,2020-02-29 17:30:00.000,Watford,Liverpool,0,0,DRAW,3,0,Watford,M Oliver,14,7,5,1,3,5,4,8,0,0,0,0,3,0,true,false,false
+2019-2020_EVERTON_MAN UNITED,2019-2020,28,2020-03-01 14:00:00.000,Everton,Man United,1,1,DRAW,1,1,DRAW,C Kavanagh,16,14,5,5,13,8,11,11,3,4,0,0,1,1,false,false,true
+2019-2020_TOTTENHAM_WOLVES,2019-2020,28,2020-03-01 14:00:00.000,Tottenham,Wolves,2,1,Tottenham,2,3,Wolves,S Attwell,13,14,5,4,4,5,12,14,3,2,0,0,0,3,false,true,false
+2019-2020_LIVERPOOL_BOURNEMOUTH,2019-2020,29,2020-03-07 12:30:00.000,Liverpool,Bournemouth,2,1,Liverpool,2,1,Liverpool,P Tierney,14,6,6,4,9,4,10,12,0,1,0,0,3,0,true,false,false
+2019-2020_ARSENAL_WEST HAM,2019-2020,29,2020-03-07 15:00:00.000,Arsenal,West Ham,0,0,DRAW,1,0,Arsenal,M Atkinson,9,14,2,6,6,7,11,9,1,2,0,0,3,0,true,false,false
+2019-2020_CRYSTAL PALACE_WATFORD,2019-2020,29,2020-03-07 15:00:00.000,Crystal Palace,Watford,1,0,Crystal Palace,1,0,Crystal Palace,A Taylor,10,10,3,4,8,8,12,19,4,4,0,0,3,0,true,false,false
+2019-2020_SHEFFIELD UNITED_NORWICH,2019-2020,29,2020-03-07 15:00:00.000,Sheffield United,Norwich,1,0,Sheffield United,1,0,Sheffield United,S Hooper,10,12,4,5,10,5,12,8,0,0,0,0,3,0,true,false,false
+2019-2020_SOUTHAMPTON_NEWCASTLE,2019-2020,29,2020-03-07 15:00:00.000,Southampton,Newcastle,0,0,DRAW,0,1,Newcastle,G Scott,6,14,3,7,5,8,14,15,0,3,1,0,0,3,false,true,false
+2019-2020_WOLVES_BRIGHTON,2019-2020,29,2020-03-07 15:00:00.000,Wolves,Brighton,0,0,DRAW,0,0,DRAW,A Marriner,11,7,1,1,2,0,4,7,1,3,0,0,1,1,false,false,true
+2019-2020_BURNLEY_TOTTENHAM,2019-2020,29,2020-03-07 17:30:00.000,Burnley,Tottenham,1,0,Burnley,1,1,DRAW,J Moss,21,13,8,2,3,5,16,11,5,4,0,0,1,1,false,false,true
+2019-2020_CHELSEA_EVERTON,2019-2020,29,2020-03-08 14:00:00.000,Chelsea,Everton,2,0,Chelsea,4,0,Chelsea,K Friend,17,3,11,1,6,1,8,10,1,2,0,0,3,0,true,false,false
+2019-2020_MAN UNITED_MAN CITY,2019-2020,29,2020-03-08 16:30:00.000,Man United,Man City,1,0,Man United,2,0,Man United,M Dean,12,7,6,2,2,11,11,9,2,4,0,0,3,0,true,false,false
+2019-2020_LEICESTER_ASTON VILLA,2019-2020,29,2020-03-09 20:00:00.000,Leicester,Aston Villa,1,0,Leicester,4,0,Leicester,M Oliver,15,4,7,1,9,0,15,12,2,1,0,0,3,0,true,false,false
+2019-2020_ASTON VILLA_SHEFFIELD UNITED,2019-2020,30,2020-06-17 18:00:00.000,Aston Villa,Sheffield United,0,0,DRAW,0,0,DRAW,M Oliver,14,5,6,1,12,4,11,14,1,1,0,0,1,1,false,false,true
+2019-2020_MAN CITY_ARSENAL,2019-2020,30,2020-06-17 20:15:00.000,Man City,Arsenal,1,0,Man City,3,0,Man City,A Taylor,20,3,12,0,5,2,9,7,1,1,0,1,3,0,true,false,false
+2019-2020_NORWICH_SOUTHAMPTON,2019-2020,30,2020-06-19 18:00:00.000,Norwich,Southampton,0,0,DRAW,0,3,Southampton,K Friend,9,22,1,9,9,7,9,15,1,1,0,0,0,3,false,true,false
+2019-2020_TOTTENHAM_MAN UNITED,2019-2020,30,2020-06-19 20:15:00.000,Tottenham,Man United,1,0,Tottenham,1,1,DRAW,J Moss,10,12,3,6,7,6,17,18,0,1,0,0,1,1,false,false,true
+2019-2020_WATFORD_LEICESTER,2019-2020,30,2020-06-20 12:30:00.000,Watford,Leicester,0,0,DRAW,1,1,DRAW,C Pawson,8,15,4,2,2,7,15,12,0,1,0,0,1,1,false,false,true
+2019-2020_BRIGHTON_ARSENAL,2019-2020,30,2020-06-20 15:00:00.000,Brighton,Arsenal,0,0,DRAW,2,1,Brighton,M Atkinson,9,13,5,6,10,7,13,8,2,1,0,0,3,0,true,false,false
+2019-2020_WEST HAM_WOLVES,2019-2020,30,2020-06-20 17:30:00.000,West Ham,Wolves,0,0,DRAW,0,2,Wolves,A Taylor,7,10,2,6,5,7,8,7,1,1,0,0,0,3,false,true,false
+2019-2020_BOURNEMOUTH_CRYSTAL PALACE,2019-2020,30,2020-06-20 19:45:00.000,Bournemouth,Crystal Palace,0,2,Crystal Palace,0,2,Crystal Palace,S Attwell,12,7,1,2,11,4,13,15,3,2,0,0,0,3,false,true,false
+2019-2020_NEWCASTLE_SHEFFIELD UNITED,2019-2020,30,2020-06-21 14:00:00.000,Newcastle,Sheffield United,0,0,DRAW,3,0,Newcastle,D Coote,12,7,8,1,2,4,9,10,2,0,0,1,3,0,true,false,false
+2019-2020_ASTON VILLA_CHELSEA,2019-2020,30,2020-06-21 16:15:00.000,Aston Villa,Chelsea,1,0,Aston Villa,1,2,Chelsea,P Tierney,8,19,4,5,2,10,9,17,2,1,0,0,0,3,false,true,false
+2019-2020_EVERTON_LIVERPOOL,2019-2020,30,2020-06-21 19:00:00.000,Everton,Liverpool,0,0,DRAW,0,0,DRAW,M Dean,9,10,3,3,1,6,15,12,2,2,0,0,1,1,false,false,true
+2019-2020_MAN CITY_BURNLEY,2019-2020,30,2020-06-22 20:00:00.000,Man City,Burnley,3,0,Man City,5,0,Man City,A Marriner,19,1,7,0,3,1,8,7,1,1,0,0,3,0,true,false,false
+2019-2020_LEICESTER_BRIGHTON,2019-2020,31,2020-06-23 18:00:00.000,Leicester,Brighton,0,0,DRAW,0,0,DRAW,L Mason,11,10,2,2,6,7,10,13,2,2,0,0,1,1,false,false,true
+2019-2020_TOTTENHAM_WEST HAM,2019-2020,31,2020-06-23 20:15:00.000,Tottenham,West Ham,0,0,DRAW,2,0,Tottenham,C Pawson,15,10,4,2,9,4,12,7,2,2,0,0,3,0,true,false,false
+2019-2020_MAN UNITED_SHEFFIELD UNITED,2019-2020,31,2020-06-24 18:00:00.000,Man United,Sheffield United,2,0,Man United,3,0,Man United,A Taylor,15,4,6,1,10,5,10,6,1,0,0,0,3,0,true,false,false
+2019-2020_NEWCASTLE_ASTON VILLA,2019-2020,31,2020-06-24 18:00:00.000,Newcastle,Aston Villa,0,0,DRAW,1,1,DRAW,C Kavanagh,13,14,3,2,6,9,15,13,2,2,0,0,1,1,false,false,true
+2019-2020_NORWICH_EVERTON,2019-2020,31,2020-06-24 18:00:00.000,Norwich,Everton,0,0,DRAW,0,1,Everton,A Madley,9,12,1,5,6,5,8,13,0,1,0,0,0,3,false,true,false
+2019-2020_WOLVES_BOURNEMOUTH,2019-2020,31,2020-06-24 18:00:00.000,Wolves,Bournemouth,0,0,DRAW,1,0,Wolves,M Oliver,10,4,2,0,6,4,11,11,3,3,0,0,3,0,true,false,false
+2019-2020_LIVERPOOL_CRYSTAL PALACE,2019-2020,31,2020-06-24 20:15:00.000,Liverpool,Crystal Palace,2,0,Liverpool,4,0,Liverpool,M Atkinson,21,3,7,0,6,0,7,5,0,0,0,0,3,0,true,false,false
+2019-2020_BURNLEY_WATFORD,2019-2020,31,2020-06-25 18:00:00.000,Burnley,Watford,0,0,DRAW,1,0,Burnley,M Dean,9,10,5,4,1,7,13,15,1,0,0,0,3,0,true,false,false
+2019-2020_SOUTHAMPTON_ARSENAL,2019-2020,31,2020-06-25 18:00:00.000,Southampton,Arsenal,0,1,Arsenal,0,2,Arsenal,G Scott,12,10,3,5,4,6,10,14,0,2,1,0,0,3,false,true,false
+2019-2020_CHELSEA_MAN CITY,2019-2020,31,2020-06-25 20:15:00.000,Chelsea,Man City,1,0,Chelsea,2,1,Chelsea,S Attwell,15,11,10,2,5,7,13,3,1,1,0,1,3,0,true,false,false
+2019-2020_ASTON VILLA_WOLVES,2019-2020,32,2020-06-27 12:30:00.000,Aston Villa,Wolves,0,0,DRAW,0,1,Wolves,C Pawson,11,9,1,2,2,2,16,16,1,1,0,0,0,3,false,true,false
+2019-2020_WATFORD_SOUTHAMPTON,2019-2020,32,2020-06-28 16:30:00.000,Watford,Southampton,0,1,Southampton,1,3,Southampton,M Oliver,8,11,0,7,5,3,18,9,3,0,0,0,0,3,false,true,false
+2019-2020_CRYSTAL PALACE_BURNLEY,2019-2020,32,2020-06-29 20:00:00.000,Crystal Palace,Burnley,0,0,DRAW,0,1,Burnley,S Hooper,17,8,4,4,9,1,12,13,1,1,0,0,0,3,false,true,false
+2019-2020_BRIGHTON_MAN UNITED,2019-2020,32,2020-06-30 20:15:00.000,Brighton,Man United,0,2,Man United,0,3,Man United,A Marriner,8,12,2,6,4,5,10,9,0,1,0,0,0,3,false,true,false
+2019-2020_ARSENAL_NORWICH,2019-2020,32,2020-07-01 18:00:00.000,Arsenal,Norwich,2,0,Arsenal,4,0,Arsenal,P Bankes,13,8,8,2,6,2,10,10,1,4,0,0,3,0,true,false,false
+2019-2020_BOURNEMOUTH_NEWCASTLE,2019-2020,32,2020-07-01 18:00:00.000,Bournemouth,Newcastle,0,2,Newcastle,1,4,Newcastle,K Friend,12,12,1,7,6,3,11,10,2,0,0,0,0,3,false,true,false
+2019-2020_EVERTON_LEICESTER,2019-2020,32,2020-07-01 18:00:00.000,Everton,Leicester,2,0,Everton,2,1,Everton,D Coote,7,15,2,3,3,5,13,10,1,1,0,0,3,0,true,false,false
+2019-2020_WEST HAM_CHELSEA,2019-2020,32,2020-07-01 20:15:00.000,West Ham,Chelsea,1,1,DRAW,3,2,West Ham,M Atkinson,10,17,4,6,2,3,10,9,2,1,0,0,3,0,true,false,false
+2019-2020_SHEFFIELD UNITED_TOTTENHAM,2019-2020,32,2020-07-02 18:00:00.000,Sheffield United,Tottenham,1,0,Sheffield United,3,1,Sheffield United,C Kavanagh,7,9,5,2,1,6,13,13,2,0,0,0,3,0,true,false,false
+2019-2020_MAN CITY_LIVERPOOL,2019-2020,32,2020-07-02 20:15:00.000,Man City,Liverpool,3,0,Man City,4,0,Man City,A Taylor,14,11,6,3,3,3,8,7,2,2,0,0,3,0,true,false,false
+2019-2020_NORWICH_BRIGHTON,2019-2020,33,2020-07-04 12:30:00.000,Norwich,Brighton,0,1,Brighton,0,1,Brighton,S Attwell,12,8,1,2,0,2,11,13,2,2,0,0,0,3,false,true,false
+2019-2020_LEICESTER_CRYSTAL PALACE,2019-2020,33,2020-07-04 15:00:00.000,Leicester,Crystal Palace,0,0,DRAW,3,0,Leicester,J Moss,15,7,4,1,3,7,18,8,2,1,0,0,3,0,true,false,false
+2019-2020_MAN UNITED_BOURNEMOUTH,2019-2020,33,2020-07-04 15:00:00.000,Man United,Bournemouth,3,1,Man United,5,2,Man United,M Dean,19,7,10,3,8,3,13,12,0,1,0,0,3,0,true,false,false
+2019-2020_WOLVES_ARSENAL,2019-2020,33,2020-07-04 17:30:00.000,Wolves,Arsenal,0,1,Arsenal,0,2,Arsenal,M Oliver,10,8,1,5,3,5,6,11,2,4,0,0,0,3,false,true,false
+2019-2020_CHELSEA_WATFORD,2019-2020,33,2020-07-04 20:00:00.000,Chelsea,Watford,2,0,Chelsea,3,0,Chelsea,K Friend,21,7,9,3,5,3,9,12,0,2,0,0,3,0,true,false,false
+2019-2020_BURNLEY_SHEFFIELD UNITED,2019-2020,33,2020-07-05 12:00:00.000,Burnley,Sheffield United,1,0,Burnley,1,1,DRAW,P Bankes,9,10,4,3,3,9,8,14,0,0,0,0,1,1,false,false,true
+2019-2020_NEWCASTLE_WEST HAM,2019-2020,33,2020-07-05 14:15:00.000,Newcastle,West Ham,1,1,DRAW,2,2,DRAW,C Pawson,11,17,4,7,6,4,9,11,0,0,0,0,1,1,false,false,true
+2019-2020_LIVERPOOL_ASTON VILLA,2019-2020,33,2020-07-05 16:30:00.000,Liverpool,Aston Villa,0,0,DRAW,2,0,Liverpool,P Tierney,6,9,4,3,7,5,18,8,1,1,0,0,3,0,true,false,false
+2019-2020_SOUTHAMPTON_MAN CITY,2019-2020,33,2020-07-05 19:00:00.000,Southampton,Man City,1,0,Southampton,1,0,Southampton,A Marriner,8,26,4,6,2,13,6,7,1,2,0,0,3,0,true,false,false
+2019-2020_TOTTENHAM_EVERTON,2019-2020,33,2020-07-06 20:00:00.000,Tottenham,Everton,1,0,Tottenham,1,0,Tottenham,G Scott,12,11,2,3,5,6,14,18,3,2,0,0,3,0,true,false,false
+2019-2020_CRYSTAL PALACE_CHELSEA,2019-2020,34,2020-07-07 18:00:00.000,Crystal Palace,Chelsea,1,2,Chelsea,2,3,Chelsea,D Coote,13,14,4,6,7,9,11,10,1,0,0,0,0,3,false,true,false
+2019-2020_WATFORD_NORWICH,2019-2020,34,2020-07-07 18:00:00.000,Watford,Norwich,1,1,DRAW,2,1,Watford,A Taylor,9,12,4,3,4,3,11,15,2,4,0,0,3,0,true,false,false
+2019-2020_ARSENAL_LEICESTER,2019-2020,34,2020-07-07 20:15:00.000,Arsenal,Leicester,1,0,Arsenal,1,1,DRAW,C Kavanagh,11,13,7,5,10,1,10,14,1,0,1,0,1,1,false,false,true
+2019-2020_MAN CITY_NEWCASTLE,2019-2020,34,2020-07-08 18:00:00.000,Man City,Newcastle,2,0,Man City,5,0,Man City,A Madley,23,6,9,1,8,1,12,7,0,0,0,0,3,0,true,false,false
+2019-2020_SHEFFIELD UNITED_WOLVES,2019-2020,34,2020-07-08 18:00:00.000,Sheffield United,Wolves,0,0,DRAW,1,0,Sheffield United,M Atkinson,7,6,3,1,6,1,5,6,2,0,0,0,3,0,true,false,false
+2019-2020_WEST HAM_BURNLEY,2019-2020,34,2020-07-08 18:00:00.000,West Ham,Burnley,0,1,Burnley,0,1,Burnley,M Oliver,21,8,5,4,10,3,7,7,1,1,0,0,0,3,false,true,false
+2019-2020_BRIGHTON_LIVERPOOL,2019-2020,34,2020-07-08 20:15:00.000,Brighton,Liverpool,1,2,Liverpool,1,3,Liverpool,C Pawson,12,19,2,8,6,10,7,15,1,4,0,0,0,3,false,true,false
+2019-2020_BOURNEMOUTH_TOTTENHAM,2019-2020,34,2020-07-09 18:00:00.000,Bournemouth,Tottenham,0,0,DRAW,0,0,DRAW,P Tierney,9,9,2,0,8,12,11,14,3,2,0,0,1,1,false,false,true
+2019-2020_EVERTON_SOUTHAMPTON,2019-2020,34,2020-07-09 18:00:00.000,Everton,Southampton,1,1,DRAW,1,1,DRAW,L Mason,11,17,4,4,3,5,13,14,3,3,0,0,1,1,false,false,true
+2019-2020_ASTON VILLA_MAN UNITED,2019-2020,34,2020-07-09 20:15:00.000,Aston Villa,Man United,0,2,Man United,0,3,Man United,J Moss,9,14,1,6,3,5,7,13,2,3,0,0,0,3,false,true,false
+2019-2020_NORWICH_WEST HAM,2019-2020,35,2020-07-11 12:30:00.000,Norwich,West Ham,0,2,West Ham,0,4,West Ham,K Friend,11,19,2,7,1,6,9,8,1,0,0,0,0,3,false,true,false
+2019-2020_WATFORD_NEWCASTLE,2019-2020,35,2020-07-11 12:30:00.000,Watford,Newcastle,0,1,Newcastle,2,1,Watford,C Pawson,17,8,5,4,2,4,23,15,1,4,0,0,3,0,true,false,false
+2019-2020_LIVERPOOL_BURNLEY,2019-2020,35,2020-07-11 15:00:00.000,Liverpool,Burnley,1,0,Liverpool,1,1,DRAW,D Coote,23,6,9,2,12,6,7,4,1,2,0,0,1,1,false,false,true
+2019-2020_SHEFFIELD UNITED_CHELSEA,2019-2020,35,2020-07-11 17:30:00.000,Sheffield United,Chelsea,2,0,Sheffield United,3,0,Sheffield United,A Marriner,9,15,4,4,4,6,8,6,1,0,0,0,3,0,true,false,false
+2019-2020_BRIGHTON_MAN CITY,2019-2020,35,2020-07-11 20:00:00.000,Brighton,Man City,0,2,Man City,0,5,Man City,G Scott,3,26,0,8,2,7,7,3,1,0,0,0,0,3,false,true,false
+2019-2020_WOLVES_EVERTON,2019-2020,35,2020-07-12 12:00:00.000,Wolves,Everton,1,0,Wolves,3,0,Wolves,A Taylor,14,6,7,2,5,2,9,9,0,2,0,0,3,0,true,false,false
+2019-2020_ASTON VILLA_CRYSTAL PALACE,2019-2020,35,2020-07-12 14:15:00.000,Aston Villa,Crystal Palace,1,0,Aston Villa,2,0,Aston Villa,M Atkinson,12,9,9,5,5,1,21,21,2,4,0,1,3,0,true,false,false
+2019-2020_TOTTENHAM_ARSENAL,2019-2020,35,2020-07-12 16:30:00.000,Tottenham,Arsenal,1,1,DRAW,2,1,Tottenham,M Oliver,15,13,9,4,6,5,16,11,5,3,0,0,3,0,true,false,false
+2019-2020_BOURNEMOUTH_LEICESTER,2019-2020,35,2020-07-12 19:00:00.000,Bournemouth,Leicester,0,1,Leicester,4,1,Bournemouth,S Attwell,10,13,4,5,2,6,11,12,2,1,0,1,3,0,true,false,false
+2019-2020_MAN UNITED_SOUTHAMPTON,2019-2020,35,2020-07-13 20:00:00.000,Man United,Southampton,2,1,Man United,2,2,DRAW,C Kavanagh,8,9,4,5,4,6,14,15,1,3,0,0,1,1,false,false,true
+2019-2020_CHELSEA_NORWICH,2019-2020,36,2020-07-14 20:15:00.000,Chelsea,Norwich,1,0,Chelsea,1,0,Chelsea,J Moss,22,2,6,0,8,1,10,9,2,2,0,0,3,0,true,false,false
+2019-2020_BURNLEY_WOLVES,2019-2020,36,2020-07-15 18:00:00.000,Burnley,Wolves,0,0,DRAW,1,1,DRAW,M Dean,9,14,1,5,3,8,10,8,0,0,0,0,1,1,false,false,true
+2019-2020_MAN CITY_BOURNEMOUTH,2019-2020,36,2020-07-15 18:00:00.000,Man City,Bournemouth,2,0,Man City,2,1,Man City,L Mason,8,15,4,3,3,5,10,10,1,1,0,0,3,0,true,false,false
+2019-2020_NEWCASTLE_TOTTENHAM,2019-2020,36,2020-07-15 18:00:00.000,Newcastle,Tottenham,0,1,Tottenham,1,3,Tottenham,D Coote,22,8,6,5,5,4,6,13,2,3,0,0,0,3,false,true,false
+2019-2020_ARSENAL_LIVERPOOL,2019-2020,36,2020-07-15 20:15:00.000,Arsenal,Liverpool,2,1,Arsenal,2,1,Arsenal,P Tierney,3,24,2,8,2,13,14,10,3,1,0,0,3,0,true,false,false
+2019-2020_EVERTON_ASTON VILLA,2019-2020,36,2020-07-16 18:00:00.000,Everton,Aston Villa,0,0,DRAW,1,1,DRAW,A Taylor,9,15,1,1,5,5,15,13,2,1,0,0,1,1,false,false,true
+2019-2020_LEICESTER_SHEFFIELD UNITED,2019-2020,36,2020-07-16 18:00:00.000,Leicester,Sheffield United,1,0,Leicester,2,0,Leicester,M Oliver,15,5,7,1,9,5,12,10,1,2,0,0,3,0,true,false,false
+2019-2020_CRYSTAL PALACE_MAN UNITED,2019-2020,36,2020-07-16 20:15:00.000,Crystal Palace,Man United,0,1,Man United,0,2,Man United,G Scott,13,17,5,5,2,7,10,15,1,2,0,0,0,3,false,true,false
+2019-2020_SOUTHAMPTON_BRIGHTON,2019-2020,36,2020-07-16 20:15:00.000,Southampton,Brighton,0,1,Brighton,1,1,DRAW,A Marriner,21,10,6,2,8,2,6,10,1,0,0,0,1,1,false,false,true
+2019-2020_WEST HAM_WATFORD,2019-2020,36,2020-07-17 20:00:00.000,West Ham,Watford,3,0,West Ham,3,1,West Ham,M Atkinson,10,14,4,3,9,3,11,11,0,2,0,0,3,0,true,false,false
+2019-2020_NORWICH_BURNLEY,2019-2020,37,2020-07-18 17:30:00.000,Norwich,Burnley,0,1,Burnley,0,2,Burnley,K Friend,6,23,2,8,6,8,9,16,0,0,2,0,0,3,false,true,false
+2019-2020_BOURNEMOUTH_SOUTHAMPTON,2019-2020,37,2020-07-19 14:00:00.000,Bournemouth,Southampton,0,1,Southampton,0,2,Southampton,C Pawson,11,16,3,8,12,6,12,11,2,2,0,0,0,3,false,true,false
+2019-2020_TOTTENHAM_LEICESTER,2019-2020,37,2020-07-19 16:00:00.000,Tottenham,Leicester,3,0,Tottenham,3,0,Tottenham,A Taylor,7,24,3,6,4,13,15,10,2,1,0,0,3,0,true,false,false
+2019-2020_BRIGHTON_NEWCASTLE,2019-2020,37,2020-07-20 18:00:00.000,Brighton,Newcastle,0,0,DRAW,0,0,DRAW,S Hooper,11,12,3,1,9,7,13,12,4,2,0,0,1,1,false,false,true
+2019-2020_SHEFFIELD UNITED_EVERTON,2019-2020,37,2020-07-20 18:00:00.000,Sheffield United,Everton,0,0,DRAW,0,1,Everton,S Attwell,8,5,0,2,7,1,11,19,1,3,0,0,0,3,false,true,false
+2019-2020_WOLVES_CRYSTAL PALACE,2019-2020,37,2020-07-20 20:15:00.000,Wolves,Crystal Palace,1,0,Wolves,2,0,Wolves,P Bankes,11,7,5,3,5,2,11,15,2,1,0,0,3,0,true,false,false
+2019-2020_WATFORD_MAN CITY,2019-2020,37,2020-07-21 18:00:00.000,Watford,Man City,0,2,Man City,0,4,Man City,M Oliver,2,26,0,10,0,8,14,11,2,0,0,0,0,3,false,true,false
+2019-2020_ASTON VILLA_ARSENAL,2019-2020,37,2020-07-21 20:15:00.000,Aston Villa,Arsenal,1,0,Aston Villa,1,0,Aston Villa,C Kavanagh,8,7,3,0,8,9,13,19,2,4,0,0,3,0,true,false,false
+2019-2020_MAN UNITED_WEST HAM,2019-2020,37,2020-07-22 18:00:00.000,Man United,West Ham,0,1,West Ham,1,1,DRAW,P Tierney,11,12,4,3,2,3,10,9,3,1,0,0,1,1,false,false,true
+2019-2020_LIVERPOOL_CHELSEA,2019-2020,37,2020-07-22 20:15:00.000,Liverpool,Chelsea,3,1,Liverpool,5,3,Liverpool,A Marriner,10,10,7,5,6,0,8,11,1,0,0,0,3,0,true,false,false
+2019-2020_ARSENAL_WATFORD,2019-2020,38,2020-07-26 16:00:00.000,Arsenal,Watford,3,1,Arsenal,3,2,Arsenal,M Dean,13,19,5,6,4,8,9,12,3,3,0,0,3,0,true,false,false
+2019-2020_BURNLEY_BRIGHTON,2019-2020,38,2020-07-26 16:00:00.000,Burnley,Brighton,1,1,DRAW,1,2,Brighton,J Moss,13,14,2,4,6,7,11,11,3,0,0,0,0,3,false,true,false
+2019-2020_CHELSEA_WOLVES,2019-2020,38,2020-07-26 16:00:00.000,Chelsea,Wolves,2,0,Chelsea,2,0,Chelsea,S Attwell,11,5,3,1,3,3,10,16,2,3,0,0,3,0,true,false,false
+2019-2020_CRYSTAL PALACE_TOTTENHAM,2019-2020,38,2020-07-26 16:00:00.000,Crystal Palace,Tottenham,0,1,Tottenham,1,1,DRAW,A Marriner,13,7,2,2,7,2,11,13,3,2,0,0,1,1,false,false,true
+2019-2020_EVERTON_BOURNEMOUTH,2019-2020,38,2020-07-26 16:00:00.000,Everton,Bournemouth,1,2,Bournemouth,1,3,Bournemouth,C Kavanagh,13,13,5,7,2,5,11,9,1,0,0,0,0,3,false,true,false
+2019-2020_LEICESTER_MAN UNITED,2019-2020,38,2020-07-26 16:00:00.000,Leicester,Man United,0,0,DRAW,0,2,Man United,M Atkinson,14,7,3,3,3,3,12,11,1,4,1,0,0,3,false,true,false
+2019-2020_MAN CITY_NORWICH,2019-2020,38,2020-07-26 16:00:00.000,Man City,Norwich,2,0,Man City,5,0,Man City,C Pawson,31,5,10,4,9,0,7,4,1,1,0,0,3,0,true,false,false
+2019-2020_NEWCASTLE_LIVERPOOL,2019-2020,38,2020-07-26 16:00:00.000,Newcastle,Liverpool,1,1,DRAW,1,3,Liverpool,A Taylor,3,14,2,6,2,4,11,5,1,0,0,0,0,3,false,true,false
+2019-2020_SOUTHAMPTON_SHEFFIELD UNITED,2019-2020,38,2020-07-26 16:00:00.000,Southampton,Sheffield United,0,1,Sheffield United,3,1,Southampton,P Bankes,13,5,4,3,9,1,9,16,0,1,0,0,3,0,true,false,false
+2019-2020_WEST HAM_ASTON VILLA,2019-2020,38,2020-07-26 16:00:00.000,West Ham,Aston Villa,0,0,DRAW,1,1,DRAW,M Oliver,10,13,1,4,0,7,16,13,2,1,0,0,1,1,false,false,true

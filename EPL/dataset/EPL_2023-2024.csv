@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+2023-2024_BURNLEY_MAN CITY,2023-2024,1,2023-08-11 20:00:00.000,Burnley,Man City,0,2,Man City,0,3,Man City,C Pawson,6,17,1,8,6,5,11,8,0,0,1,0,0,3,false,true,false
+2023-2024_ARSENAL_NOTT'M FOREST,2023-2024,1,2023-08-12 12:30:00.000,Arsenal,Nott'm Forest,2,0,Arsenal,2,1,Arsenal,M Oliver,15,6,7,2,8,3,12,12,2,2,0,0,3,0,true,false,false
+2023-2024_BOURNEMOUTH_WEST HAM,2023-2024,1,2023-08-12 15:00:00.000,Bournemouth,West Ham,0,0,DRAW,1,1,DRAW,P Bankes,14,16,5,3,10,4,9,14,1,4,0,0,1,1,false,false,true
+2023-2024_BRIGHTON_LUTON,2023-2024,1,2023-08-12 15:00:00.000,Brighton,Luton,1,0,Brighton,4,1,Brighton,D Coote,27,9,12,3,6,7,11,12,2,2,0,0,3,0,true,false,false
+2023-2024_EVERTON_FULHAM,2023-2024,1,2023-08-12 15:00:00.000,Everton,Fulham,0,0,DRAW,0,1,Fulham,S Attwell,19,9,9,2,10,4,12,6,0,2,0,0,0,3,false,true,false
+2023-2024_SHEFFIELD UNITED_CRYSTAL PALACE,2023-2024,1,2023-08-12 15:00:00.000,Sheffield United,Crystal Palace,0,0,DRAW,0,1,Crystal Palace,J Brooks,8,24,1,8,5,5,18,11,3,0,0,0,0,3,false,true,false
+2023-2024_NEWCASTLE_ASTON VILLA,2023-2024,1,2023-08-12 17:30:00.000,Newcastle,Aston Villa,2,1,Newcastle,5,1,Newcastle,A Madley,17,16,13,6,6,5,12,17,4,4,0,0,3,0,true,false,false
+2023-2024_BRENTFORD_TOTTENHAM,2023-2024,1,2023-08-13 14:00:00.000,Brentford,Tottenham,2,2,DRAW,2,2,DRAW,R Jones,11,18,6,6,3,6,12,13,1,4,0,0,1,1,false,false,true
+2023-2024_CHELSEA_LIVERPOOL,2023-2024,1,2023-08-13 16:30:00.000,Chelsea,Liverpool,1,1,DRAW,1,1,DRAW,A Taylor,10,13,4,1,4,4,5,12,3,3,0,0,1,1,false,false,true
+2023-2024_MAN UNITED_WOLVES,2023-2024,1,2023-08-14 20:00:00.000,Man United,Wolves,0,0,DRAW,1,0,Man United,S Hooper,15,23,3,6,8,7,14,10,2,3,0,0,3,0,true,false,false
+2023-2024_NOTT'M FOREST_SHEFFIELD UNITED,2023-2024,2,2023-08-18 19:45:00.000,Nott'm Forest,Sheffield United,1,0,Nott'm Forest,2,1,Nott'm Forest,P Bankes,16,7,4,3,6,7,5,9,2,3,0,0,3,0,true,false,false
+2023-2024_FULHAM_BRENTFORD,2023-2024,2,2023-08-19 15:00:00.000,Fulham,Brentford,0,1,Brentford,0,3,Brentford,D Bond,10,17,2,8,5,5,13,12,2,2,1,0,0,3,false,true,false
+2023-2024_LIVERPOOL_BOURNEMOUTH,2023-2024,2,2023-08-19 15:00:00.000,Liverpool,Bournemouth,2,1,Liverpool,3,1,Liverpool,T Bramall,26,13,10,5,10,2,11,13,1,3,1,0,3,0,true,false,false
+2023-2024_WOLVES_BRIGHTON,2023-2024,2,2023-08-19 15:00:00.000,Wolves,Brighton,0,1,Brighton,1,4,Brighton,A Madley,16,16,5,8,5,3,14,11,3,6,1,0,0,3,false,true,false
+2023-2024_TOTTENHAM_MAN UNITED,2023-2024,2,2023-08-19 17:30:00.000,Tottenham,Man United,0,0,DRAW,2,0,Tottenham,M Oliver,17,22,6,6,5,6,9,8,1,3,0,0,3,0,true,false,false
+2023-2024_MAN CITY_NEWCASTLE,2023-2024,2,2023-08-19 20:00:00.000,Man City,Newcastle,1,0,Man City,1,0,Man City,R Jones,14,7,4,1,3,0,12,11,1,5,0,0,3,0,true,false,false
+2023-2024_ASTON VILLA_EVERTON,2023-2024,2,2023-08-20 14:00:00.000,Aston Villa,Everton,2,0,Aston Villa,4,0,Aston Villa,A Taylor,13,9,7,2,7,6,8,12,3,4,0,0,3,0,true,false,false
+2023-2024_WEST HAM_CHELSEA,2023-2024,2,2023-08-20 16:30:00.000,West Ham,Chelsea,1,1,DRAW,3,1,West Ham,J Brooks,12,17,6,4,3,9,12,9,2,3,1,0,3,0,true,false,false
+2023-2024_CRYSTAL PALACE_ARSENAL,2023-2024,2,2023-08-21 20:00:00.000,Crystal Palace,Arsenal,0,0,DRAW,0,1,Arsenal,D Coote,14,14,2,3,1,8,14,10,2,1,0,1,0,3,false,true,false
+2023-2024_CHELSEA_LUTON,2023-2024,3,2023-08-25 20:00:00.000,Chelsea,Luton,1,0,Chelsea,3,0,Chelsea,R Jones,19,11,8,1,6,4,15,12,2,3,0,0,3,0,true,false,false
+2023-2024_BOURNEMOUTH_TOTTENHAM,2023-2024,3,2023-08-26 12:30:00.000,Bournemouth,Tottenham,0,1,Tottenham,0,2,Tottenham,T Robinson,11,17,3,6,6,2,18,11,1,3,0,0,0,3,false,true,false
+2023-2024_ARSENAL_FULHAM,2023-2024,3,2023-08-26 15:00:00.000,Arsenal,Fulham,0,1,Fulham,2,2,DRAW,P Tierney,19,8,11,3,8,3,6,5,0,3,0,1,1,1,false,false,true
+2023-2024_BRENTFORD_CRYSTAL PALACE,2023-2024,3,2023-08-26 15:00:00.000,Brentford,Crystal Palace,1,0,Brentford,1,1,DRAW,P Bankes,12,15,1,5,8,6,9,15,0,0,0,0,1,1,false,false,true
+2023-2024_EVERTON_WOLVES,2023-2024,3,2023-08-26 15:00:00.000,Everton,Wolves,0,0,DRAW,0,1,Wolves,C Pawson,15,11,7,2,7,0,10,14,3,4,0,0,0,3,false,true,false
+2023-2024_MAN UNITED_NOTT'M FOREST,2023-2024,3,2023-08-26 15:00:00.000,Man United,Nott'm Forest,1,2,Nott'm Forest,3,2,Man United,S Attwell,18,9,9,4,11,3,13,11,4,4,0,1,3,0,true,false,false
+2023-2024_BRIGHTON_WEST HAM,2023-2024,3,2023-08-26 17:30:00.000,Brighton,West Ham,0,1,West Ham,1,3,West Ham,A Taylor,25,12,10,3,17,4,10,9,1,3,0,0,0,3,false,true,false
+2023-2024_BURNLEY_ASTON VILLA,2023-2024,3,2023-08-27 14:00:00.000,Burnley,Aston Villa,0,2,Aston Villa,1,3,Aston Villa,M Salisbury,9,16,2,6,4,6,12,11,2,0,0,0,0,3,false,true,false
+2023-2024_SHEFFIELD UNITED_MAN CITY,2023-2024,3,2023-08-27 14:00:00.000,Sheffield United,Man City,0,0,DRAW,1,2,Man City,J Gillett,6,30,2,9,1,12,11,2,3,0,0,0,0,3,false,true,false
+2023-2024_NEWCASTLE_LIVERPOOL,2023-2024,3,2023-08-27 16:30:00.000,Newcastle,Liverpool,1,0,Newcastle,1,2,Liverpool,J Brooks,23,9,8,4,5,9,16,10,1,2,0,1,0,3,false,true,false
+2023-2024_LUTON_WEST HAM,2023-2024,4,2023-09-01 20:00:00.000,Luton,West Ham,0,1,West Ham,1,2,West Ham,P Tierney,16,9,1,3,9,6,8,13,1,1,0,0,0,3,false,true,false
+2023-2024_SHEFFIELD UNITED_EVERTON,2023-2024,4,2023-09-02 12:30:00.000,Sheffield United,Everton,2,1,Sheffield United,2,2,DRAW,A Madley,13,16,8,6,4,6,11,13,1,2,0,0,1,1,false,false,true
+2023-2024_BRENTFORD_BOURNEMOUTH,2023-2024,4,2023-09-02 15:00:00.000,Brentford,Bournemouth,1,1,DRAW,2,2,DRAW,R Madley,21,12,7,5,5,2,6,13,1,2,0,0,1,1,false,false,true
+2023-2024_BURNLEY_TOTTENHAM,2023-2024,4,2023-09-02 15:00:00.000,Burnley,Tottenham,1,2,Tottenham,2,5,Tottenham,D England,16,20,4,10,7,4,15,9,4,3,0,0,0,3,false,true,false
+2023-2024_CHELSEA_NOTT'M FOREST,2023-2024,4,2023-09-02 15:00:00.000,Chelsea,Nott'm Forest,0,0,DRAW,0,1,Nott'm Forest,T Robinson,21,7,2,3,8,0,10,9,3,4,0,0,0,3,false,true,false
+2023-2024_MAN CITY_FULHAM,2023-2024,4,2023-09-02 15:00:00.000,Man City,Fulham,2,1,Man City,5,1,Man City,M Oliver,7,6,5,4,4,5,12,12,2,4,0,0,3,0,true,false,false
+2023-2024_BRIGHTON_NEWCASTLE,2023-2024,4,2023-09-02 17:30:00.000,Brighton,Newcastle,1,0,Brighton,3,1,Brighton,S Attwell,15,9,6,2,5,3,14,17,4,4,0,0,3,0,true,false,false
+2023-2024_CRYSTAL PALACE_WOLVES,2023-2024,4,2023-09-03 14:00:00.000,Crystal Palace,Wolves,0,0,DRAW,3,2,Crystal Palace,R Jones,16,12,11,4,4,2,12,12,1,3,0,0,3,0,true,false,false
+2023-2024_LIVERPOOL_ASTON VILLA,2023-2024,4,2023-09-03 14:00:00.000,Liverpool,Aston Villa,2,0,Liverpool,3,0,Liverpool,S Hooper,17,9,4,3,7,3,12,7,0,1,0,0,3,0,true,false,false
+2023-2024_ARSENAL_MAN UNITED,2023-2024,4,2023-09-03 16:30:00.000,Arsenal,Man United,1,1,DRAW,3,1,Arsenal,A Taylor,17,10,5,2,12,3,8,7,2,3,0,0,3,0,true,false,false
+2023-2024_WOLVES_LIVERPOOL,2023-2024,5,2023-09-16 12:30:00.000,Wolves,Liverpool,1,0,Wolves,1,3,Liverpool,M Oliver,11,16,2,6,4,4,10,4,1,3,0,0,0,3,false,true,false
+2023-2024_ASTON VILLA_CRYSTAL PALACE,2023-2024,5,2023-09-16 15:00:00.000,Aston Villa,Crystal Palace,0,0,DRAW,3,1,Aston Villa,D England,16,6,5,3,4,2,13,9,5,3,0,0,3,0,true,false,false
+2023-2024_FULHAM_LUTON,2023-2024,5,2023-09-16 15:00:00.000,Fulham,Luton,0,0,DRAW,1,0,Fulham,M Salisbury,13,7,2,2,6,2,6,14,2,2,0,0,3,0,true,false,false
+2023-2024_MAN UNITED_BRIGHTON,2023-2024,5,2023-09-16 15:00:00.000,Man United,Brighton,0,1,Brighton,1,3,Brighton,J Gillett,14,10,4,8,8,1,8,9,2,2,0,0,0,3,false,true,false
+2023-2024_TOTTENHAM_SHEFFIELD UNITED,2023-2024,5,2023-09-16 15:00:00.000,Tottenham,Sheffield United,0,0,DRAW,2,1,Tottenham,P Bankes,28,7,10,5,15,2,13,14,6,5,0,1,3,0,true,false,false
+2023-2024_WEST HAM_MAN CITY,2023-2024,5,2023-09-16 15:00:00.000,West Ham,Man City,1,0,West Ham,1,3,Man City,A Madley,6,29,3,15,4,11,7,11,3,2,0,0,0,3,false,true,false
+2023-2024_NEWCASTLE_BRENTFORD,2023-2024,5,2023-09-16 17:30:00.000,Newcastle,Brentford,0,0,DRAW,1,0,Newcastle,C Pawson,9,11,2,2,8,3,8,12,3,5,0,0,3,0,true,false,false
+2023-2024_BOURNEMOUTH_CHELSEA,2023-2024,5,2023-09-17 14:00:00.000,Bournemouth,Chelsea,0,0,DRAW,0,0,DRAW,D Coote,13,14,4,6,1,7,15,20,1,5,0,0,1,1,false,false,true
+2023-2024_EVERTON_ARSENAL,2023-2024,5,2023-09-17 16:30:00.000,Everton,Arsenal,0,0,DRAW,0,1,Arsenal,S Hooper,8,13,1,4,1,11,12,10,1,1,0,0,0,3,false,true,false
+2023-2024_NOTT'M FOREST_BURNLEY,2023-2024,5,2023-09-18 19:45:00.000,Nott'm Forest,Burnley,0,1,Burnley,1,1,DRAW,R Jones,14,10,4,3,5,4,16,10,2,3,0,1,1,1,false,false,true
+2023-2024_CRYSTAL PALACE_FULHAM,2023-2024,6,2023-09-23 15:00:00.000,Crystal Palace,Fulham,0,0,DRAW,0,0,DRAW,P Tierney,7,10,3,5,3,2,10,15,3,2,0,0,1,1,false,false,true
+2023-2024_LUTON_WOLVES,2023-2024,6,2023-09-23 15:00:00.000,Luton,Wolves,0,0,DRAW,1,1,DRAW,J Smith,20,3,4,3,10,1,12,17,0,2,0,1,1,1,false,false,true
+2023-2024_MAN CITY_NOTT'M FOREST,2023-2024,6,2023-09-23 15:00:00.000,Man City,Nott'm Forest,2,0,Man City,2,0,Man City,A Taylor,7,10,4,3,6,6,5,17,3,7,1,0,3,0,true,false,false
+2023-2024_BRENTFORD_EVERTON,2023-2024,6,2023-09-23 17:30:00.000,Brentford,Everton,1,1,DRAW,1,3,Everton,M Oliver,12,18,2,6,1,4,9,12,2,2,0,0,0,3,false,true,false
+2023-2024_BURNLEY_MAN UNITED,2023-2024,6,2023-09-23 20:00:00.000,Burnley,Man United,0,1,Man United,0,1,Man United,T Harrington,12,11,4,4,9,5,6,12,1,2,0,0,0,3,false,true,false
+2023-2024_ARSENAL_TOTTENHAM,2023-2024,6,2023-09-24 14:00:00.000,Arsenal,Tottenham,1,1,DRAW,2,2,DRAW,R Jones,13,13,6,5,11,4,12,19,3,4,0,0,1,1,false,false,true
+2023-2024_BRIGHTON_BOURNEMOUTH,2023-2024,6,2023-09-24 14:00:00.000,Brighton,Bournemouth,1,1,DRAW,3,1,Brighton,J Brooks,13,12,4,4,4,4,12,17,3,3,0,0,3,0,true,false,false
+2023-2024_CHELSEA_ASTON VILLA,2023-2024,6,2023-09-24 14:00:00.000,Chelsea,Aston Villa,0,0,DRAW,0,1,Aston Villa,J Gillett,10,15,4,7,5,11,9,11,2,3,0,0,0,3,false,true,false
+2023-2024_LIVERPOOL_WEST HAM,2023-2024,6,2023-09-24 14:00:00.000,Liverpool,West Ham,1,1,DRAW,3,1,Liverpool,C Kavanagh,22,11,7,4,7,4,12,13,0,2,0,0,3,0,true,false,false
+2023-2024_SHEFFIELD UNITED_NEWCASTLE,2023-2024,6,2023-09-24 16:30:00.000,Sheffield United,Newcastle,0,3,Newcastle,0,8,Newcastle,S Attwell,9,22,1,15,2,6,12,8,3,0,0,0,0,3,false,true,false
+2023-2024_ASTON VILLA_BRIGHTON,2023-2024,7,2023-09-30 12:30:00.000,Aston Villa,Brighton,3,0,Aston Villa,6,1,Aston Villa,A Madley,19,11,9,3,1,3,19,21,4,4,0,0,3,0,true,false,false
+2023-2024_BOURNEMOUTH_ARSENAL,2023-2024,7,2023-09-30 15:00:00.000,Bournemouth,Arsenal,0,2,Arsenal,0,4,Arsenal,M Salisbury,8,15,1,8,6,6,11,10,0,1,0,0,0,3,false,true,false
+2023-2024_EVERTON_LUTON,2023-2024,7,2023-09-30 15:00:00.000,Everton,Luton,1,2,Luton,1,2,Luton,A Taylor,23,9,5,2,3,6,8,10,0,1,0,0,0,3,false,true,false
+2023-2024_MAN UNITED_CRYSTAL PALACE,2023-2024,7,2023-09-30 15:00:00.000,Man United,Crystal Palace,0,1,Crystal Palace,0,1,Crystal Palace,C Kavanagh,19,8,4,2,10,4,10,8,3,2,0,0,0,3,false,true,false
+2023-2024_NEWCASTLE_BURNLEY,2023-2024,7,2023-09-30 15:00:00.000,Newcastle,Burnley,1,0,Newcastle,2,0,Newcastle,T Bramall,20,8,8,2,5,3,7,15,1,3,0,0,3,0,true,false,false
+2023-2024_WEST HAM_SHEFFIELD UNITED,2023-2024,7,2023-09-30 15:00:00.000,West Ham,Sheffield United,2,0,West Ham,2,0,West Ham,G Scott,20,16,9,2,7,4,6,9,1,1,0,0,3,0,true,false,false
+2023-2024_WOLVES_MAN CITY,2023-2024,7,2023-09-30 15:00:00.000,Wolves,Man City,1,0,Wolves,2,1,Wolves,C Pawson,3,23,1,8,0,6,18,12,5,4,0,0,3,0,true,false,false
+2023-2024_TOTTENHAM_LIVERPOOL,2023-2024,7,2023-09-30 17:30:00.000,Tottenham,Liverpool,1,1,DRAW,2,1,Tottenham,S Hooper,24,12,8,4,12,5,11,17,5,4,0,2,3,0,true,false,false
+2023-2024_NOTT'M FOREST_BRENTFORD,2023-2024,7,2023-10-01 14:00:00.000,Nott'm Forest,Brentford,0,0,DRAW,1,1,DRAW,P Tierney,6,18,1,5,1,11,6,10,1,2,1,0,1,1,false,false,true
+2023-2024_FULHAM_CHELSEA,2023-2024,7,2023-10-02 20:00:00.000,Fulham,Chelsea,0,2,Chelsea,0,2,Chelsea,T Robinson,10,11,3,4,8,1,15,12,1,4,0,0,0,3,false,true,false
+2023-2024_LUTON_BURNLEY,2023-2024,7,2023-10-03 19:30:00.000,Luton,Burnley,0,1,Burnley,1,2,Burnley,P Bankes,18,14,3,4,7,6,14,6,4,2,0,0,0,3,false,true,false
+2023-2024_LUTON_TOTTENHAM,2023-2024,8,2023-10-07 12:30:00.000,Luton,Tottenham,0,0,DRAW,0,1,Tottenham,J Brooks,12,15,2,4,5,6,16,7,2,1,0,1,0,3,false,true,false
+2023-2024_BURNLEY_CHELSEA,2023-2024,8,2023-10-07 15:00:00.000,Burnley,Chelsea,1,1,DRAW,1,4,Chelsea,S Attwell,10,9,3,5,7,3,11,8,2,4,0,0,0,3,false,true,false
+2023-2024_EVERTON_BOURNEMOUTH,2023-2024,8,2023-10-07 15:00:00.000,Everton,Bournemouth,2,0,Everton,3,0,Everton,D Coote,25,11,8,4,8,7,14,15,1,2,0,0,3,0,true,false,false
+2023-2024_FULHAM_SHEFFIELD UNITED,2023-2024,8,2023-10-07 15:00:00.000,Fulham,Sheffield United,0,0,DRAW,3,1,Fulham,S Barrott,20,5,6,2,9,4,8,10,1,2,0,0,3,0,true,false,false
+2023-2024_MAN UNITED_BRENTFORD,2023-2024,8,2023-10-07 15:00:00.000,Man United,Brentford,0,1,Brentford,2,1,Man United,A Madley,21,11,8,3,7,5,10,17,0,5,0,0,3,0,true,false,false
+2023-2024_CRYSTAL PALACE_NOTT'M FOREST,2023-2024,8,2023-10-07 17:30:00.000,Crystal Palace,Nott'm Forest,0,0,DRAW,0,0,DRAW,C Pawson,8,16,2,5,3,7,7,12,0,1,0,0,1,1,false,false,true
+2023-2024_BRIGHTON_LIVERPOOL,2023-2024,8,2023-10-08 14:00:00.000,Brighton,Liverpool,1,2,Liverpool,2,2,DRAW,A Taylor,14,14,3,4,8,1,12,20,1,2,0,0,1,1,false,false,true
+2023-2024_WEST HAM_NEWCASTLE,2023-2024,8,2023-10-08 14:00:00.000,West Ham,Newcastle,1,0,West Ham,2,2,DRAW,P Bankes,5,10,3,3,4,2,11,18,3,3,0,0,1,1,false,false,true
+2023-2024_WOLVES_ASTON VILLA,2023-2024,8,2023-10-08 14:00:00.000,Wolves,Aston Villa,0,0,DRAW,1,1,DRAW,R Jones,8,18,3,4,2,10,19,9,2,2,1,0,1,1,false,false,true
+2023-2024_ARSENAL_MAN CITY,2023-2024,8,2023-10-08 16:30:00.000,Arsenal,Man City,0,0,DRAW,1,0,Arsenal,M Oliver,12,4,2,1,5,4,8,7,2,3,0,0,3,0,true,false,false
+2023-2024_LIVERPOOL_EVERTON,2023-2024,9,2023-10-21 12:30:00.000,Liverpool,Everton,0,0,DRAW,2,0,Liverpool,C Pawson,26,6,6,1,12,4,9,9,1,1,0,1,3,0,true,false,false
+2023-2024_BOURNEMOUTH_WOLVES,2023-2024,9,2023-10-21 15:00:00.000,Bournemouth,Wolves,1,0,Bournemouth,1,2,Wolves,P Tierney,7,20,4,7,3,12,15,10,2,6,1,0,0,3,false,true,false
+2023-2024_BRENTFORD_BURNLEY,2023-2024,9,2023-10-21 15:00:00.000,Brentford,Burnley,1,0,Brentford,3,0,Brentford,J Smith,23,6,10,1,5,5,14,12,5,2,0,1,3,0,true,false,false
+2023-2024_MAN CITY_BRIGHTON,2023-2024,9,2023-10-21 15:00:00.000,Man City,Brighton,2,0,Man City,2,1,Man City,R Jones,10,5,6,3,2,2,9,11,2,2,1,0,3,0,true,false,false
+2023-2024_NEWCASTLE_CRYSTAL PALACE,2023-2024,9,2023-10-21 15:00:00.000,Newcastle,Crystal Palace,3,0,Newcastle,4,0,Newcastle,T Robinson,10,17,7,3,6,8,7,12,2,3,0,0,3,0,true,false,false
+2023-2024_NOTT'M FOREST_LUTON,2023-2024,9,2023-10-21 15:00:00.000,Nott'm Forest,Luton,0,0,DRAW,2,2,DRAW,S Barrott,19,13,8,4,4,2,12,11,3,0,0,0,1,1,false,false,true
+2023-2024_CHELSEA_ARSENAL,2023-2024,9,2023-10-21 17:30:00.000,Chelsea,Arsenal,1,0,Chelsea,2,2,DRAW,C Kavanagh,11,13,5,3,2,7,7,14,3,3,0,0,1,1,false,false,true
+2023-2024_SHEFFIELD UNITED_MAN UNITED,2023-2024,9,2023-10-21 20:00:00.000,Sheffield United,Man United,1,1,DRAW,1,2,Man United,M Oliver,12,14,6,5,5,4,12,10,3,1,0,0,0,3,false,true,false
+2023-2024_ASTON VILLA_WEST HAM,2023-2024,9,2023-10-22 16:30:00.000,Aston Villa,West Ham,1,0,Aston Villa,4,1,Aston Villa,D Coote,15,14,7,4,8,7,9,15,0,1,0,0,3,0,true,false,false
+2023-2024_TOTTENHAM_FULHAM,2023-2024,9,2023-10-23 20:00:00.000,Tottenham,Fulham,1,0,Tottenham,2,0,Tottenham,A Taylor,15,10,5,3,3,5,10,14,2,0,0,0,3,0,true,false,false
+2023-2024_CRYSTAL PALACE_TOTTENHAM,2023-2024,10,2023-10-27 20:00:00.000,Crystal Palace,Tottenham,0,0,DRAW,1,2,Tottenham,A Madley,13,10,3,1,11,2,19,11,2,1,0,0,0,3,false,true,false
+2023-2024_CHELSEA_BRENTFORD,2023-2024,10,2023-10-28 12:30:00.000,Chelsea,Brentford,0,0,DRAW,0,2,Brentford,S Hooper,17,7,2,5,10,1,12,7,1,4,0,0,0,3,false,true,false
+2023-2024_ARSENAL_SHEFFIELD UNITED,2023-2024,10,2023-10-28 15:00:00.000,Arsenal,Sheffield United,1,0,Arsenal,5,0,Arsenal,T Robinson,13,2,8,0,6,1,9,13,0,3,0,0,3,0,true,false,false
+2023-2024_BOURNEMOUTH_BURNLEY,2023-2024,10,2023-10-28 15:00:00.000,Bournemouth,Burnley,1,1,DRAW,2,1,Bournemouth,S Barrott,13,6,6,3,10,5,9,12,2,3,0,0,3,0,true,false,false
+2023-2024_WOLVES_NEWCASTLE,2023-2024,10,2023-10-28 17:30:00.000,Wolves,Newcastle,1,2,Newcastle,2,2,DRAW,A Taylor,11,13,6,5,8,7,13,15,1,4,0,0,1,1,false,false,true
+2023-2024_WEST HAM_EVERTON,2023-2024,10,2023-10-29 13:00:00.000,West Ham,Everton,0,0,DRAW,0,1,Everton,S Attwell,12,10,2,4,4,3,7,11,4,1,0,0,0,3,false,true,false
+2023-2024_ASTON VILLA_LUTON,2023-2024,10,2023-10-29 14:00:00.000,Aston Villa,Luton,1,0,Aston Villa,3,1,Aston Villa,J Brooks,17,7,6,1,6,4,11,10,3,2,0,0,3,0,true,false,false
+2023-2024_BRIGHTON_FULHAM,2023-2024,10,2023-10-29 14:00:00.000,Brighton,Fulham,1,0,Brighton,1,1,DRAW,M Salisbury,18,10,7,5,7,3,12,8,0,3,0,0,1,1,false,false,true
+2023-2024_LIVERPOOL_NOTT'M FOREST,2023-2024,10,2023-10-29 14:00:00.000,Liverpool,Nott'm Forest,2,0,Liverpool,3,0,Liverpool,C Kavanagh,21,9,8,1,8,3,9,13,2,3,0,0,3,0,true,false,false
+2023-2024_MAN UNITED_MAN CITY,2023-2024,10,2023-10-29 15:30:00.000,Man United,Man City,0,1,Man City,0,3,Man City,P Tierney,7,21,3,10,7,12,9,4,4,1,0,0,0,3,false,true,false
+2023-2024_FULHAM_MAN UNITED,2023-2024,11,2023-11-04 12:30:00.000,Fulham,Man United,0,0,DRAW,0,1,Man United,J Brooks,18,12,3,5,9,4,9,15,5,2,0,0,0,3,false,true,false
+2023-2024_BRENTFORD_WEST HAM,2023-2024,11,2023-11-04 15:00:00.000,Brentford,West Ham,1,2,West Ham,3,2,Brentford,T Bramall,16,12,4,2,4,3,12,14,1,4,0,0,3,0,true,false,false
+2023-2024_BURNLEY_CRYSTAL PALACE,2023-2024,11,2023-11-04 15:00:00.000,Burnley,Crystal Palace,0,1,Crystal Palace,0,2,Crystal Palace,P Bankes,17,4,5,3,12,1,9,12,0,5,0,0,0,3,false,true,false
+2023-2024_EVERTON_BRIGHTON,2023-2024,11,2023-11-04 15:00:00.000,Everton,Brighton,1,0,Everton,1,1,DRAW,T Robinson,10,7,4,2,3,3,15,5,4,2,0,0,1,1,false,false,true
+2023-2024_MAN CITY_BOURNEMOUTH,2023-2024,11,2023-11-04 15:00:00.000,Man City,Bournemouth,3,0,Man City,6,1,Man City,C Pawson,21,5,8,1,12,1,8,9,0,1,0,0,3,0,true,false,false
+2023-2024_SHEFFIELD UNITED_WOLVES,2023-2024,11,2023-11-04 15:00:00.000,Sheffield United,Wolves,0,0,DRAW,2,1,Sheffield United,R Jones,11,10,2,3,4,4,13,10,2,3,0,0,3,0,true,false,false
+2023-2024_NEWCASTLE_ARSENAL,2023-2024,11,2023-11-04 17:30:00.000,Newcastle,Arsenal,0,0,DRAW,1,0,Newcastle,S Attwell,9,14,2,1,0,11,14,9,5,1,0,0,3,0,true,false,false
+2023-2024_NOTT'M FOREST_ASTON VILLA,2023-2024,11,2023-11-05 14:00:00.000,Nott'm Forest,Aston Villa,1,0,Nott'm Forest,2,0,Nott'm Forest,J Gillett,5,13,3,3,0,10,6,9,1,1,0,0,3,0,true,false,false
+2023-2024_LUTON_LIVERPOOL,2023-2024,11,2023-11-05 16:30:00.000,Luton,Liverpool,0,0,DRAW,1,1,DRAW,A Madley,8,24,5,6,4,7,7,13,1,1,0,0,1,1,false,false,true
+2023-2024_TOTTENHAM_CHELSEA,2023-2024,11,2023-11-06 20:00:00.000,Tottenham,Chelsea,1,1,DRAW,1,4,Chelsea,M Oliver,8,17,5,8,1,6,12,21,1,5,2,0,0,3,false,true,false
+2023-2024_WOLVES_TOTTENHAM,2023-2024,12,2023-11-11 12:30:00.000,Wolves,Tottenham,0,1,Tottenham,2,1,Wolves,T Robinson,17,6,4,2,11,3,19,15,4,3,0,0,3,0,true,false,false
+2023-2024_ARSENAL_BURNLEY,2023-2024,12,2023-11-11 15:00:00.000,Arsenal,Burnley,1,0,Arsenal,3,1,Arsenal,M Oliver,16,8,6,5,3,3,8,9,0,1,1,0,3,0,true,false,false
+2023-2024_CRYSTAL PALACE_EVERTON,2023-2024,12,2023-11-11 15:00:00.000,Crystal Palace,Everton,1,1,DRAW,2,3,Everton,S Barrott,13,8,4,4,9,2,9,18,1,4,0,0,0,3,false,true,false
+2023-2024_MAN UNITED_LUTON,2023-2024,12,2023-11-11 15:00:00.000,Man United,Luton,0,0,DRAW,1,0,Man United,G Scott,15,10,4,4,11,3,9,11,0,2,0,0,3,0,true,false,false
+2023-2024_BOURNEMOUTH_NEWCASTLE,2023-2024,12,2023-11-11 17:30:00.000,Bournemouth,Newcastle,0,0,DRAW,2,0,Bournemouth,C Kavanagh,19,8,10,5,6,5,10,4,2,1,0,0,3,0,true,false,false
+2023-2024_ASTON VILLA_FULHAM,2023-2024,12,2023-11-12 14:00:00.000,Aston Villa,Fulham,2,0,Aston Villa,3,1,Aston Villa,S Hooper,12,9,6,5,2,2,4,17,2,5,0,0,3,0,true,false,false
+2023-2024_BRIGHTON_SHEFFIELD UNITED,2023-2024,12,2023-11-12 14:00:00.000,Brighton,Sheffield United,1,0,Brighton,1,1,DRAW,J Brooks,11,9,6,1,6,3,13,16,3,2,1,0,1,1,false,false,true
+2023-2024_LIVERPOOL_BRENTFORD,2023-2024,12,2023-11-12 14:00:00.000,Liverpool,Brentford,1,0,Liverpool,3,0,Liverpool,P Tierney,17,16,10,3,6,8,16,12,1,2,0,0,3,0,true,false,false
+2023-2024_WEST HAM_NOTT'M FOREST,2023-2024,12,2023-11-12 14:00:00.000,West Ham,Nott'm Forest,1,1,DRAW,3,2,West Ham,M Salisbury,16,10,6,5,9,4,9,12,2,2,0,0,3,0,true,false,false
+2023-2024_CHELSEA_MAN CITY,2023-2024,12,2023-11-12 16:30:00.000,Chelsea,Man City,2,2,DRAW,4,4,DRAW,A Taylor,17,15,9,10,3,3,12,15,5,3,0,0,1,1,false,false,true
+2023-2024_MAN CITY_LIVERPOOL,2023-2024,13,2023-11-25 12:30:00.000,Man City,Liverpool,1,0,Man City,1,1,DRAW,C Kavanagh,16,8,5,3,9,6,9,11,1,3,0,0,1,1,false,false,true
+2023-2024_BURNLEY_WEST HAM,2023-2024,13,2023-11-25 15:00:00.000,Burnley,West Ham,0,0,DRAW,1,2,West Ham,S Barrott,11,11,5,3,4,5,11,7,1,3,0,0,0,3,false,true,false
+2023-2024_LUTON_CRYSTAL PALACE,2023-2024,13,2023-11-25 15:00:00.000,Luton,Crystal Palace,0,0,DRAW,2,1,Luton,J Gillett,8,16,3,8,4,5,15,12,6,1,0,0,3,0,true,false,false
+2023-2024_NEWCASTLE_CHELSEA,2023-2024,13,2023-11-25 15:00:00.000,Newcastle,Chelsea,1,1,DRAW,4,1,Newcastle,S Hooper,14,7,5,4,4,2,13,19,4,4,0,1,3,0,true,false,false
+2023-2024_NOTT'M FOREST_BRIGHTON,2023-2024,13,2023-11-25 15:00:00.000,Nott'm Forest,Brighton,1,2,Brighton,2,3,Brighton,A Taylor,18,11,5,5,6,4,12,7,2,4,0,1,0,3,false,true,false
+2023-2024_SHEFFIELD UNITED_BOURNEMOUTH,2023-2024,13,2023-11-25 15:00:00.000,Sheffield United,Bournemouth,0,2,Bournemouth,1,3,Bournemouth,A Madley,10,23,2,11,4,7,6,8,4,1,0,0,0,3,false,true,false
+2023-2024_BRENTFORD_ARSENAL,2023-2024,13,2023-11-25 17:30:00.000,Brentford,Arsenal,0,0,DRAW,0,1,Arsenal,T Robinson,9,15,3,4,1,8,9,7,1,1,0,0,0,3,false,true,false
+2023-2024_TOTTENHAM_ASTON VILLA,2023-2024,13,2023-11-26 14:00:00.000,Tottenham,Aston Villa,1,1,DRAW,1,2,Aston Villa,R Jones,18,15,8,5,9,3,11,13,0,4,0,0,0,3,false,true,false
+2023-2024_EVERTON_MAN UNITED,2023-2024,13,2023-11-26 16:30:00.000,Everton,Man United,0,1,Man United,0,3,Man United,J Brooks,24,9,6,4,6,5,10,8,3,0,0,0,0,3,false,true,false
+2023-2024_FULHAM_WOLVES,2023-2024,13,2023-11-27 20:00:00.000,Fulham,Wolves,1,1,DRAW,3,2,Fulham,M Salisbury,12,10,6,6,6,2,13,13,2,2,0,0,3,0,true,false,false
+2023-2024_ARSENAL_WOLVES,2023-2024,14,2023-12-02 15:00:00.000,Arsenal,Wolves,2,0,Arsenal,2,1,Arsenal,P Bankes,19,6,6,3,4,0,10,10,1,2,0,0,3,0,true,false,false
+2023-2024_BRENTFORD_LUTON,2023-2024,14,2023-12-02 15:00:00.000,Brentford,Luton,0,0,DRAW,3,1,Brentford,A Taylor,27,7,6,1,7,5,10,8,1,2,0,0,3,0,true,false,false
+2023-2024_BURNLEY_SHEFFIELD UNITED,2023-2024,14,2023-12-02 15:00:00.000,Burnley,Sheffield United,2,0,Burnley,5,0,Burnley,C Kavanagh,19,6,7,3,6,1,9,12,2,5,0,1,3,0,true,false,false
+2023-2024_NOTT'M FOREST_EVERTON,2023-2024,14,2023-12-02 17:30:00.000,Nott'm Forest,Everton,0,0,DRAW,0,1,Everton,P Tierney,13,12,2,3,4,3,15,14,1,0,0,0,0,3,false,true,false
+2023-2024_NEWCASTLE_MAN UNITED,2023-2024,14,2023-12-02 20:00:00.000,Newcastle,Man United,0,0,DRAW,1,0,Newcastle,R Jones,22,8,4,1,7,3,6,13,1,2,0,0,3,0,true,false,false
+2023-2024_BOURNEMOUTH_ASTON VILLA,2023-2024,14,2023-12-03 14:00:00.000,Bournemouth,Aston Villa,1,1,DRAW,2,2,DRAW,T Bramall,15,11,7,3,7,7,16,12,5,3,0,0,1,1,false,false,true
+2023-2024_CHELSEA_BRIGHTON,2023-2024,14,2023-12-03 14:00:00.000,Chelsea,Brighton,2,1,Chelsea,3,2,Chelsea,C Pawson,8,18,5,9,5,8,16,12,3,5,1,0,3,0,true,false,false
+2023-2024_LIVERPOOL_FULHAM,2023-2024,14,2023-12-03 14:00:00.000,Liverpool,Fulham,2,2,DRAW,4,3,Liverpool,S Attwell,26,9,12,5,3,4,6,7,0,0,0,0,3,0,true,false,false
+2023-2024_WEST HAM_CRYSTAL PALACE,2023-2024,14,2023-12-03 14:00:00.000,West Ham,Crystal Palace,1,0,West Ham,1,1,DRAW,M Oliver,9,9,3,2,2,3,17,7,2,0,0,0,1,1,false,false,true
+2023-2024_MAN CITY_TOTTENHAM,2023-2024,14,2023-12-03 16:30:00.000,Man City,Tottenham,2,1,Man City,3,3,DRAW,S Hooper,18,8,4,4,10,8,14,14,4,4,0,0,1,1,false,false,true
+2023-2024_WOLVES_BURNLEY,2023-2024,15,2023-12-05 19:30:00.000,Wolves,Burnley,1,0,Wolves,1,0,Wolves,J Gillett,7,12,4,3,6,8,11,15,2,4,0,0,3,0,true,false,false
+2023-2024_LUTON_ARSENAL,2023-2024,15,2023-12-05 20:15:00.000,Luton,Arsenal,1,2,Arsenal,3,4,Arsenal,S Barrott,6,23,4,9,3,8,14,7,2,1,0,0,0,3,false,true,false
+2023-2024_BRIGHTON_BRENTFORD,2023-2024,15,2023-12-06 19:30:00.000,Brighton,Brentford,1,1,DRAW,2,1,Brighton,P Bankes,18,8,7,2,7,3,10,8,3,1,0,0,3,0,true,false,false
+2023-2024_CRYSTAL PALACE_BOURNEMOUTH,2023-2024,15,2023-12-06 19:30:00.000,Crystal Palace,Bournemouth,0,1,Bournemouth,0,2,Bournemouth,C Pawson,16,11,3,4,3,9,10,17,1,3,0,0,0,3,false,true,false
+2023-2024_FULHAM_NOTT'M FOREST,2023-2024,15,2023-12-06 19:30:00.000,Fulham,Nott'm Forest,2,0,Fulham,5,0,Fulham,J Smith,14,4,6,1,6,1,7,10,0,1,0,0,3,0,true,false,false
+2023-2024_SHEFFIELD UNITED_LIVERPOOL,2023-2024,15,2023-12-06 19:30:00.000,Sheffield United,Liverpool,0,1,Liverpool,0,2,Liverpool,S Hooper,6,15,1,8,2,12,12,8,2,3,0,0,0,3,false,true,false
+2023-2024_ASTON VILLA_MAN CITY,2023-2024,15,2023-12-06 20:15:00.000,Aston Villa,Man City,0,0,DRAW,1,0,Aston Villa,J Brooks,22,2,7,2,6,0,13,13,2,2,0,0,3,0,true,false,false
+2023-2024_MAN UNITED_CHELSEA,2023-2024,15,2023-12-06 20:15:00.000,Man United,Chelsea,1,1,DRAW,2,1,Man United,C Kavanagh,28,13,9,3,12,4,12,12,4,0,0,0,3,0,true,false,false
+2023-2024_EVERTON_NEWCASTLE,2023-2024,15,2023-12-07 19:30:00.000,Everton,Newcastle,0,0,DRAW,3,0,Everton,T Robinson,21,13,6,3,5,2,18,8,3,0,0,0,3,0,true,false,false
+2023-2024_TOTTENHAM_WEST HAM,2023-2024,15,2023-12-07 20:15:00.000,Tottenham,West Ham,1,0,Tottenham,1,2,West Ham,M Salisbury,23,11,7,5,8,4,11,12,3,3,0,0,0,3,false,true,false
+2023-2024_CRYSTAL PALACE_LIVERPOOL,2023-2024,16,2023-12-09 12:30:00.000,Crystal Palace,Liverpool,0,0,DRAW,1,2,Liverpool,A Madley,8,14,4,2,6,5,17,17,5,2,1,0,0,3,false,true,false
+2023-2024_BRIGHTON_BURNLEY,2023-2024,16,2023-12-09 15:00:00.000,Brighton,Burnley,0,1,Burnley,1,1,DRAW,S Hooper,29,6,11,3,9,1,5,8,0,4,0,0,1,1,false,false,true
+2023-2024_MAN UNITED_BOURNEMOUTH,2023-2024,16,2023-12-09 15:00:00.000,Man United,Bournemouth,0,1,Bournemouth,0,3,Bournemouth,P Bankes,20,10,3,4,10,4,7,10,3,1,0,0,0,3,false,true,false
+2023-2024_SHEFFIELD UNITED_BRENTFORD,2023-2024,16,2023-12-09 15:00:00.000,Sheffield United,Brentford,1,0,Sheffield United,1,0,Sheffield United,S Attwell,9,10,4,4,3,4,14,13,5,1,0,0,3,0,true,false,false
+2023-2024_WOLVES_NOTT'M FOREST,2023-2024,16,2023-12-09 15:00:00.000,Wolves,Nott'm Forest,1,1,DRAW,1,1,DRAW,S Barrott,10,8,4,2,4,3,9,11,0,1,0,0,1,1,false,false,true
+2023-2024_ASTON VILLA_ARSENAL,2023-2024,16,2023-12-09 17:30:00.000,Aston Villa,Arsenal,1,0,Aston Villa,1,0,Aston Villa,J Gillett,10,12,3,5,3,3,16,11,4,2,0,0,3,0,true,false,false
+2023-2024_EVERTON_CHELSEA,2023-2024,16,2023-12-10 14:00:00.000,Everton,Chelsea,0,0,DRAW,2,0,Everton,M Oliver,9,16,5,4,4,8,12,12,2,2,0,0,3,0,true,false,false
+2023-2024_FULHAM_WEST HAM,2023-2024,16,2023-12-10 14:00:00.000,Fulham,West Ham,3,0,Fulham,5,0,Fulham,P Tierney,14,9,8,5,3,6,5,10,2,1,0,0,3,0,true,false,false
+2023-2024_LUTON_MAN CITY,2023-2024,16,2023-12-10 14:00:00.000,Luton,Man City,1,0,Luton,1,2,Man City,T Robinson,4,18,2,6,6,3,16,6,2,1,0,0,0,3,false,true,false
+2023-2024_TOTTENHAM_NEWCASTLE,2023-2024,16,2023-12-10 16:30:00.000,Tottenham,Newcastle,2,0,Tottenham,4,1,Tottenham,C Kavanagh,23,9,12,3,3,6,10,12,1,3,0,0,3,0,true,false,false
+2023-2024_NOTT'M FOREST_TOTTENHAM,2023-2024,17,2023-12-15 20:00:00.000,Nott'm Forest,Tottenham,0,1,Tottenham,0,2,Tottenham,J Gillett,15,12,1,6,6,4,16,11,2,4,0,1,0,3,false,true,false
+2023-2024_CHELSEA_SHEFFIELD UNITED,2023-2024,17,2023-12-16 15:00:00.000,Chelsea,Sheffield United,0,0,DRAW,2,0,Chelsea,A Madley,15,6,6,1,7,6,9,14,1,3,0,0,3,0,true,false,false
+2023-2024_MAN CITY_CRYSTAL PALACE,2023-2024,17,2023-12-16 15:00:00.000,Man City,Crystal Palace,1,0,Man City,2,2,DRAW,P Tierney,19,5,9,2,6,1,12,9,1,1,0,0,1,1,false,false,true
+2023-2024_NEWCASTLE_FULHAM,2023-2024,17,2023-12-16 15:00:00.000,Newcastle,Fulham,0,0,DRAW,3,0,Newcastle,S Barrott,27,6,10,4,5,1,7,12,0,2,0,1,3,0,true,false,false
+2023-2024_BURNLEY_EVERTON,2023-2024,17,2023-12-16 17:30:00.000,Burnley,Everton,0,2,Everton,0,2,Everton,A Taylor,14,9,2,6,8,6,9,8,0,1,0,0,0,3,false,true,false
+2023-2024_ARSENAL_BRIGHTON,2023-2024,17,2023-12-17 14:00:00.000,Arsenal,Brighton,0,0,DRAW,2,0,Arsenal,T Robinson,26,6,9,1,10,1,11,9,1,3,0,0,3,0,true,false,false
+2023-2024_BRENTFORD_ASTON VILLA,2023-2024,17,2023-12-17 14:00:00.000,Brentford,Aston Villa,1,0,Brentford,1,2,Aston Villa,D Coote,4,15,3,5,7,12,19,6,6,4,1,1,0,3,false,true,false
+2023-2024_WEST HAM_WOLVES,2023-2024,17,2023-12-17 14:00:00.000,West Ham,Wolves,2,0,West Ham,3,0,West Ham,C Kavanagh,13,14,4,3,6,6,12,15,3,1,0,0,3,0,true,false,false
+2023-2024_LIVERPOOL_MAN UNITED,2023-2024,17,2023-12-17 16:30:00.000,Liverpool,Man United,0,0,DRAW,0,0,DRAW,M Oliver,34,6,8,1,12,0,13,8,2,4,0,1,1,1,false,false,true
+2023-2024_CRYSTAL PALACE_BRIGHTON,2023-2024,18,2023-12-21 20:00:00.000,Crystal Palace,Brighton,1,0,Crystal Palace,1,1,DRAW,J Brooks,11,18,3,6,3,1,12,11,5,2,0,0,1,1,false,false,true
+2023-2024_ASTON VILLA_SHEFFIELD UNITED,2023-2024,18,2023-12-22 20:00:00.000,Aston Villa,Sheffield United,0,0,DRAW,1,1,DRAW,A Taylor,12,5,4,2,9,1,11,16,3,3,0,0,1,1,false,false,true
+2023-2024_WEST HAM_MAN UNITED,2023-2024,18,2023-12-23 12:30:00.000,West Ham,Man United,0,0,DRAW,2,0,West Ham,S Hooper,12,11,5,3,4,4,13,15,2,3,0,0,3,0,true,false,false
+2023-2024_FULHAM_BURNLEY,2023-2024,18,2023-12-23 15:00:00.000,Fulham,Burnley,0,0,DRAW,0,2,Burnley,R Welch,19,7,5,2,8,6,5,17,2,1,0,0,0,3,false,true,false
+2023-2024_LUTON_NEWCASTLE,2023-2024,18,2023-12-23 15:00:00.000,Luton,Newcastle,1,0,Luton,1,0,Luton,D England,16,15,5,2,6,7,11,5,2,1,0,0,3,0,true,false,false
+2023-2024_NOTT'M FOREST_BOURNEMOUTH,2023-2024,18,2023-12-23 15:00:00.000,Nott'm Forest,Bournemouth,0,0,DRAW,2,3,Bournemouth,R Jones,11,18,5,7,6,6,10,10,0,3,1,0,0,3,false,true,false
+2023-2024_TOTTENHAM_EVERTON,2023-2024,18,2023-12-23 15:00:00.000,Tottenham,Everton,2,0,Tottenham,2,1,Tottenham,S Attwell,13,18,6,8,3,8,6,18,1,4,0,0,3,0,true,false,false
+2023-2024_LIVERPOOL_ARSENAL,2023-2024,18,2023-12-23 17:30:00.000,Liverpool,Arsenal,1,1,DRAW,1,1,DRAW,C Kavanagh,13,13,3,2,4,5,13,14,2,5,0,0,1,1,false,false,true
+2023-2024_WOLVES_CHELSEA,2023-2024,18,2023-12-24 13:00:00.000,Wolves,Chelsea,0,0,DRAW,2,1,Wolves,D Coote,14,16,6,5,10,6,11,9,3,5,0,0,3,0,true,false,false
+2023-2024_NEWCASTLE_NOTT'M FOREST,2023-2024,19,2023-12-26 12:30:00.000,Newcastle,Nott'm Forest,1,1,DRAW,1,3,Nott'm Forest,C Kavanagh,19,15,7,6,10,2,10,11,3,3,0,0,0,3,false,true,false
+2023-2024_BOURNEMOUTH_FULHAM,2023-2024,19,2023-12-26 15:00:00.000,Bournemouth,Fulham,1,0,Bournemouth,3,0,Bournemouth,T Robinson,16,8,4,3,6,5,10,10,0,2,0,0,3,0,true,false,false
+2023-2024_SHEFFIELD UNITED_LUTON,2023-2024,19,2023-12-26 15:00:00.000,Sheffield United,Luton,0,1,Luton,2,3,Luton,S Allison,21,12,6,4,9,4,13,13,5,0,0,0,0,3,false,true,false
+2023-2024_BURNLEY_LIVERPOOL,2023-2024,19,2023-12-26 17:30:00.000,Burnley,Liverpool,0,1,Liverpool,0,2,Liverpool,P Tierney,9,19,0,10,4,4,7,10,2,1,0,0,0,3,false,true,false
+2023-2024_MAN UNITED_ASTON VILLA,2023-2024,19,2023-12-26 20:00:00.000,Man United,Aston Villa,0,2,Aston Villa,3,2,Man United,C Pawson,13,10,7,4,3,6,10,10,1,3,0,0,3,0,true,false,false
+2023-2024_BRENTFORD_WOLVES,2023-2024,19,2023-12-27 19:30:00.000,Brentford,Wolves,1,3,Wolves,1,4,Wolves,A Madley,14,11,4,5,8,2,5,14,1,1,0,0,0,3,false,true,false
+2023-2024_CHELSEA_CRYSTAL PALACE,2023-2024,19,2023-12-27 19:30:00.000,Chelsea,Crystal Palace,1,1,DRAW,2,1,Chelsea,M Salisbury,9,13,4,5,4,3,13,16,3,2,0,0,3,0,true,false,false
+2023-2024_EVERTON_MAN CITY,2023-2024,19,2023-12-27 20:15:00.000,Everton,Man City,1,0,Everton,1,3,Man City,J Brooks,7,23,2,9,8,4,13,5,4,2,0,0,0,3,false,true,false
+2023-2024_BRIGHTON_TOTTENHAM,2023-2024,19,2023-12-28 19:30:00.000,Brighton,Tottenham,2,0,Brighton,4,2,Brighton,J Gillett,15,19,9,3,7,6,18,6,3,2,0,0,3,0,true,false,false
+2023-2024_ARSENAL_WEST HAM,2023-2024,19,2023-12-28 20:15:00.000,Arsenal,West Ham,0,1,West Ham,0,2,West Ham,M Oliver,30,6,8,3,10,3,8,8,2,0,0,0,0,3,false,true,false
+2023-2024_LUTON_CHELSEA,2023-2024,20,2023-12-30 12:30:00.000,Luton,Chelsea,0,2,Chelsea,2,3,Chelsea,P Tierney,15,12,6,8,7,2,14,21,2,2,0,0,0,3,false,true,false
+2023-2024_ASTON VILLA_BURNLEY,2023-2024,20,2023-12-30 15:00:00.000,Aston Villa,Burnley,2,1,Aston Villa,3,2,Aston Villa,S Attwell,19,9,7,5,6,2,9,14,4,1,0,1,3,0,true,false,false
+2023-2024_CRYSTAL PALACE_BRENTFORD,2023-2024,20,2023-12-30 15:00:00.000,Crystal Palace,Brentford,2,1,Crystal Palace,3,1,Crystal Palace,R Jones,13,9,6,4,7,4,14,10,0,1,0,0,3,0,true,false,false
+2023-2024_MAN CITY_SHEFFIELD UNITED,2023-2024,20,2023-12-30 15:00:00.000,Man City,Sheffield United,1,0,Man City,2,0,Man City,D Coote,18,4,4,2,12,2,5,6,1,1,0,0,3,0,true,false,false
+2023-2024_WOLVES_EVERTON,2023-2024,20,2023-12-30 15:00:00.000,Wolves,Everton,1,0,Wolves,3,0,Wolves,T Bramall,12,10,6,0,5,2,9,14,2,3,0,0,3,0,true,false,false
+2023-2024_NOTT'M FOREST_MAN UNITED,2023-2024,20,2023-12-30 17:30:00.000,Nott'm Forest,Man United,0,0,DRAW,2,1,Nott'm Forest,T Robinson,8,10,2,5,4,5,9,11,2,4,0,0,3,0,true,false,false
+2023-2024_FULHAM_ARSENAL,2023-2024,20,2023-12-31 14:00:00.000,Fulham,Arsenal,1,1,DRAW,2,1,Fulham,J Smith,15,13,4,3,5,4,11,10,4,1,0,0,3,0,true,false,false
+2023-2024_TOTTENHAM_BOURNEMOUTH,2023-2024,20,2023-12-31 14:00:00.000,Tottenham,Bournemouth,1,0,Tottenham,3,1,Tottenham,S Hooper,12,24,6,4,4,13,9,18,3,3,0,0,3,0,true,false,false
+2023-2024_LIVERPOOL_NEWCASTLE,2023-2024,20,2024-01-01 20:00:00.000,Liverpool,Newcastle,0,0,DRAW,4,2,Liverpool,A Taylor,34,5,15,3,7,3,16,15,3,5,0,0,3,0,true,false,false
+2023-2024_WEST HAM_BRIGHTON,2023-2024,20,2024-01-02 19:30:00.000,West Ham,Brighton,0,0,DRAW,0,0,DRAW,S Barrott,6,22,2,8,2,0,4,6,1,0,0,0,1,1,false,false,true
+2023-2024_BURNLEY_LUTON,2023-2024,21,2024-01-12 19:45:00.000,Burnley,Luton,1,0,Burnley,1,1,DRAW,T Harrington,13,14,7,5,2,8,7,12,1,0,0,0,1,1,false,false,true
+2023-2024_CHELSEA_FULHAM,2023-2024,21,2024-01-13 12:30:00.000,Chelsea,Fulham,1,0,Chelsea,1,0,Chelsea,A Taylor,17,14,3,4,6,4,13,9,5,1,0,0,3,0,true,false,false
+2023-2024_NEWCASTLE_MAN CITY,2023-2024,21,2024-01-13 17:30:00.000,Newcastle,Man City,2,1,Newcastle,2,3,Man City,C Kavanagh,12,27,5,11,3,13,7,7,1,2,0,0,0,3,false,true,false
+2023-2024_EVERTON_ASTON VILLA,2023-2024,21,2024-01-14 14:00:00.000,Everton,Aston Villa,0,0,DRAW,0,0,DRAW,D Coote,10,16,2,5,4,5,13,14,1,4,0,0,1,1,false,false,true
+2023-2024_MAN UNITED_TOTTENHAM,2023-2024,21,2024-01-14 16:30:00.000,Man United,Tottenham,2,1,Man United,2,2,DRAW,J Brooks,9,16,2,6,8,13,8,5,2,1,0,0,1,1,false,false,true
+2023-2024_ARSENAL_CRYSTAL PALACE,2023-2024,21,2024-01-20 12:30:00.000,Arsenal,Crystal Palace,2,0,Arsenal,5,0,Arsenal,P Tierney,21,12,6,5,6,7,8,12,0,0,0,0,3,0,true,false,false
+2023-2024_BRENTFORD_NOTT'M FOREST,2023-2024,21,2024-01-20 17:30:00.000,Brentford,Nott'm Forest,1,1,DRAW,3,2,Brentford,D England,11,12,5,3,6,4,10,14,1,3,0,0,3,0,true,false,false
+2023-2024_SHEFFIELD UNITED_WEST HAM,2023-2024,21,2024-01-21 14:00:00.000,Sheffield United,West Ham,1,1,DRAW,2,2,DRAW,M Salisbury,21,16,6,5,4,1,11,10,3,1,1,1,1,1,false,false,true
+2023-2024_BOURNEMOUTH_LIVERPOOL,2023-2024,21,2024-01-21 16:30:00.000,Bournemouth,Liverpool,0,0,DRAW,0,4,Liverpool,A Madley,11,14,1,7,8,5,9,12,1,2,0,0,0,3,false,true,false
+2023-2024_BRIGHTON_WOLVES,2023-2024,21,2024-01-22 19:45:00.000,Brighton,Wolves,0,0,DRAW,0,0,DRAW,C Pawson,11,8,4,3,8,2,10,13,1,4,0,0,1,1,false,false,true
+2023-2024_NOTT'M FOREST_ARSENAL,2023-2024,22,2024-01-30 19:30:00.000,Nott'm Forest,Arsenal,0,0,DRAW,1,2,Arsenal,S Hooper,9,19,3,3,2,11,6,7,0,1,0,0,0,3,false,true,false
+2023-2024_FULHAM_EVERTON,2023-2024,22,2024-01-30 19:45:00.000,Fulham,Everton,0,0,DRAW,0,0,DRAW,T Bramall,25,21,6,4,15,6,6,13,1,2,0,0,1,1,false,false,true
+2023-2024_LUTON_BRIGHTON,2023-2024,22,2024-01-30 19:45:00.000,Luton,Brighton,3,0,Luton,4,0,Luton,R Jones,18,9,8,2,7,4,13,14,2,2,0,0,3,0,true,false,false
+2023-2024_CRYSTAL PALACE_SHEFFIELD UNITED,2023-2024,22,2024-01-30 20:00:00.000,Crystal Palace,Sheffield United,2,2,DRAW,3,2,Crystal Palace,T Harrington,12,9,4,5,11,1,8,18,1,4,0,0,3,0,true,false,false
+2023-2024_ASTON VILLA_NEWCASTLE,2023-2024,22,2024-01-30 20:15:00.000,Aston Villa,Newcastle,0,2,Newcastle,1,3,Newcastle,J Brooks,12,14,6,5,8,7,14,12,4,1,0,0,0,3,false,true,false
+2023-2024_MAN CITY_BURNLEY,2023-2024,22,2024-01-31 19:30:00.000,Man City,Burnley,2,0,Man City,3,1,Man City,S Barrott,14,8,4,3,7,3,3,13,2,2,0,0,3,0,true,false,false
+2023-2024_TOTTENHAM_BRENTFORD,2023-2024,22,2024-01-31 19:30:00.000,Tottenham,Brentford,0,1,Brentford,3,2,Tottenham,D Coote,19,9,5,5,5,3,13,15,2,3,0,0,3,0,true,false,false
+2023-2024_LIVERPOOL_CHELSEA,2023-2024,22,2024-01-31 20:15:00.000,Liverpool,Chelsea,2,0,Liverpool,4,1,Liverpool,P Tierney,28,4,13,3,8,1,15,16,2,4,0,0,3,0,true,false,false
+2023-2024_WEST HAM_BOURNEMOUTH,2023-2024,22,2024-02-01 19:30:00.000,West Ham,Bournemouth,0,1,Bournemouth,1,1,DRAW,T Robinson,9,9,3,4,1,5,13,11,1,3,0,0,1,1,false,false,true
+2023-2024_WOLVES_MAN UNITED,2023-2024,22,2024-02-01 20:15:00.000,Wolves,Man United,0,2,Man United,3,4,Man United,J Gillett,16,21,7,8,4,5,10,10,2,5,0,0,0,3,false,true,false
+2023-2024_EVERTON_TOTTENHAM,2023-2024,23,2024-02-03 12:30:00.000,Everton,Tottenham,1,2,Tottenham,2,2,DRAW,M Oliver,14,9,5,6,9,5,8,14,3,0,0,0,1,1,false,false,true
+2023-2024_BRIGHTON_CRYSTAL PALACE,2023-2024,23,2024-02-03 15:00:00.000,Brighton,Crystal Palace,3,0,Brighton,4,1,Brighton,S Hooper,13,7,6,5,3,2,8,14,1,3,0,0,3,0,true,false,false
+2023-2024_BURNLEY_FULHAM,2023-2024,23,2024-02-03 15:00:00.000,Burnley,Fulham,0,2,Fulham,2,2,DRAW,D Bond,12,15,4,7,2,13,11,7,2,2,0,0,1,1,false,false,true
+2023-2024_NEWCASTLE_LUTON,2023-2024,23,2024-02-03 15:00:00.000,Newcastle,Luton,2,2,DRAW,4,4,DRAW,T Bramall,19,11,6,8,8,2,13,16,2,2,0,0,1,1,false,false,true
+2023-2024_SHEFFIELD UNITED_ASTON VILLA,2023-2024,23,2024-02-03 17:30:00.000,Sheffield United,Aston Villa,0,4,Aston Villa,0,5,Aston Villa,P Tierney,10,14,5,10,3,4,10,7,1,0,0,0,0,3,false,true,false
+2023-2024_BOURNEMOUTH_NOTT'M FOREST,2023-2024,23,2024-02-04 14:00:00.000,Bournemouth,Nott'm Forest,1,1,DRAW,1,1,DRAW,R Welch,9,8,2,6,11,6,19,12,3,2,1,0,1,1,false,false,true
+2023-2024_CHELSEA_WOLVES,2023-2024,23,2024-02-04 14:00:00.000,Chelsea,Wolves,1,2,Wolves,2,4,Wolves,T Robinson,15,14,6,7,10,1,15,11,3,2,0,0,0,3,false,true,false
+2023-2024_MAN UNITED_WEST HAM,2023-2024,23,2024-02-04 14:00:00.000,Man United,West Ham,1,0,Man United,3,0,Man United,A Madley,12,22,5,3,5,8,10,5,0,1,0,0,3,0,true,false,false
+2023-2024_ARSENAL_LIVERPOOL,2023-2024,23,2024-02-04 16:30:00.000,Arsenal,Liverpool,1,1,DRAW,3,1,Arsenal,A Taylor,15,10,7,1,2,4,11,11,6,2,0,1,3,0,true,false,false
+2023-2024_BRENTFORD_MAN CITY,2023-2024,23,2024-02-05 20:00:00.000,Brentford,Man City,1,1,DRAW,1,3,Man City,J Gillett,9,25,3,15,8,13,2,4,1,0,0,0,0,3,false,true,false
+2023-2024_MAN CITY_EVERTON,2023-2024,24,2024-02-10 12:30:00.000,Man City,Everton,0,0,DRAW,2,0,Man City,J Brooks,19,5,3,1,9,0,6,11,0,2,0,0,3,0,true,false,false
+2023-2024_FULHAM_BOURNEMOUTH,2023-2024,24,2024-02-10 15:00:00.000,Fulham,Bournemouth,2,0,Fulham,3,1,Fulham,D England,7,25,6,4,1,14,11,11,1,2,0,0,3,0,true,false,false
+2023-2024_LIVERPOOL_BURNLEY,2023-2024,24,2024-02-10 15:00:00.000,Liverpool,Burnley,1,1,DRAW,3,1,Liverpool,T Robinson,25,9,10,4,9,3,11,13,3,2,0,0,3,0,true,false,false
+2023-2024_LUTON_SHEFFIELD UNITED,2023-2024,24,2024-02-10 15:00:00.000,Luton,Sheffield United,0,2,Sheffield United,1,3,Sheffield United,C Kavanagh,20,7,5,3,13,1,7,12,1,2,0,0,0,3,false,true,false
+2023-2024_TOTTENHAM_BRIGHTON,2023-2024,24,2024-02-10 15:00:00.000,Tottenham,Brighton,0,1,Brighton,2,1,Tottenham,S Barrott,16,6,6,3,9,6,14,13,2,3,0,0,3,0,true,false,false
+2023-2024_WOLVES_BRENTFORD,2023-2024,24,2024-02-10 15:00:00.000,Wolves,Brentford,0,1,Brentford,0,2,Brentford,S Hooper,17,9,5,6,7,4,11,9,2,3,0,0,0,3,false,true,false
+2023-2024_NOTT'M FOREST_NEWCASTLE,2023-2024,24,2024-02-10 17:30:00.000,Nott'm Forest,Newcastle,2,2,DRAW,2,3,Newcastle,A Taylor,13,7,3,5,4,4,9,6,1,2,0,0,0,3,false,true,false
+2023-2024_WEST HAM_ARSENAL,2023-2024,24,2024-02-11 14:00:00.000,West Ham,Arsenal,0,4,Arsenal,0,6,Arsenal,C Pawson,5,25,1,12,2,6,17,11,4,0,0,0,0,3,false,true,false
+2023-2024_ASTON VILLA_MAN UNITED,2023-2024,24,2024-02-11 16:30:00.000,Aston Villa,Man United,0,1,Man United,1,2,Man United,R Jones,23,17,10,5,10,8,9,7,3,2,0,0,0,3,false,true,false
+2023-2024_CRYSTAL PALACE_CHELSEA,2023-2024,24,2024-02-12 20:00:00.000,Crystal Palace,Chelsea,1,0,Crystal Palace,1,3,Chelsea,M Oliver,13,14,4,5,1,7,14,7,2,2,0,0,0,3,false,true,false
+2023-2024_BRENTFORD_LIVERPOOL,2023-2024,25,2024-02-17 12:30:00.000,Brentford,Liverpool,0,1,Liverpool,1,4,Liverpool,M Oliver,15,15,6,8,1,6,4,18,2,1,0,0,0,3,false,true,false
+2023-2024_BURNLEY_ARSENAL,2023-2024,25,2024-02-17 15:00:00.000,Burnley,Arsenal,0,2,Arsenal,0,5,Arsenal,J Gillett,8,16,0,7,4,6,11,8,2,1,0,0,0,3,false,true,false
+2023-2024_FULHAM_ASTON VILLA,2023-2024,25,2024-02-17 15:00:00.000,Fulham,Aston Villa,0,1,Aston Villa,1,2,Aston Villa,L Smith,15,12,4,3,4,4,11,6,5,2,0,0,0,3,false,true,false
+2023-2024_NEWCASTLE_BOURNEMOUTH,2023-2024,25,2024-02-17 15:00:00.000,Newcastle,Bournemouth,0,0,DRAW,2,2,DRAW,M Salisbury,17,12,5,7,4,2,9,22,1,3,0,0,1,1,false,false,true
+2023-2024_NOTT'M FOREST_WEST HAM,2023-2024,25,2024-02-17 15:00:00.000,Nott'm Forest,West Ham,1,0,Nott'm Forest,2,0,Nott'm Forest,T Bramall,19,10,8,3,5,3,13,15,4,4,0,1,3,0,true,false,false
+2023-2024_TOTTENHAM_WOLVES,2023-2024,25,2024-02-17 15:00:00.000,Tottenham,Wolves,0,1,Wolves,1,2,Wolves,A Taylor,15,12,4,7,10,4,8,13,0,1,0,0,0,3,false,true,false
+2023-2024_MAN CITY_CHELSEA,2023-2024,25,2024-02-17 17:30:00.000,Man City,Chelsea,0,1,Chelsea,1,1,DRAW,A Madley,31,9,5,6,12,1,7,12,1,3,0,0,1,1,false,false,true
+2023-2024_SHEFFIELD UNITED_BRIGHTON,2023-2024,25,2024-02-18 14:00:00.000,Sheffield United,Brighton,0,2,Brighton,0,5,Brighton,S Attwell,6,24,1,10,5,10,3,5,1,4,1,0,0,3,false,true,false
+2023-2024_LUTON_MAN UNITED,2023-2024,25,2024-02-18 16:30:00.000,Luton,Man United,1,2,Man United,1,2,Man United,D Coote,22,21,4,9,8,6,7,21,3,5,0,0,0,3,false,true,false
+2023-2024_EVERTON_CRYSTAL PALACE,2023-2024,25,2024-02-19 20:00:00.000,Everton,Crystal Palace,0,0,DRAW,1,1,DRAW,P Tierney,19,10,4,4,3,6,8,12,0,2,0,0,1,1,false,false,true
+2023-2024_MAN CITY_BRENTFORD,2023-2024,25,2024-02-20 19:30:00.000,Man City,Brentford,0,0,DRAW,1,0,Man City,D England,25,6,11,2,10,1,12,6,2,4,0,0,3,0,true,false,false
+2023-2024_LIVERPOOL_LUTON,2023-2024,25,2024-02-21 19:30:00.000,Liverpool,Luton,0,1,Luton,4,1,Liverpool,A Madley,29,12,13,3,13,4,15,14,1,4,0,0,3,0,true,false,false
+2023-2024_ASTON VILLA_NOTT'M FOREST,2023-2024,26,2024-02-24 15:00:00.000,Aston Villa,Nott'm Forest,3,1,Aston Villa,4,2,Aston Villa,S Barrott,16,10,6,3,7,2,7,16,1,2,0,0,3,0,true,false,false
+2023-2024_BRIGHTON_EVERTON,2023-2024,26,2024-02-24 15:00:00.000,Brighton,Everton,0,0,DRAW,1,1,DRAW,T Harrington,23,6,7,3,11,3,9,14,2,3,1,0,1,1,false,false,true
+2023-2024_CRYSTAL PALACE_BURNLEY,2023-2024,26,2024-02-24 15:00:00.000,Crystal Palace,Burnley,0,0,DRAW,3,0,Crystal Palace,L Smith,15,2,6,0,12,3,8,13,3,1,0,1,3,0,true,false,false
+2023-2024_MAN UNITED_FULHAM,2023-2024,26,2024-02-24 15:00:00.000,Man United,Fulham,0,0,DRAW,1,2,Fulham,M Oliver,21,17,9,5,10,9,6,11,2,5,0,0,0,3,false,true,false
+2023-2024_BOURNEMOUTH_MAN CITY,2023-2024,26,2024-02-24 17:30:00.000,Bournemouth,Man City,0,1,Man City,0,1,Man City,J Gillett,13,15,4,6,3,8,14,6,2,2,0,0,0,3,false,true,false
+2023-2024_ARSENAL_NEWCASTLE,2023-2024,26,2024-02-24 20:00:00.000,Arsenal,Newcastle,2,0,Arsenal,4,1,Arsenal,P Tierney,18,3,8,2,9,0,15,6,1,0,0,0,3,0,true,false,false
+2023-2024_WOLVES_SHEFFIELD UNITED,2023-2024,26,2024-02-25 13:30:00.000,Wolves,Sheffield United,1,0,Wolves,1,0,Wolves,D Bond,13,12,2,4,5,6,8,4,2,1,0,0,3,0,true,false,false
+2023-2024_WEST HAM_BRENTFORD,2023-2024,26,2024-02-26 20:00:00.000,West Ham,Brentford,2,1,West Ham,4,2,West Ham,S Hooper,17,14,6,8,1,7,5,9,1,2,0,0,3,0,true,false,false
+2023-2024_BRENTFORD_CHELSEA,2023-2024,27,2024-03-02 15:00:00.000,Brentford,Chelsea,0,1,Chelsea,2,2,DRAW,J Gillett,14,17,5,6,0,6,10,9,3,1,0,0,1,1,false,false,true
+2023-2024_EVERTON_WEST HAM,2023-2024,27,2024-03-02 15:00:00.000,Everton,West Ham,0,0,DRAW,1,3,West Ham,C Pawson,22,12,11,5,4,5,9,6,1,2,0,0,0,3,false,true,false
+2023-2024_FULHAM_BRIGHTON,2023-2024,27,2024-03-02 15:00:00.000,Fulham,Brighton,2,0,Fulham,3,0,Fulham,S Hooper,12,15,5,5,2,6,16,10,1,2,0,0,3,0,true,false,false
+2023-2024_NEWCASTLE_WOLVES,2023-2024,27,2024-03-02 15:00:00.000,Newcastle,Wolves,2,0,Newcastle,3,0,Newcastle,T Robinson,14,12,7,3,3,5,8,11,0,1,0,0,3,0,true,false,false
+2023-2024_NOTT'M FOREST_LIVERPOOL,2023-2024,27,2024-03-02 15:00:00.000,Nott'm Forest,Liverpool,0,0,DRAW,0,1,Liverpool,P Tierney,8,22,2,2,3,12,11,12,2,2,0,0,0,3,false,true,false
+2023-2024_TOTTENHAM_CRYSTAL PALACE,2023-2024,27,2024-03-02 15:00:00.000,Tottenham,Crystal Palace,0,0,DRAW,3,1,Tottenham,J Brooks,14,4,6,1,11,1,7,16,1,2,0,0,3,0,true,false,false
+2023-2024_LUTON_ASTON VILLA,2023-2024,27,2024-03-02 17:30:00.000,Luton,Aston Villa,0,2,Aston Villa,2,3,Aston Villa,M Oliver,13,12,5,8,8,6,8,19,1,4,0,0,0,3,false,true,false
+2023-2024_BURNLEY_BOURNEMOUTH,2023-2024,27,2024-03-03 13:00:00.000,Burnley,Bournemouth,0,1,Bournemouth,0,2,Bournemouth,D Coote,20,10,6,3,7,2,8,13,2,4,0,0,0,3,false,true,false
+2023-2024_MAN CITY_MAN UNITED,2023-2024,27,2024-03-03 15:30:00.000,Man City,Man United,0,1,Man United,3,1,Man City,A Madley,27,3,8,1,15,2,5,10,0,1,0,0,3,0,true,false,false
+2023-2024_SHEFFIELD UNITED_ARSENAL,2023-2024,27,2024-03-04 20:00:00.000,Sheffield United,Arsenal,0,5,Arsenal,0,6,Arsenal,S Barrott,4,22,0,10,0,7,11,4,1,0,0,0,0,3,false,true,false
+2023-2024_MAN UNITED_EVERTON,2023-2024,28,2024-03-09 12:30:00.000,Man United,Everton,2,0,Man United,2,0,Man United,S Hooper,15,23,8,6,5,8,13,11,1,2,0,0,3,0,true,false,false
+2023-2024_BOURNEMOUTH_SHEFFIELD UNITED,2023-2024,28,2024-03-09 15:00:00.000,Bournemouth,Sheffield United,0,1,Sheffield United,2,2,DRAW,A Taylor,32,13,12,9,10,3,12,11,3,5,0,0,1,1,false,false,true
+2023-2024_CRYSTAL PALACE_LUTON,2023-2024,28,2024-03-09 15:00:00.000,Crystal Palace,Luton,1,0,Crystal Palace,1,1,DRAW,S Singh,21,8,4,2,8,6,20,11,2,3,0,0,1,1,false,false,true
+2023-2024_WOLVES_FULHAM,2023-2024,28,2024-03-09 15:00:00.000,Wolves,Fulham,0,0,DRAW,2,1,Wolves,T Harrington,8,23,3,6,3,4,7,11,2,2,0,0,3,0,true,false,false
+2023-2024_ARSENAL_BRENTFORD,2023-2024,28,2024-03-09 17:30:00.000,Arsenal,Brentford,1,1,DRAW,2,1,Arsenal,R Jones,17,9,6,4,10,4,9,10,2,4,0,0,3,0,true,false,false
+2023-2024_ASTON VILLA_TOTTENHAM,2023-2024,28,2024-03-10 13:00:00.000,Aston Villa,Tottenham,0,0,DRAW,0,4,Tottenham,C Kavanagh,10,9,1,5,6,4,11,15,0,2,1,0,0,3,false,true,false
+2023-2024_BRIGHTON_NOTT'M FOREST,2023-2024,28,2024-03-10 14:00:00.000,Brighton,Nott'm Forest,1,0,Brighton,1,0,Brighton,M Salisbury,10,9,3,4,6,3,14,14,4,4,0,0,3,0,true,false,false
+2023-2024_WEST HAM_BURNLEY,2023-2024,28,2024-03-10 14:00:00.000,West Ham,Burnley,0,2,Burnley,2,2,DRAW,D England,22,11,4,4,4,4,11,18,2,4,0,0,1,1,false,false,true
+2023-2024_LIVERPOOL_MAN CITY,2023-2024,28,2024-03-10 15:45:00.000,Liverpool,Man City,0,1,Man City,1,1,DRAW,M Oliver,19,10,6,6,7,4,6,10,0,3,0,0,1,1,false,false,true
+2023-2024_CHELSEA_NEWCASTLE,2023-2024,28,2024-03-11 20:00:00.000,Chelsea,Newcastle,1,1,DRAW,3,2,Chelsea,J Brooks,12,11,8,3,0,4,12,7,3,1,0,0,3,0,true,false,false
+2023-2024_BOURNEMOUTH_LUTON,2023-2024,28,2024-03-13 19:30:00.000,Bournemouth,Luton,0,3,Luton,4,3,Bournemouth,S Allison,24,8,10,4,11,3,16,11,1,2,0,0,3,0,true,false,false
+2023-2024_BURNLEY_BRENTFORD,2023-2024,29,2024-03-16 15:00:00.000,Burnley,Brentford,1,0,Burnley,2,1,Burnley,D Bond,17,9,6,5,5,4,14,17,2,4,0,1,3,0,true,false,false
+2023-2024_LUTON_NOTT'M FOREST,2023-2024,29,2024-03-16 15:00:00.000,Luton,Nott'm Forest,0,1,Nott'm Forest,1,1,DRAW,D England,10,16,4,6,6,7,10,17,1,2,0,0,1,1,false,false,true
+2023-2024_FULHAM_TOTTENHAM,2023-2024,29,2024-03-16 17:30:00.000,Fulham,Tottenham,1,0,Fulham,3,0,Fulham,R Jones,16,14,7,5,4,5,9,10,2,3,0,0,3,0,true,false,false
+2023-2024_WEST HAM_ASTON VILLA,2023-2024,29,2024-03-17 14:00:00.000,West Ham,Aston Villa,1,0,West Ham,1,1,DRAW,J Gillett,13,13,5,5,7,11,13,12,3,3,0,0,1,1,false,false,true
+2023-2024_NEWCASTLE_WEST HAM,2023-2024,30,2024-03-30 12:30:00.000,Newcastle,West Ham,1,2,West Ham,4,3,Newcastle,R Jones,24,10,9,4,3,4,9,8,1,1,1,0,3,0,true,false,false
+2023-2024_BOURNEMOUTH_EVERTON,2023-2024,30,2024-03-30 15:00:00.000,Bournemouth,Everton,0,0,DRAW,2,1,Bournemouth,S Barrott,11,7,4,3,9,8,14,11,1,2,0,0,3,0,true,false,false
+2023-2024_CHELSEA_BURNLEY,2023-2024,30,2024-03-30 15:00:00.000,Chelsea,Burnley,1,0,Chelsea,2,2,DRAW,D England,33,18,13,7,12,4,12,7,2,2,0,1,1,1,false,false,true
+2023-2024_NOTT'M FOREST_CRYSTAL PALACE,2023-2024,30,2024-03-30 15:00:00.000,Nott'm Forest,Crystal Palace,0,1,Crystal Palace,1,1,DRAW,C Kavanagh,12,10,5,3,4,6,14,12,1,1,0,0,1,1,false,false,true
+2023-2024_SHEFFIELD UNITED_FULHAM,2023-2024,30,2024-03-30 15:00:00.000,Sheffield United,Fulham,0,0,DRAW,3,3,DRAW,T Robinson,8,24,4,9,2,15,10,13,4,1,0,0,1,1,false,false,true
+2023-2024_TOTTENHAM_LUTON,2023-2024,30,2024-03-30 15:00:00.000,Tottenham,Luton,0,1,Luton,2,1,Tottenham,J Gillett,17,7,4,3,3,6,16,14,2,4,0,0,3,0,true,false,false
+2023-2024_ASTON VILLA_WOLVES,2023-2024,30,2024-03-30 17:30:00.000,Aston Villa,Wolves,1,0,Aston Villa,2,0,Aston Villa,P Tierney,11,13,5,3,5,4,11,19,3,4,0,0,3,0,true,false,false
+2023-2024_BRENTFORD_MAN UNITED,2023-2024,30,2024-03-30 20:00:00.000,Brentford,Man United,0,0,DRAW,1,1,DRAW,S Hooper,31,11,5,5,14,4,7,14,2,2,0,0,1,1,false,false,true
+2023-2024_LIVERPOOL_BRIGHTON,2023-2024,30,2024-03-31 14:00:00.000,Liverpool,Brighton,1,1,DRAW,2,1,Liverpool,D Coote,30,9,8,3,8,4,20,6,5,3,0,0,3,0,true,false,false
+2023-2024_MAN CITY_ARSENAL,2023-2024,30,2024-03-31 16:30:00.000,Man City,Arsenal,0,0,DRAW,0,0,DRAW,A Taylor,12,6,1,2,7,4,9,20,0,2,0,0,1,1,false,false,true
+2023-2024_NEWCASTLE_EVERTON,2023-2024,31,2024-04-02 19:30:00.000,Newcastle,Everton,1,0,Newcastle,1,1,DRAW,T Harrington,18,10,6,3,7,3,9,14,0,3,0,0,1,1,false,false,true
+2023-2024_NOTT'M FOREST_FULHAM,2023-2024,31,2024-04-02 19:30:00.000,Nott'm Forest,Fulham,3,0,Nott'm Forest,3,1,Nott'm Forest,M Oliver,16,18,4,3,3,8,7,8,0,0,0,0,3,0,true,false,false
+2023-2024_BOURNEMOUTH_CRYSTAL PALACE,2023-2024,31,2024-04-02 19:45:00.000,Bournemouth,Crystal Palace,0,0,DRAW,1,0,Bournemouth,G Scott,11,3,6,2,9,2,13,14,3,2,0,0,3,0,true,false,false
+2023-2024_BURNLEY_WOLVES,2023-2024,31,2024-04-02 19:45:00.000,Burnley,Wolves,1,1,DRAW,1,1,DRAW,T Bramall,13,8,6,2,7,4,10,12,0,2,0,0,1,1,false,false,true
+2023-2024_WEST HAM_TOTTENHAM,2023-2024,31,2024-04-02 20:15:00.000,West Ham,Tottenham,1,1,DRAW,1,1,DRAW,J Brooks,11,13,4,4,9,5,13,9,1,4,0,0,1,1,false,false,true
+2023-2024_ARSENAL_LUTON,2023-2024,31,2024-04-03 19:30:00.000,Arsenal,Luton,2,0,Arsenal,2,0,Arsenal,C Pawson,13,5,4,1,3,1,12,8,1,1,0,0,3,0,true,false,false
+2023-2024_BRENTFORD_BRIGHTON,2023-2024,31,2024-04-03 19:30:00.000,Brentford,Brighton,0,0,DRAW,0,0,DRAW,A Madley,5,24,2,6,1,5,9,12,1,1,0,0,1,1,false,false,true
+2023-2024_MAN CITY_ASTON VILLA,2023-2024,31,2024-04-03 20:15:00.000,Man City,Aston Villa,2,1,Man City,4,1,Man City,D England,25,8,11,3,2,3,6,13,1,2,0,0,3,0,true,false,false
+2023-2024_LIVERPOOL_SHEFFIELD UNITED,2023-2024,31,2024-04-04 19:30:00.000,Liverpool,Sheffield United,1,0,Liverpool,3,1,Liverpool,S Attwell,29,8,9,3,13,1,6,9,0,1,0,0,3,0,true,false,false
+2023-2024_CHELSEA_MAN UNITED,2023-2024,31,2024-04-04 20:15:00.000,Chelsea,Man United,2,2,DRAW,4,3,Chelsea,J Gillett,28,19,10,5,12,3,7,15,3,0,0,0,3,0,true,false,false
+2023-2024_CRYSTAL PALACE_MAN CITY,2023-2024,32,2024-04-06 12:30:00.000,Crystal Palace,Man City,1,1,DRAW,2,4,Man City,P Tierney,7,18,4,8,2,9,13,3,1,1,0,0,0,3,false,true,false
+2023-2024_ASTON VILLA_BRENTFORD,2023-2024,32,2024-04-06 15:00:00.000,Aston Villa,Brentford,1,0,Aston Villa,3,3,DRAW,M Salisbury,11,8,3,3,11,3,15,11,2,2,0,0,1,1,false,false,true
+2023-2024_EVERTON_BURNLEY,2023-2024,32,2024-04-06 15:00:00.000,Everton,Burnley,1,0,Everton,1,0,Everton,M Oliver,12,6,3,1,3,5,11,13,2,1,0,1,3,0,true,false,false
+2023-2024_FULHAM_NEWCASTLE,2023-2024,32,2024-04-06 15:00:00.000,Fulham,Newcastle,0,0,DRAW,0,1,Newcastle,S Allison,14,12,4,5,14,3,10,13,1,2,0,0,0,3,false,true,false
+2023-2024_LUTON_BOURNEMOUTH,2023-2024,32,2024-04-06 15:00:00.000,Luton,Bournemouth,0,0,DRAW,2,1,Luton,A Madley,19,8,9,1,7,2,7,14,0,0,0,0,3,0,true,false,false
+2023-2024_WOLVES_WEST HAM,2023-2024,32,2024-04-06 15:00:00.000,Wolves,West Ham,1,0,Wolves,1,2,West Ham,T Harrington,14,11,7,4,4,4,15,7,5,2,0,0,0,3,false,true,false
+2023-2024_BRIGHTON_ARSENAL,2023-2024,32,2024-04-06 17:30:00.000,Brighton,Arsenal,0,1,Arsenal,0,3,Arsenal,J Brooks,10,20,2,7,8,7,14,13,1,2,0,0,0,3,false,true,false
+2023-2024_MAN UNITED_LIVERPOOL,2023-2024,32,2024-04-07 15:30:00.000,Man United,Liverpool,0,1,Liverpool,2,2,DRAW,A Taylor,9,28,5,7,6,11,9,10,5,2,0,0,1,1,false,false,true
+2023-2024_SHEFFIELD UNITED_CHELSEA,2023-2024,32,2024-04-07 17:30:00.000,Sheffield United,Chelsea,1,1,DRAW,2,2,DRAW,R Jones,11,6,6,3,7,6,12,10,4,2,0,0,1,1,false,false,true
+2023-2024_TOTTENHAM_NOTT'M FOREST,2023-2024,32,2024-04-07 18:00:00.000,Tottenham,Nott'm Forest,1,1,DRAW,3,1,Tottenham,S Hooper,17,13,7,6,12,2,11,12,2,3,0,0,3,0,true,false,false
+2023-2024_NEWCASTLE_TOTTENHAM,2023-2024,33,2024-04-13 12:30:00.000,Newcastle,Tottenham,2,0,Newcastle,4,0,Newcastle,T Robinson,18,11,5,2,16,3,14,12,0,4,0,0,3,0,true,false,false
+2023-2024_BRENTFORD_SHEFFIELD UNITED,2023-2024,33,2024-04-13 15:00:00.000,Brentford,Sheffield United,0,0,DRAW,2,0,Brentford,S Barrott,9,8,5,2,3,6,8,11,3,1,0,0,3,0,true,false,false
+2023-2024_BURNLEY_BRIGHTON,2023-2024,33,2024-04-13 15:00:00.000,Burnley,Brighton,0,0,DRAW,1,1,DRAW,S Hooper,11,20,3,8,4,5,18,8,1,2,0,0,1,1,false,false,true
+2023-2024_MAN CITY_LUTON,2023-2024,33,2024-04-13 15:00:00.000,Man City,Luton,1,0,Man City,5,1,Man City,J Brooks,33,4,13,2,12,1,7,6,1,0,0,0,3,0,true,false,false
+2023-2024_NOTT'M FOREST_WOLVES,2023-2024,33,2024-04-13 15:00:00.000,Nott'm Forest,Wolves,1,1,DRAW,2,2,DRAW,C Pawson,18,11,9,4,10,1,15,10,2,3,0,0,1,1,false,false,true
+2023-2024_BOURNEMOUTH_MAN UNITED,2023-2024,33,2024-04-13 17:30:00.000,Bournemouth,Man United,2,1,Bournemouth,2,2,DRAW,T Harrington,20,8,5,2,7,2,13,14,4,0,0,0,1,1,false,false,true
+2023-2024_LIVERPOOL_CRYSTAL PALACE,2023-2024,33,2024-04-14 14:00:00.000,Liverpool,Crystal Palace,0,1,Crystal Palace,0,1,Crystal Palace,C Kavanagh,21,8,6,5,11,1,10,10,1,1,0,0,0,3,false,true,false
+2023-2024_WEST HAM_FULHAM,2023-2024,33,2024-04-14 14:00:00.000,West Ham,Fulham,0,1,Fulham,0,2,Fulham,S Attwell,15,18,4,10,8,3,6,13,1,2,0,0,0,3,false,true,false
+2023-2024_ARSENAL_ASTON VILLA,2023-2024,33,2024-04-14 16:30:00.000,Arsenal,Aston Villa,0,0,DRAW,0,2,Aston Villa,D Coote,18,11,4,2,4,6,12,7,3,1,0,0,0,3,false,true,false
+2023-2024_CHELSEA_EVERTON,2023-2024,33,2024-04-15 20:00:00.000,Chelsea,Everton,4,0,Chelsea,6,0,Chelsea,P Tierney,14,10,10,2,4,8,5,21,1,4,0,0,3,0,true,false,false
+2023-2024_LUTON_BRENTFORD,2023-2024,34,2024-04-20 15:00:00.000,Luton,Brentford,0,2,Brentford,1,5,Brentford,J Gillett,6,21,3,9,4,9,13,9,1,2,0,0,0,3,false,true,false
+2023-2024_SHEFFIELD UNITED_BURNLEY,2023-2024,34,2024-04-20 15:00:00.000,Sheffield United,Burnley,0,2,Burnley,1,4,Burnley,A Madley,18,16,11,9,11,2,10,9,1,0,0,0,0,3,false,true,false
+2023-2024_WOLVES_ARSENAL,2023-2024,34,2024-04-20 19:30:00.000,Wolves,Arsenal,0,1,Arsenal,0,2,Arsenal,P Tierney,5,24,3,9,1,2,14,9,3,2,0,0,0,3,false,true,false
+2023-2024_EVERTON_NOTT'M FOREST,2023-2024,34,2024-04-21 13:30:00.000,Everton,Nott'm Forest,1,0,Everton,2,0,Everton,A Taylor,7,8,4,3,6,4,15,9,3,2,0,0,3,0,true,false,false
+2023-2024_ASTON VILLA_BOURNEMOUTH,2023-2024,34,2024-04-21 15:00:00.000,Aston Villa,Bournemouth,1,1,DRAW,3,1,Aston Villa,T Robinson,14,14,4,6,8,4,8,14,1,3,0,0,3,0,true,false,false
+2023-2024_CRYSTAL PALACE_WEST HAM,2023-2024,34,2024-04-21 15:00:00.000,Crystal Palace,West Ham,4,1,Crystal Palace,5,2,Crystal Palace,G Scott,18,4,7,1,4,0,9,9,3,2,0,0,3,0,true,false,false
+2023-2024_FULHAM_LIVERPOOL,2023-2024,34,2024-04-21 16:30:00.000,Fulham,Liverpool,1,1,DRAW,1,3,Liverpool,C Pawson,12,14,5,7,1,4,5,11,3,0,0,0,0,3,false,true,false
+2023-2024_ARSENAL_CHELSEA,2023-2024,34,2024-04-23 20:00:00.000,Arsenal,Chelsea,1,0,Arsenal,5,0,Arsenal,S Hooper,27,7,10,1,4,2,12,11,2,2,0,0,3,0,true,false,false
+2023-2024_WOLVES_BOURNEMOUTH,2023-2024,34,2024-04-24 19:45:00.000,Wolves,Bournemouth,0,1,Bournemouth,0,1,Bournemouth,S Attwell,15,21,4,6,8,12,10,17,4,1,0,1,0,3,false,true,false
+2023-2024_CRYSTAL PALACE_NEWCASTLE,2023-2024,34,2024-04-24 20:00:00.000,Crystal Palace,Newcastle,0,0,DRAW,2,0,Crystal Palace,T Bramall,20,7,7,2,7,2,10,15,3,3,0,0,3,0,true,false,false
+2023-2024_EVERTON_LIVERPOOL,2023-2024,34,2024-04-24 20:00:00.000,Everton,Liverpool,1,0,Everton,2,0,Everton,A Madley,16,23,6,7,4,13,6,13,0,3,0,0,3,0,true,false,false
+2023-2024_MAN UNITED_SHEFFIELD UNITED,2023-2024,34,2024-04-24 20:00:00.000,Man United,Sheffield United,1,1,DRAW,4,2,Man United,M Salisbury,25,10,13,4,9,4,7,9,0,1,0,0,3,0,true,false,false
+2023-2024_BRIGHTON_MAN CITY,2023-2024,34,2024-04-25 20:00:00.000,Brighton,Man City,0,3,Man City,0,4,Man City,J Gillett,7,14,3,6,4,4,10,3,2,0,0,0,0,3,false,true,false
+2023-2024_WEST HAM_LIVERPOOL,2023-2024,35,2024-04-27 12:30:00.000,West Ham,Liverpool,1,0,West Ham,2,2,DRAW,A Taylor,11,28,8,8,5,8,8,10,0,2,0,0,1,1,false,false,true
+2023-2024_FULHAM_CRYSTAL PALACE,2023-2024,35,2024-04-27 15:00:00.000,Fulham,Crystal Palace,0,0,DRAW,1,1,DRAW,S Attwell,9,14,2,4,5,9,11,15,0,2,0,0,1,1,false,false,true
+2023-2024_MAN UNITED_BURNLEY,2023-2024,35,2024-04-27 15:00:00.000,Man United,Burnley,0,0,DRAW,1,1,DRAW,J Brooks,27,16,10,7,6,5,7,11,1,3,0,0,1,1,false,false,true
+2023-2024_NEWCASTLE_SHEFFIELD UNITED,2023-2024,35,2024-04-27 15:00:00.000,Newcastle,Sheffield United,1,1,DRAW,5,1,Newcastle,T Harrington,20,15,7,5,4,5,9,10,0,0,0,0,3,0,true,false,false
+2023-2024_WOLVES_LUTON,2023-2024,35,2024-04-27 15:00:00.000,Wolves,Luton,1,0,Wolves,2,1,Wolves,D Coote,13,9,5,6,4,4,14,14,3,1,0,0,3,0,true,false,false
+2023-2024_EVERTON_BRENTFORD,2023-2024,35,2024-04-27 17:30:00.000,Everton,Brentford,0,0,DRAW,1,0,Everton,D England,18,10,1,4,6,6,10,12,1,2,0,0,3,0,true,false,false
+2023-2024_ASTON VILLA_CHELSEA,2023-2024,35,2024-04-27 20:00:00.000,Aston Villa,Chelsea,2,0,Aston Villa,2,2,DRAW,C Pawson,9,21,4,5,2,4,13,14,3,5,0,0,1,1,false,false,true
+2023-2024_BOURNEMOUTH_BRIGHTON,2023-2024,35,2024-04-28 14:00:00.000,Bournemouth,Brighton,1,0,Bournemouth,3,0,Bournemouth,P Tierney,15,13,6,1,8,2,14,10,2,2,0,0,3,0,true,false,false
+2023-2024_TOTTENHAM_ARSENAL,2023-2024,35,2024-04-28 14:00:00.000,Tottenham,Arsenal,0,3,Arsenal,2,3,Arsenal,M Oliver,14,9,2,3,8,6,12,16,2,1,0,0,0,3,false,true,false
+2023-2024_NOTT'M FOREST_MAN CITY,2023-2024,35,2024-04-28 16:30:00.000,Nott'm Forest,Man City,0,1,Man City,0,2,Man City,S Hooper,14,11,2,5,4,5,8,6,0,0,0,0,0,3,false,true,false
+2023-2024_CHELSEA_TOTTENHAM,2023-2024,35,2024-05-02 19:30:00.000,Chelsea,Tottenham,1,0,Chelsea,2,0,Chelsea,R Jones,16,19,5,3,4,9,12,16,0,1,0,0,3,0,true,false,false
+2023-2024_LUTON_EVERTON,2023-2024,36,2024-05-03 20:00:00.000,Luton,Everton,1,1,DRAW,1,1,DRAW,T Robinson,18,10,5,3,8,7,14,12,1,3,0,0,1,1,false,false,true
+2023-2024_ARSENAL_BOURNEMOUTH,2023-2024,36,2024-05-04 12:30:00.000,Arsenal,Bournemouth,1,0,Arsenal,3,0,Arsenal,D Coote,25,7,9,2,6,1,16,12,2,3,0,0,3,0,true,false,false
+2023-2024_BRENTFORD_FULHAM,2023-2024,36,2024-05-04 15:00:00.000,Brentford,Fulham,0,0,DRAW,0,0,DRAW,G Scott,7,15,3,3,7,6,3,6,1,1,0,0,1,1,false,false,true
+2023-2024_BURNLEY_NEWCASTLE,2023-2024,36,2024-05-04 15:00:00.000,Burnley,Newcastle,0,3,Newcastle,1,4,Newcastle,A Taylor,17,23,5,11,4,11,8,8,2,2,0,0,0,3,false,true,false
+2023-2024_SHEFFIELD UNITED_NOTT'M FOREST,2023-2024,36,2024-05-04 15:00:00.000,Sheffield United,Nott'm Forest,1,1,DRAW,1,3,Nott'm Forest,C Kavanagh,17,15,5,4,5,3,9,7,0,1,1,0,0,3,false,true,false
+2023-2024_MAN CITY_WOLVES,2023-2024,36,2024-05-04 17:30:00.000,Man City,Wolves,3,0,Man City,5,1,Man City,C Pawson,20,2,12,1,6,0,4,17,0,4,0,0,3,0,true,false,false
+2023-2024_BRIGHTON_ASTON VILLA,2023-2024,36,2024-05-05 14:00:00.000,Brighton,Aston Villa,0,0,DRAW,1,0,Brighton,R Jones,15,2,8,1,7,3,13,10,2,1,0,0,3,0,true,false,false
+2023-2024_CHELSEA_WEST HAM,2023-2024,36,2024-05-05 14:00:00.000,Chelsea,West Ham,3,0,Chelsea,5,0,Chelsea,A Madley,25,13,14,2,8,6,12,10,1,3,0,0,3,0,true,false,false
+2023-2024_LIVERPOOL_TOTTENHAM,2023-2024,36,2024-05-05 16:30:00.000,Liverpool,Tottenham,2,0,Liverpool,4,2,Liverpool,P Tierney,25,11,13,6,8,3,14,12,1,4,0,0,3,0,true,false,false
+2023-2024_CRYSTAL PALACE_MAN UNITED,2023-2024,36,2024-05-06 20:00:00.000,Crystal Palace,Man United,2,0,Crystal Palace,4,0,Crystal Palace,J Gillett,18,7,10,2,6,3,12,8,1,1,0,0,3,0,true,false,false
+2023-2024_FULHAM_MAN CITY,2023-2024,37,2024-05-11 12:30:00.000,Fulham,Man City,0,1,Man City,0,4,Man City,A Taylor,1,16,1,9,1,7,9,6,1,0,1,0,0,3,false,true,false
+2023-2024_BOURNEMOUTH_BRENTFORD,2023-2024,37,2024-05-11 15:00:00.000,Bournemouth,Brentford,0,0,DRAW,1,2,Brentford,M Donohue,13,11,4,5,3,8,16,12,2,2,0,0,0,3,false,true,false
+2023-2024_EVERTON_SHEFFIELD UNITED,2023-2024,37,2024-05-11 15:00:00.000,Everton,Sheffield United,1,0,Everton,1,0,Everton,S Attwell,15,13,6,1,3,6,6,11,1,2,0,0,3,0,true,false,false
+2023-2024_NEWCASTLE_BRIGHTON,2023-2024,37,2024-05-11 15:00:00.000,Newcastle,Brighton,1,1,DRAW,1,1,DRAW,D England,18,15,7,4,8,4,9,16,3,4,0,0,1,1,false,false,true
+2023-2024_TOTTENHAM_BURNLEY,2023-2024,37,2024-05-11 15:00:00.000,Tottenham,Burnley,1,1,DRAW,2,1,Tottenham,J Gillett,21,7,9,3,9,3,10,14,3,5,0,0,3,0,true,false,false
+2023-2024_WEST HAM_LUTON,2023-2024,37,2024-05-11 15:00:00.000,West Ham,Luton,0,1,Luton,3,1,West Ham,M Oliver,24,4,8,1,7,6,9,15,1,3,0,0,3,0,true,false,false
+2023-2024_WOLVES_CRYSTAL PALACE,2023-2024,37,2024-05-11 15:00:00.000,Wolves,Crystal Palace,0,2,Crystal Palace,1,3,Crystal Palace,T Bramall,13,13,7,3,8,3,13,12,3,2,0,1,0,3,false,true,false
+2023-2024_NOTT'M FOREST_CHELSEA,2023-2024,37,2024-05-11 17:30:00.000,Nott'm Forest,Chelsea,1,1,DRAW,2,3,Chelsea,T Harrington,20,12,4,5,5,6,14,8,2,3,0,0,0,3,false,true,false
+2023-2024_MAN UNITED_ARSENAL,2023-2024,37,2024-05-12 16:30:00.000,Man United,Arsenal,0,1,Arsenal,0,1,Arsenal,P Tierney,14,11,2,5,4,7,5,6,0,2,0,0,0,3,false,true,false
+2023-2024_ASTON VILLA_LIVERPOOL,2023-2024,37,2024-05-13 20:00:00.000,Aston Villa,Liverpool,1,2,Liverpool,3,3,DRAW,S Hooper,19,14,5,7,5,4,11,15,1,1,0,0,1,1,false,false,true
+2023-2024_TOTTENHAM_MAN CITY,2023-2024,37,2024-05-14 20:00:00.000,Tottenham,Man City,0,0,DRAW,0,2,Man City,C Kavanagh,10,8,5,5,7,4,14,11,3,3,0,0,0,3,false,true,false
+2023-2024_BRIGHTON_CHELSEA,2023-2024,37,2024-05-15 19:45:00.000,Brighton,Chelsea,0,1,Chelsea,1,2,Chelsea,M Salisbury,12,13,2,6,4,6,13,14,2,2,0,1,0,3,false,true,false
+2023-2024_MAN UNITED_NEWCASTLE,2023-2024,37,2024-05-15 20:00:00.000,Man United,Newcastle,1,0,Man United,3,2,Man United,R Jones,17,21,8,8,9,9,16,7,3,3,0,0,3,0,true,false,false
+2023-2024_ARSENAL_EVERTON,2023-2024,38,2024-05-19 16:00:00.000,Arsenal,Everton,1,1,DRAW,2,1,Arsenal,M Oliver,26,5,5,2,8,1,8,11,4,3,0,0,3,0,true,false,false
+2023-2024_BRENTFORD_NEWCASTLE,2023-2024,38,2024-05-19 16:00:00.000,Brentford,Newcastle,0,3,Newcastle,2,4,Newcastle,S Hooper,10,12,5,7,3,0,15,11,4,4,0,0,0,3,false,true,false
+2023-2024_BRIGHTON_MAN UNITED,2023-2024,38,2024-05-19 16:00:00.000,Brighton,Man United,0,0,DRAW,0,2,Man United,C Pawson,17,11,3,4,7,5,10,9,1,3,0,0,0,3,false,true,false
+2023-2024_BURNLEY_NOTT'M FOREST,2023-2024,38,2024-05-19 16:00:00.000,Burnley,Nott'm Forest,0,2,Nott'm Forest,1,2,Nott'm Forest,G Scott,20,12,3,6,4,3,11,5,1,0,0,0,0,3,false,true,false
+2023-2024_CHELSEA_BOURNEMOUTH,2023-2024,38,2024-05-19 16:00:00.000,Chelsea,Bournemouth,1,0,Chelsea,2,1,Chelsea,A Taylor,16,22,6,5,6,5,5,9,2,3,0,0,3,0,true,false,false
+2023-2024_CRYSTAL PALACE_ASTON VILLA,2023-2024,38,2024-05-19 16:00:00.000,Crystal Palace,Aston Villa,2,0,Crystal Palace,5,0,Crystal Palace,D Bond,15,8,9,2,2,4,10,8,1,4,0,0,3,0,true,false,false
+2023-2024_LIVERPOOL_WOLVES,2023-2024,38,2024-05-19 16:00:00.000,Liverpool,Wolves,2,0,Liverpool,2,0,Liverpool,C Kavanagh,36,4,14,3,10,2,14,11,1,1,0,1,3,0,true,false,false
+2023-2024_LUTON_FULHAM,2023-2024,38,2024-05-19 16:00:00.000,Luton,Fulham,1,2,Fulham,2,4,Fulham,M Donohue,15,15,6,7,4,4,15,20,5,4,0,0,0,3,false,true,false
+2023-2024_MAN CITY_WEST HAM,2023-2024,38,2024-05-19 16:00:00.000,Man City,West Ham,2,1,Man City,3,1,Man City,J Brooks,28,3,12,2,11,2,3,12,0,1,0,0,3,0,true,false,false
+2023-2024_SHEFFIELD UNITED_TOTTENHAM,2023-2024,38,2024-05-19 16:00:00.000,Sheffield United,Tottenham,0,1,Tottenham,0,3,Tottenham,A Madley,6,18,1,9,2,6,11,9,2,0,0,0,0,3,false,true,false

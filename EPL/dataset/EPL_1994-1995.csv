@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+1994-1995_ARSENAL_MAN CITY,1994-1995,1,1994-08-20 00:00:00.000,Arsenal,Man City,,,,3,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_CHELSEA_NORWICH,1994-1995,1,1994-08-20 00:00:00.000,Chelsea,Norwich,,,,2,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_COVENTRY_WIMBLEDON,1994-1995,1,1994-08-20 00:00:00.000,Coventry,Wimbledon,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_CRYSTAL PALACE_LIVERPOOL,1994-1995,1,1994-08-20 00:00:00.000,Crystal Palace,Liverpool,,,,1,6,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_EVERTON_ASTON VILLA,1994-1995,1,1994-08-20 00:00:00.000,Everton,Aston Villa,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_IPSWICH_NOTT'M FOREST,1994-1995,1,1994-08-20 00:00:00.000,Ipswich,Nott'm Forest,,,,0,1,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_MAN UNITED_QPR,1994-1995,1,1994-08-20 00:00:00.000,Man United,QPR,,,,2,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SHEFFIELD WEDS_TOTTENHAM,1994-1995,1,1994-08-20 00:00:00.000,Sheffield Weds,Tottenham,,,,3,4,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_SOUTHAMPTON_BLACKBURN,1994-1995,1,1994-08-20 00:00:00.000,Southampton,Blackburn,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_WEST HAM_LEEDS,1994-1995,1,1994-08-20 00:00:00.000,West Ham,Leeds,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_LEICESTER_NEWCASTLE,1994-1995,1,1994-08-21 00:00:00.000,Leicester,Newcastle,,,,1,3,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_NOTT'M FOREST_MAN UNITED,1994-1995,1,1994-08-22 00:00:00.000,Nott'm Forest,Man United,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_BLACKBURN_LEICESTER,1994-1995,1,1994-08-23 00:00:00.000,Blackburn,Leicester,,,,3,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LEEDS_ARSENAL,1994-1995,1,1994-08-23 00:00:00.000,Leeds,Arsenal,,,,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WIMBLEDON_IPSWICH,1994-1995,1,1994-08-23 00:00:00.000,Wimbledon,Ipswich,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_ASTON VILLA_SOUTHAMPTON,1994-1995,1,1994-08-24 00:00:00.000,Aston Villa,Southampton,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_MAN CITY_WEST HAM,1994-1995,1,1994-08-24 00:00:00.000,Man City,West Ham,,,,3,0,Man City,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NEWCASTLE_COVENTRY,1994-1995,1,1994-08-24 00:00:00.000,Newcastle,Coventry,,,,4,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NORWICH_CRYSTAL PALACE,1994-1995,1,1994-08-24 00:00:00.000,Norwich,Crystal Palace,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_QPR_SHEFFIELD WEDS,1994-1995,1,1994-08-24 00:00:00.000,QPR,Sheffield Weds,,,,3,2,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_TOTTENHAM_EVERTON,1994-1995,1,1994-08-24 00:00:00.000,Tottenham,Everton,,,,2,1,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_ASTON VILLA_CRYSTAL PALACE,1994-1995,2,1994-08-27 00:00:00.000,Aston Villa,Crystal Palace,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_BLACKBURN_COVENTRY,1994-1995,2,1994-08-27 00:00:00.000,Blackburn,Coventry,,,,4,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LEEDS_CHELSEA,1994-1995,2,1994-08-27 00:00:00.000,Leeds,Chelsea,,,,2,3,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_MAN CITY_EVERTON,1994-1995,2,1994-08-27 00:00:00.000,Man City,Everton,,,,4,0,Man City,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NEWCASTLE_SOUTHAMPTON,1994-1995,2,1994-08-27 00:00:00.000,Newcastle,Southampton,,,,5,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NORWICH_WEST HAM,1994-1995,2,1994-08-27 00:00:00.000,Norwich,West Ham,,,,1,0,Norwich,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NOTT'M FOREST_LEICESTER,1994-1995,2,1994-08-27 00:00:00.000,Nott'm Forest,Leicester,,,,1,0,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_QPR_IPSWICH,1994-1995,2,1994-08-27 00:00:00.000,QPR,Ipswich,,,,1,2,Ipswich,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_TOTTENHAM_MAN UNITED,1994-1995,2,1994-08-27 00:00:00.000,Tottenham,Man United,,,,0,1,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_WIMBLEDON_SHEFFIELD WEDS,1994-1995,2,1994-08-27 00:00:00.000,Wimbledon,Sheffield Weds,,,,0,1,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_LIVERPOOL_ARSENAL,1994-1995,2,1994-08-28 00:00:00.000,Liverpool,Arsenal,,,,3,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_COVENTRY_ASTON VILLA,1994-1995,2,1994-08-29 00:00:00.000,Coventry,Aston Villa,,,,0,1,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_CRYSTAL PALACE_LEEDS,1994-1995,2,1994-08-30 00:00:00.000,Crystal Palace,Leeds,,,,1,2,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_EVERTON_NOTT'M FOREST,1994-1995,2,1994-08-30 00:00:00.000,Everton,Nott'm Forest,,,,1,2,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_IPSWICH_TOTTENHAM,1994-1995,2,1994-08-30 00:00:00.000,Ipswich,Tottenham,,,,1,3,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_ARSENAL_BLACKBURN,1994-1995,2,1994-08-31 00:00:00.000,Arsenal,Blackburn,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_CHELSEA_MAN CITY,1994-1995,2,1994-08-31 00:00:00.000,Chelsea,Man City,,,,3,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LEICESTER_QPR,1994-1995,2,1994-08-31 00:00:00.000,Leicester,QPR,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_MAN UNITED_WIMBLEDON,1994-1995,2,1994-08-31 00:00:00.000,Man United,Wimbledon,,,,3,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SHEFFIELD WEDS_NORWICH,1994-1995,2,1994-08-31 00:00:00.000,Sheffield Weds,Norwich,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_SOUTHAMPTON_LIVERPOOL,1994-1995,2,1994-08-31 00:00:00.000,Southampton,Liverpool,,,,0,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_WEST HAM_NEWCASTLE,1994-1995,2,1994-08-31 00:00:00.000,West Ham,Newcastle,,,,1,3,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_ASTON VILLA_IPSWICH,1994-1995,3,1994-09-10 00:00:00.000,Aston Villa,Ipswich,,,,2,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_BLACKBURN_EVERTON,1994-1995,3,1994-09-10 00:00:00.000,Blackburn,Everton,,,,3,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LIVERPOOL_WEST HAM,1994-1995,3,1994-09-10 00:00:00.000,Liverpool,West Ham,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_MAN CITY_CRYSTAL PALACE,1994-1995,3,1994-09-10 00:00:00.000,Man City,Crystal Palace,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NEWCASTLE_CHELSEA,1994-1995,3,1994-09-10 00:00:00.000,Newcastle,Chelsea,,,,4,2,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NORWICH_ARSENAL,1994-1995,3,1994-09-10 00:00:00.000,Norwich,Arsenal,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NOTT'M FOREST_SHEFFIELD WEDS,1994-1995,3,1994-09-10 00:00:00.000,Nott'm Forest,Sheffield Weds,,,,4,1,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_QPR_COVENTRY,1994-1995,3,1994-09-10 00:00:00.000,QPR,Coventry,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_WIMBLEDON_LEICESTER,1994-1995,3,1994-09-10 00:00:00.000,Wimbledon,Leicester,,,,2,1,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LEEDS_MAN UNITED,1994-1995,3,1994-09-11 00:00:00.000,Leeds,Man United,,,,2,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_TOTTENHAM_SOUTHAMPTON,1994-1995,3,1994-09-12 00:00:00.000,Tottenham,Southampton,,,,1,2,Southampton,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_COVENTRY_LEEDS,1994-1995,4,1994-09-17 00:00:00.000,Coventry,Leeds,,,,2,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_CRYSTAL PALACE_WIMBLEDON,1994-1995,4,1994-09-17 00:00:00.000,Crystal Palace,Wimbledon,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_EVERTON_QPR,1994-1995,4,1994-09-17 00:00:00.000,Everton,QPR,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_LEICESTER_TOTTENHAM,1994-1995,4,1994-09-17 00:00:00.000,Leicester,Tottenham,,,,3,1,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN UNITED_LIVERPOOL,1994-1995,4,1994-09-17 00:00:00.000,Man United,Liverpool,,,,2,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SHEFFIELD WEDS_MAN CITY,1994-1995,4,1994-09-17 00:00:00.000,Sheffield Weds,Man City,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_SOUTHAMPTON_NOTT'M FOREST,1994-1995,4,1994-09-17 00:00:00.000,Southampton,Nott'm Forest,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_WEST HAM_ASTON VILLA,1994-1995,4,1994-09-17 00:00:00.000,West Ham,Aston Villa,,,,1,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_ARSENAL_NEWCASTLE,1994-1995,4,1994-09-18 00:00:00.000,Arsenal,Newcastle,,,,2,3,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_CHELSEA_BLACKBURN,1994-1995,4,1994-09-18 00:00:00.000,Chelsea,Blackburn,,,,1,2,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_IPSWICH_NORWICH,1994-1995,4,1994-09-19 00:00:00.000,Ipswich,Norwich,,,,1,2,Norwich,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_BLACKBURN_ASTON VILLA,1994-1995,5,1994-09-24 00:00:00.000,Blackburn,Aston Villa,,,,3,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_COVENTRY_SOUTHAMPTON,1994-1995,5,1994-09-24 00:00:00.000,Coventry,Southampton,,,,1,3,Southampton,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_CRYSTAL PALACE_CHELSEA,1994-1995,5,1994-09-24 00:00:00.000,Crystal Palace,Chelsea,,,,0,1,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_EVERTON_LEICESTER,1994-1995,5,1994-09-24 00:00:00.000,Everton,Leicester,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_IPSWICH_MAN UNITED,1994-1995,5,1994-09-24 00:00:00.000,Ipswich,Man United,,,,3,2,Ipswich,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN CITY_NORWICH,1994-1995,5,1994-09-24 00:00:00.000,Man City,Norwich,,,,2,0,Man City,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NEWCASTLE_LIVERPOOL,1994-1995,5,1994-09-24 00:00:00.000,Newcastle,Liverpool,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_QPR_WIMBLEDON,1994-1995,5,1994-09-24 00:00:00.000,QPR,Wimbledon,,,,0,1,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_TOTTENHAM_NOTT'M FOREST,1994-1995,5,1994-09-24 00:00:00.000,Tottenham,Nott'm Forest,,,,1,4,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_WEST HAM_ARSENAL,1994-1995,5,1994-09-25 00:00:00.000,West Ham,Arsenal,,,,0,2,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_SHEFFIELD WEDS_LEEDS,1994-1995,5,1994-09-26 00:00:00.000,Sheffield Weds,Leeds,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_ARSENAL_CRYSTAL PALACE,1994-1995,6,1994-10-01 00:00:00.000,Arsenal,Crystal Palace,,,,1,2,Crystal Palace,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_ASTON VILLA_NEWCASTLE,1994-1995,6,1994-10-01 00:00:00.000,Aston Villa,Newcastle,,,,0,2,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_LEEDS_MAN CITY,1994-1995,6,1994-10-01 00:00:00.000,Leeds,Man City,,,,2,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LIVERPOOL_SHEFFIELD WEDS,1994-1995,6,1994-10-01 00:00:00.000,Liverpool,Sheffield Weds,,,,4,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN UNITED_EVERTON,1994-1995,6,1994-10-01 00:00:00.000,Man United,Everton,,,,2,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NORWICH_BLACKBURN,1994-1995,6,1994-10-01 00:00:00.000,Norwich,Blackburn,,,,2,1,Norwich,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SOUTHAMPTON_IPSWICH,1994-1995,6,1994-10-01 00:00:00.000,Southampton,Ipswich,,,,3,1,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WIMBLEDON_TOTTENHAM,1994-1995,6,1994-10-01 00:00:00.000,Wimbledon,Tottenham,,,,1,2,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_CHELSEA_WEST HAM,1994-1995,6,1994-10-02 00:00:00.000,Chelsea,West Ham,,,,1,2,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_NOTT'M FOREST_QPR,1994-1995,6,1994-10-02 00:00:00.000,Nott'm Forest,QPR,,,,3,2,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LEICESTER_COVENTRY,1994-1995,6,1994-10-03 00:00:00.000,Leicester,Coventry,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_CHELSEA_LEICESTER,1994-1995,7,1994-10-08 00:00:00.000,Chelsea,Leicester,,,,4,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LIVERPOOL_ASTON VILLA,1994-1995,7,1994-10-08 00:00:00.000,Liverpool,Aston Villa,,,,3,2,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN CITY_NOTT'M FOREST,1994-1995,7,1994-10-08 00:00:00.000,Man City,Nott'm Forest,,,,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NORWICH_LEEDS,1994-1995,7,1994-10-08 00:00:00.000,Norwich,Leeds,,,,2,1,Norwich,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SHEFFIELD WEDS_MAN UNITED,1994-1995,7,1994-10-08 00:00:00.000,Sheffield Weds,Man United,,,,1,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SOUTHAMPTON_EVERTON,1994-1995,7,1994-10-08 00:00:00.000,Southampton,Everton,,,,2,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_TOTTENHAM_QPR,1994-1995,7,1994-10-08 00:00:00.000,Tottenham,QPR,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_WEST HAM_CRYSTAL PALACE,1994-1995,7,1994-10-08 00:00:00.000,West Ham,Crystal Palace,,,,1,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WIMBLEDON_ARSENAL,1994-1995,7,1994-10-08 00:00:00.000,Wimbledon,Arsenal,,,,1,3,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_NEWCASTLE_BLACKBURN,1994-1995,7,1994-10-09 00:00:00.000,Newcastle,Blackburn,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_COVENTRY_IPSWICH,1994-1995,7,1994-10-10 00:00:00.000,Coventry,Ipswich,,,,2,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_ARSENAL_CHELSEA,1994-1995,8,1994-10-15 00:00:00.000,Arsenal,Chelsea,,,,3,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_ASTON VILLA_NORWICH,1994-1995,8,1994-10-15 00:00:00.000,Aston Villa,Norwich,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_BLACKBURN_LIVERPOOL,1994-1995,8,1994-10-15 00:00:00.000,Blackburn,Liverpool,,,,3,2,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_CRYSTAL PALACE_NEWCASTLE,1994-1995,8,1994-10-15 00:00:00.000,Crystal Palace,Newcastle,,,,0,1,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_EVERTON_COVENTRY,1994-1995,8,1994-10-15 00:00:00.000,Everton,Coventry,,,,0,2,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_LEEDS_TOTTENHAM,1994-1995,8,1994-10-15 00:00:00.000,Leeds,Tottenham,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_LEICESTER_SOUTHAMPTON,1994-1995,8,1994-10-15 00:00:00.000,Leicester,Southampton,,,,4,3,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN UNITED_WEST HAM,1994-1995,8,1994-10-15 00:00:00.000,Man United,West Ham,,,,1,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_QPR_MAN CITY,1994-1995,8,1994-10-15 00:00:00.000,QPR,Man City,,,,1,2,Man City,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_IPSWICH_SHEFFIELD WEDS,1994-1995,8,1994-10-16 00:00:00.000,Ipswich,Sheffield Weds,,,,1,2,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_NOTT'M FOREST_WIMBLEDON,1994-1995,8,1994-10-17 00:00:00.000,Nott'm Forest,Wimbledon,,,,3,1,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_ASTON VILLA_NOTT'M FOREST,1994-1995,9,1994-10-22 00:00:00.000,Aston Villa,Nott'm Forest,,,,0,2,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_CRYSTAL PALACE_EVERTON,1994-1995,9,1994-10-22 00:00:00.000,Crystal Palace,Everton,,,,1,0,Crystal Palace,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LIVERPOOL_WIMBLEDON,1994-1995,9,1994-10-22 00:00:00.000,Liverpool,Wimbledon,,,,3,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN CITY_TOTTENHAM,1994-1995,9,1994-10-22 00:00:00.000,Man City,Tottenham,,,,5,2,Man City,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NEWCASTLE_SHEFFIELD WEDS,1994-1995,9,1994-10-22 00:00:00.000,Newcastle,Sheffield Weds,,,,2,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NORWICH_QPR,1994-1995,9,1994-10-22 00:00:00.000,Norwich,QPR,,,,4,2,Norwich,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WEST HAM_SOUTHAMPTON,1994-1995,9,1994-10-22 00:00:00.000,West Ham,Southampton,,,,2,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_ARSENAL_COVENTRY,1994-1995,9,1994-10-23 00:00:00.000,Arsenal,Coventry,,,,2,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_BLACKBURN_MAN UNITED,1994-1995,9,1994-10-23 00:00:00.000,Blackburn,Man United,,,,2,4,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_CHELSEA_IPSWICH,1994-1995,9,1994-10-23 00:00:00.000,Chelsea,Ipswich,,,,2,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LEEDS_LEICESTER,1994-1995,9,1994-10-24 00:00:00.000,Leeds,Leicester,,,,2,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_COVENTRY_MAN CITY,1994-1995,10,1994-10-29 00:00:00.000,Coventry,Man City,,,,1,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_EVERTON_ARSENAL,1994-1995,10,1994-10-29 00:00:00.000,Everton,Arsenal,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_IPSWICH_LIVERPOOL,1994-1995,10,1994-10-29 00:00:00.000,Ipswich,Liverpool,,,,1,3,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_LEICESTER_CRYSTAL PALACE,1994-1995,10,1994-10-29 00:00:00.000,Leicester,Crystal Palace,,,,0,1,Crystal Palace,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_MAN UNITED_NEWCASTLE,1994-1995,10,1994-10-29 00:00:00.000,Man United,Newcastle,,,,2,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NOTT'M FOREST_BLACKBURN,1994-1995,10,1994-10-29 00:00:00.000,Nott'm Forest,Blackburn,,,,0,2,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_QPR_ASTON VILLA,1994-1995,10,1994-10-29 00:00:00.000,QPR,Aston Villa,,,,2,0,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SHEFFIELD WEDS_CHELSEA,1994-1995,10,1994-10-29 00:00:00.000,Sheffield Weds,Chelsea,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_SOUTHAMPTON_LEEDS,1994-1995,10,1994-10-29 00:00:00.000,Southampton,Leeds,,,,1,3,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_TOTTENHAM_WEST HAM,1994-1995,10,1994-10-29 00:00:00.000,Tottenham,West Ham,,,,3,1,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WIMBLEDON_NORWICH,1994-1995,10,1994-10-30 00:00:00.000,Wimbledon,Norwich,,,,1,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_QPR_LIVERPOOL,1994-1995,10,1994-10-31 00:00:00.000,QPR,Liverpool,,,,2,1,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_EVERTON_WEST HAM,1994-1995,10,1994-11-01 00:00:00.000,Everton,West Ham,,,,1,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_IPSWICH_LEEDS,1994-1995,10,1994-11-01 00:00:00.000,Ipswich,Leeds,,,,2,0,Ipswich,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_COVENTRY_CRYSTAL PALACE,1994-1995,10,1994-11-02 00:00:00.000,Coventry,Crystal Palace,,,,1,4,Crystal Palace,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_SHEFFIELD WEDS_BLACKBURN,1994-1995,10,1994-11-02 00:00:00.000,Sheffield Weds,Blackburn,,,,0,1,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_SOUTHAMPTON_NORWICH,1994-1995,10,1994-11-02 00:00:00.000,Southampton,Norwich,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_BLACKBURN_TOTTENHAM,1994-1995,11,1994-11-05 00:00:00.000,Blackburn,Tottenham,,,,2,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_CRYSTAL PALACE_IPSWICH,1994-1995,11,1994-11-05 00:00:00.000,Crystal Palace,Ipswich,,,,3,0,Crystal Palace,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LEEDS_WIMBLEDON,1994-1995,11,1994-11-05 00:00:00.000,Leeds,Wimbledon,,,,3,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LIVERPOOL_NOTT'M FOREST,1994-1995,11,1994-11-05 00:00:00.000,Liverpool,Nott'm Forest,,,,1,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN CITY_SOUTHAMPTON,1994-1995,11,1994-11-05 00:00:00.000,Man City,Southampton,,,,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NEWCASTLE_QPR,1994-1995,11,1994-11-05 00:00:00.000,Newcastle,QPR,,,,2,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NORWICH_EVERTON,1994-1995,11,1994-11-05 00:00:00.000,Norwich,Everton,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_WEST HAM_LEICESTER,1994-1995,11,1994-11-05 00:00:00.000,West Ham,Leicester,,,,1,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_ARSENAL_SHEFFIELD WEDS,1994-1995,11,1994-11-06 00:00:00.000,Arsenal,Sheffield Weds,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_ASTON VILLA_MAN UNITED,1994-1995,11,1994-11-06 00:00:00.000,Aston Villa,Man United,,,,1,2,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_CHELSEA_COVENTRY,1994-1995,11,1994-11-06 00:00:00.000,Chelsea,Coventry,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NOTT'M FOREST_NEWCASTLE,1994-1995,11,1994-11-07 00:00:00.000,Nott'm Forest,Newcastle,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_LIVERPOOL_CHELSEA,1994-1995,12,1994-11-09 00:00:00.000,Liverpool,Chelsea,,,,3,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WIMBLEDON_ASTON VILLA,1994-1995,12,1994-11-09 00:00:00.000,Wimbledon,Aston Villa,,,,4,3,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN UNITED_MAN CITY,1994-1995,12,1994-11-10 00:00:00.000,Man United,Man City,,,,5,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_COVENTRY_NORWICH,1994-1995,13,1994-11-19 00:00:00.000,Coventry,Norwich,,,,1,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_IPSWICH_BLACKBURN,1994-1995,13,1994-11-19 00:00:00.000,Ipswich,Blackburn,,,,1,3,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_MAN UNITED_CRYSTAL PALACE,1994-1995,13,1994-11-19 00:00:00.000,Man United,Crystal Palace,,,,3,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NOTT'M FOREST_CHELSEA,1994-1995,13,1994-11-19 00:00:00.000,Nott'm Forest,Chelsea,,,,0,1,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_QPR_LEEDS,1994-1995,13,1994-11-19 00:00:00.000,QPR,Leeds,,,,3,2,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SHEFFIELD WEDS_WEST HAM,1994-1995,13,1994-11-19 00:00:00.000,Sheffield Weds,West Ham,,,,1,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SOUTHAMPTON_ARSENAL,1994-1995,13,1994-11-19 00:00:00.000,Southampton,Arsenal,,,,1,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_TOTTENHAM_ASTON VILLA,1994-1995,13,1994-11-19 00:00:00.000,Tottenham,Aston Villa,,,,3,4,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_WIMBLEDON_NEWCASTLE,1994-1995,13,1994-11-19 00:00:00.000,Wimbledon,Newcastle,,,,3,2,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LEICESTER_MAN CITY,1994-1995,13,1994-11-20 00:00:00.000,Leicester,Man City,,,,0,1,Man City,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_EVERTON_LIVERPOOL,1994-1995,13,1994-11-21 00:00:00.000,Everton,Liverpool,,,,2,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LEICESTER_ARSENAL,1994-1995,13,1994-11-23 00:00:00.000,Leicester,Arsenal,,,,2,1,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_TOTTENHAM_CHELSEA,1994-1995,13,1994-11-23 00:00:00.000,Tottenham,Chelsea,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_ARSENAL_MAN UNITED,1994-1995,14,1994-11-26 00:00:00.000,Arsenal,Man United,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_BLACKBURN_QPR,1994-1995,14,1994-11-26 00:00:00.000,Blackburn,QPR,,,,4,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_CHELSEA_EVERTON,1994-1995,14,1994-11-26 00:00:00.000,Chelsea,Everton,,,,0,1,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_CRYSTAL PALACE_SOUTHAMPTON,1994-1995,14,1994-11-26 00:00:00.000,Crystal Palace,Southampton,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_LEEDS_NOTT'M FOREST,1994-1995,14,1994-11-26 00:00:00.000,Leeds,Nott'm Forest,,,,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LIVERPOOL_TOTTENHAM,1994-1995,14,1994-11-26 00:00:00.000,Liverpool,Tottenham,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_MAN CITY_WIMBLEDON,1994-1995,14,1994-11-26 00:00:00.000,Man City,Wimbledon,,,,2,0,Man City,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NEWCASTLE_IPSWICH,1994-1995,14,1994-11-26 00:00:00.000,Newcastle,Ipswich,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NORWICH_LEICESTER,1994-1995,14,1994-11-26 00:00:00.000,Norwich,Leicester,,,,2,1,Norwich,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WEST HAM_COVENTRY,1994-1995,14,1994-11-26 00:00:00.000,West Ham,Coventry,,,,0,1,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_ASTON VILLA_SHEFFIELD WEDS,1994-1995,14,1994-11-27 00:00:00.000,Aston Villa,Sheffield Weds,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_COVENTRY_LIVERPOOL,1994-1995,15,1994-12-03 00:00:00.000,Coventry,Liverpool,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_IPSWICH_MAN CITY,1994-1995,15,1994-12-03 00:00:00.000,Ipswich,Man City,,,,1,2,Man City,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_LEICESTER_ASTON VILLA,1994-1995,15,1994-12-03 00:00:00.000,Leicester,Aston Villa,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_MAN UNITED_NORWICH,1994-1995,15,1994-12-03 00:00:00.000,Man United,Norwich,,,,1,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NOTT'M FOREST_ARSENAL,1994-1995,15,1994-12-03 00:00:00.000,Nott'm Forest,Arsenal,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_SHEFFIELD WEDS_CRYSTAL PALACE,1994-1995,15,1994-12-03 00:00:00.000,Sheffield Weds,Crystal Palace,,,,1,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SOUTHAMPTON_CHELSEA,1994-1995,15,1994-12-03 00:00:00.000,Southampton,Chelsea,,,,0,1,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_TOTTENHAM_NEWCASTLE,1994-1995,15,1994-12-03 00:00:00.000,Tottenham,Newcastle,,,,4,2,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WIMBLEDON_BLACKBURN,1994-1995,15,1994-12-03 00:00:00.000,Wimbledon,Blackburn,,,,0,3,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_EVERTON_LEEDS,1994-1995,15,1994-12-04 00:00:00.000,Everton,Leeds,,,,3,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_QPR_WEST HAM,1994-1995,15,1994-12-04 00:00:00.000,QPR,West Ham,,,,2,1,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_ASTON VILLA_EVERTON,1994-1995,16,1994-12-10 00:00:00.000,Aston Villa,Everton,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_BLACKBURN_SOUTHAMPTON,1994-1995,16,1994-12-10 00:00:00.000,Blackburn,Southampton,,,,3,2,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LEEDS_WEST HAM,1994-1995,16,1994-12-10 00:00:00.000,Leeds,West Ham,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NEWCASTLE_LEICESTER,1994-1995,16,1994-12-10 00:00:00.000,Newcastle,Leicester,,,,3,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NORWICH_CHELSEA,1994-1995,16,1994-12-10 00:00:00.000,Norwich,Chelsea,,,,3,0,Norwich,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NOTT'M FOREST_IPSWICH,1994-1995,16,1994-12-10 00:00:00.000,Nott'm Forest,Ipswich,,,,4,1,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_QPR_MAN UNITED,1994-1995,16,1994-12-10 00:00:00.000,QPR,Man United,,,,2,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_TOTTENHAM_SHEFFIELD WEDS,1994-1995,16,1994-12-10 00:00:00.000,Tottenham,Sheffield Weds,,,,3,1,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WIMBLEDON_COVENTRY,1994-1995,16,1994-12-10 00:00:00.000,Wimbledon,Coventry,,,,2,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LIVERPOOL_CRYSTAL PALACE,1994-1995,16,1994-12-11 00:00:00.000,Liverpool,Crystal Palace,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_MAN CITY_ARSENAL,1994-1995,16,1994-12-12 00:00:00.000,Man City,Arsenal,,,,1,2,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_IPSWICH_WIMBLEDON,1994-1995,17,1994-12-16 00:00:00.000,Ipswich,Wimbledon,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_ARSENAL_LEEDS,1994-1995,17,1994-12-17 00:00:00.000,Arsenal,Leeds,,,,1,3,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_COVENTRY_NEWCASTLE,1994-1995,17,1994-12-17 00:00:00.000,Coventry,Newcastle,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_CRYSTAL PALACE_NORWICH,1994-1995,17,1994-12-17 00:00:00.000,Crystal Palace,Norwich,,,,0,1,Norwich,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_EVERTON_TOTTENHAM,1994-1995,17,1994-12-17 00:00:00.000,Everton,Tottenham,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_LEICESTER_BLACKBURN,1994-1995,17,1994-12-17 00:00:00.000,Leicester,Blackburn,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_MAN UNITED_NOTT'M FOREST,1994-1995,17,1994-12-17 00:00:00.000,Man United,Nott'm Forest,,,,1,2,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_SHEFFIELD WEDS_QPR,1994-1995,17,1994-12-17 00:00:00.000,Sheffield Weds,QPR,,,,0,2,QPR,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_WEST HAM_MAN CITY,1994-1995,17,1994-12-17 00:00:00.000,West Ham,Man City,,,,3,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_CHELSEA_LIVERPOOL,1994-1995,17,1994-12-18 00:00:00.000,Chelsea,Liverpool,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_SOUTHAMPTON_ASTON VILLA,1994-1995,17,1994-12-19 00:00:00.000,Southampton,Aston Villa,,,,2,1,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_ARSENAL_ASTON VILLA,1994-1995,18,1994-12-26 00:00:00.000,Arsenal,Aston Villa,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_CHELSEA_MAN UNITED,1994-1995,18,1994-12-26 00:00:00.000,Chelsea,Man United,,,,2,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_COVENTRY_NOTT'M FOREST,1994-1995,18,1994-12-26 00:00:00.000,Coventry,Nott'm Forest,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_CRYSTAL PALACE_QPR,1994-1995,18,1994-12-26 00:00:00.000,Crystal Palace,QPR,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_EVERTON_SHEFFIELD WEDS,1994-1995,18,1994-12-26 00:00:00.000,Everton,Sheffield Weds,,,,1,4,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_LEEDS_NEWCASTLE,1994-1995,18,1994-12-26 00:00:00.000,Leeds,Newcastle,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_LEICESTER_LIVERPOOL,1994-1995,18,1994-12-26 00:00:00.000,Leicester,Liverpool,,,,1,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_MAN CITY_BLACKBURN,1994-1995,18,1994-12-26 00:00:00.000,Man City,Blackburn,,,,1,3,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_NORWICH_TOTTENHAM,1994-1995,18,1994-12-26 00:00:00.000,Norwich,Tottenham,,,,0,2,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_SOUTHAMPTON_WIMBLEDON,1994-1995,18,1994-12-26 00:00:00.000,Southampton,Wimbledon,,,,2,3,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_WEST HAM_IPSWICH,1994-1995,18,1994-12-26 00:00:00.000,West Ham,Ipswich,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NOTT'M FOREST_NORWICH,1994-1995,18,1994-12-27 00:00:00.000,Nott'm Forest,Norwich,,,,1,0,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_TOTTENHAM_CRYSTAL PALACE,1994-1995,18,1994-12-27 00:00:00.000,Tottenham,Crystal Palace,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_ASTON VILLA_CHELSEA,1994-1995,18,1994-12-28 00:00:00.000,Aston Villa,Chelsea,,,,3,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_IPSWICH_ARSENAL,1994-1995,18,1994-12-28 00:00:00.000,Ipswich,Arsenal,,,,0,2,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_LIVERPOOL_MAN CITY,1994-1995,18,1994-12-28 00:00:00.000,Liverpool,Man City,,,,2,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN UNITED_LEICESTER,1994-1995,18,1994-12-28 00:00:00.000,Man United,Leicester,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_QPR_SOUTHAMPTON,1994-1995,18,1994-12-28 00:00:00.000,QPR,Southampton,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_SHEFFIELD WEDS_COVENTRY,1994-1995,18,1994-12-28 00:00:00.000,Sheffield Weds,Coventry,,,,5,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WIMBLEDON_WEST HAM,1994-1995,18,1994-12-28 00:00:00.000,Wimbledon,West Ham,,,,1,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_ARSENAL_QPR,1994-1995,19,1994-12-31 00:00:00.000,Arsenal,QPR,,,,1,3,QPR,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_CHELSEA_WIMBLEDON,1994-1995,19,1994-12-31 00:00:00.000,Chelsea,Wimbledon,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_COVENTRY_TOTTENHAM,1994-1995,19,1994-12-31 00:00:00.000,Coventry,Tottenham,,,,0,4,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_CRYSTAL PALACE_BLACKBURN,1994-1995,19,1994-12-31 00:00:00.000,Crystal Palace,Blackburn,,,,0,1,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_EVERTON_IPSWICH,1994-1995,19,1994-12-31 00:00:00.000,Everton,Ipswich,,,,4,1,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LEEDS_LIVERPOOL,1994-1995,19,1994-12-31 00:00:00.000,Leeds,Liverpool,,,,0,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_LEICESTER_SHEFFIELD WEDS,1994-1995,19,1994-12-31 00:00:00.000,Leicester,Sheffield Weds,,,,0,1,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_MAN CITY_ASTON VILLA,1994-1995,19,1994-12-31 00:00:00.000,Man City,Aston Villa,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NORWICH_NEWCASTLE,1994-1995,19,1994-12-31 00:00:00.000,Norwich,Newcastle,,,,2,1,Norwich,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SOUTHAMPTON_MAN UNITED,1994-1995,19,1994-12-31 00:00:00.000,Southampton,Man United,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_WEST HAM_NOTT'M FOREST,1994-1995,19,1994-12-31 00:00:00.000,West Ham,Nott'm Forest,,,,3,1,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_ASTON VILLA_LEEDS,1994-1995,20,1995-01-02 00:00:00.000,Aston Villa,Leeds,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_BLACKBURN_WEST HAM,1994-1995,20,1995-01-02 00:00:00.000,Blackburn,West Ham,,,,4,2,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_IPSWICH_LEICESTER,1994-1995,20,1995-01-02 00:00:00.000,Ipswich,Leicester,,,,4,1,Ipswich,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LIVERPOOL_NORWICH,1994-1995,20,1995-01-02 00:00:00.000,Liverpool,Norwich,,,,4,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NEWCASTLE_MAN CITY,1994-1995,20,1995-01-02 00:00:00.000,Newcastle,Man City,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NOTT'M FOREST_CRYSTAL PALACE,1994-1995,20,1995-01-02 00:00:00.000,Nott'm Forest,Crystal Palace,,,,1,0,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SHEFFIELD WEDS_SOUTHAMPTON,1994-1995,20,1995-01-02 00:00:00.000,Sheffield Weds,Southampton,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_TOTTENHAM_ARSENAL,1994-1995,20,1995-01-02 00:00:00.000,Tottenham,Arsenal,,,,1,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WIMBLEDON_EVERTON,1994-1995,20,1995-01-02 00:00:00.000,Wimbledon,Everton,,,,2,1,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN UNITED_COVENTRY,1994-1995,20,1995-01-03 00:00:00.000,Man United,Coventry,,,,2,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_ARSENAL_EVERTON,1994-1995,21,1995-01-14 00:00:00.000,Arsenal,Everton,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_ASTON VILLA_QPR,1994-1995,21,1995-01-14 00:00:00.000,Aston Villa,QPR,,,,2,1,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_BLACKBURN_NOTT'M FOREST,1994-1995,21,1995-01-14 00:00:00.000,Blackburn,Nott'm Forest,,,,3,0,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_CHELSEA_SHEFFIELD WEDS,1994-1995,21,1995-01-14 00:00:00.000,Chelsea,Sheffield Weds,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_CRYSTAL PALACE_LEICESTER,1994-1995,21,1995-01-14 00:00:00.000,Crystal Palace,Leicester,,,,2,0,Crystal Palace,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LEEDS_SOUTHAMPTON,1994-1995,21,1995-01-14 00:00:00.000,Leeds,Southampton,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_LIVERPOOL_IPSWICH,1994-1995,21,1995-01-14 00:00:00.000,Liverpool,Ipswich,,,,0,1,Ipswich,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_MAN CITY_COVENTRY,1994-1995,21,1995-01-14 00:00:00.000,Man City,Coventry,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NORWICH_WIMBLEDON,1994-1995,21,1995-01-14 00:00:00.000,Norwich,Wimbledon,,,,1,2,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_WEST HAM_TOTTENHAM,1994-1995,21,1995-01-14 00:00:00.000,West Ham,Tottenham,,,,1,2,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_NEWCASTLE_MAN UNITED,1994-1995,21,1995-01-15 00:00:00.000,Newcastle,Man United,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_COVENTRY_ARSENAL,1994-1995,22,1995-01-21 00:00:00.000,Coventry,Arsenal,,,,0,1,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_EVERTON_CRYSTAL PALACE,1994-1995,22,1995-01-21 00:00:00.000,Everton,Crystal Palace,,,,3,1,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_IPSWICH_CHELSEA,1994-1995,22,1995-01-21 00:00:00.000,Ipswich,Chelsea,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NOTT'M FOREST_ASTON VILLA,1994-1995,22,1995-01-21 00:00:00.000,Nott'm Forest,Aston Villa,,,,1,2,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_SHEFFIELD WEDS_NEWCASTLE,1994-1995,22,1995-01-21 00:00:00.000,Sheffield Weds,Newcastle,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_MAN UNITED_BLACKBURN,1994-1995,22,1995-01-22 00:00:00.000,Man United,Blackburn,,,,1,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WEST HAM_SHEFFIELD WEDS,1994-1995,22,1995-01-23 00:00:00.000,West Ham,Sheffield Weds,,,,0,2,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_ARSENAL_SOUTHAMPTON,1994-1995,22,1995-01-24 00:00:00.000,Arsenal,Southampton,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_LEEDS_QPR,1994-1995,22,1995-01-24 00:00:00.000,Leeds,QPR,,,,4,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LIVERPOOL_EVERTON,1994-1995,22,1995-01-24 00:00:00.000,Liverpool,Everton,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_ASTON VILLA_TOTTENHAM,1994-1995,22,1995-01-25 00:00:00.000,Aston Villa,Tottenham,,,,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_CHELSEA_NOTT'M FOREST,1994-1995,22,1995-01-25 00:00:00.000,Chelsea,Nott'm Forest,,,,0,2,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_CRYSTAL PALACE_MAN UNITED,1994-1995,22,1995-01-25 00:00:00.000,Crystal Palace,Man United,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_MAN CITY_LEICESTER,1994-1995,22,1995-01-25 00:00:00.000,Man City,Leicester,,,,0,1,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_NEWCASTLE_WIMBLEDON,1994-1995,22,1995-01-25 00:00:00.000,Newcastle,Wimbledon,,,,2,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NORWICH_COVENTRY,1994-1995,22,1995-01-25 00:00:00.000,Norwich,Coventry,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_BLACKBURN_IPSWICH,1994-1995,22,1995-01-28 00:00:00.000,Blackburn,Ipswich,,,,4,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_BLACKBURN_LEEDS,1994-1995,22,1995-02-01 00:00:00.000,Blackburn,Leeds,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NEWCASTLE_EVERTON,1994-1995,22,1995-02-01 00:00:00.000,Newcastle,Everton,,,,2,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_COVENTRY_CHELSEA,1994-1995,23,1995-02-04 00:00:00.000,Coventry,Chelsea,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_EVERTON_NORWICH,1994-1995,23,1995-02-04 00:00:00.000,Everton,Norwich,,,,2,1,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_IPSWICH_CRYSTAL PALACE,1994-1995,23,1995-02-04 00:00:00.000,Ipswich,Crystal Palace,,,,0,2,Crystal Palace,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_LEICESTER_WEST HAM,1994-1995,23,1995-02-04 00:00:00.000,Leicester,West Ham,,,,1,2,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_MAN UNITED_ASTON VILLA,1994-1995,23,1995-02-04 00:00:00.000,Man United,Aston Villa,,,,1,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NOTT'M FOREST_LIVERPOOL,1994-1995,23,1995-02-04 00:00:00.000,Nott'm Forest,Liverpool,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_QPR_NEWCASTLE,1994-1995,23,1995-02-04 00:00:00.000,QPR,Newcastle,,,,3,0,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SHEFFIELD WEDS_ARSENAL,1994-1995,23,1995-02-04 00:00:00.000,Sheffield Weds,Arsenal,,,,3,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SOUTHAMPTON_MAN CITY,1994-1995,23,1995-02-04 00:00:00.000,Southampton,Man City,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_WIMBLEDON_LEEDS,1994-1995,23,1995-02-04 00:00:00.000,Wimbledon,Leeds,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_TOTTENHAM_BLACKBURN,1994-1995,23,1995-02-05 00:00:00.000,Tottenham,Blackburn,,,,3,1,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_ARSENAL_LEICESTER,1994-1995,24,1995-02-11 00:00:00.000,Arsenal,Leicester,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_ASTON VILLA_WIMBLEDON,1994-1995,24,1995-02-11 00:00:00.000,Aston Villa,Wimbledon,,,,7,1,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_CHELSEA_TOTTENHAM,1994-1995,24,1995-02-11 00:00:00.000,Chelsea,Tottenham,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_CRYSTAL PALACE_COVENTRY,1994-1995,24,1995-02-11 00:00:00.000,Crystal Palace,Coventry,,,,0,2,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_LIVERPOOL_QPR,1994-1995,24,1995-02-11 00:00:00.000,Liverpool,QPR,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_MAN CITY_MAN UNITED,1994-1995,24,1995-02-11 00:00:00.000,Man City,Man United,,,,0,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_NEWCASTLE_NOTT'M FOREST,1994-1995,24,1995-02-11 00:00:00.000,Newcastle,Nott'm Forest,,,,2,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NORWICH_SOUTHAMPTON,1994-1995,24,1995-02-11 00:00:00.000,Norwich,Southampton,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_BLACKBURN_SHEFFIELD WEDS,1994-1995,24,1995-02-12 00:00:00.000,Blackburn,Sheffield Weds,,,,3,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WEST HAM_EVERTON,1994-1995,24,1995-02-13 00:00:00.000,West Ham,Everton,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_COVENTRY_WEST HAM,1994-1995,24,1995-02-18 00:00:00.000,Coventry,West Ham,,,,2,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SHEFFIELD WEDS_ASTON VILLA,1994-1995,24,1995-02-18 00:00:00.000,Sheffield Weds,Aston Villa,,,,1,2,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_ARSENAL_NOTT'M FOREST,1994-1995,25,1995-02-21 00:00:00.000,Arsenal,Nott'm Forest,,,,1,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_ASTON VILLA_LEICESTER,1994-1995,25,1995-02-22 00:00:00.000,Aston Villa,Leicester,,,,4,4,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_BLACKBURN_WIMBLEDON,1994-1995,25,1995-02-22 00:00:00.000,Blackburn,Wimbledon,,,,2,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LEEDS_EVERTON,1994-1995,25,1995-02-22 00:00:00.000,Leeds,Everton,,,,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN CITY_IPSWICH,1994-1995,25,1995-02-22 00:00:00.000,Man City,Ipswich,,,,2,0,Man City,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NORWICH_MAN UNITED,1994-1995,25,1995-02-22 00:00:00.000,Norwich,Man United,,,,0,2,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_BLACKBURN_NORWICH,1994-1995,26,1995-02-25 00:00:00.000,Blackburn,Norwich,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_COVENTRY_LEICESTER,1994-1995,26,1995-02-25 00:00:00.000,Coventry,Leicester,,,,4,2,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_CRYSTAL PALACE_ARSENAL,1994-1995,26,1995-02-25 00:00:00.000,Crystal Palace,Arsenal,,,,0,3,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_EVERTON_MAN UNITED,1994-1995,26,1995-02-25 00:00:00.000,Everton,Man United,,,,1,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_IPSWICH_SOUTHAMPTON,1994-1995,26,1995-02-25 00:00:00.000,Ipswich,Southampton,,,,2,1,Ipswich,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN CITY_LEEDS,1994-1995,26,1995-02-25 00:00:00.000,Man City,Leeds,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NEWCASTLE_ASTON VILLA,1994-1995,26,1995-02-25 00:00:00.000,Newcastle,Aston Villa,,,,3,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SHEFFIELD WEDS_LIVERPOOL,1994-1995,26,1995-02-25 00:00:00.000,Sheffield Weds,Liverpool,,,,1,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_TOTTENHAM_WIMBLEDON,1994-1995,26,1995-02-25 00:00:00.000,Tottenham,Wimbledon,,,,1,2,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_WEST HAM_CHELSEA,1994-1995,26,1995-02-25 00:00:00.000,West Ham,Chelsea,,,,1,2,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_QPR_NOTT'M FOREST,1994-1995,26,1995-02-26 00:00:00.000,QPR,Nott'm Forest,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_IPSWICH_NEWCASTLE,1994-1995,26,1995-02-28 00:00:00.000,Ipswich,Newcastle,,,,0,2,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_ASTON VILLA_BLACKBURN,1994-1995,27,1995-03-04 00:00:00.000,Aston Villa,Blackburn,,,,0,1,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_LEEDS_SHEFFIELD WEDS,1994-1995,27,1995-03-04 00:00:00.000,Leeds,Sheffield Weds,,,,0,1,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_LEICESTER_EVERTON,1994-1995,27,1995-03-04 00:00:00.000,Leicester,Everton,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_LIVERPOOL_NEWCASTLE,1994-1995,27,1995-03-04 00:00:00.000,Liverpool,Newcastle,,,,2,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN UNITED_IPSWICH,1994-1995,27,1995-03-04 00:00:00.000,Man United,Ipswich,,,,9,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NORWICH_MAN CITY,1994-1995,27,1995-03-04 00:00:00.000,Norwich,Man City,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NOTT'M FOREST_TOTTENHAM,1994-1995,27,1995-03-04 00:00:00.000,Nott'm Forest,Tottenham,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_SOUTHAMPTON_COVENTRY,1994-1995,27,1995-03-04 00:00:00.000,Southampton,Coventry,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_WIMBLEDON_QPR,1994-1995,27,1995-03-04 00:00:00.000,Wimbledon,QPR,,,,1,3,QPR,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_ARSENAL_WEST HAM,1994-1995,27,1995-03-05 00:00:00.000,Arsenal,West Ham,,,,0,1,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_CHELSEA_CRYSTAL PALACE,1994-1995,27,1995-03-05 00:00:00.000,Chelsea,Crystal Palace,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_ASTON VILLA_COVENTRY,1994-1995,27,1995-03-06 00:00:00.000,Aston Villa,Coventry,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_WIMBLEDON_MAN UNITED,1994-1995,27,1995-03-07 00:00:00.000,Wimbledon,Man United,,,,0,1,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_BLACKBURN_ARSENAL,1994-1995,27,1995-03-08 00:00:00.000,Blackburn,Arsenal,,,,3,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN CITY_CHELSEA,1994-1995,27,1995-03-08 00:00:00.000,Man City,Chelsea,,,,1,2,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_NEWCASTLE_WEST HAM,1994-1995,27,1995-03-08 00:00:00.000,Newcastle,West Ham,,,,2,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NORWICH_SHEFFIELD WEDS,1994-1995,27,1995-03-08 00:00:00.000,Norwich,Sheffield Weds,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_NOTT'M FOREST_EVERTON,1994-1995,27,1995-03-08 00:00:00.000,Nott'm Forest,Everton,,,,2,1,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_QPR_LEICESTER,1994-1995,27,1995-03-08 00:00:00.000,QPR,Leicester,,,,2,0,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_TOTTENHAM_IPSWICH,1994-1995,27,1995-03-08 00:00:00.000,Tottenham,Ipswich,,,,3,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_CHELSEA_LEEDS,1994-1995,28,1995-03-11 00:00:00.000,Chelsea,Leeds,,,,0,3,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_COVENTRY_BLACKBURN,1994-1995,28,1995-03-11 00:00:00.000,Coventry,Blackburn,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_LEICESTER_NOTT'M FOREST,1994-1995,28,1995-03-11 00:00:00.000,Leicester,Nott'm Forest,,,,2,4,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_SHEFFIELD WEDS_WIMBLEDON,1994-1995,28,1995-03-11 00:00:00.000,Sheffield Weds,Wimbledon,,,,0,1,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_WEST HAM_NORWICH,1994-1995,28,1995-03-11 00:00:00.000,West Ham,Norwich,,,,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_CRYSTAL PALACE_SHEFFIELD WEDS,1994-1995,29,1995-03-14 00:00:00.000,Crystal Palace,Sheffield Weds,,,,2,1,Crystal Palace,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LIVERPOOL_COVENTRY,1994-1995,29,1995-03-14 00:00:00.000,Liverpool,Coventry,,,,2,3,Coventry,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_EVERTON_MAN CITY,1994-1995,29,1995-03-15 00:00:00.000,Everton,Man City,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_LEICESTER_LEEDS,1994-1995,29,1995-03-15 00:00:00.000,Leicester,Leeds,,,,1,3,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_MAN UNITED_TOTTENHAM,1994-1995,29,1995-03-15 00:00:00.000,Man United,Tottenham,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_QPR_NORWICH,1994-1995,29,1995-03-15 00:00:00.000,QPR,Norwich,,,,2,0,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SOUTHAMPTON_WEST HAM,1994-1995,29,1995-03-15 00:00:00.000,Southampton,West Ham,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_ASTON VILLA_WEST HAM,1994-1995,30,1995-03-18 00:00:00.000,Aston Villa,West Ham,,,,0,2,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_BLACKBURN_CHELSEA,1994-1995,30,1995-03-18 00:00:00.000,Blackburn,Chelsea,,,,2,1,Blackburn,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LEEDS_COVENTRY,1994-1995,30,1995-03-18 00:00:00.000,Leeds,Coventry,,,,3,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN CITY_SHEFFIELD WEDS,1994-1995,30,1995-03-18 00:00:00.000,Man City,Sheffield Weds,,,,3,2,Man City,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NOTT'M FOREST_SOUTHAMPTON,1994-1995,30,1995-03-18 00:00:00.000,Nott'm Forest,Southampton,,,,3,0,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_QPR_EVERTON,1994-1995,30,1995-03-18 00:00:00.000,QPR,Everton,,,,2,3,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_TOTTENHAM_LEICESTER,1994-1995,30,1995-03-18 00:00:00.000,Tottenham,Leicester,,,,1,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WIMBLEDON_CRYSTAL PALACE,1994-1995,30,1995-03-18 00:00:00.000,Wimbledon,Crystal Palace,,,,2,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_LIVERPOOL_MAN UNITED,1994-1995,30,1995-03-19 00:00:00.000,Liverpool,Man United,,,,2,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NEWCASTLE_ARSENAL,1994-1995,30,1995-03-19 00:00:00.000,Newcastle,Arsenal,,,,1,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NORWICH_IPSWICH,1994-1995,30,1995-03-20 00:00:00.000,Norwich,Ipswich,,,,3,0,Norwich,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_WIMBLEDON_MAN CITY,1994-1995,30,1995-03-21 00:00:00.000,Wimbledon,Man City,,,,2,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_MAN UNITED_ARSENAL,1994-1995,30,1995-03-22 00:00:00.000,Man United,Arsenal,,,,3,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_NOTT'M FOREST_LEEDS,1994-1995,30,1995-03-22 00:00:00.000,Nott'm Forest,Leeds,,,,3,0,Nott'm Forest,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_QPR_CHELSEA,1994-1995,30,1995-03-22 00:00:00.000,QPR,Chelsea,,,,1,0,QPR,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_SOUTHAMPTON_NEWCASTLE,1994-1995,30,1995-03-22 00:00:00.000,Southampton,Newcastle,,,,3,1,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_TOTTENHAM_LIVERPOOL,1994-1995,30,1995-03-22 00:00:00.000,Tottenham,Liverpool,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_ARSENAL_NORWICH,1994-1995,31,1995-04-01 00:00:00.000,Arsenal,Norwich,,,,5,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_CHELSEA_NEWCASTLE,1994-1995,31,1995-04-01 00:00:00.000,Chelsea,Newcastle,,,,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_COVENTRY_QPR,1994-1995,31,1995-04-01 00:00:00.000,Coventry,QPR,,,,0,1,QPR,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_CRYSTAL PALACE_MAN CITY,1994-1995,31,1995-04-01 00:00:00.000,Crystal Palace,Man City,,,,2,1,Crystal Palace,,,,,,,,,,,,,,3,0,true,false,false
+1994-1995_EVERTON_BLACKBURN,1994-1995,31,1995-04-01 00:00:00.000,Everton,Blackburn,,,,1,2,Blackburn,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_IPSWICH_ASTON VILLA,1994-1995,31,1995-04-01 00:00:00.000,Ipswich,Aston Villa,,,,0,1,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_LEICESTER_WIMBLEDON,1994-1995,31,1995-04-01 00:00:00.000,Leicester,Wimbledon,,,,3,4,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_SHEFFIELD WEDS_NOTT'M FOREST,1994-1995,31,1995-04-01 00:00:00.000,Sheffield Weds,Nott'm Forest,,,,1,7,Nott'm Forest,,,,,,,,,,,,,,0,3,false,true,false
+1994-1995_MAN UNITED_LEEDS,1994-1995,31,1995-04-02 00:00:00.000,Man United,Leeds,,,,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1994-1995_SOUTHAMPTON_TOTTENHAM,1994-1995,31,1995-04-02 00:00:00.000,Southampton,Tottenham,,,,4,3,Southampton,,,,,,,,,,,,,,3,0,true,false,false

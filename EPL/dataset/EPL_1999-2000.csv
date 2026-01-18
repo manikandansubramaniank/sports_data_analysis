@@ -1,0 +1,381 @@
+MATCHID,SEASON,MATCHWEEK,DATE_TIME,HOMETEAM,AWAYTEAM,HALFTIMEHOMETEAMGOALS,HALFTIMEAWAYTEAMGOALS,HALFTIMERESULT,FULLTIMEHOMETEAMGOALS,FULLTIMEAWAYTEAMGOALS,FULLTIMERESULT,REFEREE,HOMETEAMSHOTS,AWAYTEAMSHOTS,HOMETEAMSHOTSONTARGET,AWAYTEAMSHOTSONTARGET,HOMETEAMCORNERS,AWAYTEAMCORNERS,HOMETEAMFOULS,AWAYTEAMFOULS,HOMETEAMYELLOWCARDS,AWAYTEAMYELLOWCARDS,HOMETEAMREDCARDS,AWAYTEAMREDCARDS,HOMETEAMPOINTS,AWAYTEAMPOINTS,HOMEWIN,AWAYWIN,DRAW
+1999-2000_ARSENAL_LEICESTER,1999-2000,1,1999-08-07 00:00:00.000,Arsenal,Leicester,0,0,DRAW,2,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_CHELSEA_SUNDERLAND,1999-2000,1,1999-08-07 00:00:00.000,Chelsea,Sunderland,2,0,Chelsea,4,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_COVENTRY_SOUTHAMPTON,1999-2000,1,1999-08-07 00:00:00.000,Coventry,Southampton,0,0,DRAW,0,1,Southampton,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LEEDS_DERBY,1999-2000,1,1999-08-07 00:00:00.000,Leeds,Derby,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_MIDDLESBROUGH_BRADFORD,1999-2000,1,1999-08-07 00:00:00.000,Middlesbrough,Bradford,0,0,DRAW,0,1,Bradford,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_NEWCASTLE_ASTON VILLA,1999-2000,1,1999-08-07 00:00:00.000,Newcastle,Aston Villa,0,0,DRAW,0,1,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SHEFFIELD WEDS_LIVERPOOL,1999-2000,1,1999-08-07 00:00:00.000,Sheffield Weds,Liverpool,0,0,DRAW,1,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WATFORD_WIMBLEDON,1999-2000,1,1999-08-07 00:00:00.000,Watford,Wimbledon,1,2,Wimbledon,2,3,Wimbledon,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WEST HAM_TOTTENHAM,1999-2000,1,1999-08-07 00:00:00.000,West Ham,Tottenham,1,0,West Ham,1,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_EVERTON_MAN UNITED,1999-2000,1,1999-08-08 00:00:00.000,Everton,Man United,0,1,Man United,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_TOTTENHAM_NEWCASTLE,1999-2000,1,1999-08-09 00:00:00.000,Tottenham,Newcastle,2,1,Tottenham,3,1,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_DERBY_ARSENAL,1999-2000,1,1999-08-10 00:00:00.000,Derby,Arsenal,1,1,DRAW,1,2,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SUNDERLAND_WATFORD,1999-2000,1,1999-08-10 00:00:00.000,Sunderland,Watford,0,0,DRAW,2,0,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WIMBLEDON_MIDDLESBROUGH,1999-2000,1,1999-08-10 00:00:00.000,Wimbledon,Middlesbrough,1,2,Middlesbrough,2,3,Middlesbrough,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_ASTON VILLA_EVERTON,1999-2000,1,1999-08-11 00:00:00.000,Aston Villa,Everton,1,0,Aston Villa,3,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEICESTER_COVENTRY,1999-2000,1,1999-08-11 00:00:00.000,Leicester,Coventry,1,0,Leicester,1,0,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MAN UNITED_SHEFFIELD WEDS,1999-2000,1,1999-08-11 00:00:00.000,Man United,Sheffield Weds,2,0,Man United,4,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SOUTHAMPTON_LEEDS,1999-2000,1,1999-08-11 00:00:00.000,Southampton,Leeds,0,1,Leeds,0,3,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_BRADFORD_SHEFFIELD WEDS,1999-2000,2,1999-08-14 00:00:00.000,Bradford,Sheffield Weds,0,1,Sheffield Weds,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_DERBY_MIDDLESBROUGH,1999-2000,2,1999-08-14 00:00:00.000,Derby,Middlesbrough,1,2,Middlesbrough,1,3,Middlesbrough,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LEICESTER_CHELSEA,1999-2000,2,1999-08-14 00:00:00.000,Leicester,Chelsea,1,0,Leicester,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LIVERPOOL_WATFORD,1999-2000,2,1999-08-14 00:00:00.000,Liverpool,Watford,0,1,Watford,0,1,Watford,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_MAN UNITED_LEEDS,1999-2000,2,1999-08-14 00:00:00.000,Man United,Leeds,0,0,DRAW,2,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SUNDERLAND_ARSENAL,1999-2000,2,1999-08-14 00:00:00.000,Sunderland,Arsenal,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_TOTTENHAM_EVERTON,1999-2000,2,1999-08-14 00:00:00.000,Tottenham,Everton,1,1,DRAW,3,2,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WIMBLEDON_COVENTRY,1999-2000,2,1999-08-14 00:00:00.000,Wimbledon,Coventry,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SOUTHAMPTON_NEWCASTLE,1999-2000,2,1999-08-15 00:00:00.000,Southampton,Newcastle,0,1,Newcastle,4,2,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ASTON VILLA_WEST HAM,1999-2000,2,1999-08-16 00:00:00.000,Aston Villa,West Ham,1,1,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_CHELSEA_ASTON VILLA,1999-2000,3,1999-08-21 00:00:00.000,Chelsea,Aston Villa,0,0,DRAW,1,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_COVENTRY_DERBY,1999-2000,3,1999-08-21 00:00:00.000,Coventry,Derby,1,0,Coventry,2,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_EVERTON_SOUTHAMPTON,1999-2000,3,1999-08-21 00:00:00.000,Everton,Southampton,2,0,Everton,4,1,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEEDS_SUNDERLAND,1999-2000,3,1999-08-21 00:00:00.000,Leeds,Sunderland,0,1,Sunderland,2,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MIDDLESBROUGH_LIVERPOOL,1999-2000,3,1999-08-21 00:00:00.000,Middlesbrough,Liverpool,0,0,DRAW,1,0,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_NEWCASTLE_WIMBLEDON,1999-2000,3,1999-08-21 00:00:00.000,Newcastle,Wimbledon,2,1,Newcastle,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SHEFFIELD WEDS_TOTTENHAM,1999-2000,3,1999-08-21 00:00:00.000,Sheffield Weds,Tottenham,1,2,Tottenham,1,2,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WATFORD_BRADFORD,1999-2000,3,1999-08-21 00:00:00.000,Watford,Bradford,0,0,DRAW,1,0,Watford,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WEST HAM_LEICESTER,1999-2000,3,1999-08-21 00:00:00.000,West Ham,Leicester,1,1,DRAW,2,1,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ARSENAL_MAN UNITED,1999-2000,3,1999-08-22 00:00:00.000,Arsenal,Man United,1,0,Arsenal,1,2,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LEEDS_LIVERPOOL,1999-2000,3,1999-08-23 00:00:00.000,Leeds,Liverpool,1,1,DRAW,1,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_MIDDLESBROUGH_LEICESTER,1999-2000,3,1999-08-24 00:00:00.000,Middlesbrough,Leicester,0,2,Leicester,0,3,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WATFORD_ASTON VILLA,1999-2000,3,1999-08-24 00:00:00.000,Watford,Aston Villa,0,0,DRAW,0,1,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_ARSENAL_BRADFORD,1999-2000,3,1999-08-25 00:00:00.000,Arsenal,Bradford,2,0,Arsenal,2,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_COVENTRY_MAN UNITED,1999-2000,3,1999-08-25 00:00:00.000,Coventry,Man United,0,0,DRAW,1,2,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_EVERTON_WIMBLEDON,1999-2000,3,1999-08-25 00:00:00.000,Everton,Wimbledon,1,0,Everton,4,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_NEWCASTLE_SUNDERLAND,1999-2000,3,1999-08-25 00:00:00.000,Newcastle,Sunderland,1,0,Newcastle,1,2,Sunderland,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SHEFFIELD WEDS_DERBY,1999-2000,3,1999-08-25 00:00:00.000,Sheffield Weds,Derby,0,0,DRAW,0,2,Derby,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_ASTON VILLA_MIDDLESBROUGH,1999-2000,4,1999-08-28 00:00:00.000,Aston Villa,Middlesbrough,1,0,Aston Villa,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_BRADFORD_WEST HAM,1999-2000,4,1999-08-28 00:00:00.000,Bradford,West Ham,0,2,West Ham,0,3,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_DERBY_EVERTON,1999-2000,4,1999-08-28 00:00:00.000,Derby,Everton,0,0,DRAW,1,0,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LIVERPOOL_ARSENAL,1999-2000,4,1999-08-28 00:00:00.000,Liverpool,Arsenal,1,0,Liverpool,2,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SOUTHAMPTON_SHEFFIELD WEDS,1999-2000,4,1999-08-28 00:00:00.000,Southampton,Sheffield Weds,0,0,DRAW,2,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_TOTTENHAM_LEEDS,1999-2000,4,1999-08-28 00:00:00.000,Tottenham,Leeds,1,0,Tottenham,1,2,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WIMBLEDON_CHELSEA,1999-2000,4,1999-08-28 00:00:00.000,Wimbledon,Chelsea,0,0,DRAW,0,1,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SUNDERLAND_COVENTRY,1999-2000,4,1999-08-29 00:00:00.000,Sunderland,Coventry,0,1,Coventry,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LEICESTER_WATFORD,1999-2000,4,1999-08-30 00:00:00.000,Leicester,Watford,1,0,Leicester,1,0,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MAN UNITED_NEWCASTLE,1999-2000,4,1999-08-30 00:00:00.000,Man United,Newcastle,1,1,DRAW,5,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ARSENAL_ASTON VILLA,1999-2000,5,1999-09-11 00:00:00.000,Arsenal,Aston Villa,1,1,DRAW,3,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_CHELSEA_NEWCASTLE,1999-2000,5,1999-09-11 00:00:00.000,Chelsea,Newcastle,1,0,Chelsea,1,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_COVENTRY_LEEDS,1999-2000,5,1999-09-11 00:00:00.000,Coventry,Leeds,2,3,Leeds,3,4,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LIVERPOOL_MAN UNITED,1999-2000,5,1999-09-11 00:00:00.000,Liverpool,Man United,1,3,Man United,2,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_MIDDLESBROUGH_SOUTHAMPTON,1999-2000,5,1999-09-11 00:00:00.000,Middlesbrough,Southampton,1,1,DRAW,3,2,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SHEFFIELD WEDS_EVERTON,1999-2000,5,1999-09-11 00:00:00.000,Sheffield Weds,Everton,0,2,Everton,0,2,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SUNDERLAND_LEICESTER,1999-2000,5,1999-09-11 00:00:00.000,Sunderland,Leicester,1,0,Sunderland,2,0,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WEST HAM_WATFORD,1999-2000,5,1999-09-11 00:00:00.000,West Ham,Watford,0,0,DRAW,1,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WIMBLEDON_DERBY,1999-2000,5,1999-09-11 00:00:00.000,Wimbledon,Derby,0,1,Derby,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_BRADFORD_TOTTENHAM,1999-2000,5,1999-09-12 00:00:00.000,Bradford,Tottenham,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_ASTON VILLA_BRADFORD,1999-2000,6,1999-09-18 00:00:00.000,Aston Villa,Bradford,0,0,DRAW,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_DERBY_SUNDERLAND,1999-2000,6,1999-09-18 00:00:00.000,Derby,Sunderland,0,2,Sunderland,0,5,Sunderland,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LEICESTER_LIVERPOOL,1999-2000,6,1999-09-18 00:00:00.000,Leicester,Liverpool,1,2,Liverpool,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_MAN UNITED_WIMBLEDON,1999-2000,6,1999-09-18 00:00:00.000,Man United,Wimbledon,0,1,Wimbledon,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SOUTHAMPTON_ARSENAL,1999-2000,6,1999-09-18 00:00:00.000,Southampton,Arsenal,0,0,DRAW,0,1,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WATFORD_CHELSEA,1999-2000,6,1999-09-18 00:00:00.000,Watford,Chelsea,0,0,DRAW,1,0,Watford,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_EVERTON_WEST HAM,1999-2000,6,1999-09-19 00:00:00.000,Everton,West Ham,0,0,DRAW,1,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEEDS_MIDDLESBROUGH,1999-2000,6,1999-09-19 00:00:00.000,Leeds,Middlesbrough,1,0,Leeds,2,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_NEWCASTLE_SHEFFIELD WEDS,1999-2000,6,1999-09-19 00:00:00.000,Newcastle,Sheffield Weds,4,0,Newcastle,8,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_TOTTENHAM_COVENTRY,1999-2000,6,1999-09-19 00:00:00.000,Tottenham,Coventry,1,0,Tottenham,3,2,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ARSENAL_WATFORD,1999-2000,7,1999-09-25 00:00:00.000,Arsenal,Watford,0,0,DRAW,1,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_COVENTRY_WEST HAM,1999-2000,7,1999-09-25 00:00:00.000,Coventry,West Ham,1,0,Coventry,1,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_DERBY_BRADFORD,1999-2000,7,1999-09-25 00:00:00.000,Derby,Bradford,0,0,DRAW,0,1,Bradford,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LEEDS_NEWCASTLE,1999-2000,7,1999-09-25 00:00:00.000,Leeds,Newcastle,2,1,Leeds,3,2,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEICESTER_ASTON VILLA,1999-2000,7,1999-09-25 00:00:00.000,Leicester,Aston Villa,1,0,Leicester,3,1,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MAN UNITED_SOUTHAMPTON,1999-2000,7,1999-09-25 00:00:00.000,Man United,Southampton,2,1,Man United,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_MIDDLESBROUGH_CHELSEA,1999-2000,7,1999-09-25 00:00:00.000,Middlesbrough,Chelsea,0,0,DRAW,0,1,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SUNDERLAND_SHEFFIELD WEDS,1999-2000,7,1999-09-25 00:00:00.000,Sunderland,Sheffield Weds,0,0,DRAW,1,0,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WIMBLEDON_TOTTENHAM,1999-2000,7,1999-09-26 00:00:00.000,Wimbledon,Tottenham,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LIVERPOOL_EVERTON,1999-2000,7,1999-09-27 00:00:00.000,Liverpool,Everton,0,1,Everton,0,1,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_ASTON VILLA_LIVERPOOL,1999-2000,8,1999-10-02 00:00:00.000,Aston Villa,Liverpool,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_BRADFORD_SUNDERLAND,1999-2000,8,1999-10-02 00:00:00.000,Bradford,Sunderland,0,1,Sunderland,0,4,Sunderland,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_EVERTON_COVENTRY,1999-2000,8,1999-10-02 00:00:00.000,Everton,Coventry,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SHEFFIELD WEDS_WIMBLEDON,1999-2000,8,1999-10-02 00:00:00.000,Sheffield Weds,Wimbledon,2,1,Sheffield Weds,5,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_CHELSEA_MAN UNITED,1999-2000,8,1999-10-03 00:00:00.000,Chelsea,Man United,2,0,Chelsea,5,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_NEWCASTLE_MIDDLESBROUGH,1999-2000,8,1999-10-03 00:00:00.000,Newcastle,Middlesbrough,2,0,Newcastle,2,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_TOTTENHAM_LEICESTER,1999-2000,8,1999-10-03 00:00:00.000,Tottenham,Leicester,2,1,Tottenham,2,3,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WATFORD_LEEDS,1999-2000,8,1999-10-03 00:00:00.000,Watford,Leeds,1,1,DRAW,1,2,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WEST HAM_ARSENAL,1999-2000,8,1999-10-03 00:00:00.000,West Ham,Arsenal,1,0,West Ham,2,1,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SOUTHAMPTON_DERBY,1999-2000,8,1999-10-04 00:00:00.000,Southampton,Derby,2,1,Southampton,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_ARSENAL_EVERTON,1999-2000,9,1999-10-16 00:00:00.000,Arsenal,Everton,1,1,DRAW,4,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_COVENTRY_NEWCASTLE,1999-2000,9,1999-10-16 00:00:00.000,Coventry,Newcastle,3,0,Coventry,4,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_DERBY_TOTTENHAM,1999-2000,9,1999-10-16 00:00:00.000,Derby,Tottenham,0,1,Tottenham,0,1,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LEEDS_SHEFFIELD WEDS,1999-2000,9,1999-10-16 00:00:00.000,Leeds,Sheffield Weds,0,0,DRAW,2,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEICESTER_SOUTHAMPTON,1999-2000,9,1999-10-16 00:00:00.000,Leicester,Southampton,2,0,Leicester,2,1,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LIVERPOOL_CHELSEA,1999-2000,9,1999-10-16 00:00:00.000,Liverpool,Chelsea,0,0,DRAW,1,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MAN UNITED_WATFORD,1999-2000,9,1999-10-16 00:00:00.000,Man United,Watford,3,0,Man United,4,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WIMBLEDON_BRADFORD,1999-2000,9,1999-10-16 00:00:00.000,Wimbledon,Bradford,2,1,Wimbledon,3,2,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MIDDLESBROUGH_WEST HAM,1999-2000,9,1999-10-17 00:00:00.000,Middlesbrough,West Ham,0,0,DRAW,2,0,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SUNDERLAND_ASTON VILLA,1999-2000,9,1999-10-18 00:00:00.000,Sunderland,Aston Villa,0,0,DRAW,2,1,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ASTON VILLA_WIMBLEDON,1999-2000,10,1999-10-23 00:00:00.000,Aston Villa,Wimbledon,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_BRADFORD_LEICESTER,1999-2000,10,1999-10-23 00:00:00.000,Bradford,Leicester,2,1,Bradford,3,1,Bradford,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_CHELSEA_ARSENAL,1999-2000,10,1999-10-23 00:00:00.000,Chelsea,Arsenal,1,0,Chelsea,2,3,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SHEFFIELD WEDS_COVENTRY,1999-2000,10,1999-10-23 00:00:00.000,Sheffield Weds,Coventry,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SOUTHAMPTON_LIVERPOOL,1999-2000,10,1999-10-23 00:00:00.000,Southampton,Liverpool,1,0,Southampton,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_TOTTENHAM_MAN UNITED,1999-2000,10,1999-10-23 00:00:00.000,Tottenham,Man United,2,1,Tottenham,3,1,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_EVERTON_LEEDS,1999-2000,10,1999-10-24 00:00:00.000,Everton,Leeds,3,2,Everton,4,4,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_WATFORD_MIDDLESBROUGH,1999-2000,10,1999-10-24 00:00:00.000,Watford,Middlesbrough,0,2,Middlesbrough,1,3,Middlesbrough,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WEST HAM_SUNDERLAND,1999-2000,10,1999-10-24 00:00:00.000,West Ham,Sunderland,0,1,Sunderland,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_NEWCASTLE_DERBY,1999-2000,10,1999-10-25 00:00:00.000,Newcastle,Derby,1,0,Newcastle,2,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LIVERPOOL_WEST HAM,1999-2000,10,1999-10-27 00:00:00.000,Liverpool,West Ham,1,0,Liverpool,1,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ARSENAL_NEWCASTLE,1999-2000,11,1999-10-30 00:00:00.000,Arsenal,Newcastle,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_DERBY_CHELSEA,1999-2000,11,1999-10-30 00:00:00.000,Derby,Chelsea,1,1,DRAW,3,1,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEEDS_WEST HAM,1999-2000,11,1999-10-30 00:00:00.000,Leeds,West Ham,0,0,DRAW,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEICESTER_SHEFFIELD WEDS,1999-2000,11,1999-10-30 00:00:00.000,Leicester,Sheffield Weds,2,0,Leicester,3,0,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MAN UNITED_ASTON VILLA,1999-2000,11,1999-10-30 00:00:00.000,Man United,Aston Villa,2,0,Man United,3,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MIDDLESBROUGH_EVERTON,1999-2000,11,1999-10-30 00:00:00.000,Middlesbrough,Everton,1,1,DRAW,2,1,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WIMBLEDON_SOUTHAMPTON,1999-2000,11,1999-10-30 00:00:00.000,Wimbledon,Southampton,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_COVENTRY_WATFORD,1999-2000,11,1999-10-31 00:00:00.000,Coventry,Watford,2,0,Coventry,4,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SUNDERLAND_TOTTENHAM,1999-2000,11,1999-10-31 00:00:00.000,Sunderland,Tottenham,2,0,Sunderland,2,1,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LIVERPOOL_BRADFORD,1999-2000,11,1999-11-01 00:00:00.000,Liverpool,Bradford,2,1,Liverpool,3,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ASTON VILLA_SOUTHAMPTON,1999-2000,12,1999-11-06 00:00:00.000,Aston Villa,Southampton,0,0,DRAW,0,1,Southampton,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_BRADFORD_COVENTRY,1999-2000,12,1999-11-06 00:00:00.000,Bradford,Coventry,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LIVERPOOL_DERBY,1999-2000,12,1999-11-06 00:00:00.000,Liverpool,Derby,0,0,DRAW,2,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MAN UNITED_LEICESTER,1999-2000,12,1999-11-06 00:00:00.000,Man United,Leicester,1,0,Man United,2,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MIDDLESBROUGH_SUNDERLAND,1999-2000,12,1999-11-06 00:00:00.000,Middlesbrough,Sunderland,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SHEFFIELD WEDS_WATFORD,1999-2000,12,1999-11-06 00:00:00.000,Sheffield Weds,Watford,0,1,Watford,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_CHELSEA_WEST HAM,1999-2000,12,1999-11-07 00:00:00.000,Chelsea,West Ham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_NEWCASTLE_EVERTON,1999-2000,12,1999-11-07 00:00:00.000,Newcastle,Everton,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_TOTTENHAM_ARSENAL,1999-2000,12,1999-11-07 00:00:00.000,Tottenham,Arsenal,2,1,Tottenham,2,1,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WIMBLEDON_LEEDS,1999-2000,12,1999-11-07 00:00:00.000,Wimbledon,Leeds,1,0,Wimbledon,2,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ARSENAL_MIDDLESBROUGH,1999-2000,13,1999-11-20 00:00:00.000,Arsenal,Middlesbrough,2,0,Arsenal,5,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_DERBY_MAN UNITED,1999-2000,13,1999-11-20 00:00:00.000,Derby,Man United,0,0,DRAW,1,2,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_EVERTON_CHELSEA,1999-2000,13,1999-11-20 00:00:00.000,Everton,Chelsea,1,0,Everton,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LEEDS_BRADFORD,1999-2000,13,1999-11-20 00:00:00.000,Leeds,Bradford,0,0,DRAW,2,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEICESTER_WIMBLEDON,1999-2000,13,1999-11-20 00:00:00.000,Leicester,Wimbledon,1,1,DRAW,2,1,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SOUTHAMPTON_TOTTENHAM,1999-2000,13,1999-11-20 00:00:00.000,Southampton,Tottenham,0,0,DRAW,0,1,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SUNDERLAND_LIVERPOOL,1999-2000,13,1999-11-20 00:00:00.000,Sunderland,Liverpool,0,0,DRAW,0,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WATFORD_NEWCASTLE,1999-2000,13,1999-11-20 00:00:00.000,Watford,Newcastle,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_WEST HAM_SHEFFIELD WEDS,1999-2000,13,1999-11-21 00:00:00.000,West Ham,Sheffield Weds,1,1,DRAW,4,3,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_COVENTRY_ASTON VILLA,1999-2000,13,1999-11-22 00:00:00.000,Coventry,Aston Villa,1,1,DRAW,2,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_COVENTRY_LEICESTER,1999-2000,14,1999-11-27 00:00:00.000,Coventry,Leicester,0,0,DRAW,0,1,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_EVERTON_ASTON VILLA,1999-2000,14,1999-11-27 00:00:00.000,Everton,Aston Villa,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_MIDDLESBROUGH_WIMBLEDON,1999-2000,14,1999-11-27 00:00:00.000,Middlesbrough,Wimbledon,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_WATFORD_SUNDERLAND,1999-2000,14,1999-11-27 00:00:00.000,Watford,Sunderland,1,2,Sunderland,2,3,Sunderland,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WEST HAM_LIVERPOOL,1999-2000,14,1999-11-27 00:00:00.000,West Ham,Liverpool,1,0,West Ham,1,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ARSENAL_DERBY,1999-2000,14,1999-11-28 00:00:00.000,Arsenal,Derby,1,1,DRAW,2,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_CHELSEA_BRADFORD,1999-2000,14,1999-11-28 00:00:00.000,Chelsea,Bradford,1,0,Chelsea,1,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEEDS_SOUTHAMPTON,1999-2000,14,1999-11-28 00:00:00.000,Leeds,Southampton,0,0,DRAW,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_NEWCASTLE_TOTTENHAM,1999-2000,14,1999-11-28 00:00:00.000,Newcastle,Tottenham,1,1,DRAW,2,1,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ASTON VILLA_NEWCASTLE,1999-2000,15,1999-12-04 00:00:00.000,Aston Villa,Newcastle,0,0,DRAW,0,1,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_BRADFORD_MIDDLESBROUGH,1999-2000,15,1999-12-04 00:00:00.000,Bradford,Middlesbrough,0,1,Middlesbrough,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LEICESTER_ARSENAL,1999-2000,15,1999-12-04 00:00:00.000,Leicester,Arsenal,0,1,Arsenal,0,3,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_MAN UNITED_EVERTON,1999-2000,15,1999-12-04 00:00:00.000,Man United,Everton,3,1,Man United,5,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SOUTHAMPTON_COVENTRY,1999-2000,15,1999-12-04 00:00:00.000,Southampton,Coventry,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SUNDERLAND_CHELSEA,1999-2000,15,1999-12-04 00:00:00.000,Sunderland,Chelsea,4,0,Sunderland,4,1,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WIMBLEDON_WATFORD,1999-2000,15,1999-12-04 00:00:00.000,Wimbledon,Watford,2,0,Wimbledon,5,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_DERBY_LEEDS,1999-2000,15,1999-12-05 00:00:00.000,Derby,Leeds,0,0,DRAW,0,1,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LIVERPOOL_SHEFFIELD WEDS,1999-2000,15,1999-12-05 00:00:00.000,Liverpool,Sheffield Weds,2,1,Liverpool,4,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_TOTTENHAM_WEST HAM,1999-2000,15,1999-12-06 00:00:00.000,Tottenham,West Ham,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_ARSENAL_WIMBLEDON,1999-2000,16,1999-12-18 00:00:00.000,Arsenal,Wimbledon,0,1,Wimbledon,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_ASTON VILLA_SHEFFIELD WEDS,1999-2000,16,1999-12-18 00:00:00.000,Aston Villa,Sheffield Weds,0,1,Sheffield Weds,2,1,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_BRADFORD_NEWCASTLE,1999-2000,16,1999-12-18 00:00:00.000,Bradford,Newcastle,0,0,DRAW,2,0,Bradford,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEICESTER_DERBY,1999-2000,16,1999-12-18 00:00:00.000,Leicester,Derby,0,0,DRAW,0,1,Derby,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LIVERPOOL_COVENTRY,1999-2000,16,1999-12-18 00:00:00.000,Liverpool,Coventry,1,0,Liverpool,2,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MIDDLESBROUGH_TOTTENHAM,1999-2000,16,1999-12-18 00:00:00.000,Middlesbrough,Tottenham,1,1,DRAW,2,1,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SUNDERLAND_SOUTHAMPTON,1999-2000,16,1999-12-18 00:00:00.000,Sunderland,Southampton,1,0,Sunderland,2,0,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WATFORD_EVERTON,1999-2000,16,1999-12-18 00:00:00.000,Watford,Everton,0,2,Everton,1,3,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WEST HAM_MAN UNITED,1999-2000,16,1999-12-18 00:00:00.000,West Ham,Man United,1,3,Man United,2,4,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_CHELSEA_LEEDS,1999-2000,16,1999-12-19 00:00:00.000,Chelsea,Leeds,0,0,DRAW,0,2,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_COVENTRY_ARSENAL,1999-2000,17,1999-12-26 00:00:00.000,Coventry,Arsenal,2,0,Coventry,3,2,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_DERBY_ASTON VILLA,1999-2000,17,1999-12-26 00:00:00.000,Derby,Aston Villa,0,0,DRAW,0,2,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_EVERTON_SUNDERLAND,1999-2000,17,1999-12-26 00:00:00.000,Everton,Sunderland,3,0,Everton,5,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEEDS_LEICESTER,1999-2000,17,1999-12-26 00:00:00.000,Leeds,Leicester,2,1,Leeds,2,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MAN UNITED_BRADFORD,1999-2000,17,1999-12-26 00:00:00.000,Man United,Bradford,0,0,DRAW,4,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_NEWCASTLE_LIVERPOOL,1999-2000,17,1999-12-26 00:00:00.000,Newcastle,Liverpool,1,1,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SHEFFIELD WEDS_MIDDLESBROUGH,1999-2000,17,1999-12-26 00:00:00.000,Sheffield Weds,Middlesbrough,1,0,Sheffield Weds,1,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SOUTHAMPTON_CHELSEA,1999-2000,17,1999-12-26 00:00:00.000,Southampton,Chelsea,0,2,Chelsea,1,2,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_TOTTENHAM_WATFORD,1999-2000,17,1999-12-26 00:00:00.000,Tottenham,Watford,2,0,Tottenham,4,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WIMBLEDON_WEST HAM,1999-2000,17,1999-12-26 00:00:00.000,Wimbledon,West Ham,1,1,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_ARSENAL_LEEDS,1999-2000,18,1999-12-28 00:00:00.000,Arsenal,Leeds,1,0,Arsenal,2,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_BRADFORD_EVERTON,1999-2000,18,1999-12-28 00:00:00.000,Bradford,Everton,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LEICESTER_NEWCASTLE,1999-2000,18,1999-12-28 00:00:00.000,Leicester,Newcastle,0,1,Newcastle,1,2,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LIVERPOOL_WIMBLEDON,1999-2000,18,1999-12-28 00:00:00.000,Liverpool,Wimbledon,0,0,DRAW,3,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SUNDERLAND_MAN UNITED,1999-2000,18,1999-12-28 00:00:00.000,Sunderland,Man United,2,1,Sunderland,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_WATFORD_SOUTHAMPTON,1999-2000,18,1999-12-28 00:00:00.000,Watford,Southampton,2,0,Watford,3,2,Watford,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WEST HAM_DERBY,1999-2000,18,1999-12-28 00:00:00.000,West Ham,Derby,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_ASTON VILLA_TOTTENHAM,1999-2000,18,1999-12-29 00:00:00.000,Aston Villa,Tottenham,0,1,Tottenham,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_CHELSEA_SHEFFIELD WEDS,1999-2000,18,1999-12-29 00:00:00.000,Chelsea,Sheffield Weds,2,0,Chelsea,3,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_DERBY_WATFORD,1999-2000,19,2000-01-03 00:00:00.000,Derby,Watford,1,0,Derby,2,0,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_EVERTON_LEICESTER,1999-2000,19,2000-01-03 00:00:00.000,Everton,Leicester,1,2,Leicester,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LEEDS_ASTON VILLA,1999-2000,19,2000-01-03 00:00:00.000,Leeds,Aston Villa,0,1,Aston Villa,1,2,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_NEWCASTLE_WEST HAM,1999-2000,19,2000-01-03 00:00:00.000,Newcastle,West Ham,1,0,Newcastle,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SHEFFIELD WEDS_ARSENAL,1999-2000,19,2000-01-03 00:00:00.000,Sheffield Weds,Arsenal,0,1,Arsenal,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SOUTHAMPTON_BRADFORD,1999-2000,19,2000-01-03 00:00:00.000,Southampton,Bradford,0,0,DRAW,1,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_TOTTENHAM_LIVERPOOL,1999-2000,19,2000-01-03 00:00:00.000,Tottenham,Liverpool,1,0,Tottenham,1,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WIMBLEDON_SUNDERLAND,1999-2000,19,2000-01-03 00:00:00.000,Wimbledon,Sunderland,1,0,Wimbledon,1,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_COVENTRY_CHELSEA,1999-2000,19,2000-01-04 00:00:00.000,Coventry,Chelsea,0,0,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_BRADFORD_CHELSEA,1999-2000,19,2000-01-08 00:00:00.000,Bradford,Chelsea,1,0,Bradford,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_CHELSEA_TOTTENHAM,1999-2000,19,2000-01-12 00:00:00.000,Chelsea,Tottenham,0,0,DRAW,1,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ARSENAL_SUNDERLAND,1999-2000,20,2000-01-15 00:00:00.000,Arsenal,Sunderland,3,0,Arsenal,4,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_CHELSEA_LEICESTER,1999-2000,20,2000-01-15 00:00:00.000,Chelsea,Leicester,0,1,Leicester,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_COVENTRY_WIMBLEDON,1999-2000,20,2000-01-15 00:00:00.000,Coventry,Wimbledon,0,0,DRAW,2,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_EVERTON_TOTTENHAM,1999-2000,20,2000-01-15 00:00:00.000,Everton,Tottenham,1,2,Tottenham,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_MIDDLESBROUGH_DERBY,1999-2000,20,2000-01-15 00:00:00.000,Middlesbrough,Derby,0,1,Derby,1,4,Derby,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SHEFFIELD WEDS_BRADFORD,1999-2000,20,2000-01-15 00:00:00.000,Sheffield Weds,Bradford,0,0,DRAW,2,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WATFORD_LIVERPOOL,1999-2000,20,2000-01-15 00:00:00.000,Watford,Liverpool,1,2,Liverpool,2,3,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WEST HAM_ASTON VILLA,1999-2000,20,2000-01-15 00:00:00.000,West Ham,Aston Villa,0,1,Aston Villa,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_NEWCASTLE_SOUTHAMPTON,1999-2000,20,2000-01-16 00:00:00.000,Newcastle,Southampton,4,0,Newcastle,5,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ASTON VILLA_CHELSEA,1999-2000,21,2000-01-22 00:00:00.000,Aston Villa,Chelsea,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_BRADFORD_WATFORD,1999-2000,21,2000-01-22 00:00:00.000,Bradford,Watford,2,1,Bradford,3,2,Bradford,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_DERBY_COVENTRY,1999-2000,21,2000-01-22 00:00:00.000,Derby,Coventry,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LEICESTER_WEST HAM,1999-2000,21,2000-01-22 00:00:00.000,Leicester,West Ham,1,2,West Ham,1,3,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LIVERPOOL_MIDDLESBROUGH,1999-2000,21,2000-01-22 00:00:00.000,Liverpool,Middlesbrough,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SOUTHAMPTON_EVERTON,1999-2000,21,2000-01-22 00:00:00.000,Southampton,Everton,0,0,DRAW,2,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_TOTTENHAM_SHEFFIELD WEDS,1999-2000,21,2000-01-22 00:00:00.000,Tottenham,Sheffield Weds,0,1,Sheffield Weds,0,1,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WIMBLEDON_NEWCASTLE,1999-2000,21,2000-01-22 00:00:00.000,Wimbledon,Newcastle,0,0,DRAW,2,0,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SUNDERLAND_LEEDS,1999-2000,21,2000-01-23 00:00:00.000,Sunderland,Leeds,0,1,Leeds,1,2,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_MAN UNITED_ARSENAL,1999-2000,21,2000-01-24 00:00:00.000,Man United,Arsenal,0,1,Arsenal,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_MAN UNITED_MIDDLESBROUGH,1999-2000,21,2000-01-29 00:00:00.000,Man United,Middlesbrough,0,0,DRAW,1,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SHEFFIELD WEDS_MAN UNITED,1999-2000,21,2000-02-02 00:00:00.000,Sheffield Weds,Man United,0,0,DRAW,0,1,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_ASTON VILLA_WATFORD,1999-2000,22,2000-02-05 00:00:00.000,Aston Villa,Watford,0,0,DRAW,4,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_BRADFORD_ARSENAL,1999-2000,22,2000-02-05 00:00:00.000,Bradford,Arsenal,1,1,DRAW,2,1,Bradford,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_DERBY_SHEFFIELD WEDS,1999-2000,22,2000-02-05 00:00:00.000,Derby,Sheffield Weds,0,1,Sheffield Weds,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LEICESTER_MIDDLESBROUGH,1999-2000,22,2000-02-05 00:00:00.000,Leicester,Middlesbrough,2,0,Leicester,2,1,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LIVERPOOL_LEEDS,1999-2000,22,2000-02-05 00:00:00.000,Liverpool,Leeds,1,0,Liverpool,3,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MAN UNITED_COVENTRY,1999-2000,22,2000-02-05 00:00:00.000,Man United,Coventry,1,0,Man United,3,2,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SOUTHAMPTON_WEST HAM,1999-2000,22,2000-02-05 00:00:00.000,Southampton,West Ham,0,0,DRAW,2,1,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SUNDERLAND_NEWCASTLE,1999-2000,22,2000-02-05 00:00:00.000,Sunderland,Newcastle,1,2,Newcastle,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_TOTTENHAM_CHELSEA,1999-2000,22,2000-02-05 00:00:00.000,Tottenham,Chelsea,0,0,DRAW,0,1,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WIMBLEDON_EVERTON,1999-2000,22,2000-02-06 00:00:00.000,Wimbledon,Everton,0,0,DRAW,0,3,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_CHELSEA_WIMBLEDON,1999-2000,23,2000-02-12 00:00:00.000,Chelsea,Wimbledon,0,0,DRAW,3,1,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_COVENTRY_SUNDERLAND,1999-2000,23,2000-02-12 00:00:00.000,Coventry,Sunderland,3,0,Coventry,3,2,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_EVERTON_DERBY,1999-2000,23,2000-02-12 00:00:00.000,Everton,Derby,2,0,Everton,2,1,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEEDS_TOTTENHAM,1999-2000,23,2000-02-12 00:00:00.000,Leeds,Tottenham,1,0,Leeds,1,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_NEWCASTLE_MAN UNITED,1999-2000,23,2000-02-12 00:00:00.000,Newcastle,Man United,1,0,Newcastle,3,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SHEFFIELD WEDS_SOUTHAMPTON,1999-2000,23,2000-02-12 00:00:00.000,Sheffield Weds,Southampton,0,1,Southampton,0,1,Southampton,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WATFORD_LEICESTER,1999-2000,23,2000-02-12 00:00:00.000,Watford,Leicester,0,1,Leicester,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_WEST HAM_BRADFORD,1999-2000,23,2000-02-12 00:00:00.000,West Ham,Bradford,2,2,DRAW,5,4,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ARSENAL_LIVERPOOL,1999-2000,23,2000-02-13 00:00:00.000,Arsenal,Liverpool,0,1,Liverpool,0,1,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_MIDDLESBROUGH_ASTON VILLA,1999-2000,23,2000-02-14 00:00:00.000,Middlesbrough,Aston Villa,0,1,Aston Villa,0,4,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_MIDDLESBROUGH_COVENTRY,1999-2000,23,2000-02-19 00:00:00.000,Middlesbrough,Coventry,2,0,Middlesbrough,2,0,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEEDS_MAN UNITED,1999-2000,23,2000-02-20 00:00:00.000,Leeds,Man United,0,0,DRAW,0,1,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_ARSENAL_SOUTHAMPTON,1999-2000,24,2000-02-26 00:00:00.000,Arsenal,Southampton,2,0,Arsenal,3,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_BRADFORD_ASTON VILLA,1999-2000,24,2000-02-26 00:00:00.000,Bradford,Aston Villa,0,1,Aston Villa,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_CHELSEA_WATFORD,1999-2000,24,2000-02-26 00:00:00.000,Chelsea,Watford,1,1,DRAW,2,1,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_COVENTRY_TOTTENHAM,1999-2000,24,2000-02-26 00:00:00.000,Coventry,Tottenham,0,0,DRAW,0,1,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_MIDDLESBROUGH_LEEDS,1999-2000,24,2000-02-26 00:00:00.000,Middlesbrough,Leeds,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SHEFFIELD WEDS_NEWCASTLE,1999-2000,24,2000-02-26 00:00:00.000,Sheffield Weds,Newcastle,0,1,Newcastle,0,2,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SUNDERLAND_DERBY,1999-2000,24,2000-02-26 00:00:00.000,Sunderland,Derby,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_WEST HAM_EVERTON,1999-2000,24,2000-02-26 00:00:00.000,West Ham,Everton,0,1,Everton,0,4,Everton,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WIMBLEDON_MAN UNITED,1999-2000,24,2000-02-26 00:00:00.000,Wimbledon,Man United,1,1,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_DERBY_WIMBLEDON,1999-2000,25,2000-03-04 00:00:00.000,Derby,Wimbledon,0,0,DRAW,4,0,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_EVERTON_SHEFFIELD WEDS,1999-2000,25,2000-03-04 00:00:00.000,Everton,Sheffield Weds,1,0,Everton,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_MAN UNITED_LIVERPOOL,1999-2000,25,2000-03-04 00:00:00.000,Man United,Liverpool,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_NEWCASTLE_CHELSEA,1999-2000,25,2000-03-04 00:00:00.000,Newcastle,Chelsea,0,1,Chelsea,0,1,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SOUTHAMPTON_MIDDLESBROUGH,1999-2000,25,2000-03-04 00:00:00.000,Southampton,Middlesbrough,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_TOTTENHAM_BRADFORD,1999-2000,25,2000-03-04 00:00:00.000,Tottenham,Bradford,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_WATFORD_WEST HAM,1999-2000,25,2000-03-04 00:00:00.000,Watford,West Ham,0,2,West Ham,1,2,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_ASTON VILLA_ARSENAL,1999-2000,25,2000-03-05 00:00:00.000,Aston Villa,Arsenal,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LEEDS_COVENTRY,1999-2000,25,2000-03-05 00:00:00.000,Leeds,Coventry,2,0,Leeds,3,0,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEICESTER_SUNDERLAND,1999-2000,25,2000-03-05 00:00:00.000,Leicester,Sunderland,2,0,Leicester,5,2,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WEST HAM_SOUTHAMPTON,1999-2000,25,2000-03-08 00:00:00.000,West Ham,Southampton,1,0,West Ham,2,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ASTON VILLA_COVENTRY,1999-2000,26,2000-03-11 00:00:00.000,Aston Villa,Coventry,1,0,Aston Villa,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_CHELSEA_EVERTON,1999-2000,26,2000-03-11 00:00:00.000,Chelsea,Everton,1,0,Chelsea,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LIVERPOOL_SUNDERLAND,1999-2000,26,2000-03-11 00:00:00.000,Liverpool,Sunderland,1,0,Liverpool,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_MAN UNITED_DERBY,1999-2000,26,2000-03-11 00:00:00.000,Man United,Derby,1,0,Man United,3,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_NEWCASTLE_WATFORD,1999-2000,26,2000-03-11 00:00:00.000,Newcastle,Watford,0,0,DRAW,1,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SHEFFIELD WEDS_WEST HAM,1999-2000,26,2000-03-11 00:00:00.000,Sheffield Weds,West Ham,0,1,West Ham,3,1,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_TOTTENHAM_SOUTHAMPTON,1999-2000,26,2000-03-11 00:00:00.000,Tottenham,Southampton,4,2,Tottenham,7,2,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WIMBLEDON_LEICESTER,1999-2000,26,2000-03-11 00:00:00.000,Wimbledon,Leicester,1,0,Wimbledon,2,1,Wimbledon,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_BRADFORD_LEEDS,1999-2000,26,2000-03-12 00:00:00.000,Bradford,Leeds,0,1,Leeds,1,2,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_MIDDLESBROUGH_ARSENAL,1999-2000,26,2000-03-12 00:00:00.000,Middlesbrough,Arsenal,0,0,DRAW,2,1,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_COVENTRY_EVERTON,1999-2000,26,2000-03-15 00:00:00.000,Coventry,Everton,0,0,DRAW,1,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LIVERPOOL_ASTON VILLA,1999-2000,26,2000-03-15 00:00:00.000,Liverpool,Aston Villa,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_COVENTRY_BRADFORD,1999-2000,27,2000-03-18 00:00:00.000,Coventry,Bradford,2,0,Coventry,4,0,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_DERBY_LIVERPOOL,1999-2000,27,2000-03-18 00:00:00.000,Derby,Liverpool,0,1,Liverpool,0,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LEICESTER_MAN UNITED,1999-2000,27,2000-03-18 00:00:00.000,Leicester,Man United,0,1,Man United,0,2,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SOUTHAMPTON_ASTON VILLA,1999-2000,27,2000-03-18 00:00:00.000,Southampton,Aston Villa,1,0,Southampton,2,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SUNDERLAND_MIDDLESBROUGH,1999-2000,27,2000-03-18 00:00:00.000,Sunderland,Middlesbrough,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_WATFORD_SHEFFIELD WEDS,1999-2000,27,2000-03-18 00:00:00.000,Watford,Sheffield Weds,0,0,DRAW,1,0,Watford,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WEST HAM_CHELSEA,1999-2000,27,2000-03-18 00:00:00.000,West Ham,Chelsea,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_ARSENAL_TOTTENHAM,1999-2000,27,2000-03-19 00:00:00.000,Arsenal,Tottenham,2,1,Arsenal,2,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_EVERTON_NEWCASTLE,1999-2000,27,2000-03-19 00:00:00.000,Everton,Newcastle,0,0,DRAW,0,2,Newcastle,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LEEDS_WIMBLEDON,1999-2000,27,2000-03-19 00:00:00.000,Leeds,Wimbledon,3,1,Leeds,4,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_ASTON VILLA_DERBY,1999-2000,28,2000-03-25 00:00:00.000,Aston Villa,Derby,1,0,Aston Villa,2,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_BRADFORD_MAN UNITED,1999-2000,28,2000-03-25 00:00:00.000,Bradford,Man United,0,2,Man United,0,4,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_CHELSEA_SOUTHAMPTON,1999-2000,28,2000-03-25 00:00:00.000,Chelsea,Southampton,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LIVERPOOL_NEWCASTLE,1999-2000,28,2000-03-25 00:00:00.000,Liverpool,Newcastle,0,0,DRAW,2,1,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MIDDLESBROUGH_SHEFFIELD WEDS,1999-2000,28,2000-03-25 00:00:00.000,Middlesbrough,Sheffield Weds,1,0,Middlesbrough,1,0,Middlesbrough,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SUNDERLAND_EVERTON,1999-2000,28,2000-03-25 00:00:00.000,Sunderland,Everton,1,1,DRAW,2,1,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WATFORD_TOTTENHAM,1999-2000,28,2000-03-25 00:00:00.000,Watford,Tottenham,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_ARSENAL_COVENTRY,1999-2000,28,2000-03-26 00:00:00.000,Arsenal,Coventry,0,0,DRAW,3,0,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEICESTER_LEEDS,1999-2000,28,2000-03-26 00:00:00.000,Leicester,Leeds,1,1,DRAW,2,1,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WEST HAM_WIMBLEDON,1999-2000,28,2000-03-26 00:00:00.000,West Ham,Wimbledon,1,0,West Ham,2,1,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_COVENTRY_LIVERPOOL,1999-2000,29,2000-04-01 00:00:00.000,Coventry,Liverpool,0,2,Liverpool,0,3,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_EVERTON_WATFORD,1999-2000,29,2000-04-01 00:00:00.000,Everton,Watford,3,1,Everton,4,2,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LEEDS_CHELSEA,1999-2000,29,2000-04-01 00:00:00.000,Leeds,Chelsea,0,0,DRAW,0,1,Chelsea,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_MAN UNITED_WEST HAM,1999-2000,29,2000-04-01 00:00:00.000,Man United,West Ham,3,1,Man United,7,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_NEWCASTLE_BRADFORD,1999-2000,29,2000-04-01 00:00:00.000,Newcastle,Bradford,1,0,Newcastle,2,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SOUTHAMPTON_SUNDERLAND,1999-2000,29,2000-04-01 00:00:00.000,Southampton,Sunderland,0,1,Sunderland,1,2,Sunderland,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WIMBLEDON_ARSENAL,1999-2000,29,2000-04-01 00:00:00.000,Wimbledon,Arsenal,1,2,Arsenal,1,3,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_DERBY_LEICESTER,1999-2000,29,2000-04-02 00:00:00.000,Derby,Leicester,3,0,Derby,3,0,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_TOTTENHAM_MIDDLESBROUGH,1999-2000,29,2000-04-03 00:00:00.000,Tottenham,Middlesbrough,1,1,DRAW,2,3,Middlesbrough,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SHEFFIELD WEDS_ASTON VILLA,1999-2000,29,2000-04-05 00:00:00.000,Sheffield Weds,Aston Villa,0,0,DRAW,0,1,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_BRADFORD_SOUTHAMPTON,1999-2000,30,2000-04-08 00:00:00.000,Bradford,Southampton,0,0,DRAW,1,2,Southampton,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LEICESTER_EVERTON,1999-2000,30,2000-04-08 00:00:00.000,Leicester,Everton,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SUNDERLAND_WIMBLEDON,1999-2000,30,2000-04-08 00:00:00.000,Sunderland,Wimbledon,0,0,DRAW,2,1,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WATFORD_DERBY,1999-2000,30,2000-04-08 00:00:00.000,Watford,Derby,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_ASTON VILLA_LEEDS,1999-2000,30,2000-04-09 00:00:00.000,Aston Villa,Leeds,1,0,Aston Villa,1,0,Aston Villa,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LIVERPOOL_TOTTENHAM,1999-2000,30,2000-04-09 00:00:00.000,Liverpool,Tottenham,1,0,Liverpool,2,0,Liverpool,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MIDDLESBROUGH_MAN UNITED,1999-2000,30,2000-04-10 00:00:00.000,Middlesbrough,Man United,1,0,Middlesbrough,3,4,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_CHELSEA_COVENTRY,1999-2000,31,2000-04-12 00:00:00.000,Chelsea,Coventry,0,1,Coventry,2,1,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WEST HAM_NEWCASTLE,1999-2000,31,2000-04-12 00:00:00.000,West Ham,Newcastle,0,0,DRAW,2,1,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WIMBLEDON_SHEFFIELD WEDS,1999-2000,31,2000-04-12 00:00:00.000,Wimbledon,Sheffield Weds,0,1,Sheffield Weds,0,2,Sheffield Weds,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_COVENTRY_MIDDLESBROUGH,1999-2000,32,2000-04-15 00:00:00.000,Coventry,Middlesbrough,1,0,Coventry,2,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_DERBY_WEST HAM,1999-2000,32,2000-04-15 00:00:00.000,Derby,West Ham,0,2,West Ham,1,2,West Ham,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_EVERTON_BRADFORD,1999-2000,32,2000-04-15 00:00:00.000,Everton,Bradford,2,0,Everton,4,0,Everton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MAN UNITED_SUNDERLAND,1999-2000,32,2000-04-15 00:00:00.000,Man United,Sunderland,1,0,Man United,4,0,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_NEWCASTLE_LEICESTER,1999-2000,32,2000-04-15 00:00:00.000,Newcastle,Leicester,0,1,Leicester,0,2,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SHEFFIELD WEDS_CHELSEA,1999-2000,32,2000-04-15 00:00:00.000,Sheffield Weds,Chelsea,0,0,DRAW,1,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SOUTHAMPTON_WATFORD,1999-2000,32,2000-04-15 00:00:00.000,Southampton,Watford,1,0,Southampton,2,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_TOTTENHAM_ASTON VILLA,1999-2000,32,2000-04-15 00:00:00.000,Tottenham,Aston Villa,1,0,Tottenham,2,4,Aston Villa,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LEEDS_ARSENAL,1999-2000,32,2000-04-16 00:00:00.000,Leeds,Arsenal,0,1,Arsenal,0,4,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WIMBLEDON_LIVERPOOL,1999-2000,32,2000-04-16 00:00:00.000,Wimbledon,Liverpool,0,1,Liverpool,1,2,Liverpool,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_LEICESTER_TOTTENHAM,1999-2000,32,2000-04-19 00:00:00.000,Leicester,Tottenham,0,0,DRAW,0,1,Tottenham,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_BRADFORD_DERBY,1999-2000,33,2000-04-21 00:00:00.000,Bradford,Derby,4,3,Bradford,4,4,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_EVERTON_LIVERPOOL,1999-2000,33,2000-04-21 00:00:00.000,Everton,Liverpool,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_ASTON VILLA_LEICESTER,1999-2000,33,2000-04-22 00:00:00.000,Aston Villa,Leicester,1,1,DRAW,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_CHELSEA_MIDDLESBROUGH,1999-2000,33,2000-04-22 00:00:00.000,Chelsea,Middlesbrough,1,1,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SHEFFIELD WEDS_SUNDERLAND,1999-2000,33,2000-04-22 00:00:00.000,Sheffield Weds,Sunderland,0,0,DRAW,0,2,Sunderland,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_SOUTHAMPTON_MAN UNITED,1999-2000,33,2000-04-22 00:00:00.000,Southampton,Man United,0,3,Man United,1,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_TOTTENHAM_WIMBLEDON,1999-2000,33,2000-04-22 00:00:00.000,Tottenham,Wimbledon,2,0,Tottenham,2,0,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WEST HAM_COVENTRY,1999-2000,33,2000-04-22 00:00:00.000,West Ham,Coventry,2,0,West Ham,5,0,West Ham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_NEWCASTLE_LEEDS,1999-2000,33,2000-04-23 00:00:00.000,Newcastle,Leeds,1,2,Leeds,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_WATFORD_ARSENAL,1999-2000,33,2000-04-23 00:00:00.000,Watford,Arsenal,0,3,Arsenal,2,3,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_DERBY_SOUTHAMPTON,1999-2000,33,2000-04-24 00:00:00.000,Derby,Southampton,2,0,Derby,2,0,Derby,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MAN UNITED_CHELSEA,1999-2000,33,2000-04-24 00:00:00.000,Man United,Chelsea,2,2,DRAW,3,2,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SUNDERLAND_BRADFORD,1999-2000,33,2000-04-24 00:00:00.000,Sunderland,Bradford,0,0,DRAW,0,1,Bradford,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_ASTON VILLA_SUNDERLAND,1999-2000,34,2000-04-29 00:00:00.000,Aston Villa,Sunderland,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_CHELSEA_LIVERPOOL,1999-2000,34,2000-04-29 00:00:00.000,Chelsea,Liverpool,2,0,Chelsea,2,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_EVERTON_ARSENAL,1999-2000,34,2000-04-29 00:00:00.000,Everton,Arsenal,0,1,Arsenal,0,1,Arsenal,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_NEWCASTLE_COVENTRY,1999-2000,34,2000-04-29 00:00:00.000,Newcastle,Coventry,0,0,DRAW,2,0,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SOUTHAMPTON_LEICESTER,1999-2000,34,2000-04-29 00:00:00.000,Southampton,Leicester,1,1,DRAW,1,2,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_TOTTENHAM_DERBY,1999-2000,34,2000-04-29 00:00:00.000,Tottenham,Derby,0,0,DRAW,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_WATFORD_MAN UNITED,1999-2000,34,2000-04-29 00:00:00.000,Watford,Man United,1,0,Watford,2,3,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_WEST HAM_MIDDLESBROUGH,1999-2000,34,2000-04-29 00:00:00.000,West Ham,Middlesbrough,0,0,DRAW,0,1,Middlesbrough,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_BRADFORD_WIMBLEDON,1999-2000,34,2000-04-30 00:00:00.000,Bradford,Wimbledon,1,0,Bradford,3,0,Bradford,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SHEFFIELD WEDS_LEEDS,1999-2000,34,2000-04-30 00:00:00.000,Sheffield Weds,Leeds,0,1,Leeds,0,3,Leeds,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_ARSENAL_WEST HAM,1999-2000,35,2000-05-02 00:00:00.000,Arsenal,West Ham,0,1,West Ham,2,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MIDDLESBROUGH_NEWCASTLE,1999-2000,35,2000-05-02 00:00:00.000,Middlesbrough,Newcastle,1,2,Newcastle,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LEEDS_WATFORD,1999-2000,35,2000-05-03 00:00:00.000,Leeds,Watford,2,1,Leeds,3,1,Leeds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_LIVERPOOL_LEICESTER,1999-2000,35,2000-05-03 00:00:00.000,Liverpool,Leicester,0,1,Leicester,0,2,Leicester,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_ARSENAL_CHELSEA,1999-2000,36,2000-05-06 00:00:00.000,Arsenal,Chelsea,1,0,Arsenal,2,1,Arsenal,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_COVENTRY_SHEFFIELD WEDS,1999-2000,36,2000-05-06 00:00:00.000,Coventry,Sheffield Weds,1,0,Coventry,4,1,Coventry,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_DERBY_NEWCASTLE,1999-2000,36,2000-05-06 00:00:00.000,Derby,Newcastle,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LEICESTER_BRADFORD,1999-2000,36,2000-05-06 00:00:00.000,Leicester,Bradford,0,0,DRAW,3,0,Leicester,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MAN UNITED_TOTTENHAM,1999-2000,36,2000-05-06 00:00:00.000,Man United,Tottenham,3,1,Man United,3,1,Man United,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_MIDDLESBROUGH_WATFORD,1999-2000,36,2000-05-06 00:00:00.000,Middlesbrough,Watford,1,0,Middlesbrough,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_SUNDERLAND_WEST HAM,1999-2000,36,2000-05-06 00:00:00.000,Sunderland,West Ham,1,0,Sunderland,1,0,Sunderland,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WIMBLEDON_ASTON VILLA,1999-2000,36,2000-05-06 00:00:00.000,Wimbledon,Aston Villa,1,0,Wimbledon,2,2,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LIVERPOOL_SOUTHAMPTON,1999-2000,36,2000-05-07 00:00:00.000,Liverpool,Southampton,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_LEEDS_EVERTON,1999-2000,36,2000-05-08 00:00:00.000,Leeds,Everton,1,0,Leeds,1,1,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_ARSENAL_SHEFFIELD WEDS,1999-2000,36,2000-05-09 00:00:00.000,Arsenal,Sheffield Weds,1,0,Arsenal,3,3,DRAW,,,,,,,,,,,,,,1,1,false,false,true
+1999-2000_ASTON VILLA_MAN UNITED,1999-2000,37,2000-05-14 00:00:00.000,Aston Villa,Man United,0,0,DRAW,0,1,Man United,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_BRADFORD_LIVERPOOL,1999-2000,37,2000-05-14 00:00:00.000,Bradford,Liverpool,1,0,Bradford,1,0,Bradford,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_CHELSEA_DERBY,1999-2000,37,2000-05-14 00:00:00.000,Chelsea,Derby,0,0,DRAW,4,0,Chelsea,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_EVERTON_MIDDLESBROUGH,1999-2000,37,2000-05-14 00:00:00.000,Everton,Middlesbrough,0,1,Middlesbrough,0,2,Middlesbrough,,,,,,,,,,,,,,0,3,false,true,false
+1999-2000_NEWCASTLE_ARSENAL,1999-2000,37,2000-05-14 00:00:00.000,Newcastle,Arsenal,2,1,Newcastle,4,2,Newcastle,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SHEFFIELD WEDS_LEICESTER,1999-2000,37,2000-05-14 00:00:00.000,Sheffield Weds,Leicester,2,0,Sheffield Weds,4,0,Sheffield Weds,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_SOUTHAMPTON_WIMBLEDON,1999-2000,37,2000-05-14 00:00:00.000,Southampton,Wimbledon,0,0,DRAW,2,0,Southampton,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_TOTTENHAM_SUNDERLAND,1999-2000,37,2000-05-14 00:00:00.000,Tottenham,Sunderland,1,1,DRAW,3,1,Tottenham,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WATFORD_COVENTRY,1999-2000,37,2000-05-14 00:00:00.000,Watford,Coventry,1,0,Watford,1,0,Watford,,,,,,,,,,,,,,3,0,true,false,false
+1999-2000_WEST HAM_LEEDS,1999-2000,37,2000-05-14 00:00:00.000,West Ham,Leeds,0,0,DRAW,0,0,DRAW,,,,,,,,,,,,,,1,1,false,false,true
