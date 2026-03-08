@@ -66,11 +66,10 @@ CREATE OR REPLACE TABLE IPL_RAW (
 
 CREATE OR REPLACE STAGE IPL_STAGE;
 
--- using snowsql
+-- using snow cli
 
 /*
-snowsql -c manikandan
-"PUT file:///media/manikandan/ManiBhavani/git/sports_data_analysis/IPL/dataset/IPL*.csv @IPL.RAW.IPL_STAGE AUTO_COMPRESS=TRUE;"
+snow stage copy "D:\work\git\sports_data_analysis\IPL\dataset\" "@IPL.RAW.IPL_STAGE" -c sql_practice
 */
 
 LIST @IPL_STAGE;
